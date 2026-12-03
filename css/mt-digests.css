@@ -1,0 +1,58 @@
+/* ============================================================
+   📚 The Case Digest Library (js/mt-digests.js) and its dashboard bar. Elite palette, big and bold type,
+   one screen: the library fills the window under the top bar and nothing scrolls on a laptop or desktop.
+   ============================================================ */
+/* the dashboard: 🧰 Know Your Tools and 📚 Case Digests side by side */
+html body main.main-dash .kt-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:16px;margin:0 0 16px;}
+html body main.main-dash .kt-row .kt-card{margin:0 !important;}
+html body main.main-dash .dg-card{border-left-color:#DB8437 !important;background:linear-gradient(135deg,#1E2340 0%,#2E3560 100%) !important;}
+.dg-pick select{font:800 16px/1.2 'Inter',sans-serif;color:#1E2340;background:#fff;border:2px solid #F4B77A;border-radius:12px;padding:10px 12px;max-width:340px;min-width:220px;cursor:pointer;}
+.dg-pick select:focus{outline:3px solid #DB8437;outline-offset:2px;}
+@media (max-width:1200px){ html body main.main-dash .kt-row{grid-template-columns:minmax(0,1fr);} }
+@media (max-height:820px) and (min-width:1001px){ html body main.main-dash .kt-row{margin-bottom:10px;} .dg-pick select{padding:6px 10px;font-size:15px;} }
+@media (max-width:700px){ .dg-pick,.dg-pick select{width:100%;max-width:none;} }
+
+/* the library */
+main.main-digests{max-width:none;display:flex;flex-direction:column;gap:12px;padding:14px 24px 10px;}
+@media (min-width:1001px) and (min-height:560px){
+  #app:has(main.main-digests){height:100vh;min-height:0;display:flex;flex-direction:column;}
+  main.main-digests{flex:1;min-height:0;}
+  main.main-digests ~ .footer-note{display:none;}
+}
+.dg-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;flex:0 0 auto;}
+.dg-title .mono{font:800 13px/1 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#7A4A1D;background:#FFF4EC;padding:5px 10px;border-radius:999px;}
+.dg-title h1{margin:8px 0 0;font:900 clamp(24px,1.3vw + 12px,36px)/1.15 'League Spartan','Inter',sans-serif;color:#1E2340;letter-spacing:-.01em;}
+.dg-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.dg-tools .dg-pick select{border-color:#1E2340;}
+.dg-body{flex:1;min-height:0;display:grid;grid-template-columns:minmax(260px,330px) minmax(0,1fr);gap:16px;}
+.dg-info{min-height:0;overflow:auto;background:#fff;border-radius:16px;padding:16px 18px;box-shadow:inset 0 0 0 2px #1E2340,0 14px 28px -20px rgba(0,0,0,.6);border-top:6px solid #DB8437;display:flex;flex-direction:column;gap:10px;color:#1E2340;}
+.dg-chip{align-self:flex-start;font:800 13px/1 'Inter',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#1E2340;padding:7px 12px;border-radius:999px;}
+.dg-fact{display:flex;flex-direction:column;gap:2px;}
+.dg-fact b,.dg-secs > b{font:900 12.5px/1.2 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#A4501A;}
+.dg-fact span{font:700 16px/1.4 'Inter',sans-serif;}
+.dg-sum{margin:0;font:600 15.5px/1.5 'Inter',sans-serif;}
+.dg-secs{display:flex;flex-direction:column;gap:4px;}
+.dg-secs button{display:flex;align-items:center;gap:10px;text-align:left;border:2px solid transparent;background:#F3F4F9;border-radius:10px;padding:7px 10px;cursor:pointer;font:800 15px/1.25 'Inter',sans-serif;color:#1E2340;}
+.dg-secs button span{flex:none;min-width:30px;height:26px;display:grid;place-items:center;border-radius:8px;background:#1E2340;color:#fff;font:800 13px 'IBM Plex Mono',monospace;}
+.dg-secs button:hover{border-color:#DB8437;background:#FFF4EC;}
+.dg-secs button.on{border-color:#DB8437;background:#FFF4EC;box-shadow:inset 4px 0 0 #DB8437;}
+.dg-stage{min-height:0;display:flex;flex-direction:column;gap:10px;}
+.dg-frame-box{flex:1;min-height:0;container-type:size;display:flex;align-items:center;justify-content:center;}
+.dg-frame{position:relative;width:min(100cqw, calc(100cqh * 16 / 9));aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#0F1226;box-shadow:0 0 0 3px #1E2340,0 24px 50px -24px rgba(0,0,0,.6);}
+.dg-frame img{display:block;width:100%;height:100%;object-fit:contain;}
+.dg-half{position:absolute;top:0;bottom:0;width:50%;border:0;background:transparent;cursor:e-resize;}
+.dg-half.prev{left:0;cursor:w-resize;} .dg-half.next{right:0;}
+.dg-half:disabled{cursor:default;}
+.dg-half:focus-visible{box-shadow:inset 0 0 0 3px #F0C08A;outline:none;}
+.dg-nav{flex:0 0 auto;display:flex;align-items:center;gap:14px;}
+.dg-nav .btn{font-size:17px;font-weight:800;padding:10px 22px;}
+.dg-prog{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.dg-prog .mono{font:800 15px/1 'IBM Plex Mono',monospace;color:#1E2340;background:#fff;padding:5px 12px;border-radius:999px;}
+.dg-prog i{display:block;width:100%;height:8px;border-radius:99px;background:rgba(30,35,64,.18);overflow:hidden;}
+.dg-prog em{display:block;height:100%;background:linear-gradient(90deg,#DB8437,#F4B77A);border-radius:99px;transition:width .2s;}
+@media (max-width:1000px){
+  .dg-body{grid-template-columns:minmax(0,1fr);}
+  .dg-info{order:2;}
+  .dg-frame-box{container-type:normal;}
+  .dg-frame{width:100%;}
+}
