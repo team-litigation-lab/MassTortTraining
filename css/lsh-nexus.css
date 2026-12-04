@@ -155,3 +155,13 @@ html:root body:not(#a):not(#b):not(#c) :is(main.main-player,main.main-digests,ma
 html:root body:not(#a):not(#b):not(#c) .px-doc pre{font-weight:600 !important;}
 /* the Case Digests dropdown's hidden label sits on the navy card */
 html:root body:not(#a):not(#b):not(#c) .dg-card .sr-only{color:#fff !important;}
+
+/* ---------- 📅 the Day cards: every header the same height, its title box in the middle ----------
+   The five cards share three rows (header, picture, Start bar) through CSS subgrid, so each header takes the
+   height of the tallest title and every title box is centered in it. Laptop and desktop only; a phone stacks the cards. */
+@media (min-width:1001px){
+  html:root body:not(#a):not(#b):not(#c) .dash-main .module-grid.day-grid{grid-template-rows:auto minmax(0,1fr) auto !important;row-gap:0 !important;}
+  html:root body:not(#a):not(#b):not(#c) .dash-main .module-grid.day-grid > .module-card.day-card{display:grid !important;grid-row:span 3 !important;grid-template-rows:subgrid !important;row-gap:0 !important;}
+  html:root body:not(#a):not(#b):not(#c) .dash-main .module-card.day-card .module-head{justify-content:center !important;align-items:center !important;}
+  html:root body:not(#a):not(#b):not(#c) .dash-main .module-card.day-card .module-head .mh-title{margin-top:auto !important;margin-bottom:auto !important;}
+}
