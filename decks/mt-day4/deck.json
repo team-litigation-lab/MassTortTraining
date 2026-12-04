@@ -1,0 +1,413 @@
+{
+ "title": "Mass Tort Training · Day 4",
+ "sections": [
+  [
+   1,
+   3,
+   "Overview"
+  ],
+  [
+   4,
+   12,
+   "Resolution: Settlement and Lien Resolution"
+  ],
+  [
+   13,
+   17,
+   "Distribution of Settlement Funds and Case Dismissal"
+  ],
+  [
+   18,
+   26,
+   "Trial Resolution, Regulatory Action and Court Oversight"
+  ],
+  [
+   27,
+   37,
+   "CMO40: Key Components and Importance"
+  ],
+  [
+   38,
+   50,
+   "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate"
+  ],
+  [
+   51,
+   53,
+   "The CMO40 Packet: Court Order and Opt-In Form"
+  ],
+  [
+   54,
+   63,
+   "Finance and Costing: Resolved Cases"
+  ],
+  [
+   64,
+   71,
+   "Finance and Costing: Lost Cases"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "mt-day4",
+   "n": 1
+  },
+  {
+   "src": "mt-day4",
+   "n": 2
+  },
+  {
+   "src": "mt-day4",
+   "n": 3
+  },
+  {
+   "src": "mt-day4",
+   "n": 4
+  },
+  {
+   "src": "mt-day4",
+   "n": 5
+  },
+  {
+   "src": "mt-day4",
+   "n": 6
+  },
+  {
+   "src": "mt-day4",
+   "n": 7
+  },
+  {
+   "src": "mt-day4",
+   "n": 8
+  },
+  {
+   "src": "mt-day4",
+   "n": 9
+  },
+  {
+   "src": "mt-day4",
+   "n": 10
+  },
+  {
+   "src": "mt-day4",
+   "n": 11
+  },
+  {
+   "src": "mt-day4",
+   "n": 12
+  },
+  {
+   "src": "mt-day4",
+   "n": 13
+  },
+  {
+   "src": "mt-day4",
+   "n": 14
+  },
+  {
+   "src": "mt-day4",
+   "n": 15
+  },
+  {
+   "src": "mt-day4",
+   "n": 16
+  },
+  {
+   "src": "mt-day4",
+   "n": 17
+  },
+  {
+   "src": "mt-day4",
+   "n": 18
+  },
+  {
+   "src": "mt-day4",
+   "n": 19
+  },
+  {
+   "src": "mt-day4",
+   "n": 20
+  },
+  {
+   "src": "mt-day4",
+   "n": 21
+  },
+  {
+   "src": "mt-day4",
+   "n": 22
+  },
+  {
+   "src": "mt-day4",
+   "n": 23
+  },
+  {
+   "src": "mt-day4",
+   "n": 24
+  },
+  {
+   "src": "mt-day4",
+   "n": 25
+  },
+  {
+   "src": "mt-day4",
+   "n": 26
+  },
+  {
+   "src": "mt-day4",
+   "n": 27
+  },
+  {
+   "src": "mt-day4",
+   "n": 28
+  },
+  {
+   "src": "mt-day4",
+   "n": 29
+  },
+  {
+   "src": "mt-day4",
+   "n": 30
+  },
+  {
+   "src": "mt-day4",
+   "n": 31
+  },
+  {
+   "src": "mt-day4",
+   "n": 32
+  },
+  {
+   "src": "mt-day4",
+   "n": 33
+  },
+  {
+   "src": "mt-day4",
+   "n": 34
+  },
+  {
+   "src": "mt-day4",
+   "n": 35
+  },
+  {
+   "src": "mt-day4",
+   "n": 36
+  },
+  {
+   "src": "mt-day4",
+   "n": 37
+  },
+  {
+   "src": "mt-day4",
+   "n": 38
+  },
+  {
+   "src": "mt-day4",
+   "n": 39
+  },
+  {
+   "src": "mt-day4",
+   "n": 40
+  },
+  {
+   "src": "mt-day4",
+   "n": 41
+  },
+  {
+   "src": "mt-day4",
+   "n": 42
+  },
+  {
+   "src": "mt-day4",
+   "n": 43
+  },
+  {
+   "src": "mt-day4",
+   "n": 44
+  },
+  {
+   "src": "mt-day4",
+   "n": 45
+  },
+  {
+   "src": "mt-day4",
+   "n": 46
+  },
+  {
+   "src": "mt-day4",
+   "n": 47
+  },
+  {
+   "src": "mt-day4",
+   "n": 48
+  },
+  {
+   "src": "mt-day4",
+   "n": 49
+  },
+  {
+   "src": "mt-day4",
+   "n": 50
+  },
+  {
+   "src": "mt-day4",
+   "n": 51
+  },
+  {
+   "src": "mt-day4",
+   "n": 52
+  },
+  {
+   "src": "mt-day4",
+   "n": 53
+  },
+  {
+   "src": "mt-day4",
+   "n": 54
+  },
+  {
+   "src": "mt-day4",
+   "n": 55
+  },
+  {
+   "src": "mt-day4",
+   "n": 56
+  },
+  {
+   "src": "mt-day4",
+   "n": 57
+  },
+  {
+   "src": "mt-day4",
+   "n": 58
+  },
+  {
+   "src": "mt-day4",
+   "n": 59
+  },
+  {
+   "src": "mt-day4",
+   "n": 60
+  },
+  {
+   "src": "mt-day4",
+   "n": 61
+  },
+  {
+   "src": "mt-day4",
+   "n": 62
+  },
+  {
+   "src": "mt-day4",
+   "n": 63
+  },
+  {
+   "src": "mt-day4",
+   "n": 64
+  },
+  {
+   "src": "mt-day4",
+   "n": 65
+  },
+  {
+   "src": "mt-day4",
+   "n": 66
+  },
+  {
+   "src": "mt-day4",
+   "n": 67
+  },
+  {
+   "src": "mt-day4",
+   "n": 68
+  },
+  {
+   "src": "mt-day4",
+   "n": 69
+  },
+  {
+   "src": "mt-day4",
+   "n": 70
+  },
+  {
+   "src": "mt-day4",
+   "n": 71
+  }
+ ],
+ "titles": [
+  "Legal Support Help Title Slide",
+  "Mass Tort Training - Day 4",
+  "Course Outline",
+  "Section Divider: Resolution",
+  "Resolution: Overview",
+  "Settlement: Negotiated Settlements",
+  "Settlement: Global Settlements",
+  "Settlement: Settlement Offers to Individual Plaintiffs",
+  "Settlement: Plaintiff Decision",
+  "Lien Resolution: Resolution of Medical Liens",
+  "Lien Resolution: Negotiation of Liens",
+  "Lien Resolution: Payment of Liens",
+  "Distribution of Settlement Funds: Attorney Fees and Costs",
+  "Distribution of Settlement Funds: Plaintiff Payouts",
+  "Distribution of Settlement Funds: Types of Compensation",
+  "Case Dismissal: Finalizing Settlements",
+  "Case Dismissal: Court Dismissal of Remaining Cases",
+  "Trial Resolution: If Cases Do Not Settle",
+  "Trial Resolution: Final Appeals and Legal Closure",
+  "Regulatory Involvement",
+  "Court-Mandated Trust Funds",
+  "Ongoing Monitoring and Reporting: Reporting and Compliance",
+  "Ongoing Monitoring and Reporting: Monitoring Settlement Terms",
+  "Lien Negotiation",
+  "Finality of Resolution",
+  "Court Supervision",
+  "Section Divider: CMO40",
+  "CMO40 Key Components: Discovery Process",
+  "CMO40 Key Components: Case Coordination",
+  "CMO40 Key Components: Individual Lawsuits",
+  "CMO40 Key Components: Settlement Procedures",
+  "CMO40 Key Components: Trial Scheduling",
+  "CMO40 Key Components: Communication Protocols",
+  "Importance of CMO40: Efficiency",
+  "Importance of CMO40: Fairness",
+  "Importance of CMO40: Predictability",
+  "CMO40 Summary",
+  "CMO40 Packet: Cover Letter",
+  "CMO40 Packet: Expert Medical Declaration Form",
+  "Expert Medical Declaration: Definition",
+  "Expert Medical Declaration: Significance in Legal Contexts",
+  "CMO40 Packet: Willingness to Participate Certificate Form",
+  "Willingness to Participate Certificate: Definition",
+  "Willingness to Participate Certificate: Role in Mass Tort Cases",
+  "Willingness to Participate Certificate Impact: Establishing Participant Readiness",
+  "Willingness to Participate Certificate Impact: Facilitating Legal Proceedings",
+  "Willingness to Participate Certificate Impact: Enhancing Credibility",
+  "Willingness to Participate Certificate Impact: Ethical Considerations",
+  "Willingness to Participate Certificate Impact: Building a Supportive Community",
+  "Willingness to Participate Certificate Impact: Documentation for Settlement Negotiations",
+  "CMO40 Packet: Court Order (Case Management Order No. 40)",
+  "CMO40 Packet: Opt-In Form",
+  "Opt-In Form: Definition",
+  "Section Divider: Finance and Costing",
+  "Win or Lose",
+  "Resolved Cases: Settlement Amount",
+  "Resolved Cases: Legal Fees",
+  "Resolved Cases: Case Costs",
+  "Resolved Cases: Medical Liens and Bills",
+  "Resolved Cases: Client's Net Compensation",
+  "Resolved Cases: Structured Settlements (Optional)",
+  "Resolved Cases: Tax Implications",
+  "Resolved Cases: Long-Term Cost Management",
+  "Lost Cases: Legal Fees",
+  "Lost Cases: Case Valuation (Out-of-Pocket Expenses)",
+  "Lost Cases: Medical Liens and Bills",
+  "Lost Cases: Financial Impact on Clients",
+  "Lost Cases: Emotional and Psychological Costs",
+  "Lost Cases: Appeals and Additional Costs",
+  "Lost Cases: Future Legal Strategy",
+  "Lost Cases: Communication with Clients"
+ ],
+ "handouts": {
+  "mt-day4": "/handouts/mt-day4.pdf"
+ },
+ "updates": {}
+}

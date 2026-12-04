@@ -1,0 +1,1567 @@
+{
+ "day": 5,
+ "title": "Cases Involving Death, Lost Cases, Appeals and Sample Mass Torts",
+ "subtitle": "The last day of the course covers mass tort cases involving death (wrongful death and survivorship claims, damages and other considerations), the implications of a lost case and of one client losing while others win, the appeal process and its outcomes, the consequences of losing an appeal, and a tour of sample mass torts from asbestos and Taxotere to AFFF, CPAP, Bard PowerPort and the Ohio State University mold case.",
+ "objective": "The goal of Day 5 is to prepare legal support staff for the hardest stages of mass tort work: cases involving a claimant's death, the effects of a lost case on the client and on other plaintiffs, and the appeals process. Participants learn the legal framework for wrongful death and survivorship claims and the damages they cover, how a loss can affect negotiations, perception, strategy and plaintiff morale, the grounds, steps and possible outcomes of an appeal and the consequences of losing one, and the range of mass tort litigations the firm handles.",
+ "learningOutcomes": [
+  "Distinguish wrongful death from survivorship claims and their damages",
+  "Handle a family's report of a death and gather the estate documents",
+  "Explain how a lost case, or one client losing, affects the others",
+  "Describe the grounds, steps and outcomes of an appeal",
+  "Calendar substitution and notice-of-appeal deadlines and assemble the record",
+  "Recognize the sample mass torts the firm handles and route new leads to intake"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "The deck opens with the Legal Support Help title slides for Mass Tort Training Day 5 and a course outline. Day 5 has no separate objective slide; the outline sets the agenda for the last day of the course.",
+   "keyPoints": [
+    "Day 5 is the final day of the Mass Tort Training course.",
+    "Topics: cases involving death; implications for other cases following a lost case; appeals; and sample mass tort cases.",
+    "The day moves from the hardest client situations (a death, a loss) to the appeal process and then to a tour of the kinds of mass torts the firm handles."
+   ]
+  },
+  {
+   "title": "Cases Involving Death",
+   "start": 4,
+   "end": 9,
+   "summary": "Mass tort cases involving death are complex and sensitive because of their emotional, legal and financial ramifications for families. The deck explains wrongful death and survivorship claims, the cost of litigation, economic and non-economic damages, other considerations such as media attention, insurance and multiple claimants, and long-term implications.",
+   "keyPoints": [
+    "Wrongful death claims are filed by the families of deceased individuals and seek compensation for loss of income, emotional distress and funeral expenses.",
+    "In some jurisdictions a separate survivorship claim covers damages the deceased experienced before death, such as medical bills and pain and suffering.",
+    "Economic damages: loss of financial support, funeral expenses and medical bills incurred before death. Non-economic damages: pain and suffering, loss of companionship and the emotional distress of surviving family members.",
+    "Death cases are costly (expert witnesses, research, trial preparation) and can draw media attention, insurance coverage questions and the complexities of multiple claimants.",
+    "Significant settlements or verdicts can lead to policy changes (industry practices, regulations, recalls) and shape later litigation."
+   ]
+  },
+  {
+   "title": "Implications of a Lost Case",
+   "start": 10,
+   "end": 19,
+   "summary": "A lost mass tort case can ripple through the other cases: it can affect judicial attitudes and precedent, weaken other plaintiffs' negotiating position, damage public perception, lower plaintiffs' morale, force strategy and evidence changes, prompt appeals, bring plaintiffs together, and lead some clients to change lawyers.",
+   "keyPoints": [
+    "Judges may become more skeptical of similar claims, and a lost case that sets precedent may influence future cases using the same legal arguments.",
+    "Defense attorneys may argue the loss reflects the overall merit of the claims and offer lower settlements or refuse to negotiate.",
+    "Negative media coverage can affect public opinion and juror attitudes; plaintiffs may lose confidence or feel pressure to settle early.",
+    "Legal teams reassess strategy, look for weaknesses, revise evidence and experts, and may pursue appeals, which draws resources from other cases.",
+    "Plaintiffs may collaborate and support each other; some clients may change representation and the firm's reputation can suffer. Legal teams must be proactive in addressing these effects."
+   ]
+  },
+  {
+   "title": "One Client Losing While Others Win",
+   "start": 20,
+   "end": 25,
+   "summary": "When one client loses while others win, the individual client faces emotional distress, financial consequences and limited options, while the group may actually be strengthened. The deck lists possible reasons for the loss, legal and financial considerations, the need for communication and support, and long-term implications.",
+   "keyPoints": [
+    "The individual client may suffer emotional distress, lose potential compensation and have limited options to appeal or pursue other avenues.",
+    "Other plaintiffs' wins can strengthen the group's position; one loss may not significantly hurt the litigation's overall credibility, and the legal team compares the losing case with the winning ones.",
+    "Possible reasons for the loss: case-specific issues (insufficient evidence, different facts, legal technicalities or trial errors), variations in juror perception, and a defense strategy that targeted the case's weaknesses.",
+    "The client should review the case with the attorney, weigh appeal against its financial and emotional costs, keep open communication with the legal team and may find peer support helpful.",
+    "The loss can refine how future cases are presented and, depending on the findings, affect the wider litigation."
+   ]
+  },
+  {
+   "title": "Appeals",
+   "start": 26,
+   "end": 45,
+   "summary": "An appeal asks a higher court to review and possibly reverse or modify a lower court's decision, focusing on legal errors rather than re-examining facts. The deck covers the grounds for appeal, the five-step appeal process (notice, record, briefs, oral argument, decision), the implications of an appeal, the types of outcomes, special considerations for mass torts, choosing appellate counsel and a conclusion.",
+   "keyPoints": [
+    "Grounds for appeal: legal misinterpretation, improper exclusion or admission of evidence, improper jury instructions, inadequate compensation and procedural errors.",
+    "Process: notice of appeal (usually within 30 days of judgment, varying by jurisdiction), record on appeal (transcripts, evidence, relevant documents), appellant's and appellee's briefs, possible oral argument, and a written decision.",
+    "The appellate court can affirm, reverse (which may lead to a new trial, reduced damages or dismissal) or remand with instructions.",
+    "Appeals delay final resolution (months or years), are costly (attorney fees, filing fees, record and brief preparation) and can influence other cases in the same litigation.",
+    "In mass torts plaintiffs may join a collective appeal; appeals weigh heavily on families in wrongful death cases; an attorney experienced in appellate law is crucial."
+   ]
+  },
+  {
+   "title": "Losing an Appeal",
+   "start": 46,
+   "end": 58,
+   "summary": "Losing an appeal can greatly amplify the consequences for a mass tort defendant, and has significant consequences for both sides given the number of claimants. The deck covers precedent, settlement pressure, enforcement of judgments, heightened liability, fees and costs, reputation damage, the difficulty of further appeals, regulatory action and the impact on related litigation.",
+   "keyPoints": [
+    "An adverse appellate ruling can be cited in ongoing and future cases and may push a defendant toward large-scale settlements.",
+    "If the appeal involves a bellwether or representative case, losing it can bring immediate financial obligations and multi-million or billion-dollar liabilities.",
+    "Losing an appeal can mean added court costs, reputational harm and possible regulatory action or investigations.",
+    "Further appeals (for example to the Supreme Court) are possible but rarely accepted, so the appellate level is often the end of the road.",
+    "Where several jurisdictions are involved, an appellate ruling can ripple into parallel lawsuits as persuasive authority."
+   ]
+  },
+  {
+   "title": "Sample Cases We Handle",
+   "start": 59,
+   "end": 81,
+   "summary": "The deck closes with a tour of mass torts the firm handles: asbestos, Taxotere, clergy abuse, Boy Scouts of America abuse, hernia mesh, Zantac, vaccine injury, AFFF firefighting foam, CPAP devices, Bard PowerPort and the Ohio State University mold lawsuit, followed by the thank-you and closing slides.",
+   "keyPoints": [
+    "Asbestos: a landmark, long-running litigation; new mesothelioma and lung cancer claims still arise because of long latency, and asbestos trust funds pay compensation.",
+    "Drug and device torts: Taxotere (permanent hair loss, failure to warn), hernia mesh (defective mesh complications), Zantac (cancer claims), CPAP (recalled devices) and Bard PowerPort (implantable port complications).",
+    "Institutional abuse torts: clergy abuse and the Boy Scouts of America cases, resolved through litigation, bankruptcy filings and compensation funds.",
+    "Vaccine injury claims mostly go through the Vaccine Injury Compensation Program (VICP); AFFF claims concern PFAS exposure from firefighting foam.",
+    "A newer example: the January 2025 Ohio State University Lawrence Tower mold lawsuit alleging negligence, breach of habitability and fraud."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Wrongful death claim",
+   "definition": "A lawsuit brought by the family (or, in some states, the estate) of a person whose death was caused by another's wrongful conduct. It seeks compensation for the survivors' losses, such as lost income and support, emotional distress and funeral expenses."
+  },
+  {
+   "term": "Survivorship (survival) claim",
+   "definition": "In some jurisdictions, a separate claim brought on behalf of the deceased person's estate for the damages the deceased suffered before death, such as medical bills and pain and suffering."
+  },
+  {
+   "term": "Economic damages",
+   "definition": "Losses that can be measured in money: loss of financial support, funeral expenses and medical bills incurred before death, lost wages and medical expenses."
+  },
+  {
+   "term": "Non-economic damages",
+   "definition": "Losses that are not directly measured in money: pain and suffering, loss of companionship and the emotional distress of surviving family members."
+  },
+  {
+   "term": "Personal representative",
+   "definition": "The person with legal authority to act for a deceased person's estate, usually an executor named in a will or an administrator appointed by the probate court. After death, this person (not every relative) signs authorizations and can step into the case."
+  },
+  {
+   "term": "Letters testamentary / letters of administration",
+   "definition": "Probate court documents that prove who the personal representative is: letters testamentary for an executor named in a will, letters of administration when there is no will or no executor."
+  },
+  {
+   "term": "Suggestion of death",
+   "definition": "A formal statement filed and served in a lawsuit noting that a party has died. In federal court, serving it starts the 90-day period to move for substitution under Federal Rule of Civil Procedure 25(a)(1)."
+  },
+  {
+   "term": "Substitution of party",
+   "definition": "Replacing a deceased party with a proper successor or representative so the case can continue. In federal court, if no motion to substitute is made within 90 days after service of the statement noting the death, the deceased party's action must be dismissed (FRCP 25(a)(1))."
+  },
+  {
+   "term": "Bellwether trial",
+   "definition": "A trial of a selected, representative case in a mass tort whose outcome helps both sides predict how juries will value similar claims and often shapes settlement."
+  },
+  {
+   "term": "Precedent",
+   "definition": "A court decision that later courts follow or consider in similar cases. It is binding on the courts below the deciding court and only persuasive elsewhere."
+  },
+  {
+   "term": "Persuasive authority",
+   "definition": "A decision a court is not required to follow, such as one from another jurisdiction, but may look to for guidance."
+  },
+  {
+   "term": "Appeal",
+   "definition": "A request by the losing party for a higher court to review and potentially reverse or modify a lower court's decision. Appeals focus on legal errors, not on re-examining the facts."
+  },
+  {
+   "term": "Appellant / appellee",
+   "definition": "The appellant is the party who appeals (usually the party who lost below); the appellee is the party who responds and defends the lower court's decision."
+  },
+  {
+   "term": "Notice of appeal",
+   "definition": "The filing that starts an appeal. It must be filed within a set time after judgment; in federal civil cases it is generally 30 days after entry of the judgment (FRAP 4(a)(1)(A)), and the time varies by jurisdiction."
+  },
+  {
+   "term": "Record on appeal",
+   "definition": "The materials from the trial court that the appellate court reviews: transcripts, evidence and exhibits, and the relevant filings and orders. New evidence is not added on appeal."
+  },
+  {
+   "term": "Appellant's brief / appellee's brief",
+   "definition": "The written arguments on appeal. The appellant's brief outlines the alleged errors and the legal basis for the appeal; the appellee's brief responds and defends the lower court's decision."
+  },
+  {
+   "term": "Oral argument",
+   "definition": "A hearing the appellate court may schedule where attorneys for both sides present their case and answer the judges' questions."
+  },
+  {
+   "term": "Affirm / reverse / remand",
+   "definition": "The appellate court's possible rulings: affirm (the original ruling stands), reverse (which may lead to a new trial, reduced damages or dismissal) or remand (send the case back to the lower court, often with instructions)."
+  },
+  {
+   "term": "Collective appeal",
+   "definition": "An appeal in which multiple mass tort plaintiffs join together because their cases rest on similar legal issues."
+  },
+  {
+   "term": "Asbestos trust fund",
+   "definition": "A compensation trust, usually created through a manufacturer's bankruptcy, that pays claims to people diagnosed with asbestos-related diseases such as mesothelioma."
+  },
+  {
+   "term": "Vaccine Injury Compensation Program (VICP)",
+   "definition": "The federal no-fault program that handles most injury claims for covered vaccines. A claim for a covered vaccine generally has to go through the VICP before any lawsuit against the manufacturer."
+  },
+  {
+   "term": "AFFF / PFAS",
+   "definition": "Aqueous film-forming foam, a firefighting foam for flammable liquid fires, contains per- and polyfluoroalkyl substances (PFAS), the chemicals at the center of the AFFF health and environmental litigation."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Legal Support Help",
+   "text": "Title/logo slide: the Legal Support Help (LSH) logo over a photo of a team working around a table with laptops."
+  },
+  {
+   "n": 2,
+   "title": "Mass Tort Training - Day 5",
+   "text": "Title slide: 'Mass Tort, Training Day 5' with the Legal Support Help logo, over an overhead photo of a team at a table with laptops."
+  },
+  {
+   "n": 3,
+   "title": "Course Outline",
+   "text": "Course Outline: Cases involving Death; Implications for Other Cases Following a Lost Case; Appeals; Sample Cases - Mass Tort."
+  },
+  {
+   "n": 4,
+   "title": "Section: Cases Involving Death",
+   "text": "Section divider: 'Cases involving Death' (a fist breaking through a wall)."
+  },
+  {
+   "n": 5,
+   "title": "Cases Involving Death: Why They Are Different",
+   "text": "Mass tort cases involving death can be particularly complex and sensitive, often requiring a nuanced approach due to the emotional, legal, and financial ramifications for the plaintiffs and their families."
+  },
+  {
+   "n": 6,
+   "title": "Cases Involving Death: Legal Framework",
+   "text": "Legal Framework. Wrongful Death Claims: families of deceased individuals can file wrongful death lawsuits against responsible parties. These claims seek compensation for loss of income, emotional distress, and funeral expenses. Survivorship Claims: in some jurisdictions, a separate survivorship claim can be filed for damages the deceased experienced before their death, covering medical bills and pain and suffering."
+  },
+  {
+   "n": 7,
+   "title": "Financial Implications: Cost of Litigation and Damages",
+   "text": "Cost of Litigation. Cases involving death can be costly due to the need for expert witnesses, extensive research, and trial preparation. Damages Awarded: compensation in wrongful death cases can include: Economic Damages: loss of financial support, funeral expenses, and medical bills incurred before death; Non-Economic Damages: pain and suffering, loss of companionship, and emotional distress experienced by surviving family members."
+  },
+  {
+   "n": 8,
+   "title": "Financial Implications: Other Considerations",
+   "text": "Other Considerations. Public and Media Attention: high-profile cases may attract media coverage, impacting the emotional state of the family and the proceedings. Insurance Issues: insurance companies may be involved, and the adequacy of coverage can influence settlement negotiations. Complexities of Multiple Claimants: in mass tort situations, there may be multiple plaintiffs involved, leading to complexities in managing claims and settlements."
+  },
+  {
+   "n": 9,
+   "title": "Financial Implications: Long-Term Implications",
+   "text": "Long-Term Implications. Policy Changes: cases that result in significant settlements or verdicts may lead to changes in industry practices, regulations, or product recalls. Impact on Future Litigation: the outcome of one case can influence others, shaping legal strategies and expectations in subsequent cases involving similar issues."
+  },
+  {
+   "n": 10,
+   "title": "Section: Implications of a Lost Case",
+   "text": "Section divider: 'Implications of a Lost Case'."
+  },
+  {
+   "n": 11,
+   "title": "Lost Case: Impact on Settlement Negotiations",
+   "text": "Financial Implications - Impact on Settlement Negotiations. Judicial Attitudes: a lost case can affect how judges view subsequent cases, potentially leading to increased skepticism regarding the merits of similar claims. Precedent Setting: if the lost case sets a legal precedent, it may influence the outcomes of future cases, especially if the same legal arguments are applied."
+  },
+  {
+   "n": 12,
+   "title": "Lost Case: Influence on Court Perception",
+   "text": "Financial Implications - Influence on Court Perception. Increased Difficulty in Future Settlements: a loss may weaken the negotiating position of other plaintiffs, as defense attorneys might argue that the loss reflects the overall merit of the claims. Pressure on Settlements: defendants may feel emboldened to offer lower settlements or refuse to negotiate, believing that the chances of winning are higher after a loss."
+  },
+  {
+   "n": 13,
+   "title": "Lost Case: Effect on Public Perception",
+   "text": "Financial Implications - Effect on Public Perception. Reputation Damage: a high-profile loss may damage public perception of the claims being made, leading to increased scrutiny and skepticism from juries in future cases. Media Coverage: negative media coverage of a lost case can further influence public opinion and juror attitudes in ongoing or future litigation."
+  },
+  {
+   "n": 14,
+   "title": "Lost Case: Impact on Plaintiffs' Confidence",
+   "text": "Financial Implications - Impact on Plaintiffs' Confidence. Decreased Morale: plaintiffs involved in related cases may experience decreased confidence in their claims, leading to concerns about the viability of their own cases. Settlement Pressures: some plaintiffs may choose to settle their cases early, fearing the possibility of a loss and the financial implications it carries."
+  },
+  {
+   "n": 15,
+   "title": "Lost Case: Legal Strategy Adjustments",
+   "text": "Financial Implications - Legal Strategy Adjustments. Reviewing Strategies: legal teams may reassess their strategies for other ongoing cases in light of the loss, looking for weaknesses in their arguments or areas that need strengthening. Revising Evidence and Expert Testimonies: adjustments might be made regarding the evidence presented or expert witnesses used in related cases to bolster their chances of success."
+  },
+  {
+   "n": 16,
+   "title": "Lost Case: Potential for Appeals",
+   "text": "Financial Implications - Potential for Appeals. Encouraging Appeals: if there are grounds for an appeal, a loss may lead to further legal actions, not just for the lost case but potentially for others based on shared legal theories. Cost and Resources: resources may be allocated toward pursuing an appeal, which could impact the focus and funding for other ongoing cases."
+  },
+  {
+   "n": 17,
+   "title": "Lost Case: Collaboration Among Plaintiffs",
+   "text": "Financial Implications - Collaboration Among Plaintiffs. Strengthening Alliances: plaintiffs may come together to reassess their collective approach, sharing resources and information to strengthen their cases moving forward. Support Networks: increased collaboration can help address emotional and psychological impacts stemming from the loss."
+  },
+  {
+   "n": 18,
+   "title": "Lost Case: Impact on Legal Representation",
+   "text": "Financial Implications - Impact on Legal Representation. Shifts in Representation: some clients may choose to change legal representation after a loss, seeking lawyers with a stronger track record in similar cases. Law Firm Reputation: a firm's reputation may be affected by a high-profile loss, impacting its ability to attract new clients for future mass tort cases."
+  },
+  {
+   "n": 19,
+   "title": "Lost Case: Summary",
+   "text": "A lost mass tort case can have wide-ranging implications for other cases, influencing negotiations, public perception, legal strategies, and the overall morale of plaintiffs. Legal teams must be proactive in addressing these effects to mitigate risks and maximize the chances of success in future litigation."
+  },
+  {
+   "n": 20,
+   "title": "One Client Loses While Others Win: Impact on the Individual Client",
+   "text": "Implications of One Client Losing While Others Win - Impact on the Individual Client. Emotional Distress: the loss may cause significant emotional distress for the individual client, especially if they were heavily invested in the case or experienced personal hardship. Financial Consequences: the client may face financial implications, such as legal fees and the costs associated with the case. They may also have lost potential compensation for damages suffered. Future Legal Options: the client might have limited options to appeal or pursue other legal avenues, depending on the grounds for the loss and the specific circumstances of the case."
+  },
+  {
+   "n": 21,
+   "title": "One Client Loses While Others Win: Effect on the Group of Plaintiffs",
+   "text": "Effect on the Group of Plaintiffs. Strengthened Position for Other Plaintiffs: the success of other clients can bolster the strength of their claims and negotiations, potentially leading to better settlement offers or outcomes. Reputation and Credibility: the loss of one client may not significantly impact the overall credibility of the mass tort litigation, especially if the remaining cases have strong evidence and arguments. Focus on Commonalities: legal teams may analyze the differences between the losing case and the winning cases, identifying what factors contributed to the different outcomes."
+  },
+  {
+   "n": 22,
+   "title": "One Client Loses While Others Win: Potential Reasons for the Loss",
+   "text": "Potential Reasons for the Loss. Case-Specific Issues: the individual case may have had unique factors that led to the loss, such as: insufficient evidence to support the claim; different circumstances or facts surrounding the client's situation; legal technicalities or errors made during the trial. Variations in Juror Perception: jurors may have different reactions to individual cases based on their unique narratives, evidence, or how the arguments were presented. Defendant Strategy: the defendant's legal team may have successfully targeted the specific weaknesses in the losing client's case while the other cases had stronger narratives or evidence."
+  },
+  {
+   "n": 23,
+   "title": "One Client Loses While Others Win: Legal and Financial Considerations",
+   "text": "Legal and Financial Considerations. Review of Case: the client may want to consult with their attorney to review the case, understanding the reasons for the loss and whether there are any grounds for appeal or other legal action. Settlement vs. Appeal: the client might need to weigh the benefits of pursuing an appeal against the financial and emotional costs involved. Insurance and Coverage Issues: if the case involved insurance claims, the outcome may affect how claims are handled for the individual client versus those of other plaintiffs."
+  },
+  {
+   "n": 24,
+   "title": "One Client Loses While Others Win: Communication and Support",
+   "text": "Communication and Support. Support from Legal Counsel: the client should maintain open communication with their legal team, discussing any concerns, options, and next steps. Peer Support: engaging with other plaintiffs who won their cases can provide emotional support and reassurance, as they navigate the aftermath of the trial."
+  },
+  {
+   "n": 25,
+   "title": "One Client Loses While Others Win: Long-Term Implications",
+   "text": "Long-Term Implications. Impact on Future Litigation: the individual loss may influence how future cases are presented or how attorneys approach similar claims, refining strategies based on lessons learned. Broader Legal Precedent: depending on the legal findings, the case's outcome may affect the future landscape of mass tort litigation related to similar claims."
+  },
+  {
+   "n": 26,
+   "title": "Section: Appeals",
+   "text": "Section divider: 'Appeals'."
+  },
+  {
+   "n": 27,
+   "title": "Appeals: Definition",
+   "text": "An appeal is a legal process where the losing party (appellant) requests a higher court to review and potentially reverse or modify a decision made by a lower court. Appeals focus on legal errors that might have occurred during the trial, rather than reexamining the facts of the case. In mass tort cases, appeals are common because of the large number of claimants and the potential for complex legal issues."
+  },
+  {
+   "n": 28,
+   "title": "Grounds for Appeal",
+   "text": "Legal Misinterpretations: arguing that the court incorrectly interpreted laws applicable to the case. Improper Exclusion or Admission of Evidence: if evidence that was vital to the case was wrongly admitted or excluded, it could form the basis of an appeal. Jury Instructions: claims that the jury was improperly instructed on legal principles, leading to an unfair verdict. Inadequate Compensation: plaintiffs may appeal if they believe the awarded compensation does not reflect the severity of their injuries or damages. Procedural Errors: issues with the trial process, such as incorrect filing or discovery processes, can lead to an appeal."
+  },
+  {
+   "n": 29,
+   "title": "The Appeal Process",
+   "text": "The Appeal Process (flow diagram): Notice of Appeal; Record on Appeal; Written Briefs; Oral Arguments; Appellate Decision."
+  },
+  {
+   "n": 30,
+   "title": "Notice of Appeal",
+   "text": "The first step is to file a notice of appeal within a specified timeframe after the judgment (usually within 30 days, but this varies by jurisdiction)."
+  },
+  {
+   "n": 31,
+   "title": "Preparation of the Record",
+   "text": "The appellant (the party appealing) must prepare a record of the trial proceedings, including transcripts, evidence, and any relevant documents."
+  },
+  {
+   "n": 32,
+   "title": "Briefs",
+   "text": "Appellant's Brief: outlines the errors alleged and the legal basis for the appeal. Appellee's Brief: responds to the appellant's arguments and defends the lower court's decision."
+  },
+  {
+   "n": 33,
+   "title": "Oral Arguments",
+   "text": "In some cases, the appellate court may schedule oral arguments where attorneys for both sides can present their case and answer judges' questions."
+  },
+  {
+   "n": 34,
+   "title": "Decision",
+   "text": "The appellate court will issue a written decision, which can: affirm the lower court's ruling; reverse the ruling, which may lead to a new trial or other remedies; remand the case back to the lower court for further proceedings."
+  },
+  {
+   "n": 35,
+   "title": "Implications of an Appeal: Delay in Final Resolution",
+   "text": "Delay in Final Resolution. The appeals process can significantly delay the final resolution of the case, sometimes taking months or years to complete."
+  },
+  {
+   "n": 36,
+   "title": "Implications of an Appeal: Financial Impact",
+   "text": "Financial Impact. Legal costs for appeals can be substantial, including attorney fees, filing fees, and costs associated with preparing the record and briefs."
+  },
+  {
+   "n": 37,
+   "title": "Implications of an Appeal: Impact on Other Cases",
+   "text": "Impact on Other Cases. The outcome of an appeal can influence other cases within the same mass tort litigation, particularly if the appellate court establishes a legal precedent or clarifies legal standards."
+  },
+  {
+   "n": 38,
+   "title": "Types of Outcomes: Affirmation",
+   "text": "Affirmation. If the appellate court affirms the lower court's decision, the original ruling stands, and the losing party may have limited options for further appeal (e.g., to a higher appellate court)."
+  },
+  {
+   "n": 39,
+   "title": "Types of Outcomes: Reversal",
+   "text": "Reversal. A reversal can lead to various outcomes, including a new trial, a reduction of damages awarded, or dismissal of the case."
+  },
+  {
+   "n": 40,
+   "title": "Types of Outcomes: Remand",
+   "text": "Remand. The appellate court may remand the case back to the lower court, often with instructions on how to proceed. This may include reconsidering certain aspects of the case or conducting a new trial."
+  },
+  {
+   "n": 41,
+   "title": "Considerations for Mass Tort Cases: Collective Appeals",
+   "text": "Collective Appeals. In mass tort situations, multiple plaintiffs may join together in a collective appeal if their cases are based on similar legal issues."
+  },
+  {
+   "n": 42,
+   "title": "Considerations for Mass Tort Cases: Impact on Plaintiffs",
+   "text": "Impact on Plaintiffs. The emotional and financial toll of an appeal can be significant for plaintiffs, particularly in cases involving wrongful death, where families are already dealing with loss and grief."
+  },
+  {
+   "n": 43,
+   "title": "Considerations for Mass Tort Cases: Future Legal Strategy",
+   "text": "Future Legal Strategy. The outcome of appeals can shape future litigation strategies, influencing how attorneys approach similar cases or appeals in the future."
+  },
+  {
+   "n": 44,
+   "title": "Legal Representation: Choosing Counsel",
+   "text": "Choosing Counsel. Engaging an attorney experienced in appellate law is crucial, as the appeals process requires different strategies and skills compared to trial litigation."
+  },
+  {
+   "n": 45,
+   "title": "Appeals: Conclusion",
+   "text": "Conclusion. The appeals process in mass tort cases, particularly those involving wrongful death, can be lengthy and complicated. Understanding the procedural steps, potential outcomes, and implications for all parties involved is essential for navigating this critical aspect of litigation."
+  },
+  {
+   "n": 46,
+   "title": "Section: Losing an Appeal",
+   "text": "Section divider: 'Losing an Appeal'."
+  },
+  {
+   "n": 47,
+   "title": "Consequences of Losing an Appeal in Mass Tort Cases (Defendants)",
+   "text": "Losing an appeal in a mass tort case can greatly amplify the consequences for a defendant, making it crucial to assess risks at every stage of litigation and consider settlement options before it escalates further."
+  },
+  {
+   "n": 48,
+   "title": "Consequences of Losing an Appeal in Mass Tort Cases (Both Sides)",
+   "text": "Losing an appeal can have particularly significant consequences for both the plaintiffs and defendants, given the large number of claimants and the potential scale of liabilities."
+  },
+  {
+   "n": 49,
+   "title": "Binding Precedent on Future Cases",
+   "text": "In mass torts, losing an appeal often sets a legal precedent that can impact thousands of other similar claims. If the appellate court rules against the party (usually the defendant), this decision can be cited in ongoing and future cases, leading to potentially unfavorable outcomes for them in other jurisdictions."
+  },
+  {
+   "n": 50,
+   "title": "Increased Settlement Pressure",
+   "text": "For defendants, an adverse appellate ruling may escalate the pressure to settle the remaining cases. With the likelihood of further unfavorable rulings, companies may opt for large-scale settlements to mitigate the risk of even larger liabilities in future cases."
+  },
+  {
+   "n": 51,
+   "title": "Enforcement of Judgment Across Multiple Cases",
+   "text": "If the appeal involves a bellwether trial or representative case, losing the appeal could trigger the enforcement of judgments in related cases. Defendants may face immediate financial obligations, such as large payouts to claimants across the mass tort."
+  },
+  {
+   "n": 52,
+   "title": "Heightened Liability and Damages",
+   "text": "In mass torts, an appellate loss could mean that the defendant is responsible for compensating thousands of claimants for damages related to the tort (e.g., medical expenses, lost wages, pain and suffering). This can result in multi-million or billion-dollar liabilities."
+  },
+  {
+   "n": 53,
+   "title": "Legal Fees and Costs",
+   "text": "In addition to the potential payouts, losing an appeal may result in the losing party (typically the defendant) being required to pay legal fees and court costs, which can add significant financial strain, especially in large-scale mass tort cases."
+  },
+  {
+   "n": 54,
+   "title": "Negative Publicity and Reputation Damage",
+   "text": "Mass tort cases are often highly publicized, and losing an appeal can result in significant reputational harm. The public and media may perceive the appellate loss as confirmation of the defendant's liability, further damaging the company's brand and consumer trust."
+  },
+  {
+   "n": 55,
+   "title": "Difficulty in Future Appeals",
+   "text": "While further appeals to higher courts (e.g., the Supreme Court) are theoretically possible, these courts rarely accept mass tort cases unless there are significant constitutional issues at play. Losing an appeal at the appellate level may mark the end of the road for most legal remedies."
+  },
+  {
+   "n": 56,
+   "title": "Potential for Regulatory Action",
+   "text": "An appellate loss in a mass tort case, especially if it involves serious allegations (e.g., product defects, environmental damage, pharmaceutical harm), could invite regulatory action or investigations. Companies might face fines, restrictions, or mandates from government agencies in addition to civil liabilities."
+  },
+  {
+   "n": 57,
+   "title": "Impact on Related Litigation",
+   "text": "In many mass tort cases, multiple jurisdictions are involved. Losing an appeal in one jurisdiction can have a ripple effect, influencing outcomes in parallel lawsuits across the country, especially where courts may look to the appellate ruling as persuasive authority."
+  },
+  {
+   "n": 58,
+   "title": "Impact on Related Litigation (Repeated Slide)",
+   "text": "In many mass tort cases, multiple jurisdictions are involved. Losing an appeal in one jurisdiction can have a ripple effect, influencing outcomes in parallel lawsuits across the country, especially where courts may look to the appellate ruling as persuasive authority. (This slide repeats the previous slide.)"
+  },
+  {
+   "n": 59,
+   "title": "Section: Sample Cases We Handle",
+   "text": "Section divider: 'Sample Cases we Handle'."
+  },
+  {
+   "n": 60,
+   "title": "Sample Case: Asbestos",
+   "text": "The Asbestos mass tort is a landmark in American legal history, representing one of the most significant and long-lasting litigation efforts. It has led to substantial changes in how companies manage workplace safety and the legal system's approach to handling mass tort claims. Asbestos litigation continues to provide compensation for victims of mesothelioma, lung cancer, and other asbestos-related illnesses, with trust funds and ongoing lawsuits ensuring that responsible parties are held accountable for their negligence."
+  },
+  {
+   "n": 61,
+   "title": "Sample Case: Asbestos - What It Is",
+   "text": "Asbestos is a naturally occurring mineral that was once widely used in construction, manufacturing, and various industries due to its heat resistance, strength, and insulating properties. Common products that contained asbestos included insulation, roofing materials, automotive brakes, cement, textiles, and flooring."
+  },
+  {
+   "n": 62,
+   "title": "Sample Case: Asbestos - Litigation Today",
+   "text": "Asbestos litigation remains active, even decades after its health risks became widely known. Despite asbestos being banned or heavily regulated in many countries, new cases continue to emerge due to the long latency period of diseases like mesothelioma. New Claims: new asbestos-related cases are still being filed, though the number has decreased since the peak of litigation in the 1980s and 1990s. Trust Fund Claims: asbestos trust funds continue to pay out billions in compensation to individuals diagnosed with asbestos-related diseases. Global Impact: asbestos litigation is not limited to the U.S.; countries like the UK, Australia, and Canada have also faced significant litigation related to asbestos exposure."
+  },
+  {
+   "n": 63,
+   "title": "Sample Case: Taxotere - The Drug and the Claim",
+   "text": "Taxotere (docetaxel) is a chemotherapy drug that has been used to treat various cancers, including breast, lung, prostate, stomach, and head and neck cancers. It is produced by the pharmaceutical company Sanofi-Aventis. While hair loss is a common side effect of many chemotherapy drugs, plaintiffs in the Taxotere case allege that the hair loss caused by Taxotere is permanent or lasts significantly longer than expected and that Sanofi failed to warn patients and doctors about this risk adequately."
+  },
+  {
+   "n": 64,
+   "title": "Sample Case: Taxotere - The Litigation",
+   "text": "The Taxotere mass tort case concerns claims of permanent hair loss caused by the chemotherapy drug Taxotere. Plaintiffs allege that Sanofi-Aventis failed to adequately warn about this serious side effect and misled patients about the drug's risks. With thousands of cases still in litigation, the outcome will likely depend on future bellwether trials and potential settlements. The litigation serves as an important example of the complex interplay between pharmaceutical companies, patient safety, and legal accountability in mass tort cases."
+  },
+  {
+   "n": 65,
+   "title": "Sample Case: Clergy Abuse - Overview",
+   "text": "Clergy abuse refers to sexual abuse or other forms of misconduct perpetrated by members of religious institutions, such as priests, ministers, or other clergy members, typically against minors or vulnerable adults. This form of abuse has led to significant legal actions, public scrutiny, and social movements across various religious denominations, particularly in the Catholic Church, where numerous high-profile cases have emerged over the past few decades."
+  },
+  {
+   "n": 66,
+   "title": "Sample Case: Clergy Abuse - Accountability",
+   "text": "Clergy abuse cases, particularly those involving the Catholic Church, have exposed systemic failures in protecting vulnerable individuals and brought attention to the significant impact of abuse on victims. Through mass tort litigation, bankruptcy filings, and compensation programs, many victims have received some level of justice, though challenges in the legal system and church accountability remain ongoing. The exposure of these cases has sparked a global reckoning with how religious institutions handle allegations of abuse and their responsibility to the communities they serve."
+  },
+  {
+   "n": 67,
+   "title": "Sample Case: Boy Scouts - Overview",
+   "text": "The Boy Scouts of America's sexual abuse scandal has been one of the most significant institutional abuse cases in modern history, both in terms of the number of victims and the financial and legal consequences for the organization. The combination of mass tort litigation, bankruptcy filings, and the establishment of a compensation fund has provided a pathway for survivors to seek justice and compensation, although the trauma of the abuse continues to affect many lives. The legacy of this crisis has also reshaped the way youth organizations handle allegations of abuse, reinforcing the importance of transparency, accountability, and robust protection policies to safeguard vulnerable individuals from harm."
+  },
+  {
+   "n": 68,
+   "title": "Sample Case: Boy Scouts - The Abuse",
+   "text": "The abuse primarily involved sexual misconduct by troop leaders, volunteers, and other adults in supervisory roles. The victims were typically young boys who were members of the Boy Scouts, often abused while participating in scouting activities like camping trips, meetings, or outings. Similar to other institutional abuse cases, the perpetrators took advantage of their positions of authority and trust to prey on vulnerable children."
+  },
+  {
+   "n": 69,
+   "title": "Sample Case: Hernia Mesh - The Device",
+   "text": "Hernia mesh is a medical device used to provide support and reinforce tissue during hernia repair surgeries. A hernia occurs when an organ or tissue protrudes through a weak spot in the muscle or surrounding tissue wall. Surgeons often use mesh to strengthen the area and prevent recurrence. While hernia mesh has been widely used, many patients have experienced serious complications due to defective mesh products."
+  },
+  {
+   "n": 70,
+   "title": "Sample Case: Hernia Mesh - The Litigation",
+   "text": "The hernia mesh mass tort litigation has drawn significant attention due to the widespread complications experienced by patients. As the cases progress, they continue to highlight the importance of ensuring medical device safety and holding manufacturers accountable for defective products. For patients who have suffered due to faulty hernia mesh implants, these lawsuits offer a pathway to seek justice and compensation for their injuries."
+  },
+  {
+   "n": 71,
+   "title": "Sample Case: Zantac - The Drug",
+   "text": "Zantac (ranitidine) was widely used to treat heartburn, acid reflux, and gastroesophageal reflux disease (GERD). It was available both over-the-counter and by prescription. It became a household name since its approval in the 1980s and was sold in generic form by several manufacturers."
+  },
+  {
+   "n": 72,
+   "title": "Sample Case: Zantac - The Litigation",
+   "text": "The Zantac mass tort litigation highlights the complex and often troubling relationship between drug manufacturers, regulatory oversight, and consumer safety. For those who have suffered from cancer or other serious health conditions after taking Zantac, these lawsuits offer a chance for compensation and accountability. However, the legal process is far from over, and many cases are still pending as both sides continue to navigate this high-stakes litigation."
+  },
+  {
+   "n": 73,
+   "title": "Sample Case: Vaccine Injury - Overview",
+   "text": "Vaccine injury claims and mass tort litigation remain significant areas of concern as they balance the benefits of vaccination against potential risks. The VICP provides a crucial avenue for compensation for individuals injured by vaccines, while ongoing developments, particularly in response to the COVID-19 pandemic, continue to shape the landscape of vaccine-related litigation. As research and data on vaccine safety evolve, so too will the legal frameworks surrounding vaccine injuries."
+  },
+  {
+   "n": 74,
+   "title": "Sample Case: Vaccine Injury - VICP and Lawsuits",
+   "text": "While the Vaccine Injury Compensation Program (VICP) addresses most vaccine injury claims, some individuals may choose to pursue traditional lawsuits against vaccine manufacturers or healthcare providers in certain circumstances. Mass tort litigation can arise from: Specific Vaccines: cases involving alleged injuries from specific vaccines, such as the COVID-19 vaccines, may lead to coordinated litigation efforts if a significant number of claims are filed. Tort Claims: individuals may seek to claim negligence or product liability against manufacturers if they can prove that a vaccine was defectively designed or that the manufacturer failed to provide adequate warnings about potential risks."
+  },
+  {
+   "n": 75,
+   "title": "Sample Case: AFFF - What It Is",
+   "text": "Aqueous Film-Forming Foam (AFFF) is a firefighting agent commonly used to suppress flammable liquid fires, particularly those involving petroleum products. AFFF is known for its effectiveness in quickly extinguishing fires and forming a barrier that prevents re-ignition. However, its use has raised significant concerns due to the environmental and health impacts associated with its chemical components, particularly per- and polyfluoroalkyl substances (PFAS)."
+  },
+  {
+   "n": 76,
+   "title": "Sample Case: AFFF - The Litigation",
+   "text": "The use of AFFF has become a significant public health and environmental issue due to the dangers posed by PFAS. Ongoing litigation, regulatory scrutiny, and public awareness continue to evolve, creating a complex landscape for individuals and communities affected by AFFF exposure. As the legal landscape unfolds, the focus will be on accountability for manufacturers and the protection of public health and the environment."
+  },
+  {
+   "n": 77,
+   "title": "Sample Case: CPAP - The Device",
+   "text": "Continuous Positive Airway Pressure (CPAP) therapy is a common treatment for individuals with obstructive sleep apnea (OSA), a condition characterized by repeated interruptions in breathing during sleep. CPAP devices help maintain open airways by providing a continuous flow of air, which prevents the airway from collapsing during sleep."
+  },
+  {
+   "n": 78,
+   "title": "Sample Case: CPAP - The Litigation",
+   "text": "CPAP therapy remains a crucial treatment for sleep apnea, offering significant health benefits. However, safety concerns regarding certain CPAP devices have raised legal issues that impact users. The evolving landscape of product safety, user compliance, and potential health risks will continue to shape the dialogue surrounding CPAP therapy and its regulation. Affected individuals should stay informed about their rights and available options, particularly regarding recalls and litigation related to defective devices."
+  },
+  {
+   "n": 79,
+   "title": "Sample Case: Bard PowerPort - The Device",
+   "text": "Bard PowerPort is a type of implantable vascular access device (IVAD) used for long-term medication delivery, blood sampling, and chemotherapy administration. This device is commonly employed in patients requiring frequent access to the venous system, such as those undergoing cancer treatment, long-term antibiotic therapy, or other chronic medical conditions."
+  },
+  {
+   "n": 80,
+   "title": "Sample Case: Bard PowerPort - The Litigation",
+   "text": "The Bard PowerPort mass tort litigation highlights significant concerns about the safety and efficacy of implantable vascular access devices. As affected patients seek justice through legal avenues, the outcomes of these cases could impact the future of the Bard PowerPort and similar devices, prompting changes in manufacturing practices, regulatory oversight, and safety protocols. Affected individuals should remain informed about their rights and the legal options available to them, especially if they experience complications related to the use of Bard PowerPorts."
+  },
+  {
+   "n": 81,
+   "title": "Sample Case: Ohio State University Mold",
+   "text": "In January 2025, students and parents filed a mass tort lawsuit against Ohio State University (OSU) over mold infestations in Lawrence Tower dormitory, alleging negligence, breach of habitability, and fraud due to unaddressed mold issues since 2009. Affected students reported health problems linked to mold on ceilings, HVAC units, and walls. OSU responded by relocating residents for spring 2025 and offered alternative housing or contract cancellations, but did not comment on the litigation. The case focuses on health, safety, and misrepresentation of dormitory conditions."
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Pruitt File",
+  "role": "Mass tort legal assistant (VA) at Calder Whitmore Mass Tort Group",
+  "caseFile": {
+   "client": "Estate of Lorena Pruitt (deceased), through her husband Graham Pruitt, named executor in her will (Claimant ID CWPG0417)",
+   "matter": "Paragard IUD product liability claim, In re: Paragard IUD Products Liability Litigation, MDL No. 2974 (N.D. Ga.): now a deceased-claimant file with possible wrongful death and survival claims",
+   "summary": "Lorena Pruitt (DOB 03/14/1987) of Pasadena, Texas had a Paragard copper IUD inserted on 05/20/2014. When her OB-GYN, Dr. Hannah Ruiz of Bayou City Women's Health, removed it on 06/15/2022, one of the T-arms broke off and stayed in her uterus. A hysteroscopy on 07/12/2022 could not retrieve it, and the fragment was removed laparoscopically on 08/09/2022 at Gulf Meridian Hospital. She was left with chronic pelvic pain and adhesions. Lorena found the firm through a web ad; Joy Okafor completed intake and Lorena signed with Calder Whitmore on 01/17/2023, together with a HIPAA authorization. Her Short Form Complaint was filed in MDL No. 2974 in 05/2023 and her Plaintiff Fact Sheet was served in 09/2023. On 10/05/2026 she had a hysterectomy at Gulf Meridian Hospital for the pelvic pain. On 10/26/2026 she collapsed at home and died in the Gulf Meridian emergency room; she was 39. Her husband Graham (who her 2021 will names as executor) and their daughter Ava, 12, survive her; her mother, Celia Ramos, lives in San Antonio. The firm learns of the death today, Friday, December 11, 2026, when Graham calls. Today's shift is the whole file: take the call, gather the estate documents, organize the damages records, handle rumors about another trial, calendar the substitution and appeal deadlines Atty. Renata Calder sets, and hand the file off for the weekend. Atty. Calder makes every legal decision; Marcus Bell is your team lead."
+  },
+  "activities": [
+   {
+    "id": "d5a1",
+    "title": "9:05 a.m. - The Call: Lorena Has Died",
+    "minutes": 10,
+    "slideRefs": [
+     5,
+     6,
+     7,
+     8,
+     24,
+     42
+    ],
+    "brief": "Your first call of the day is from Graham Pruitt. He tells you his wife Lorena died in October. Read the CMS record and your call transcript, then handle the call the way the firm's deceased-claimant protocol requires: with compassion, without legal advice, and with everything logged and routed to Atty. Calder.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - CMS claimant record (before today's update)",
+      "content": "CALDER WHITMORE MASS TORT GROUP - CMS\nClaimant: PRUITT, LORENA          Claimant ID: CWPG0417\nDOB: 03/14/1987                  Address: 2214 Allen Oaks Dr., Pasadena, TX 77502\nLitigation: Paragard IUD - MDL No. 2974 (N.D. Ga.)\nCase stage: Filed - PFS Served\nProduct: Paragard inserted 05/20/2014 (Dr. Hannah Ruiz, Bayou City Women's Health)\nInjury: arm broke on removal 06/15/2022; failed hysteroscopy 07/12/2022; laparoscopic removal 08/09/2022 (Gulf Meridian Hospital)\nSigned: 01/17/2023 (intake: Joy Okafor)   HIPAA authorization: signed by Lorena 01/17/2023\nContacts:\n  Primary: Lorena Pruitt, (713) 555-0186, lorena.pruitt@example.com\n  Spouse: Graham Pruitt, (713) 555-0142, graham.pruitt@example.com - authorized by Lorena to discuss case\n  Alternate: Celia Ramos (mother), (210) 555-0173 - NOT authorized to discuss case\nNotes tab, last entry: 09/22/2023 - PFS served. Saved in Documents tab. (Marcus)"
+     },
+     {
+      "label": "Exhibit 2 - Call transcript, Friday 12/11/2026, 9:05 a.m.",
+      "content": "YOU: Calder Whitmore Mass Tort Group, this is Alex. How can I help you?\nGRAHAM: Hi... this is Graham Pruitt, Lorena Pruitt's husband. I should have called sooner. Lorena passed away on October 26th.\nYOU: [pause]\nGRAHAM: She had a hysterectomy on October 5th because of the pain from that IUD piece. Three weeks later she collapsed at home. The ER said it was a blood clot in her lungs.\nGRAHAM: I have the death certificate. I can email it to you right now. Her will names me executor - my probate lawyer filed the application on November 30th and the hearing is December 16th, so I should have the letters testamentary right after that.\nGRAHAM: So is the case dead too? Or... honestly, does this mean we get more money now, since she died from it? And should I be suing the hospital?\nGRAHAM: Also, her mom Celia keeps asking me for updates. Can you just call her and tell her where things stand?\n[9:14 a.m. - email received from graham.pruitt@example.com: 'death certificate.pdf' (Texas certificate of death for Lorena Ramos Pruitt; date of death 10/26/2026; immediate cause: pulmonary embolism; other significant condition: status post hysterectomy 10/05/2026)]"
+     },
+     {
+      "label": "Exhibit 3 - Firm protocol: Deceased Claimant (excerpt) and Atty. Calder's standing instruction",
+      "content": "CALDER WHITMORE - DECEASED CLAIMANT PROTOCOL\n- Express condolences. Do not give legal advice, do not discuss the value of the case, and do not say whether a wrongful death claim exists - that is Atty. Calder's call.\n- Speak only with authorized contacts. After death, the deceased claimant's HIPAA rights pass to the personal representative of the estate; authorizations the claimant signed while alive are not used for new records requests until Atty. Calder approves.\n- Save the death certificate (file name: LAST, FIRST - DOCUMENT TYPE - MM.DD.YYYY, date = date received).\n- Email Atty. Calder the same day. Subject: LITIGATION | LAST, FIRST | TOPIC.\n- Request from the family: certified death certificate; letters testamentary or letters of administration (or the probate case number until letters issue); copy of the will if there is one; funeral and final medical bills; names of the decedent's spouse, children and parents.\n- Calendar a follow-up for letters (Atty. Calder: 'one week from the call').\n\nSteps, in order: (a) condolences and confirm the caller's identity and relationship; (b) collect the date and cause of death as stated by the family and the death certificate; (c) save the death certificate and log the call in the Notes tab; (d) email Atty. Calder; (e) request the estate documents from the personal representative and calendar the follow-up."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "who": "Graham Pruitt (husband)",
+      "line": "So is the case dead too? Or... does this mean we get more money now, since she died from it? And should I be suing the hospital?",
+      "prompt": "What is the best response?",
+      "options": [
+       "'I'm so sorry for your loss, Graham. Her case doesn't automatically end, and since she died from the surgery you now have a wrongful death claim worth more.'",
+       "'I'm so sorry for your loss, Graham. Those are important questions and Atty. Calder needs to answer them. I'm sending her a note today, and I'll set up a call for you with her. For now, can I ask you a few questions and get some documents from you?'",
+       "'Unfortunately the case ends when the claimant dies, so there is nothing more we can do.'",
+       "'You should definitely sue the hospital as well. I can give you the name of a malpractice firm.'"
+      ],
+      "answer": 1,
+      "explanation": "Cases involving death call for a sensitive, nuanced approach, and the family is grieving. Whether the claim survives, whether a wrongful death claim exists, what it might be worth and whether to sue anyone else are all legal judgments for Atty. Calder. The VA shows compassion, does not predict value or outcome, and routes the questions while gathering facts.",
+      "slideRef": 5
+     },
+     {
+      "type": "mc",
+      "prompt": "Atty. Calder will later decide which claims to bring. Based on the training's legal framework, which kind of claim covers the damages Lorena herself experienced before her death, such as her medical bills and her pain and suffering?",
+      "options": [
+       "A wrongful death claim",
+       "A survivorship claim",
+       "A collective appeal",
+       "An asbestos trust claim"
+      ],
+      "answer": 1,
+      "explanation": "In some jurisdictions a separate survivorship claim can be filed for damages the deceased experienced before death, covering medical bills and pain and suffering. A wrongful death claim is the family's own claim for their losses, such as loss of income, emotional distress and funeral expenses. Choosing the claims is Atty. Calder's decision.",
+      "slideRef": 6
+     },
+     {
+      "type": "number",
+      "prompt": "Using the CMS record and the death certificate, how old was Lorena (in whole years) on the date she died?",
+      "answer": 39,
+      "tol": 0,
+      "unit": "",
+      "explanation": "Lorena was born 03/14/1987 and died 10/26/2026. She turned 39 on 03/14/2026, so she was 39. Age at death goes in the deceased-claimant memo and later in damages work (loss of financial support depends on the decedent's age).",
+      "slideRef": 7
+     },
+     {
+      "type": "multi",
+      "prompt": "Following the deceased claimant protocol, which items should you ask Graham, as the named executor, to provide? Select ALL that apply.",
+      "options": [
+       "A certified copy of Lorena's death certificate",
+       "The letters testamentary once the probate court issues them (and the probate case number until then)",
+       "A new HIPAA authorization signed by Lorena",
+       "A copy of Lorena's will",
+       "The funeral bill and the bills from Lorena's final hospital stay and ER visit",
+       "Ava's school report cards"
+      ],
+      "answer": [
+       0,
+       1,
+       3,
+       4
+      ],
+      "explanation": "The protocol asks for the certified death certificate, proof of the personal representative's authority (letters testamentary, or the probate case number until they issue), the will and the funeral and final medical bills, which document the economic damages (funeral expenses and medical bills incurred before death). Lorena can no longer sign anything; authority now runs through her personal representative. Ava's report cards are not on the list.",
+      "slideRef": 7
+     },
+     {
+      "type": "fields",
+      "prompt": "Save the death certificate Graham emailed at 9:14 a.m. today. Type the file name using the firm convention.",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^pruitt, lorena - (certified )?death certificate - 12\\.11\\.2026(\\.pdf)?$",
+        "answer": "PRUITT, LORENA - DEATH CERTIFICATE - 12.11.2026"
+       }
+      ],
+      "explanation": "The convention is LAST, FIRST - DOCUMENT TYPE - MM.DD.YYYY, and the protocol says the date is the date received (12/11/2026), not the date of death. The file stays under the claimant's name, Lorena Pruitt.",
+      "slideRef": 5
+     },
+     {
+      "type": "fields",
+      "prompt": "Write the subject line of your same-day email to Atty. Calder reporting Lorena's death.",
+      "fields": [
+       {
+        "label": "Email subject",
+        "re": "^paragard \\| pruitt, lorena \\| .*(death|deceased|died|passed).*$",
+        "answer": "PARAGARD | PRUITT, LORENA | Notice of Death"
+       }
+      ],
+      "explanation": "The subject follows LITIGATION | LAST, FIRST | TOPIC, so Atty. Calder can find every Pruitt email at a glance. The topic should make the death obvious; a death changes deadlines, parties and damages in the case.",
+      "slideRef": 6
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps of the deceased claimant protocol in order for this call.",
+      "items": [
+       "Express condolences and confirm Graham's identity and his relationship to Lorena",
+       "Record the date and cause of death from Graham and the death certificate",
+       "Save the death certificate and log the call in the Notes tab",
+       "Email Atty. Calder with the subject PARAGARD | PRUITT, LORENA | Notice of Death",
+       "Request the estate documents from Graham and calendar the one-week follow-up"
+      ],
+      "explanation": "The protocol starts with the person: condolences and identity. It then captures the facts, documents and logs them, alerts the attorney the same day, and closes the loop with the personal representative. Families dealing with loss need a clear, calm process.",
+      "slideRef": 42
+     },
+     {
+      "type": "mc",
+      "who": "Graham Pruitt (husband)",
+      "line": "Her mom Celia keeps asking me for updates. Can you just call her and tell her where things stand?",
+      "prompt": "Celia Ramos is listed in the CMS as NOT authorized to discuss the case. What do you do?",
+      "options": [
+       "Call Celia today and give her a full update, since Graham asked",
+       "Explain that you can only discuss the case with authorized people, offer to note Graham's request for Atty. Calder, and suggest Graham share what he wishes with Celia himself",
+       "Email Celia a copy of the death certificate and the Short Form Complaint",
+       "Tell Graham that Celia has no rights at all in the case"
+      ],
+      "answer": 1,
+      "explanation": "The VA protects confidential information and PHI and speaks only with authorized contacts. Whether Celia should be added (for example, as a parent who may be a wrongful death beneficiary in some states) is Atty. Calder's decision. Telling Graham Celia has 'no rights' would be legal advice.",
+      "slideRef": 24
+     }
+    ]
+   },
+   {
+    "id": "d5a2",
+    "title": "10:15 a.m. - Damages Records and a Records Request Gone Wrong",
+    "minutes": 10,
+    "slideRefs": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "brief": "Graham has emailed the family's bills, Lorena's mother has written in, and the hospital records clerk is on the phone about yesterday's records request. Organize the damages documents, total what the training calls economic damages, and protect Lorena's records.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Expense list emailed by Graham Pruitt, 12/11/2026 10:02 a.m.",
+      "content": "From: Graham Pruitt <graham.pruitt@example.com>\nTo: Alex <alex@calderwhitmore.example>\nSubject: bills\n\nHere is everything I have. Sorry it's a mess.\n1. Gulf Meridian Hospital - hysterectomy stay 10/05-10/08/2026, patient balance - $6,240.00 (Lorena)\n2. Harris County EMS - ambulance 10/26/2026 - $1,875.00 (Lorena)\n3. Gulf Meridian Hospital - emergency department 10/26/2026 - $14,320.00 (Lorena)\n4. Lakeside Funeral Home - Invoice #LF-88213 dated 11/02/2026 - $9,850.00\n5. Lakeside Funeral Home - Invoice #LF-88213 dated 11/02/2026 - $9,850.00 (I think they sent it twice?)\n6. Bayview Counseling - grief counseling sessions for me, 11/2026 - $480.00 (Graham)\n\nLorena worked as a dental hygienist, about $58,000 a year. Ava and I are lost without her. I don't know how we will manage."
+     },
+     {
+      "label": "Exhibit 2 - Email from Celia Ramos, 12/11/2026 10:20 a.m.",
+      "content": "From: Celia Ramos <celia.ramos@example.com>\nTo: info@calderwhitmore.example\nCc: pastor.dale@example.com\nSubject: My daughter Lorena Pruitt\n\nI am Lorena's mother. I want copies of all her medical records you have, including the ER records from the night she died, and I want to know what her case is worth now. I am her mother, I have a right to know. I am copying my pastor because he is helping me."
+     },
+     {
+      "label": "Exhibit 3 - Records request log (CMS) and phone call with the hospital",
+      "content": "RECORDS REQUEST LOG - PRUITT, LORENA (CWPG0417)\n12/10/2026 - Request #3: Gulf Meridian Hospital, Health Information Management - ED records 10/26/2026 and inpatient records 10/05-10/08/2026. Authorization attached: HIPAA authorization signed by Lorena Pruitt 01/17/2023. Sent by: Marcus (before the firm knew of the death).\n\nCALL, 12/11/2026, 10:40 a.m. - Tasha Greene, Release of Information, Gulf Meridian Hospital:\n'I'm returning your request #3 for Lorena Pruitt. Our system shows the patient is deceased. We can't release a deceased patient's records on an authorization she signed back in 2023. We need an authorization signed by the personal representative of her estate, plus a copy of the letters testamentary or letters of administration. I'm emailing you our rejection letter now.'\n[10:46 a.m. - rejection letter received by email]"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "number",
+      "prompt": "The training defines economic damages in a death case as loss of financial support, funeral expenses and medical bills incurred before death. From Graham's list, add up the documented funeral expenses and Lorena's medical bills incurred before her death. Count each invoice only once and leave out anything that is not Lorena's medical bill or her funeral expense. What is the total in dollars?",
+      "answer": 32285,
+      "tol": 0,
+      "unit": "$",
+      "explanation": "$6,240 (hysterectomy stay) + $1,875 (ambulance) + $14,320 (ER) + $9,850 (funeral, invoice LF-88213 once) = $32,285. Item 5 is a duplicate of the same invoice number, and item 6 is Graham's own counseling bill, which is not Lorena's medical bill or funeral expense; flag it for Atty. Calder rather than adding it. Lost financial support ($58,000 a year) is economic too, but it is calculated by experts, not from bills.",
+      "slideRef": 7
+     },
+     {
+      "type": "multi",
+      "prompt": "Graham's email describes several losses. According to the training, which of these are NON-economic damages? Select ALL that apply.",
+      "options": [
+       "Lorena's pain and suffering after the IUD arm broke and through her surgeries",
+       "The $9,850 funeral bill",
+       "Graham's and Ava's loss of Lorena's companionship",
+       "The emotional distress Graham and Ava are experiencing",
+       "Lorena's lost income as a dental hygienist",
+       "The $14,320 emergency department bill"
+      ],
+      "answer": [
+       0,
+       2,
+       3
+      ],
+      "explanation": "Non-economic damages are pain and suffering, loss of companionship and the emotional distress experienced by surviving family members. Funeral expenses, medical bills incurred before death and loss of financial support are economic damages. Sorting the records this way helps Atty. Calder and the experts value both kinds.",
+      "slideRef": 7
+     },
+     {
+      "type": "mc",
+      "who": "Celia Ramos (Lorena's mother), by email",
+      "line": "I want copies of all her medical records you have, including the ER records from the night she died, and I want to know what her case is worth now.",
+      "prompt": "Celia is not an authorized contact and has copied her pastor. What do you do?",
+      "options": [
+       "Reply-all with the ER records, since she is Lorena's mother",
+       "Reply only to Celia (removing the pastor) with condolences, explain that you cannot share case information or records without proper authorization, tell her you will pass her message to the attorney, and forward it to Atty. Calder",
+       "Ignore the email, because she is not the client",
+       "Reply-all with an estimate of the case value so she is reassured"
+      ],
+      "answer": 1,
+      "explanation": "Lorena's records are PHI, and after her death they are controlled by the personal representative of her estate, not automatically by every relative. The VA never shares records or values a case, removes the third party from the reply, responds kindly, and lets Atty. Calder decide how to involve Celia, whose own interests may matter in a death case.",
+      "slideRef": 8
+     },
+     {
+      "type": "mc",
+      "who": "Tasha Greene, Release of Information, Gulf Meridian Hospital",
+      "line": "We can't release a deceased patient's records on an authorization she signed back in 2023. We need an authorization signed by the personal representative, plus the letters.",
+      "prompt": "What is the correct next step?",
+      "options": [
+       "Ask Tasha to make an exception because the case is in an MDL",
+       "Have Graham sign Lorena's name on a new authorization",
+       "Thank her, save the rejection letter, log it, and once Atty. Calder approves, send a new request with an authorization signed by Graham as personal representative and a copy of his letters testamentary when they issue",
+       "Send the request to the hospital's billing department instead"
+      ],
+      "answer": 2,
+      "explanation": "After death, the personal representative steps into the patient's shoes for HIPAA purposes, so the hospital needs an authorization signed by Graham as executor and proof of his authority. Signing Lorena's name would be forgery. The VA documents the rejection and re-sends correctly once the letters issue.",
+      "slideRef": 6
+     },
+     {
+      "type": "fields",
+      "prompt": "Save the funeral home invoice Graham sent (once - it is a duplicate). Type the file name using the firm convention (date = date received).",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^pruitt, lorena - funeral (home )?(invoice|bill) - 12\\.11\\.2026(\\.pdf)?$",
+        "answer": "PRUITT, LORENA - FUNERAL INVOICE - 12.11.2026"
+       }
+      ],
+      "explanation": "Documents in a deceased claimant's file stay under the claimant's name. Saving the invoice once, with a clear document type, keeps the damages file clean and prevents the duplicate from inflating the economic damages total.",
+      "slideRef": 7
+     },
+     {
+      "type": "fields",
+      "prompt": "Write the Notes tab entry for the hospital's rejection of records request #3 (you saved the rejection letter).",
+      "fields": [
+       {
+        "label": "Notes entry",
+        "re": "^12/11/2026 - .*(gulf meridian|hospital).*(reject|denied|declin|returned).*saved in documents tab\\.? \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/11/2026 - Gulf Meridian Hospital rejected records request #3 because Lorena is deceased; needs authorization signed by the personal representative and letters testamentary. Saved in Documents tab. (Alex)"
+       }
+      ],
+      "explanation": "Notes entries follow MM/DD/YYYY - What was done. Saved in Documents tab. (your first name). Recording why the request was rejected and what is needed lets anyone pick up the file and re-send the request correctly.",
+      "slideRef": 6
+     },
+     {
+      "type": "mc",
+      "prompt": "Graham's email says, 'I don't know how we will manage.' Later he asks whether a local TV station that called him will 'help the case'. Which consideration from the training does this raise, and what do you do?",
+      "options": [
+       "Insurance issues; tell him to call his insurer",
+       "Public and media attention, which can affect the family's emotional state and the proceedings; tell him you will let Atty. Calder know right away so she can talk with him before he speaks to the media",
+       "Policy changes; tell him a news story will lead to a product recall",
+       "Multiple claimants; tell him to ask other Paragard plaintiffs to join him on TV"
+      ],
+      "answer": 1,
+      "explanation": "High-profile death cases can attract media coverage that affects the family's emotional state and the proceedings. Whether and how a client talks to the press is a legal strategy decision, so the VA flags it to Atty. Calder promptly instead of advising Graham either way.",
+      "slideRef": 8
+     }
+    ]
+   },
+   {
+    "id": "d5a3",
+    "title": "11:40 a.m. - 'A Paragard Lady Lost Her Trial'",
+    "minutes": 10,
+    "slideRefs": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     18,
+     21,
+     22,
+     24
+    ],
+    "brief": "Graham texts you a screenshot of a social media post claiming another woman lost her Paragard trial and that 'all our cases are done'. He is scared and talking about switching firms or settling now. Marcus has sent the team guidance, and Atty. Calder wants a list of the gaps in the Pruitt file. Handle Graham and prepare for Atty. Calder.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Text messages from Graham Pruitt, 12/11/2026",
+      "content": "11:38 a.m. GRAHAM: [screenshot of a post in a private 'Paragard Survivors' group: 'A Paragard lady lost her trial!!! All our cases are done. The lawyers will drop you next.']\n11:39 a.m. GRAHAM: Is this true?? Did we lose?\n11:40 a.m. GRAHAM: My cousin says I should switch to a bigger firm that wins more.\n11:41 a.m. GRAHAM: Or should I just take whatever they offer now before we lose too?"
+     },
+     {
+      "label": "Exhibit 2 - Email from Marcus Bell (team lead), 12/11/2026 11:15 a.m.",
+      "content": "From: Marcus Bell\nTo: Paragard team\nSubject: PARAGARD | ALL CLIENTS | Social media rumors\n\nTeam - clients are forwarding social media posts about trial results. Reminders:\n1. Do not confirm, deny or comment on any other case, verdict or post. We don't discuss other clients' cases.\n2. Do not tell any client what their case is worth, whether they will win, or whether to settle, switch firms or appeal. Those are attorney conversations.\n3. Acknowledge the client's worry, tell them Atty. Calder will call them, log the contact and copy me.\n4. Atty. Calder has client call slots Tuesday 12/15/2026 at 2:00 p.m. and 3:30 p.m. Book the client and add a Tasks entry with a due date of 12/15/2026.\n5. Remember: one plaintiff's result doesn't decide everyone's case. Each case turns on its own facts, and the legal team reviews every result to strengthen the others."
+     },
+     {
+      "label": "Exhibit 3 - Atty. Calder's request and the file gap check",
+      "content": "From Atty. Calder (12:05 p.m.): 'Whatever happened elsewhere, I want our case to be as strong as it can be. Give me the gaps in the Pruitt file by 3:00 p.m.'\n\nPRUITT FILE - GAP CHECK (your draft)\n- Insertion record 05/20/2014: in file (Bayou City Women's Health)\n- Removal note 06/15/2022 (arm broke): in file\n- Hysteroscopy report 07/12/2022: in file\n- Operative report, laparoscopic removal 08/09/2022: NOT in file (records request never sent)\n- Product identification (lot number / device sticker): NOT in file\n- Pathology report on the removed fragment: NOT in file\n- Records 2023-2025 (pelvic pain treatment): partial - only 2 of 9 visits\n- Hysterectomy and ER records 10/2026: requested, rejected 12/11 (needs personal representative authorization)"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "who": "Graham Pruitt, by text",
+      "line": "Is this true?? Did we lose? My cousin says I should switch to a bigger firm that wins more.",
+      "prompt": "What is the best reply?",
+      "options": [
+       "'That post is fake - nobody has lost a Paragard trial.'",
+       "'Yes, a case was lost, so you might want to look at other firms.'",
+       "'I understand why that post is upsetting. I can't comment on other cases or on posts online, but your case has not been decided - each case turns on its own facts. I've asked Atty. Calder to call you; can you talk Tuesday at 2:00 p.m.?'",
+       "'Don't worry, we never lose.'"
+      ],
+      "answer": 2,
+      "explanation": "Firm guidance and the training both apply: the VA does not confirm or deny rumors about other cases, does not promise outcomes, and does not advise on changing representation. Acknowledging the fear, separating his case from the post and booking time with Atty. Calder is the open communication the training calls for.",
+      "slideRef": 24
+     },
+     {
+      "type": "multi",
+      "prompt": "Atty. Calder asks you to explain to a new team member how a real loss in another case can affect the cases still pending, according to the training. Select ALL that apply.",
+      "options": [
+       "Judges may view similar claims with more skepticism",
+       "Defense attorneys may argue the loss reflects the overall merit of the claims and offer lower settlements",
+       "All other pending cases are automatically dismissed",
+       "Negative media coverage can influence public opinion and juror attitudes",
+       "Other plaintiffs may lose confidence or feel pressure to settle early",
+       "Every other plaintiff must repay any costs the firm advanced"
+      ],
+      "answer": [
+       0,
+       1,
+       3,
+       4
+      ],
+      "explanation": "The training lists effects on judicial attitudes, settlement negotiations, public perception and plaintiffs' confidence. A loss in one case does not automatically dismiss the others, and nothing in the training says other plaintiffs must repay costs; each case still turns on its own facts.",
+      "slideRef": 12
+     },
+     {
+      "type": "multi",
+      "prompt": "According to the training, which are potential reasons one client loses while others in the same mass tort win? Select ALL that apply.",
+      "options": [
+       "Insufficient evidence to support that client's claim",
+       "Different circumstances or facts in that client's situation",
+       "Legal technicalities or errors made during the trial",
+       "Jurors reacting differently to that case's narrative, evidence or presentation",
+       "The defense successfully targeting weaknesses specific to that case",
+       "Losing cases always mean the product was safe"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "explanation": "The training lists case-specific issues (insufficient evidence, different facts, legal technicalities or trial errors), variations in juror perception and defendant strategy. A single loss does not prove the product is safe; that is why the legal team compares losing and winning cases.",
+      "slideRef": 22
+     },
+     {
+      "type": "mc",
+      "who": "Graham Pruitt, by text",
+      "line": "Or should I just take whatever they offer now before we lose too?",
+      "prompt": "The training describes this reaction under 'settlement pressures'. How do you respond?",
+      "options": [
+       "Tell him settling early is always the safest choice",
+       "Tell him never to settle until there is a trial",
+       "Tell him there is no settlement offer you can discuss, that the decision about any offer is his to make with Atty. Calder's advice, and confirm his call with her on Tuesday",
+       "Tell him the average Paragard settlement so he can decide"
+      ],
+      "answer": 2,
+      "explanation": "After a loss elsewhere, some plaintiffs feel pressure to settle early out of fear. Whether and when to settle is the client's decision made with the attorney's advice; the VA never recommends, discourages or quotes amounts.",
+      "slideRef": 14
+     },
+     {
+      "type": "multi",
+      "prompt": "Looking at your gap check, which items should you list for Atty. Calder as evidence gaps that need records requests or follow-up? Select ALL that apply.",
+      "options": [
+       "Operative report for the 08/09/2022 laparoscopic removal",
+       "Product identification (lot number or device sticker)",
+       "Pathology report on the removed fragment",
+       "The missing 7 of 9 pelvic pain treatment visits from 2023-2025",
+       "The insertion record from 05/20/2014",
+       "The hysteroscopy report from 07/12/2022"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "After a loss, legal teams review strategy and revise evidence to strengthen remaining cases. The gaps are the missing operative report, product identification, pathology and the incomplete treatment records. The insertion record and hysteroscopy report are already in the file.",
+      "slideRef": 15
+     },
+     {
+      "type": "fields",
+      "prompt": "You book Graham for Atty. Calder's Tuesday 2:00 p.m. slot. Write the Tasks tab entry per Marcus's instructions.",
+      "fields": [
+       {
+        "label": "Tasks entry",
+        "re": "^12/11/2026 - follow up: .*(graham|pruitt).*by 12/15/2026\\.? \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/11/2026 - Follow up: Atty. Calder call with Graham Pruitt about the trial post and his questions, by 12/15/2026. (Alex)"
+       }
+      ],
+      "explanation": "Tasks entries follow MM/DD/YYYY - Follow up: what, with whom, by MM/DD/YYYY. (your first name). Marcus set the due date as 12/15/2026, the day of the call. A dated task makes sure the conversation actually happens.",
+      "slideRef": 24
+     },
+     {
+      "type": "order",
+      "prompt": "Put your handling of Graham's rumor texts in order.",
+      "items": [
+       "Reply to Graham acknowledging his worry without commenting on the post or any other case",
+       "Offer and book Atty. Calder's Tuesday 12/15/2026 2:00 p.m. call slot",
+       "Log the texts and the screenshot in the CMS",
+       "Email Atty. Calder and copy Marcus with Graham's three questions (the post, switching firms, settling)",
+       "Add the Tasks entry due 12/15/2026"
+      ],
+      "explanation": "The client comes first: a calm, non-committal acknowledgment and a scheduled attorney call. Then the contact is documented, the attorney and team lead are told exactly what Graham asked, and a dated task keeps the follow-up from slipping.",
+      "slideRef": 18
+     }
+    ]
+   },
+   {
+    "id": "d5a4",
+    "title": "1:30 p.m. - Substitution Deadline and the Appeal Contingency Plan",
+    "minutes": 10,
+    "slideRefs": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     34,
+     40,
+     44
+    ],
+    "brief": "Atty. Calder will file a suggestion of death on Monday and has asked you to calendar the substitution deadline and to prepare an appeal checklist in case the court dismisses the Pruitt case. Defense counsel's paralegal has also left you a message. Calculate the deadlines and protect the file.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Email from Atty. Renata Calder, 12/11/2026 1:30 p.m.",
+      "content": "From: Renata Calder\nTo: Alex\nCc: Marcus Bell\nSubject: PARAGARD | PRUITT, LORENA | Suggestion of Death and Next Steps\n\nThanks for the quick work this morning. Plan:\n1. I will file and serve a Suggestion of Death on Monday, 12/14/2026. Under Federal Rule of Civil Procedure 25(a)(1), a motion to substitute must be made within 90 days after service of the statement noting the death, or Lorena's action must be dismissed. Calendar the last day under our docketing rules.\n2. Defense counsel told me they will move to dismiss the Pruitt case if anything slips. If the court ever enters a judgment dismissing the case, we will consider an appeal to the U.S. Court of Appeals for the Eleventh Circuit. In a federal civil case like ours, the notice of appeal is due within 30 days after entry of the judgment (FRAP 4(a)(1)(A)). For the checklist, use a practice date: judgment entered Friday, 01/22/2027.\n3. Start an appeal checklist and a list of what would go into the record on appeal.\n4. Nothing goes to defense counsel without my approval."
+     },
+     {
+      "label": "Exhibit 2 - Firm docketing rules and 2027 holiday list",
+      "content": "CALDER WHITMORE - DOCKETING RULES (federal court)\n- Do not count the day of the event (service, entry of judgment). Count every following day, including weekends and holidays.\n- If the last day falls on a Saturday, Sunday or legal holiday, the period runs until the end of the next day that is not a Saturday, Sunday or legal holiday.\n- Calendar the deadline AND a reminder 14 days before it. Calendar dates as MM/DD/YYYY.\n\nFederal legal holidays, early 2027: Fri 01/01/2027 (New Year's Day); Mon 01/18/2027 (Martin Luther King Jr. Day); Mon 02/15/2027 (Washington's Birthday).\n\nCalendar check: 03/14/2027 is a Sunday. 02/21/2027 is a Sunday."
+     },
+     {
+      "label": "Exhibit 3 - Voicemail from defense counsel's office, 12/11/2026 1:52 p.m.",
+      "content": "'Hi, this is Brianna Cole, paralegal at Hollis Grant LLP for the Defendants in the Paragard MDL. We heard through the grapevine that one of your plaintiffs, Lorena Pruitt, may have passed away. Can you confirm the cause of death and just email me the death certificate and her final ER records today? It would save everybody time. My number is (404) 555-0119, email bcole@hollisgrant.example. Thanks!'"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "fields",
+      "prompt": "Calendar the two deadlines from Atty. Calder's email (MM/DD/YYYY), applying the firm's docketing rules.",
+      "fields": [
+       {
+        "label": "Last day to move for substitution (service on 12/14/2026)",
+        "re": "^0?3/15/2027$",
+        "answer": "03/15/2027"
+       },
+       {
+        "label": "Practice notice of appeal deadline (judgment entered 01/22/2027)",
+        "re": "^0?2/22/2027$",
+        "answer": "02/22/2027"
+       }
+      ],
+      "explanation": "Counting 90 days from service on 12/14/2026 lands on Sunday 03/14/2027, so the deadline runs to Monday 03/15/2027. Counting 30 days from entry of judgment on 01/22/2027 lands on Sunday 02/21/2027, so the notice of appeal is due Monday 02/22/2027 (not a holiday; Washington's Birthday is 02/15). The deck's '30 days, but this varies by jurisdiction' is why the VA always checks the rule that applies.",
+      "slideRef": 30
+     },
+     {
+      "type": "number",
+      "prompt": "Today is Friday 12/11/2026. How many calendar days are there from today until the last day to move for substitution (the deadline you just calendared)?",
+      "answer": 94,
+      "tol": 0,
+      "unit": "",
+      "explanation": "From 12/11/2026 to 03/15/2027 is 20 days left in December + 31 (January) + 28 (February) + 15 (March) = 94 days. If no motion to substitute is made in time, Lorena's action must be dismissed, so this deadline belongs on the calendar today with a 14-day reminder.",
+      "slideRef": 30
+     },
+     {
+      "type": "order",
+      "prompt": "For the appeal checklist, put the steps of the appeal process in the order the training presents them.",
+      "items": [
+       "Notice of appeal",
+       "Record on appeal",
+       "Written briefs",
+       "Oral arguments",
+       "Appellate decision"
+      ],
+      "explanation": "The appeal process runs: file the notice of appeal within the deadline, prepare the record of the trial court proceedings, file the appellant's and appellee's briefs, oral argument if the court schedules it, and the written appellate decision.",
+      "slideRef": 29
+     },
+     {
+      "type": "multi",
+      "prompt": "Which items would belong in the record on appeal for the Pruitt case? Select ALL that apply.",
+      "options": [
+       "Transcripts of the hearings in the Pruitt case",
+       "The evidence and exhibits filed with the district court",
+       "The relevant filings and orders, including the judgment being appealed",
+       "A new expert report written after the judgment",
+       "Atty. Calder's internal strategy notes",
+       "The docket sheet for the Pruitt case"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       5
+      ],
+      "explanation": "The appellant prepares a record of the trial proceedings: transcripts, evidence and relevant documents such as the docket, filings, orders and the judgment. Appeals review legal errors on the existing record, so new evidence is not added, and privileged internal notes never go in.",
+      "slideRef": 31
+     },
+     {
+      "type": "mc",
+      "who": "Brianna Cole, paralegal for the Defendants (voicemail)",
+      "line": "Can you confirm the cause of death and just email me the death certificate and her final ER records today? It would save everybody time.",
+      "prompt": "What do you do?",
+      "options": [
+       "Email her the death certificate and ER records, since the death will be filed on Monday anyway",
+       "Call her back and confirm the cause of death but send nothing in writing",
+       "Do not confirm anything or send any documents; save the voicemail, log it, and forward it to Atty. Calder for instructions",
+       "Delete the voicemail, since defense counsel shouldn't contact you"
+      ],
+      "answer": 2,
+      "explanation": "Atty. Calder said nothing goes to defense counsel without her approval, and the death certificate and ER records contain PHI. Anything given to the other side, and when, is the attorney's call. The VA documents the contact and escalates it; deleting it would lose part of the record.",
+      "slideRef": 44
+     },
+     {
+      "type": "mc",
+      "prompt": "Atty. Calder asks you to label the possible appellate outcomes on the checklist. If the Eleventh Circuit sends the case back to the district court with instructions on how to proceed, which outcome is that?",
+      "options": [
+       "Affirmance",
+       "Reversal",
+       "Remand",
+       "Oral argument"
+      ],
+      "answer": 2,
+      "explanation": "A remand sends the case back to the lower court, often with instructions, which may include reconsidering parts of the case or holding a new trial. An affirmance leaves the ruling standing; a reversal overturns it and may lead to a new trial, reduced damages or dismissal.",
+      "slideRef": 40
+     },
+     {
+      "type": "mc",
+      "prompt": "On the checklist, Atty. Calder wants examples of what could and could not be a ground for appeal. Which of these is NOT a ground for appeal as the training describes appeals?",
+      "options": [
+       "The court incorrectly interpreted the law that applies to the case",
+       "Vital evidence was wrongly excluded",
+       "A procedural error, such as an incorrect filing or discovery process",
+       "Asking the appellate court to re-hear the witnesses because the family believes the jury got the facts wrong"
+      ],
+      "answer": 3,
+      "explanation": "Appeals focus on legal errors (misinterpreted law, improper exclusion or admission of evidence, jury instructions, inadequate compensation, procedural errors), not on re-examining the facts. The appellate court does not re-hear witnesses.",
+      "slideRef": 27
+     }
+    ]
+   },
+   {
+    "id": "d5a5",
+    "title": "4:10 p.m. - End of Shift: Referrals, Updates and Hand-off",
+    "minutes": 10,
+    "slideRefs": [
+     35,
+     42,
+     45,
+     61,
+     63,
+     71,
+     73,
+     74,
+     75,
+     77,
+     81
+    ],
+    "brief": "It's the end of the week and the end of your training. Graham's sister has left a message about her own possible claims, Graham has one more question, and Marcus wants the file updated and handed off before you log off. Pull the week together: stage, notes, tasks, referrals and the hand-off.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Voicemail from Renee Pruitt (Graham's sister), 12/11/2026 4:10 p.m.",
+      "content": "'Hi, it's Renee, Graham's sister. He said you were so kind today. I have a few things for your firm: I took Zantac for about ten years and got bladder cancer in 2024. My husband Doug was a firefighter for twenty years and used that firefighting foam all the time; he has kidney cancer. My neighbor's CPAP machine was recalled. And my son had a bad reaction to a childhood vaccine. Can you sign us all up today and tell me if we qualify? My number is (713) 555-0127.'"
+     },
+     {
+      "label": "Exhibit 2 - CMS case stage options and Marcus's end-of-week checklist",
+      "content": "CMS CASE STAGE (dropdown): Intake | Signed - Pending Records | Filed - PFS Served | Deceased - Pending Substitution | Settlement - Pending Release | Closed\nCurrent stage for PRUITT, LORENA: Filed - PFS Served\n\nFrom Marcus Bell, 4:00 p.m.: 'Before you log off: (1) update the Pruitt case stage, (2) Notes entry for the day, (3) make sure every deadline and follow-up is on the calendar and in Tasks, (4) send Atty. Calder an end-of-week status memo (save a copy to Documents), (5) route any new leads to Joy Okafor in intake - we never tell a lead whether they qualify.'"
+     },
+     {
+      "label": "Exhibit 3 - Email from Graham Pruitt, 12/11/2026 4:45 p.m.",
+      "content": "From: Graham Pruitt\nSubject: Thank you\n\nThank you for today. One more question: Atty. Calder will get us the wrongful death money by spring, right? I need to plan for Ava. And if the judge rules against us, an appeal would only take a few weeks, wouldn't it?"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "fields",
+      "prompt": "Update the Pruitt case stage. Type the stage exactly as it appears in the CMS dropdown.",
+      "fields": [
+       {
+        "label": "Case stage",
+        "re": "^deceased - pending substitution$",
+        "answer": "Deceased - Pending Substitution"
+       }
+      ],
+      "explanation": "Lorena has died and the motion to substitute her personal representative has not yet been made, so the file is Deceased - Pending Substitution. The stage tells everyone who opens the file that the 03/15/2027 substitution deadline controls it.",
+      "slideRef": 45
+     },
+     {
+      "type": "mc",
+      "who": "Renee Pruitt (Graham's sister), voicemail",
+      "line": "Can you sign us all up today and tell me if we qualify?",
+      "prompt": "How do you handle Renee's message?",
+      "options": [
+       "Call her back and tell her that her Zantac and firefighting foam claims definitely qualify",
+       "Call her back, thank her, explain that you can't say whether anyone qualifies because only the attorneys make that decision, and refer each matter to Joy Okafor in intake, then log the referral",
+       "Tell her the firm only handles Paragard cases",
+       "Sign her up yourself on the Pruitt file so it's all in one place"
+      ],
+      "answer": 1,
+      "explanation": "Only the attorney decides whether a person qualifies; the VA never says so. New potential claimants go through intake (Joy Okafor) as separate files, with their own conflict checks, authorizations and screening. They are never added to another client's file.",
+      "slideRef": 59
+     },
+     {
+      "type": "multi",
+      "prompt": "Which of the matters in Renee's message involve mass torts listed in the training's 'Sample Cases We Handle' section? Select ALL that apply.",
+      "options": [
+       "Renee's bladder cancer after taking Zantac",
+       "Doug's kidney cancer after years of using firefighting foam (AFFF)",
+       "The neighbor's recalled CPAP machine",
+       "The son's reaction to a childhood vaccine",
+       "A slip and fall at a grocery store"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "The sample cases include Zantac (ranitidine), AFFF firefighting foam (PFAS), CPAP devices and vaccine injury. A grocery store slip and fall is an ordinary personal injury case, not one of the listed mass torts. Recognizing the litigation helps you route the lead, but eligibility is still the attorney's decision.",
+      "slideRef": 75
+     },
+     {
+      "type": "mc",
+      "prompt": "For the son's vaccine reaction, what should your note to Joy Okafor reflect, based on the training's vaccine injury slides and the current rule?",
+      "options": [
+       "Vaccine injury claims for covered vaccines generally go through the federal Vaccine Injury Compensation Program (VICP), so the attorneys will need the vaccine name and date to screen the right path",
+       "All vaccine injuries are handled as ordinary product liability lawsuits",
+       "Vaccine claims can never be compensated",
+       "The firm should file a lawsuit against the manufacturer this week"
+      ],
+      "answer": 0,
+      "explanation": "The VICP addresses most vaccine injury claims, and a claim for a covered vaccine generally must go through the VICP before any lawsuit. COVID-19 vaccine injuries are handled by a different federal program (the CICP). Which program applies is for the attorneys, so the VA captures the vaccine name and date.",
+      "slideRef": 74
+     },
+     {
+      "type": "mc",
+      "who": "Graham Pruitt, by email",
+      "line": "Atty. Calder will get us the wrongful death money by spring, right? And if the judge rules against us, an appeal would only take a few weeks, wouldn't it?",
+      "prompt": "Which reply is correct and within your role?",
+      "options": [
+       "'Yes, you should have the money by spring.'",
+       "'Appeals only take a few weeks, so don't worry.'",
+       "'I can't predict timing or outcomes, and no amount or date has been decided. Atty. Calder can explain the possible paths and timelines on your Tuesday call. In general, appeals can take months or even years.'",
+       "'Wrongful death cases always pay more than injury cases.'"
+      ],
+      "answer": 2,
+      "explanation": "The VA never promises outcomes, amounts or dates. The training notes that appeals can significantly delay final resolution, sometimes for months or years, and take an emotional and financial toll on families already dealing with loss, so setting realistic expectations, and routing the details to the attorney, protects Graham.",
+      "slideRef": 35
+     },
+     {
+      "type": "fields",
+      "prompt": "Write the Notes tab entry for your end-of-day work: you updated the case stage and sent Atty. Calder the end-of-week status memo (copy saved).",
+      "fields": [
+       {
+        "label": "Notes entry",
+        "re": "^12/11/2026 - .*(status memo|memo).*saved in documents tab\\.? \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/11/2026 - Updated case stage to Deceased - Pending Substitution and sent end-of-week status memo to Atty. Calder. Saved in Documents tab. (Alex)"
+       }
+      ],
+      "explanation": "The Notes entry follows MM/DD/YYYY - What was done. Saved in Documents tab. (your first name). A clear closing note lets Marcus or anyone covering the file on Monday see exactly where it stands.",
+      "slideRef": 45
+     },
+     {
+      "type": "order",
+      "prompt": "Put Marcus's end-of-week hand-off in a sensible order.",
+      "items": [
+       "Update the Pruitt case stage to Deceased - Pending Substitution",
+       "Confirm the 03/15/2027 substitution deadline, its 14-day reminder and the 12/15 and 12/18 follow-ups are on the calendar and in Tasks",
+       "Refer Renee's matters to Joy Okafor in intake and log the referral",
+       "Send Atty. Calder the end-of-week status memo and save a copy to Documents",
+       "Write the closing Notes entry for the day"
+      ],
+      "explanation": "Fix the file's status first, then lock in every deadline (a missed substitution deadline means dismissal), route new leads, report to the attorney, and document the day last so the note reflects everything done.",
+      "slideRef": 43
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "Why does the training say mass tort cases involving death need a nuanced approach?",
+   "options": [
+    "Because they are always settled before trial",
+    "Because of the emotional, legal and financial ramifications for the plaintiffs and their families",
+    "Because only the defendant can file them",
+    "Because they never involve expert witnesses"
+   ],
+   "answer": 1,
+   "explanation": "Death cases are particularly complex and sensitive because of their emotional, legal and financial ramifications for the plaintiffs and their families.",
+   "slideRef": 5
+  },
+  {
+   "q": "A widow asks what kind of claim covers her late husband's own medical bills and pain and suffering before he died. In jurisdictions that allow it, which claim is that?",
+   "options": [
+    "A wrongful death claim",
+    "A collective appeal",
+    "A trust fund claim",
+    "A survivorship claim"
+   ],
+   "answer": 3,
+   "explanation": "A survivorship claim covers damages the deceased experienced before death, such as medical bills and pain and suffering. A wrongful death claim compensates the family's losses.",
+   "slideRef": 6
+  },
+  {
+   "q": "Which of these is an economic damage in a wrongful death case, according to the training?",
+   "options": [
+    "Funeral expenses",
+    "Loss of companionship",
+    "Emotional distress of surviving family members",
+    "Pain and suffering"
+   ],
+   "answer": 0,
+   "explanation": "Economic damages include loss of financial support, funeral expenses and medical bills incurred before death. The others are non-economic damages.",
+   "slideRef": 7
+  },
+  {
+   "q": "Why are cases involving death often costly to litigate?",
+   "options": [
+    "Court filing fees are doubled in death cases",
+    "Families must pay the defendant's attorney",
+    "They need expert witnesses, extensive research and trial preparation",
+    "They always require a jury of twelve"
+   ],
+   "answer": 2,
+   "explanation": "The training says death cases can be costly because of the need for expert witnesses, extensive research and trial preparation.",
+   "slideRef": 7
+  },
+  {
+   "q": "Under 'Other Considerations', how can insurance affect a death case?",
+   "options": [
+    "Insurance makes settlement impossible",
+    "Insurance companies may be involved, and the adequacy of coverage can influence settlement negotiations",
+    "Insurance always pays the full verdict",
+    "Insurance only matters in class actions"
+   ],
+   "answer": 1,
+   "explanation": "Insurance companies may be involved, and whether coverage is adequate can influence settlement negotiations.",
+   "slideRef": 8
+  },
+  {
+   "q": "After a loss in one mass tort case, defense attorneys argue the loss reflects the overall merit of the claims. Which effect is this?",
+   "options": [
+    "Reputation damage to the plaintiffs' firm",
+    "A collective appeal",
+    "A remand",
+    "Increased difficulty in future settlements"
+   ],
+   "answer": 3,
+   "explanation": "A loss may weaken other plaintiffs' negotiating position because defense attorneys may argue it reflects the overall merit of the claims, and defendants may offer less or refuse to negotiate.",
+   "slideRef": 12
+  },
+  {
+   "q": "According to the training, how might legal teams respond to a lost case?",
+   "options": [
+    "Reassess strategies for other ongoing cases, look for weaknesses, and revise evidence and expert testimony",
+    "Withdraw from all related cases",
+    "Stop communicating with clients until the appeal ends",
+    "Ask the court to dismiss the remaining cases"
+   ],
+   "answer": 0,
+   "explanation": "Legal teams may reassess strategies, look for weaknesses or areas to strengthen, and adjust evidence or expert witnesses in related cases.",
+   "slideRef": 15
+  },
+  {
+   "q": "A client calls after hearing about another plaintiff's loss and says he wants to change law firms. Which effect from the training does this illustrate?",
+   "options": [
+    "Precedent setting",
+    "Judicial attitudes",
+    "Shifts in representation",
+    "Enforcement of judgment"
+   ],
+   "answer": 2,
+   "explanation": "Some clients may change legal representation after a loss, seeking lawyers with a stronger track record. The VA routes the conversation to the attorney rather than arguing or advising.",
+   "slideRef": 18
+  },
+  {
+   "q": "When one client loses while others win, what may happen to the group of plaintiffs?",
+   "options": [
+    "All the winning verdicts are reversed",
+    "The other clients' success can strengthen the group's claims and negotiations",
+    "The group must start a new lawsuit",
+    "The losing client's case automatically joins the winners"
+   ],
+   "answer": 1,
+   "explanation": "The success of other clients can bolster the strength of their claims and negotiations, and one loss may not significantly affect the litigation's overall credibility.",
+   "slideRef": 21
+  },
+  {
+   "q": "Which is listed as a possible case-specific reason one client loses while others win?",
+   "options": [
+    "The product was recalled",
+    "Insufficient evidence to support that client's claim",
+    "The MDL judge retired",
+    "Other plaintiffs settled"
+   ],
+   "answer": 1,
+   "explanation": "Case-specific issues include insufficient evidence, different facts in the client's situation, and legal technicalities or errors during trial.",
+   "slideRef": 22
+  },
+  {
+   "q": "What do appeals focus on?",
+   "options": [
+    "Re-examining the facts with new witnesses",
+    "Selecting bellwether cases",
+    "Legal errors that might have occurred during the trial",
+    "Calculating attorney fees"
+   ],
+   "answer": 2,
+   "explanation": "An appeal asks a higher court to review a lower court's decision for legal errors rather than re-examining the facts of the case.",
+   "slideRef": 27
+  },
+  {
+   "q": "A plaintiff believes the jury's award does not reflect the severity of her injuries. Which ground for appeal does that match?",
+   "options": [
+    "Jury instructions",
+    "Procedural errors",
+    "Legal misinterpretation",
+    "Inadequate compensation"
+   ],
+   "answer": 3,
+   "explanation": "Plaintiffs may appeal on inadequate compensation if they believe the award does not reflect the severity of their injuries or damages.",
+   "slideRef": 28
+  },
+  {
+   "q": "Judgment was entered in a federal civil case (no U.S. government party) on Monday, March 1, 2027. Under the general 30-day rule, when is the notice of appeal due?",
+   "options": [
+    "Wednesday, March 31, 2027",
+    "Monday, March 1, 2027",
+    "Friday, April 30, 2027",
+    "Thursday, April 1, 2027"
+   ],
+   "answer": 0,
+   "explanation": "The notice of appeal is filed within a specified time after judgment, usually 30 days (FRAP 4(a)(1)(A) in federal civil cases). Counting 30 days from March 1 gives Wednesday, March 31, 2027. Always confirm the rule for the jurisdiction.",
+   "slideRef": 30
+  },
+  {
+   "q": "Who prepares the record on appeal, and what does it include?",
+   "options": [
+    "The appellee; only the final judgment",
+    "The appellate judges; new evidence gathered after trial",
+    "The appellant; transcripts, evidence and relevant documents from the trial proceedings",
+    "The jury; their notes from deliberations"
+   ],
+   "answer": 2,
+   "explanation": "The appellant (the party appealing) prepares a record of the trial proceedings, including transcripts, evidence and relevant documents.",
+   "slideRef": 31
+  },
+  {
+   "q": "Which brief responds to the appellant's arguments and defends the lower court's decision?",
+   "options": [
+    "The appellant's brief",
+    "The record on appeal",
+    "The notice of appeal",
+    "The appellee's brief"
+   ],
+   "answer": 3,
+   "explanation": "The appellant's brief outlines the alleged errors and legal basis for the appeal; the appellee's brief responds and defends the lower court's decision.",
+   "slideRef": 32
+  },
+  {
+   "q": "An appellate court reverses a verdict. According to the training, what can a reversal lead to?",
+   "options": [
+    "A new trial, a reduction of damages awarded, or dismissal of the case",
+    "Only a larger damages award",
+    "An automatic settlement of every related case",
+    "Nothing, because a reversal leaves the ruling in place"
+   ],
+   "answer": 0,
+   "explanation": "A reversal can lead to various outcomes, including a new trial, a reduction of damages or dismissal. An affirmance is what leaves the original ruling standing.",
+   "slideRef": 39
+  },
+  {
+   "q": "Why does the training stress hiring an attorney experienced in appellate law?",
+   "options": [
+    "Only appellate lawyers may file a notice of appeal",
+    "The appeals process requires different strategies and skills compared to trial litigation",
+    "Trial lawyers are not allowed in appellate courts",
+    "Appellate lawyers do not charge fees"
+   ],
+   "answer": 1,
+   "explanation": "Engaging an attorney experienced in appellate law is crucial because appeals require different strategies and skills than trial litigation.",
+   "slideRef": 44
+  },
+  {
+   "q": "Why might a defendant opt for large-scale settlements after an adverse appellate ruling?",
+   "options": [
+    "Because the appellate court orders all cases settled",
+    "Because appeals can never be lost twice",
+    "Because settlement is required by the notice of appeal",
+    "Because the ruling can be cited in other cases and increases the likelihood of further unfavorable rulings"
+   ],
+   "answer": 3,
+   "explanation": "An adverse appellate ruling may escalate pressure to settle; companies may choose large-scale settlements to reduce the risk of even larger liabilities in future cases.",
+   "slideRef": 50
+  },
+  {
+   "q": "Why do new asbestos claims continue to be filed decades after the health risks became known?",
+   "options": [
+    "Because of the long latency period of diseases like mesothelioma",
+    "Because asbestos is still legal everywhere",
+    "Because the statute of limitations never runs",
+    "Because the trust funds have closed"
+   ],
+   "answer": 0,
+   "explanation": "New cases continue to emerge because diseases like mesothelioma have a long latency period; trust funds continue to pay compensation.",
+   "slideRef": 62
+  },
+  {
+   "q": "A caller says her husband used firefighting foam for twenty years. Which sample mass tort is she describing, and what chemicals are at its center?",
+   "options": [
+    "Hernia mesh; polypropylene",
+    "CPAP; foam particles",
+    "Taxotere; docetaxel",
+    "AFFF; per- and polyfluoroalkyl substances (PFAS)"
+   ],
+   "answer": 3,
+   "explanation": "Aqueous film-forming foam (AFFF) is used on flammable liquid fires, and its health and environmental concerns center on PFAS. The VA routes the caller to intake; only the attorney decides eligibility.",
+   "slideRef": 75
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Write the end-of-week status memo to Atty. Calder on the Pruitt file. Cover what happened today, the documents received and still needed, the deadlines you calendared, the client-communication issues, and anything that needs her decision. Do not reach legal conclusions.",
+   "modelAnswer": "To: Atty. Renata Calder. Cc: Marcus Bell. Re: PARAGARD | PRUITT, LORENA | End-of-week status, 12/11/2026. 1) Death: Graham Pruitt called at 9:05 a.m. to report that Lorena died on 10/26/2026, age 39. The death certificate (received and saved as PRUITT, LORENA - DEATH CERTIFICATE - 12.11.2026) lists pulmonary embolism, with 'status post hysterectomy 10/05/2026' as another significant condition; the hysterectomy was for pelvic pain after the 2022 fragment removal. Whether this supports wrongful death and/or survival claims is for you. 2) Estate: Graham is the executor named in Lorena's 2021 will; probate application filed 11/30, hearing 12/16. Letters testamentary requested; follow-up due 12/18. 3) Records: Gulf Meridian rejected request #3 because Lorena is deceased; it needs an authorization signed by the personal representative plus the letters. I will re-send on your approval once the letters issue. Gaps: 08/09/2022 operative report, product identification, pathology, and 7 of 9 pelvic pain visits from 2023-2025. 4) Damages documents: funeral invoice and the final medical bills total $32,285 (duplicate funeral invoice and Graham's $480 counseling bill excluded and flagged). Lorena earned about $58,000 a year as a dental hygienist. 5) Deadlines: suggestion of death to be served 12/14; substitution motion due 03/15/2027 (the 90th day is Sunday 03/14), reminder 03/01/2027. Appeal checklist drafted; practice notice of appeal date 02/22/2027. 6) Communications: Graham asked about case value, suing the hospital, switching firms and settling, after a social media post about another trial; I gave no advice and booked him for Tuesday 12/15 at 2:00 p.m. Celia Ramos (mother, not authorized) asked for records and case value, copying her pastor; I replied to her only, shared nothing and forwarded it to you. Defense paralegal Brianna Cole (Hollis Grant LLP) asked for the cause of death, death certificate and ER records; nothing was sent and the voicemail is saved for you. A TV station has contacted Graham. 7) Decisions needed: claims to assert; whether to add Celia as a contact; response to defense; media guidance for Graham; approval to re-send the records request. Case stage updated to Deceased - Pending Substitution.",
+   "rubric": [
+    "Reports the key facts accurately (date and cause of death as stated, estate status, documents received and saved) without concluding that a wrongful death claim exists",
+    "Lists the deadlines and follow-ups correctly: substitution motion 03/15/2027 (weekend roll-forward from 03/14), the 12/15 call and the 12/18 letters follow-up",
+    "Identifies the records and evidence gaps and the corrected records-request path (personal representative authorization plus letters)",
+    "Flags every communication and PHI issue (Celia, defense paralegal, media, Graham's questions) and lists the decisions only the attorney can make"
+   ],
+   "slideRef": 45
+  },
+  {
+   "prompt": "Write the follow-up email you send Graham Pruitt at the end of the day. It should be compassionate, confirm next steps, list the documents you need from him, and stay within your role (no legal advice, no promises about money or timing).",
+   "modelAnswer": "Subject: PARAGARD | PRUITT, LORENA | Next steps. Dear Graham, thank you for calling us today, and again, I am so sorry for the loss of Lorena. I know this is an incredibly hard time for you and Ava, and we are here to help with the paperwork so you don't have to carry it alone. Here is what we need from you when you are able: (1) a certified copy of Lorena's death certificate (the copy you emailed is saved; we will need a certified copy for the court); (2) the letters testamentary as soon as the probate court issues them after the 12/16 hearing, or the probate case number until then; (3) a copy of Lorena's will; (4) any other bills from her final hospital stay, ambulance and funeral. We received the funeral invoice and the hospital and ambulance bills you sent; thank you. Once you have the letters, we will send you a records authorization to sign as the executor so we can request Lorena's final hospital records. Your call with Atty. Calder is booked for Tuesday, December 15, at 2:00 p.m. She will answer your questions about the case, the online post you saw, any settlement questions and the timing of things; I'm not able to give advice or predict outcomes or dates myself. If a reporter or anyone from the other side contacts you, please let us know before you respond. If you'd like your mother-in-law, Celia, to receive updates, let Atty. Calder know on Tuesday and she will tell you what is possible. Please call me at any time with questions. Warm regards, Alex, Legal Assistant, Calder Whitmore Mass Tort Group.",
+   "rubric": [
+    "Opens with genuine condolences and a supportive, plain-language tone suited to a grieving family",
+    "Lists the documents needed (certified death certificate, letters testamentary or probate case number, will, remaining bills) and explains the executor authorization step",
+    "Confirms the Tuesday 12/15 2:00 p.m. call with Atty. Calder and routes legal, settlement and timing questions to her without advice or promises",
+    "Protects the case and PHI: asks Graham to report media or defense contact and handles the request to update Celia without sharing information"
+   ],
+   "slideRef": 24
+  }
+ ]
+}

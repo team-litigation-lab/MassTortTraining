@@ -1,0 +1,453 @@
+{
+ "title": "Mass Tort Training · Day 5",
+ "sections": [
+  [
+   1,
+   3,
+   "Overview"
+  ],
+  [
+   4,
+   9,
+   "Cases Involving Death"
+  ],
+  [
+   10,
+   19,
+   "Implications of a Lost Case"
+  ],
+  [
+   20,
+   25,
+   "One Client Losing While Others Win"
+  ],
+  [
+   26,
+   45,
+   "Appeals"
+  ],
+  [
+   46,
+   58,
+   "Losing an Appeal"
+  ],
+  [
+   59,
+   81,
+   "Sample Cases We Handle"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "mt-day5",
+   "n": 1
+  },
+  {
+   "src": "mt-day5",
+   "n": 2
+  },
+  {
+   "src": "mt-day5",
+   "n": 3
+  },
+  {
+   "src": "mt-day5",
+   "n": 4
+  },
+  {
+   "src": "mt-day5",
+   "n": 5
+  },
+  {
+   "src": "mt-day5",
+   "n": 6
+  },
+  {
+   "src": "mt-day5",
+   "n": 7
+  },
+  {
+   "src": "mt-day5",
+   "n": 8
+  },
+  {
+   "src": "mt-day5",
+   "n": 9
+  },
+  {
+   "src": "mt-day5",
+   "n": 10
+  },
+  {
+   "src": "mt-day5",
+   "n": 11
+  },
+  {
+   "src": "mt-day5",
+   "n": 12
+  },
+  {
+   "src": "mt-day5",
+   "n": 13
+  },
+  {
+   "src": "mt-day5",
+   "n": 14
+  },
+  {
+   "src": "mt-day5",
+   "n": 15
+  },
+  {
+   "src": "mt-day5",
+   "n": 16
+  },
+  {
+   "src": "mt-day5",
+   "n": 17
+  },
+  {
+   "src": "mt-day5",
+   "n": 18
+  },
+  {
+   "src": "mt-day5",
+   "n": 19
+  },
+  {
+   "src": "mt-day5",
+   "n": 20
+  },
+  {
+   "src": "mt-day5",
+   "n": 21
+  },
+  {
+   "src": "mt-day5",
+   "n": 22
+  },
+  {
+   "src": "mt-day5",
+   "n": 23
+  },
+  {
+   "src": "mt-day5",
+   "n": 24
+  },
+  {
+   "src": "mt-day5",
+   "n": 25
+  },
+  {
+   "src": "mt-day5",
+   "n": 26
+  },
+  {
+   "src": "mt-day5",
+   "n": 27
+  },
+  {
+   "src": "mt-day5",
+   "n": 28
+  },
+  {
+   "src": "mt-day5",
+   "n": 29
+  },
+  {
+   "src": "mt-day5",
+   "n": 30
+  },
+  {
+   "src": "mt-day5",
+   "n": 31
+  },
+  {
+   "src": "mt-day5",
+   "n": 32
+  },
+  {
+   "src": "mt-day5",
+   "n": 33
+  },
+  {
+   "src": "mt-day5",
+   "n": 34
+  },
+  {
+   "src": "mt-day5",
+   "n": 35
+  },
+  {
+   "src": "mt-day5",
+   "n": 36
+  },
+  {
+   "src": "mt-day5",
+   "n": 37
+  },
+  {
+   "src": "mt-day5",
+   "n": 38
+  },
+  {
+   "src": "mt-day5",
+   "n": 39
+  },
+  {
+   "src": "mt-day5",
+   "n": 40
+  },
+  {
+   "src": "mt-day5",
+   "n": 41
+  },
+  {
+   "src": "mt-day5",
+   "n": 42
+  },
+  {
+   "src": "mt-day5",
+   "n": 43
+  },
+  {
+   "src": "mt-day5",
+   "n": 44
+  },
+  {
+   "src": "mt-day5",
+   "n": 45
+  },
+  {
+   "src": "mt-day5",
+   "n": 46
+  },
+  {
+   "src": "mt-day5",
+   "n": 47
+  },
+  {
+   "src": "mt-day5",
+   "n": 48
+  },
+  {
+   "src": "mt-day5",
+   "n": 49
+  },
+  {
+   "src": "mt-day5",
+   "n": 50
+  },
+  {
+   "src": "mt-day5",
+   "n": 51
+  },
+  {
+   "src": "mt-day5",
+   "n": 52
+  },
+  {
+   "src": "mt-day5",
+   "n": 53
+  },
+  {
+   "src": "mt-day5",
+   "n": 54
+  },
+  {
+   "src": "mt-day5",
+   "n": 55
+  },
+  {
+   "src": "mt-day5",
+   "n": 56
+  },
+  {
+   "src": "mt-day5",
+   "n": 57
+  },
+  {
+   "src": "mt-day5",
+   "n": 58
+  },
+  {
+   "src": "mt-day5",
+   "n": 59
+  },
+  {
+   "src": "mt-day5",
+   "n": 60
+  },
+  {
+   "src": "mt-day5",
+   "n": 61
+  },
+  {
+   "src": "mt-day5",
+   "n": 62
+  },
+  {
+   "src": "mt-day5",
+   "n": 63
+  },
+  {
+   "src": "mt-day5",
+   "n": 64
+  },
+  {
+   "src": "mt-day5",
+   "n": 65
+  },
+  {
+   "src": "mt-day5",
+   "n": 66
+  },
+  {
+   "src": "mt-day5",
+   "n": 67
+  },
+  {
+   "src": "mt-day5",
+   "n": 68
+  },
+  {
+   "src": "mt-day5",
+   "n": 69
+  },
+  {
+   "src": "mt-day5",
+   "n": 70
+  },
+  {
+   "src": "mt-day5",
+   "n": 71
+  },
+  {
+   "src": "mt-day5",
+   "n": 72
+  },
+  {
+   "src": "mt-day5",
+   "n": 73
+  },
+  {
+   "src": "mt-day5",
+   "n": 74
+  },
+  {
+   "src": "mt-day5",
+   "n": 75
+  },
+  {
+   "src": "mt-day5",
+   "n": 76
+  },
+  {
+   "src": "mt-day5",
+   "n": 77
+  },
+  {
+   "src": "mt-day5",
+   "n": 78
+  },
+  {
+   "src": "mt-day5",
+   "n": 79
+  },
+  {
+   "src": "mt-day5",
+   "n": 80
+  },
+  {
+   "src": "mt-day5",
+   "n": 81
+  }
+ ],
+ "titles": [
+  "Legal Support Help",
+  "Mass Tort Training - Day 5",
+  "Course Outline",
+  "Section: Cases Involving Death",
+  "Cases Involving Death: Why They Are Different",
+  "Cases Involving Death: Legal Framework",
+  "Financial Implications: Cost of Litigation and Damages",
+  "Financial Implications: Other Considerations",
+  "Financial Implications: Long-Term Implications",
+  "Section: Implications of a Lost Case",
+  "Lost Case: Impact on Settlement Negotiations",
+  "Lost Case: Influence on Court Perception",
+  "Lost Case: Effect on Public Perception",
+  "Lost Case: Impact on Plaintiffs' Confidence",
+  "Lost Case: Legal Strategy Adjustments",
+  "Lost Case: Potential for Appeals",
+  "Lost Case: Collaboration Among Plaintiffs",
+  "Lost Case: Impact on Legal Representation",
+  "Lost Case: Summary",
+  "One Client Loses While Others Win: Impact on the Individual Client",
+  "One Client Loses While Others Win: Effect on the Group of Plaintiffs",
+  "One Client Loses While Others Win: Potential Reasons for the Loss",
+  "One Client Loses While Others Win: Legal and Financial Considerations",
+  "One Client Loses While Others Win: Communication and Support",
+  "One Client Loses While Others Win: Long-Term Implications",
+  "Section: Appeals",
+  "Appeals: Definition",
+  "Grounds for Appeal",
+  "The Appeal Process",
+  "Notice of Appeal",
+  "Preparation of the Record",
+  "Briefs",
+  "Oral Arguments",
+  "Decision",
+  "Implications of an Appeal: Delay in Final Resolution",
+  "Implications of an Appeal: Financial Impact",
+  "Implications of an Appeal: Impact on Other Cases",
+  "Types of Outcomes: Affirmation",
+  "Types of Outcomes: Reversal",
+  "Types of Outcomes: Remand",
+  "Considerations for Mass Tort Cases: Collective Appeals",
+  "Considerations for Mass Tort Cases: Impact on Plaintiffs",
+  "Considerations for Mass Tort Cases: Future Legal Strategy",
+  "Legal Representation: Choosing Counsel",
+  "Appeals: Conclusion",
+  "Section: Losing an Appeal",
+  "Consequences of Losing an Appeal in Mass Tort Cases (Defendants)",
+  "Consequences of Losing an Appeal in Mass Tort Cases (Both Sides)",
+  "Binding Precedent on Future Cases",
+  "Increased Settlement Pressure",
+  "Enforcement of Judgment Across Multiple Cases",
+  "Heightened Liability and Damages",
+  "Legal Fees and Costs",
+  "Negative Publicity and Reputation Damage",
+  "Difficulty in Future Appeals",
+  "Potential for Regulatory Action",
+  "Impact on Related Litigation",
+  "Impact on Related Litigation (Repeated Slide)",
+  "Section: Sample Cases We Handle",
+  "Sample Case: Asbestos",
+  "Sample Case: Asbestos - What It Is",
+  "Sample Case: Asbestos - Litigation Today",
+  "Sample Case: Taxotere - The Drug and the Claim",
+  "Sample Case: Taxotere - The Litigation",
+  "Sample Case: Clergy Abuse - Overview",
+  "Sample Case: Clergy Abuse - Accountability",
+  "Sample Case: Boy Scouts - Overview",
+  "Sample Case: Boy Scouts - The Abuse",
+  "Sample Case: Hernia Mesh - The Device",
+  "Sample Case: Hernia Mesh - The Litigation",
+  "Sample Case: Zantac - The Drug",
+  "Sample Case: Zantac - The Litigation",
+  "Sample Case: Vaccine Injury - Overview",
+  "Sample Case: Vaccine Injury - VICP and Lawsuits",
+  "Sample Case: AFFF - What It Is",
+  "Sample Case: AFFF - The Litigation",
+  "Sample Case: CPAP - The Device",
+  "Sample Case: CPAP - The Litigation",
+  "Sample Case: Bard PowerPort - The Device",
+  "Sample Case: Bard PowerPort - The Litigation",
+  "Sample Case: Ohio State University Mold"
+ ],
+ "handouts": {
+  "mt-day5": "/handouts/mt-day5.pdf"
+ },
+ "updates": {}
+}

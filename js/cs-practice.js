@@ -391,14 +391,14 @@ window.CS_PRACTICE = {
   const kindIcon = (l) => (KIND.find(([re]) => re.test(l)) || [0, "📄"])[1];
   function deskHtml(m, r, sim, sc, si){
     if(r.tabFor !== si){ r.tabFor = si; r.tab = 0; }
-    const tabs = [{ label: "Your task", icon: "🎯", body: null }].concat(sc.exhibits.map((x) => ({ label: x.label, icon: kindIcon(x.label), body: x.content })));
+    const tabs = [{ label: "Task", icon: "🎯", body: null }].concat(sc.exhibits.map((x) => ({ label: x.label, icon: kindIcon(x.label), body: x.content })));
     const t = Math.min(r.tab || 0, tabs.length - 1), cur = tabs[t];
     const short = (l) => l.replace(/^exhibit\s*\d+\s*[-–:·]\s*/i, "");
     const body = cur.body == null
       ? `<div class="px-task"><h4>${E(sc.title)}</h4>${sc.brief.map((b) => `<p>${E(b)}</p>`).join("")}<p class="px-hint">📎 Open the tabs above to read the documents on your desk. ${sc.exhibits.length} document${sc.exhibits.length === 1 ? "" : "s"}.</p></div>`
       : `<div class="px-doc"><div class="px-doc-h">${cur.icon} ${E(short(cur.label))}</div><pre>${E(cur.body)}</pre></div>`;
     return `<div class="px-desk"><div class="px-file">${sc.desk ? `<div class="px-cms"><span class="px-cms-logo">CMS</span><b>${E(sc.desk.client)}</b><span>${E(sc.desk.matter)}</span><span class="px-cms-date">${E(sc.desk.today || "")}</span></div>` : ""}
-      <div class="px-tabs" role="tablist">${tabs.map((x, i) => `<button type="button" role="tab" aria-selected="${i === t}" class="px-tab${i === t ? " on" : ""}" title="${E(x.label)}" onclick="CSPractice.tab('${m.id}', ${i})">${x.icon} ${E(short(x.label)).slice(0, 34)}</button>`).join("")}</div>
+      <div class="px-tabs" role="tablist">${tabs.map((x, i) => `<button type="button" role="tab" aria-selected="${i === t}" class="px-tab${i === t ? " on" : ""}" title="${E(x.label)}" onclick="CSPractice.tab('${m.id}', ${i})">${x.icon} ${E(short(x.label).slice(0, 30))}</button>`).join("")}</div>
       <div class="px-pane" role="tabpanel">${body}</div></div>`;
   }
 

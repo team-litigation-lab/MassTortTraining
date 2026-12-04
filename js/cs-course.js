@@ -1,5 +1,5 @@
 /* ============================================================
-   📚 The Business Law course, in the CM course's format:
+   📚 The Mass Tort course, in the CM course's format:
    the dashboard's Day cards → a day's Objectives page (what the trainee
    will be able to do, and the day's outline) → the day's steps, one at a
    time: the Training Agenda, then each module, then Day complete.
@@ -12,146 +12,71 @@
                 renumber a day.
    modules    — kind "slides" (the lesson deck, js/cs-decks.js), "guide"
                 (the day's Legal Updates), "practice" (the Practice Lab and the
-                Knowledge Check, js/bl-practice.js) and "files" (handouts).
+                Knowledge Check, js/mt-practice.js) and "files" (handouts).
    ============================================================ */
 window.LN_COURSE = {
- "title": "Business Law Training",
- "track": "Business Law Track",
- "headline": "Business Law Professional Training Workshop",
- "role": "Business Law Legal Assistant",
- "strapline": "Five days for business law legal assistants: the lesson deck, a Practice Lab on a live client file, and a Knowledge Check that opens the next day.",
+ "title": "Mass Tort Training",
+ "track": "Mass Tort Track",
+ "headline": "Mass Tort Professional Training Workshop",
+ "role": "Mass Tort Legal Assistant",
+ "strapline": "Five days for mass tort legal assistants: the lesson deck, a Practice Lab worked on a live claimant file at the case desk, a Knowledge Check, and the Case Digest Library.",
  "days": [
   {
    "day": 1,
-   "title": "Business Law Foundations and Legal Assistant Responsibilities",
-   "theme": "Entities, Formation, Intake & Due Diligence",
-   "icon": "💼",
+   "title": "Mass Tort Foundations, Case Types and Funding",
+   "theme": "Mass Tort Foundations, Case Types and Funding",
+   "icon": "🏭",
    "objectives": [
-    "Explain what business law covers and how legal assistants support business attorneys",
-    "Compare sole proprietorships, partnerships, LLCs, corporations and professional entities on liability, tax and formalities",
-    "Run the client intake, conflict check, scheduling and engagement steps for a new business client",
-    "Prepare a name check and the information for Articles of Organization or Incorporation",
-    "Explain how to obtain an EIN and which state tax registrations a new business needs",
-    "Conduct and document a public records search from official sources",
-    "Describe the main due diligence techniques used before a business transaction"
+    "Define a mass tort and why claims are grouped together",
+    "Walk through the pre-filing process, from investigation to retainer",
+    "Screen a claimant against eligibility criteria and route the decision to the attorney",
+    "Collect proof of exposure and medical records under a valid HIPAA authorization",
+    "Tell mass torts apart from personal injury cases and class actions",
+    "Explain how mass torts are funded, and apply the firm's file and note conventions"
    ],
    "topics": [
     {
-     "h": "Business Law and Its Principles"
+     "h": "Introduction and Overview"
     },
     {
-     "h": "Business Law Glossary"
+     "h": "Establish Eligibility Criteria: The Pre-Filing Process"
     },
     {
-     "h": "Sole Proprietorships and Partnerships"
+     "h": "Workflow"
     },
     {
-     "h": "Corporations and LLCs"
+     "h": "Common Types of Mass Tort Cases"
     },
     {
-     "h": "Professional Entities, LLPs and Entity Comparison"
+     "h": "Mass Tort vs Personal Injury"
     },
     {
-     "h": "Common Business Contract Terms and Drafting"
+     "h": "Mass Tort vs Class Action Suit"
     },
     {
-     "h": "Pre-Intake, Scheduling and Onboarding"
-    },
-    {
-     "h": "Overview of Business Formation"
-    },
-    {
-     "h": "Filing Articles of Organization/Incorporation"
-    },
-    {
-     "h": "EIN and Tax Registration Basics"
-    },
-    {
-     "h": "Client Intake and Entity Selection Workflows"
-    },
-    {
-     "h": "Public Records Search"
-    },
-    {
-     "h": "Due Diligence Techniques"
+     "h": "Funding Mass Tort Cases"
     }
    ],
    "modules": [
     {
-     "id": "d1-tools",
-     "kind": "tools",
-     "title": "Know Your Tools",
-     "label": "Know Your Tools",
-     "note": "Every tool the business law legal assistant uses. Open each one now, and keep them to hand every day.",
-     "items": [
-      {
-       "icon": "🗂",
-       "name": "The Client File (matter management)",
-       "what": "The firm's file of record for each matter: the client and its owners, the entity details, filing numbers, the deadline calendar, documents, notes and the communications log.",
-       "how": "Every day. Each Practice Lab hands you an Ashford Business Law Group client file to work from."
-      },
-      {
-       "icon": "🏛",
-       "name": "California Secretary of State: bizfile Online",
-       "what": "Business entity search, and online filing of Articles of Organization and Incorporation, Statements of Information, amendments and dissolutions.",
-       "how": "Days 1 to 5. Run the name and status search on every new matter, and check the current fees and forms before you prepare a filing.",
-       "link": "https://bizfileonline.sos.ca.gov/"
-      },
-      {
-       "icon": "🆔",
-       "name": "IRS: apply for an EIN",
-       "what": "The IRS online EIN application, with the rules for who may apply and what the responsible party must provide.",
-       "how": "Day 1 and whenever a new entity is formed. Prepare the information; the client or the attorney authorizes the application.",
-       "link": "https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online"
-      },
-      {
-       "icon": "💵",
-       "name": "California Franchise Tax Board (business)",
-       "what": "The annual franchise tax and minimum tax for LLCs and corporations, entity status letters and business tax filing.",
-       "how": "Days 1 and 5. Calendar each entity's tax deadlines, and check good standing before a transaction.",
-       "link": "https://www.ftb.ca.gov/file/business/index.html"
-      },
-      {
-       "icon": "📘",
-       "name": "California Corporations Code",
-       "what": "The statutes behind corporations, LLCs, partnerships, governance, filings and dissolution.",
-       "how": "Days 1 to 5. Look up the section a slide cites; Atty. Ashford applies it to the client.",
-       "link": "https://leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=CORP"
-      },
-      {
-       "icon": "🔎",
-       "name": "SEC EDGAR full-text search",
-       "what": "Public company filings (10-K, 10-Q, 8-K and others), useful for due diligence on a counterparty.",
-       "how": "Days 1 and 4. Pull a public counterparty's filings for the attorney's review.",
-       "link": "https://www.sec.gov/edgar/search/"
-      },
-      {
-       "icon": "✍",
-       "name": "E-signature platform (DocuSign)",
-       "what": "Sends agreements, consents and resolutions for electronic signature, with an audit trail of who signed and when.",
-       "how": "Days 2 to 5. Prepare envelopes for attorney review; never sign or send without approval."
-      }
-     ]
-    },
-    {
      "id": "d1-deck",
      "kind": "slides",
-     "deck": "bl-day1",
-     "title": "Business Law Training · Day 1",
-     "slides": 94
+     "deck": "mt-day1",
+     "title": "Mass Tort Training · Day 1",
+     "slides": 71
     },
     {
      "id": "d1-sim",
      "kind": "practice",
-     "sim": "bl1-sim",
-     "title": "Practice Lab: The Thornquist File",
+     "sim": "mt1-sim",
+     "title": "Practice Lab: The Tolliver File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
+     "note": "A full shift at the case desk on one claimant file at Calder Whitmore Mass Tort Group: five tasks of about 10 minutes each, scored out of 100."
     },
     {
      "id": "d1-check",
      "kind": "practice",
-     "sim": "bl1-check",
+     "sim": "mt1-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -164,8 +89,8 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Business Law Training · Day 1",
-       "link": "/handouts/bl-day1.pdf"
+       "title": "Mass Tort Training · Day 1",
+       "link": "/handouts/mt-day1.pdf"
       }
      ]
     }
@@ -173,79 +98,57 @@ window.LN_COURSE = {
   },
   {
    "day": 2,
-   "title": "Entity Formation, Governance & Intellectual Property",
-   "theme": "Governance Records, IP & Apostilles",
-   "icon": "🏛️",
+   "title": "Mass Tort Characteristics, Documents That Matter, the Plaintiff Fact Sheet, Bellwether Trials and MDL",
+   "theme": "Mass Tort Characteristics, Documents That Matter, the Plaintiff Fact Sheet, Bellwether Trials and MDL",
+   "icon": "🧾",
    "objectives": [
-    "Explain the purpose of LLC operating agreements and corporate bylaws and list their key provisions",
-    "Spot common drafting errors and organize governance documents in a minute book",
-    "Prepare minutes and resolutions and route them for review and signature",
-    "Maintain and reconcile a stock ledger for issuances and transfers",
-    "Distinguish trademarks, copyrights, patents and trade secrets and support IP filings",
-    "Support federal trademark clearance, filing and maintenance deadlines",
-    "Coordinate notarization, apostilles and legalization for business documents"
+    "Describe the key characteristics of mass tort cases",
+    "Sort the documents that matter in a mass tort file",
+    "Audit a limited authorization before it is sent",
+    "Prepare and check Plaintiff Fact Sheet answers and attachments",
+    "Explain how bellwether trials are chosen and what their results mean",
+    "Outline the MDL process, and answer claimants without giving legal advice"
    ],
    "topics": [
     {
-     "h": "Operating Agreements and Bylaws: Purpose and Legal Function"
+     "h": "Key Characteristics"
     },
     {
-     "h": "Required Components and Clauses of an LLC Operating Agreement"
+     "h": "Documents That Matter"
     },
     {
-     "h": "Bylaws (Corporations)"
+     "h": "Limited Authorization"
     },
     {
-     "h": "Drafting Considerations and Common Errors"
+     "h": "Plaintiff Fact Sheet"
     },
     {
-     "h": "Best Practices for Organization and Storage"
+     "h": "Bellwether Trials"
     },
     {
-     "h": "Key Tips, Summary and Practical Example"
-    },
-    {
-     "h": "Corporate Record-Keeping: Minutes and Resolutions"
-    },
-    {
-     "h": "Corporate Record-Keeping: Stock Ledgers and Best Practices"
-    },
-    {
-     "h": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars)"
-    },
-    {
-     "h": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets"
-    },
-    {
-     "h": "Trademark Filing Procedures and Name Protection Methods"
-    },
-    {
-     "h": "Notarization and Apostille Procedures for Business Clients"
-    },
-    {
-     "h": "Due Diligence and Close"
+     "h": "Multi District Litigation"
     }
    ],
    "modules": [
     {
      "id": "d2-deck",
      "kind": "slides",
-     "deck": "bl-day2",
-     "title": "Business Law Training · Day 2",
-     "slides": 108
+     "deck": "mt-day2",
+     "title": "Mass Tort Training · Day 2",
+     "slides": 75
     },
     {
      "id": "d2-sim",
      "kind": "practice",
-     "sim": "bl2-sim",
-     "title": "Practice Lab: The Lindqvist File",
+     "sim": "mt2-sim",
+     "title": "Practice Lab: The Prescott File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
+     "note": "A full shift at the case desk on one claimant file at Calder Whitmore Mass Tort Group: five tasks of about 10 minutes each, scored out of 100."
     },
     {
      "id": "d2-check",
      "kind": "practice",
-     "sim": "bl2-check",
+     "sim": "mt2-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -258,8 +161,8 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Business Law Training · Day 2",
-       "link": "/handouts/bl-day2.pdf"
+       "title": "Mass Tort Training · Day 2",
+       "link": "/handouts/mt-day2.pdf"
       }
      ]
     }
@@ -267,85 +170,54 @@ window.LN_COURSE = {
   },
   {
    "day": 3,
-   "title": "Contracts, Transactions & Bankruptcy",
-   "theme": "Contracts, E-Signatures & Bankruptcy",
-   "icon": "✍️",
+   "title": "Mass Tort Case Structure, Progression and Court Proceedings",
+   "theme": "Mass Tort Case Structure, Progression and Court Proceedings",
+   "icon": "🔎",
    "objectives": [
-    "Redline a commercial contract with clean version control and summarize it in objective language",
-    "Follow standard contract execution steps and confirm the signer's authority",
-    "Explain when electronic signatures are valid under the E-SIGN Act and UETA, and what they exclude",
-    "Compare Chapter 7, Chapter 11 (including Subchapter V) and Chapter 13 for business clients and explain the automatic stay",
-    "Support a 341 meeting and manage creditor communications and proofs of claim",
-    "Review and track NDAs, service agreements and vendor contracts",
-    "Draft a professional business demand letter for attorney review"
+    "Explain the statute of limitations, the discovery rule, tolling and repose",
+    "Calculate and calendar filing deadlines, escalating any earlier trigger date",
+    "Take a claimant file through intake, screening and a complete retainer",
+    "Verify product use and request records with the right HIPAA authorization",
+    "Describe the seven stages of a mass tort, from intake to disbursement",
+    "Explain MDL proceedings, bellwethers, settlement and appeals within your role"
    ],
    "topics": [
     {
-     "h": "Redlining and Summarizing Commercial Contracts"
+     "h": "The Process: Mass Torts and the Statute of Limitations"
     },
     {
-     "h": "Contract Execution Procedures"
+     "h": "Case Structure: The Seven Stages of a Mass Tort"
     },
     {
-     "h": "E-Signature Platforms and Legal Compliance"
+     "h": "Progression"
     },
     {
-     "h": "Bankruptcy Overview for Business Clients"
+     "h": "Court Proceedings"
     },
     {
-     "h": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13"
-    },
-    {
-     "h": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives"
-    },
-    {
-     "h": "Supporting 341 Meetings"
-    },
-    {
-     "h": "Managing Communications with Creditors"
-    },
-    {
-     "h": "Review and Management of NDAs, Service Agreements and Vendor Contracts"
-    },
-    {
-     "h": "Best Practices, Checklist and Contract Tracker"
-    },
-    {
-     "h": "Drafting Business Demand Letters"
-    },
-    {
-     "h": "Corporate Record-Keeping: Resolutions"
-    },
-    {
-     "h": "Other Legal Assistant Tasks in Bankruptcy Cases"
-    },
-    {
-     "h": "Trustee and Court Procedures"
-    },
-    {
-     "h": "Sample Templates"
+     "h": "Things to Consider and Closing"
     }
    ],
    "modules": [
     {
      "id": "d3-deck",
      "kind": "slides",
-     "deck": "bl-day3",
-     "title": "Business Law Training · Day 3",
-     "slides": 111
+     "deck": "mt-day3",
+     "title": "Mass Tort Training · Day 3",
+     "slides": 70
     },
     {
      "id": "d3-sim",
      "kind": "practice",
-     "sim": "bl3-sim",
-     "title": "Practice Lab: The Takahara File",
+     "sim": "mt3-sim",
+     "title": "Practice Lab: The Haskins File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
+     "note": "A full shift at the case desk on one claimant file at Calder Whitmore Mass Tort Group: five tasks of about 10 minutes each, scored out of 100."
     },
     {
      "id": "d3-check",
      "kind": "practice",
-     "sim": "bl3-check",
+     "sim": "mt3-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -358,8 +230,8 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Business Law Training · Day 3",
-       "link": "/handouts/bl-day3.pdf"
+       "title": "Mass Tort Training · Day 3",
+       "link": "/handouts/mt-day3.pdf"
       }
      ]
     }
@@ -367,79 +239,63 @@ window.LN_COURSE = {
   },
   {
    "day": 4,
-   "title": "Business Litigation, Compliance & Mergers",
-   "theme": "Litigation, Compliance, M&A & Cap Tables",
+   "title": "Resolution, CMO40, Finance and Costing",
+   "theme": "Resolution, CMO40, Finance and Costing",
    "icon": "⚖️",
    "objectives": [
-    "Prepare a demand letter from a firm template, route it for attorney review, send it and docket the response deadline",
-    "Support a civil complaint from draft to filing and service, and support each stage of discovery",
-    "Calculate, calendar and report litigation deadlines, accounting for weekends, holidays and service method",
-    "Organize employment, data privacy and industry compliance records and flag issues for the attorney",
-    "Support M&A due diligence, data rooms and letters of intent while protecting confidentiality",
-    "Update corporate records and draft post-closing resolutions for attorney review",
-    "Run UCC lien searches, prepare UCC-1 and UCC-3 filings, and maintain an accurate cap table"
+    "Describe the resolution phase and the kinds of settlement offers",
+    "Explain participation thresholds and each plaintiff's right to decide",
+    "Track and resolve liens before any money is distributed",
+    "Calculate a client's net recovery from the gross settlement",
+    "Check a CMO 40 packet: declaration, certificate and opt-in form",
+    "Explain resolved and lost cases to clients without legal or tax advice"
    ],
    "topics": [
     {
-     "h": "Litigation Support: Demand Letters"
+     "h": "Resolution: Settlement and Lien Resolution"
     },
     {
-     "h": "Litigation Support: Complaints"
+     "h": "Distribution of Settlement Funds and Case Dismissal"
     },
     {
-     "h": "Litigation Support: Discovery"
+     "h": "Trial Resolution, Regulatory Action and Court Oversight"
     },
     {
-     "h": "Litigation Support: Calendaring"
+     "h": "CMO40: Key Components and Importance"
     },
     {
-     "h": "Regulatory Compliance: Employment Law Basics"
+     "h": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate"
     },
     {
-     "h": "Regulatory Compliance: Data Privacy"
+     "h": "The CMO40 Packet: Court Order and Opt-In Form"
     },
     {
-     "h": "Regulatory Compliance: Industry-Specific Rules"
+     "h": "Finance and Costing: Resolved Cases"
     },
     {
-     "h": "Mergers & Acquisitions: Due Diligence"
-    },
-    {
-     "h": "Mergers & Acquisitions: Letters of Intent"
-    },
-    {
-     "h": "Updating Corporate Records and Drafting Resolutions After M&A"
-    },
-    {
-     "h": "UCC Filings: Lien Searches, UCC-1s and Terminations"
-    },
-    {
-     "h": "Managing Investor and Cap Tables"
-    },
-    {
-     "h": "Notarization, Due Diligence Takeaway and Wrap-up"
+     "h": "Finance and Costing: Lost Cases"
     }
    ],
    "modules": [
     {
      "id": "d4-deck",
      "kind": "slides",
-     "deck": "bl-day4",
-     "title": "Business Law Training · Day 4",
-     "slides": 106
+     "deck": "mt-day4",
+     "title": "Mass Tort Training · Day 4",
+     "slides": 71
     },
     {
      "id": "d4-sim",
      "kind": "practice",
-     "sim": "bl4-sim",
-     "title": "Practice Lab: The Valdivia File",
+     "sim": "mt4-sim",
+     "title": "Practice Lab: The Haskell File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
+     "note": "A full shift at the case desk on one claimant file at Calder Whitmore Mass Tort Group: five tasks of about 10 minutes each, scored out of 100."
     },
     {
      "id": "d4-check",
      "kind": "practice",
-     "sim": "bl4-check",
+     "sim": "mt4-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -452,8 +308,8 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Business Law Training · Day 4",
-       "link": "/handouts/bl-day4.pdf"
+       "title": "Mass Tort Training · Day 4",
+       "link": "/handouts/mt-day4.pdf"
       }
      ]
     }
@@ -461,82 +317,57 @@ window.LN_COURSE = {
   },
   {
    "day": 5,
-   "title": "Legal Tech, Case Management & Certification",
-   "theme": "Legal Tech, Calendars & Case Management",
-   "icon": "🗂️",
+   "title": "Cases Involving Death, Lost Cases, Appeals and Sample Mass Torts",
+   "theme": "Cases Involving Death, Lost Cases, Appeals and Sample Mass Torts",
+   "icon": "🤝",
    "objectives": [
-    "Explain what legal advisory services are and how they differ from litigation and transactional work",
-    "Support an advisory matter from intake and matter setup through delivery and closing",
-    "Find and apply a judge's standing orders, calendars and filing preferences, and avoid the common pitfalls",
-    "Generate, review and save automated documents using templates, naming protocols and version control",
-    "Set up and manage client files and intake forms, including a preliminary conflict check",
-    "Build and maintain a legal calendar and a case management plan that tracks every phase of a matter",
-    "Keep calendars, task boards and the case plan in sync with weekly summaries and real-time updates"
+    "Distinguish wrongful death from survivorship claims and their damages",
+    "Handle a family's report of a death and gather the estate documents",
+    "Explain how a lost case, or one client losing, affects the others",
+    "Describe the grounds, steps and outcomes of an appeal",
+    "Calendar substitution and notice-of-appeal deadlines and assemble the record",
+    "Recognize the sample mass torts the firm handles and route new leads to intake"
    ],
    "topics": [
     {
-     "h": "Understanding Legal Advisory Services"
+     "h": "Cases Involving Death"
     },
     {
-     "h": "Legal Advisory Services Workflow"
+     "h": "Implications of a Lost Case"
     },
     {
-     "h": "Utilization of Judge's Website: What You Will Find"
+     "h": "One Client Losing While Others Win"
     },
     {
-     "h": "Navigating Court Websites and Common Pitfalls"
+     "h": "Appeals"
     },
     {
-     "h": "Step-by-Step Access Methods"
+     "h": "Losing an Appeal"
     },
     {
-     "h": "Contract Automation: Why It Matters and Common Tools"
-    },
-    {
-     "h": "Contract Automation: Legal Assistant Responsibilities"
-    },
-    {
-     "h": "File Naming Protocols, Version Control and Template Systems"
-    },
-    {
-     "h": "Client File Management, Intake Forms and Workflow Tools"
-    },
-    {
-     "h": "Calendaring Essentials"
-    },
-    {
-     "h": "Creating a Case Management Plan"
-    },
-    {
-     "h": "Sample Phases of a Litigation Matter: Intake and Pleadings"
-    },
-    {
-     "h": "Sample Phases: Motions, Pre-Trial and Resolution"
-    },
-    {
-     "h": "Coordination Strategies to Keep Systems in Sync"
+     "h": "Sample Cases We Handle"
     }
    ],
    "modules": [
     {
      "id": "d5-deck",
      "kind": "slides",
-     "deck": "bl-day5",
-     "title": "Business Law Training · Day 5",
-     "slides": 102
+     "deck": "mt-day5",
+     "title": "Mass Tort Training · Day 5",
+     "slides": 81
     },
     {
      "id": "d5-sim",
      "kind": "practice",
-     "sim": "bl5-sim",
-     "title": "Practice Lab: The Halvorsen File",
+     "sim": "mt5-sim",
+     "title": "Practice Lab: The Pruitt File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Ashford Business Law Group, about 10 minutes each, scored out of 100."
+     "note": "A full shift at the case desk on one claimant file at Calder Whitmore Mass Tort Group: five tasks of about 10 minutes each, scored out of 100."
     },
     {
      "id": "d5-check",
      "kind": "practice",
-     "sim": "bl5-check",
+     "sim": "mt5-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -549,14 +380,66 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Business Law Training · Day 5",
-       "link": "/handouts/bl-day5.pdf"
+       "title": "Mass Tort Training · Day 5",
+       "link": "/handouts/mt-day5.pdf"
       }
      ]
     }
    ]
   }
- ]
+ ],
+ "tools": {
+  "note": "Every tool the mass tort legal assistant uses. Open each one now, and keep them to hand every day.",
+  "items": [
+   {
+    "icon": "🗂",
+    "name": "The CMS (claimant case management system)",
+    "what": "The firm's file of record for every claimant: the intake, the status and stage, the Notes and Tasks tabs, the Documents and Medical Records tabs, deadlines and the communications log.",
+    "how": "Every day. Each Practice Lab puts you at the case desk with a Calder Whitmore claimant file open in the CMS. Log every call, email and document the same day."
+   },
+   {
+    "icon": "⚖️",
+    "name": "JPML: the Judicial Panel on Multidistrict Litigation",
+    "what": "The panel that creates and assigns MDLs. Its site lists the pending MDLs, their judges and the transferee courts.",
+    "how": "Days 1 to 5. Look up a litigation's MDL number, judge and court before you work a new docket.",
+    "link": "https://www.jpml.uscourts.gov/"
+   },
+   {
+    "icon": "🏛",
+    "name": "PACER (federal court records)",
+    "what": "Federal court dockets and filings, including each MDL's case management orders, pretrial orders and deadlines.",
+    "how": "Days 2 to 5. Pull the current CMO or PFS order for the attorney; never file without her approval.",
+    "link": "https://pacer.uscourts.gov/"
+   },
+   {
+    "icon": "💊",
+    "name": "FDA recalls and safety alerts",
+    "what": "Recalls, market withdrawals and safety communications for drugs and devices: the starting point for researching a new tort.",
+    "how": "Day 1 and Day 3. Confirm a recall's date and the products and lot or model numbers it covers.",
+    "link": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+   },
+   {
+    "icon": "🩺",
+    "name": "Medical record retrieval (HIPAA authorizations)",
+    "what": "Requests for medical, pharmacy and billing records under a signed, valid HIPAA authorization, tracked in a records-request log.",
+    "how": "Days 1 to 5. Check the authorization is signed, dated and unexpired before every request; send PHI only through secure channels.",
+    "link": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html"
+   },
+   {
+    "icon": "🎖",
+    "name": "National Archives: veterans' service records",
+    "what": "How a veteran or next of kin requests military service records such as the DD-214, used to prove presence on a base.",
+    "how": "Day 1 (Camp Lejeune). Help the claimant request the DD-214 when it is missing from the file.",
+    "link": "https://www.archives.gov/veterans/military-service-records"
+   },
+   {
+    "icon": "✍",
+    "name": "E-signature platform",
+    "what": "Sends the retainer, HIPAA authorizations, fact sheet verifications and releases for electronic signature, with an audit trail.",
+    "how": "Days 1 to 5. Prepare envelopes for attorney review; never sign or send without approval."
+   }
+  ]
+ }
 };
 
 /* The embeddable address for a share link. Returns "" for anything that isn't

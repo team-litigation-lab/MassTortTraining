@@ -1,0 +1,1488 @@
+{
+ "day": 1,
+ "title": "Mass Tort Foundations, Case Types and Funding",
+ "subtitle": "What a mass tort is and how firms establish eligibility before filing (investigation, intake and screening, plaintiff education, retainer, documentation, research into the defendant and MDL consideration), the mass tort workflow, common case types and legal processes, how mass torts differ from personal injury cases and class actions, and how mass tort cases are funded.",
+ "objective": "The training offers a comprehensive overview of mass tort litigation, including its definition, processes and best practices. Participants learn to identify potential claims, understand the roles of plaintiffs and defendants, navigate discovery, and apply strategies for effective case management and client communication.",
+ "learningOutcomes": [
+  "Define a mass tort and why claims are grouped together",
+  "Walk through the pre-filing process, from investigation to retainer",
+  "Screen a claimant against eligibility criteria and route the decision to the attorney",
+  "Collect proof of exposure and medical records under a valid HIPAA authorization",
+  "Tell mass torts apart from personal injury cases and class actions",
+  "Explain how mass torts are funded, and apply the firm's file and note conventions"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 4,
+   "summary": "The deck opens with the Legal Support Help logo, the Day 1 title, the course outline and the objective for the day.",
+   "keyPoints": [
+    "Day 1 covers the introduction to mass torts, common types of mass tort cases, mass torts compared with personal injury cases and with class actions, and how mass torts are funded.",
+    "The objective is a comprehensive overview of mass tort litigation: its definition, processes and best practices.",
+    "Participants learn to identify potential claims, understand the roles of plaintiffs and defendants, navigate discovery, and apply strategies for case management and client communication."
+   ]
+  },
+  {
+   "title": "Introduction and Overview",
+   "start": 5,
+   "end": 10,
+   "summary": "A mass tort is a coordinated civil action in which many plaintiffs sue one or more defendants over harm from the same wrongful act or product. Each plaintiff keeps an individual claim, but the cases are grouped because they share factual and legal issues.",
+   "keyPoints": [
+    "A mass tort is a legal action where numerous plaintiffs file lawsuits against one or more defendants for harm caused by the same wrongful act or product.",
+    "Each plaintiff retains an individual claim; the cases are grouped because they share similar factual and legal issues.",
+    "Because individual damages vary, mass torts differ from class actions; grouping allows shared evidence and streamlined processes that ease the court's burden.",
+    "Mass torts typically arise from pharmaceutical injuries, environmental disasters, product liability or toxic exposure.",
+    "Managing a mass tort requires a systematic approach that handles many claims efficiently while addressing each plaintiff's unique situation."
+   ]
+  },
+  {
+   "title": "Establish Eligibility Criteria: The Pre-Filing Process",
+   "start": 11,
+   "end": 27,
+   "summary": "Before filing, the firm researches the issue and its legal viability, advertises and screens potential clients, reviews medical records, educates plaintiffs (including the contingency fee), assesses viability and signs a retainer, collects documentation, researches the defendant's liability and common facts, and considers whether an MDL already exists.",
+   "keyPoints": [
+    "Case investigation: research the product, drug or exposure (recalls, FDA warnings, medical studies, existing lawsuits) and assess whether many people were harmed similarly and a claim can be brought.",
+    "Client intake and screening: advertising and outreach, an initial consultation against the criteria (product use and medical conditions), and medical record review to confirm the injury.",
+    "Plaintiff education: explain the process, time frames, potential outcomes, legal rights and challenges, and the contingency fee basis; a client who qualifies then signs a retainer agreement.",
+    "Collect documentation: medical records (essential for causation), proof of product use or exposure, and personal and financial impact records such as lost wages and out-of-pocket expenses.",
+    "Research the defendant's liability (negligence, product defect, failure to warn), identify common facts and consider filing within an existing MDL."
+   ]
+  },
+  {
+   "title": "Workflow",
+   "start": 28,
+   "end": 29,
+   "summary": "Two diagrams show the life of a mass tort: from client intake through case organization, discovery, filing and consolidation, motions, trial and post-trial actions to case closure, and the path from identifying victims to settlement.",
+   "keyPoints": [
+    "Workflow: Client Intake, Case Organization, Discovery Phase, Filing and Consolidation, Pre-Trial Motions and Negotiations, Trial Preparation, Trial Phase, Post-Trial Actions, Case Closure and Client Communication.",
+    "Identifying mass tort victims leads to reviewing records, distinguishing injury uniformity, filing civil lawsuits, bellwether trials and settlement.",
+    "Intake is the first step of the whole workflow, so errors made at intake follow the file all the way to closure."
+   ]
+  },
+  {
+   "title": "Common Types of Mass Tort Cases",
+   "start": 30,
+   "end": 38,
+   "summary": "The deck describes sexual tort, mass transportation accident and consumer fraud cases, the four legal processes (filing and consolidation, discovery, pre-trial motions, trial and settlement), the challenges of complexity, resources and time, and why skilled representation matters.",
+   "keyPoints": [
+    "Sexual torts involve numerous victims of abuse, often in institutions; mass transportation accidents involve plane, train or bus crashes; consumer fraud involves large-scale deception causing mainly financial loss.",
+    "Legal processes: filing and consolidation (often an MDL), discovery, pre-trial motions such as motions to dismiss or for summary judgment, and trial or settlement.",
+    "Challenges: legal complexity and extensive evidence, heavy resource needs (expertise, experts, financing) and cases that take years to resolve.",
+    "Skilled representation manages each individual claim while using the collective strength of the group."
+   ]
+  },
+  {
+   "title": "Mass Tort vs Personal Injury",
+   "start": 39,
+   "end": 48,
+   "summary": "Personal injury law covers individual claims for harm caused by negligence, intentional acts or strict liability. The deck contrasts the two on number of plaintiffs, case management, complexity, damages and settlement.",
+   "keyPoints": [
+    "Personal injury examples include car accidents, slip and fall incidents and medical malpractice.",
+    "Mass torts involve numerous plaintiffs and consolidated management (MDL or a single jurisdiction); personal injury usually involves one plaintiff and individual handling.",
+    "Mass torts are more intricate, needing extensive evidence and expert testimony on causation and liability.",
+    "Mass tort damages vary with individual circumstances and may be resolved in global settlements; personal injury damages and settlements are specific to the individual."
+   ]
+  },
+  {
+   "title": "Mass Tort vs Class Action Suit",
+   "start": 49,
+   "end": 59,
+   "summary": "A class action is brought by a representative plaintiff on behalf of a class treated as a single entity. The deck contrasts it with a mass tort on number of plaintiffs, case management, legal process, damage awards and opt-out rights.",
+   "keyPoints": [
+    "In a class action, a representative plaintiff sues for the whole class and the outcome binds all class members unless they opt out.",
+    "In a mass tort, each plaintiff keeps an individual claim; cases are consolidated for pre-trial proceedings but decided individually.",
+    "Class actions require class certification and the class representative proves the case for the group.",
+    "Mass tort damages are tailored to each claimant; class action damages are calculated collectively and distributed among members.",
+    "Mass tort plaintiffs do not need to opt out; class members may opt out to pursue their own claims, which affects their share of any class settlement."
+   ]
+  },
+  {
+   "title": "Funding Mass Tort Cases",
+   "start": 60,
+   "end": 71,
+   "summary": "Mass torts are expensive to run. The deck covers contingency fees and firm capital, third-party litigation funding and non-recourse loans, pre-settlement funding and settlement advances for plaintiffs, litigation insurance, client contributions and government funding, and the factors funders weigh, before closing with a thank-you slide.",
+   "keyPoints": [
+    "Most mass torts run on contingency fees: the firm covers upfront costs and recovers costs plus a percentage only if there is a recovery.",
+    "Third-party funders provide capital for a portion of the recovery; a non-recourse loan is not repaid if the case is lost.",
+    "Plaintiffs may seek pre-settlement loans for living expenses or settlement advances after a settlement is reached.",
+    "Litigation insurance, rare client contributions and occasional public or non-profit funding are other sources.",
+    "Funders weigh discovery and expert costs, the length of litigation, risk and return on investment."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Mass tort",
+   "definition": "A legal action in which numerous plaintiffs file individual lawsuits against one or more defendants for harm caused by the same wrongful act, product or exposure. The cases are grouped because they share factual and legal issues, but each plaintiff keeps an individual claim."
+  },
+  {
+   "term": "Class action",
+   "definition": "A lawsuit filed by a representative plaintiff on behalf of a larger group (the class) harmed by the same conduct. The class is treated as a single entity, it must be certified, and the outcome binds all members who do not opt out."
+  },
+  {
+   "term": "Personal injury",
+   "definition": "An individual claim by a person harmed by someone else's negligence, intentional act or strict liability, such as a car accident, slip and fall or medical malpractice. Each case is handled individually."
+  },
+  {
+   "term": "Plaintiff / Defendant",
+   "definition": "The plaintiff is the person who brings the claim; the defendant is the party sued (for example a manufacturer, distributor, corporation or, under the Camp Lejeune Justice Act, the United States)."
+  },
+  {
+   "term": "Multidistrict litigation (MDL)",
+   "definition": "A federal procedure that transfers similar cases from many districts to one court for coordinated pretrial proceedings such as discovery and motions. Cases are decided individually and can be sent back for trial."
+  },
+  {
+   "term": "Eligibility criteria",
+   "definition": "The conditions a claimant must meet for a particular mass tort, such as use of or exposure to the product or substance, a qualifying injury, and dates. A VA screens and documents against them; only the attorney decides whether a claimant qualifies."
+  },
+  {
+   "term": "Intake",
+   "definition": "The first stage of the workflow: collecting the potential client's contact details, exposure or product-use history and medical conditions so the firm can screen the claim."
+  },
+  {
+   "term": "Retainer agreement",
+   "definition": "The signed agreement that creates the attorney-client relationship and sets the fee terms. In mass torts it is usually a contingency fee agreement."
+  },
+  {
+   "term": "Contingency fee",
+   "definition": "A fee arrangement in which the firm advances the costs of litigation and is paid a percentage of any settlement or judgment; the client pays no fee if there is no recovery."
+  },
+  {
+   "term": "Causation",
+   "definition": "The link between the product or exposure and the plaintiff's injury. Medical records are essential to show it."
+  },
+  {
+   "term": "Proof of use or exposure",
+   "definition": "Records showing that the plaintiff used or was exposed to the product or substance, such as prescriptions, receipts, or (for Camp Lejeune) military personnel, housing or employment records placing the claimant on base."
+  },
+  {
+   "term": "Discovery",
+   "definition": "The information-gathering phase in which parties exchange evidence, documents and witness testimony."
+  },
+  {
+   "term": "Motion to dismiss / Summary judgment",
+   "definition": "Pre-trial motions that ask the court to end all or part of a case before trial, either because the claim is legally insufficient or because there is no genuine dispute of material fact."
+  },
+  {
+   "term": "Bellwether trial",
+   "definition": "An early test trial of a representative case in a mass tort, used to show both sides how juries or the court respond to the evidence and to guide settlement."
+  },
+  {
+   "term": "Global settlement",
+   "definition": "A settlement that resolves the claims of many plaintiffs against a defendant at once, typically with individual amounts based on each claimant's circumstances."
+  },
+  {
+   "term": "Opt out",
+   "definition": "A class member's choice to leave a class action and pursue an individual claim, giving up any share of the class settlement. Mass tort plaintiffs do not need to opt out because their claims are already individual."
+  },
+  {
+   "term": "Third-party litigation funding",
+   "definition": "Capital provided by a funding company to a firm or plaintiff in exchange for a portion of any recovery."
+  },
+  {
+   "term": "Non-recourse loan",
+   "definition": "Funding that does not have to be repaid if the case is unsuccessful."
+  },
+  {
+   "term": "Pre-settlement funding",
+   "definition": "A loan or advance to a plaintiff from a funding company to cover living expenses while the case is pending; settlement advances are similar funds taken after a settlement is reached but before payout."
+  },
+  {
+   "term": "Camp Lejeune Justice Act of 2022 (CLJA)",
+   "definition": "A federal law that lets people who were exposed for at least 30 days between August 1, 1953 and December 31, 1987 to contaminated water at Camp Lejeune, North Carolina sue the United States for resulting harm. A claim must first be presented to the Department of the Navy, and suits are filed only in the U.S. District Court for the Eastern District of North Carolina."
+  },
+  {
+   "term": "Administrative claim (SF-95)",
+   "definition": "The written claim presented to the Department of the Navy before a CLJA lawsuit can be filed, usually on Standard Form 95. Suit may follow a written denial or six months without a final decision."
+  },
+  {
+   "term": "DD-214",
+   "definition": "The Certificate of Release or Discharge from Active Duty. It proves military service and dates but often does not show every duty station, so the Official Military Personnel File may be needed to place a veteran at Camp Lejeune."
+  },
+  {
+   "term": "HIPAA authorization",
+   "definition": "A signed form that allows a health care provider to release a patient's protected health information to a named recipient. It must describe the information, name who may disclose and who may receive it, state the purpose, include an expiration date or event, and be signed and dated."
+  },
+  {
+   "term": "Protected health information (PHI)",
+   "definition": "Individually identifiable health information, such as diagnoses and treatment records. The firm shares it only with people authorized to receive it and only as much as the task needs."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Legal Support Help",
+   "text": "Opening slide: the Legal Support Help (LSH) logo over a photo of a team working around a table with laptops and tablets."
+  },
+  {
+   "n": 2,
+   "title": "Mass Tort Training - Day 1",
+   "text": "Title slide: 'Mass Tort Training, Day 1' beneath the Legal Support Help logo."
+  },
+  {
+   "n": 3,
+   "title": "Course Outline",
+   "text": "Course Outline: Introduction and Overview; Common Types of Mass Tort Cases; Mass Tort vs Personal Injury Cases; Mass Tort vs Class Action Suits; Funding for Mass Tort."
+  },
+  {
+   "n": 4,
+   "title": "Objective",
+   "text": "Objective: The training offers a comprehensive overview of Mass Tort Litigation, including its definition, processes, and best practices. Participants will learn to identify potential claims, understand the roles of plaintiffs and defendants, navigate discovery, and apply strategies for effective case management and client communication."
+  },
+  {
+   "n": 5,
+   "title": "Section: Introduction and Overview",
+   "text": "Section divider: 'Introduction and Overview'."
+  },
+  {
+   "n": 6,
+   "title": "Mass Tort: Definition",
+   "text": "Mass Tort: A Mass Tort refers to a legal action where numerous plaintiffs file lawsuits against one or more defendants due to harm caused by the same wrongful act or product."
+  },
+  {
+   "n": 7,
+   "title": "Introduction: A Coordinated Civil Lawsuit",
+   "text": "Introduction: It is a civil lawsuit that involves multiple parties filing against one or more defendants through a coordinated legal process. While each plaintiff retains their individual claim, the cases are grouped together because they share similar factual and legal issues."
+  },
+  {
+   "n": 8,
+   "title": "Introduction: The Goal of Mass Torts",
+   "text": "Introduction: The goal is to tackle harm from negligence or product defects, where individual damages vary, complicating lawsuits compared to class actions. Mass torts enable shared evidence and streamlined legal processes, easing the court burden."
+  },
+  {
+   "n": 9,
+   "title": "Introduction: Where Mass Torts Come From",
+   "text": "Introduction: Mass Tort cases typically arise from large-scale incidents, such as pharmaceutical injuries, environmental disasters, product liability, or toxic exposure, where multiple individuals have been harmed by similar conduct."
+  },
+  {
+   "n": 10,
+   "title": "Introduction: Managing a Mass Tort Case",
+   "text": "Introduction: Managing a Mass Tort case requires a systematic approach to ensure efficient handling of numerous claims while addressing the unique aspects of each plaintiff's situation and outcomes for their clients."
+  },
+  {
+   "n": 11,
+   "title": "Section: Establish Eligibility Criteria",
+   "text": "Section divider: 'Establish Eligibility Criteria'."
+  },
+  {
+   "n": 12,
+   "title": "Case Investigation and Research: Research the Issue",
+   "text": "Case Investigation and Research. Research the Issue: The law firm investigates the product, drug, or harmful exposure causing the injuries. This includes gathering information about product recalls, FDA warnings, medical studies, or any legal actions already underway."
+  },
+  {
+   "n": 13,
+   "title": "Case Investigation and Research: Legal Viability",
+   "text": "Case Investigation and Research. Legal Viability: The firm assesses whether the case qualifies as a mass tort, considering if multiple people were harmed in a similar way and whether a legal claim can be brought against a defendant (e.g., a manufacturer or corporation)."
+  },
+  {
+   "n": 14,
+   "title": "Client Intake and Screening: Advertising and Outreach",
+   "text": "Client Intake and Screening. Advertising and Outreach: Law firms often advertise or reach out to potential plaintiffs who may have been harmed by a specific product or drug."
+  },
+  {
+   "n": 15,
+   "title": "Client Intake and Screening: Initial Client Consultation",
+   "text": "Client Intake and Screening. Initial Client Consultation: The law firm interviews potential clients to determine if they meet the criteria for the mass tort. This may involve gathering basic information about the product use and medical conditions."
+  },
+  {
+   "n": 16,
+   "title": "Client Intake and Screening: Medical Record Review",
+   "text": "Client Intake and Screening. Medical Record Review: Lawyers typically request and review the potential client's medical records to confirm that they experienced harm or injury related to the product or drug in question."
+  },
+  {
+   "n": 17,
+   "title": "Plaintiff Education: Informing Clients",
+   "text": "Plaintiff Education. Informing Clients: The law firm educates clients on the mass tort process, including the time frames, potential outcomes, and legal rights. It's important to manage expectations and inform clients about the challenges of mass tort litigation."
+  },
+  {
+   "n": 18,
+   "title": "Plaintiff Education: Contingency Agreements",
+   "text": "Plaintiff Education. Contingency Agreements: Clients are generally informed that the case will be handled on a contingency fee basis, meaning they don't pay unless the firm wins or settles the case."
+  },
+  {
+   "n": 19,
+   "title": "Case Assessment and Retainer Agreement: Case Viability Assessment",
+   "text": "Case Assessment and Retainer Agreement. Case Viability Assessment: The firm evaluates the plaintiff's case to ensure it is strong enough to join the mass tort. This includes confirming that the harm was caused by the product in question."
+  },
+  {
+   "n": 20,
+   "title": "Case Assessment and Retainer Agreement: Retainer Agreement",
+   "text": "Case Assessment and Retainer Agreement. Retainer Agreement: If the plaintiff's case qualifies, they sign a retainer agreement with the law firm, officially entering into a legal relationship for representation."
+  },
+  {
+   "n": 21,
+   "title": "Collecting Documentation: Medical Records",
+   "text": "Collecting Documentation. Medical Records: Medical documentation proving injury or harm related to the product is gathered. This is essential for showing causation."
+  },
+  {
+   "n": 22,
+   "title": "Collecting Documentation: Proof of Product Use",
+   "text": "Collecting Documentation. Proof of Product Use: Receipts, prescriptions, or other proof that the plaintiff used or was exposed to the product or substance are collected."
+  },
+  {
+   "n": 23,
+   "title": "Collecting Documentation: Personal and Financial Impact",
+   "text": "Collecting Documentation. Personal and Financial Impact: Additional records, such as lost wages or out-of-pocket medical expenses, are gathered to show the impact on the plaintiff's life."
+  },
+  {
+   "n": 24,
+   "title": "Initial Research into Defendant: Research Defendant's Liability",
+   "text": "Initial Research into Defendant. Research Defendant's Liability: The firm examines the liability of the defendant (e.g., manufacturer, distributor) to establish negligence, product defect, or failure to warn consumers of risks."
+  },
+  {
+   "n": 25,
+   "title": "Initial Research into Defendant: Establishing Common Facts",
+   "text": "Initial Research into Defendant. Establishing Common Facts: If the mass tort involves multiple plaintiffs, common facts across the cases (such as product defects or corporate negligence) are identified."
+  },
+  {
+   "n": 26,
+   "title": "Pre-Filing Strategy and MDL Consideration: Consideration of MDL",
+   "text": "Pre-Filing Strategy and MDL Consideration. Consideration of MDL: If there are already consolidated lawsuits in a specific jurisdiction (Multi-District Litigation), the firm may prepare to file within that MDL for streamlined pretrial processes."
+  },
+  {
+   "n": 27,
+   "title": "Pre-Filing Strategy and MDL Consideration: Conclusion",
+   "text": "Pre-Filing Strategy and MDL Consideration. Conclusion: The pre-process of a mass tort case involves client intake, investigation, research, and documentation gathering to ensure the case has merit and is prepared for filing. By thoroughly vetting cases and building a strategy, law firms can effectively pursue mass tort litigation while helping plaintiffs seek compensation for their injuries."
+  },
+  {
+   "n": 28,
+   "title": "Workflow: From Client Intake to Case Closure",
+   "text": "Workflow (flowchart): Client Intake; Case Organization; Discovery Phase; Filing and Consolidation; Pre-Trial Motions and Negotiations; Trial Preparation; Trial Phase; Post-Trial Actions; Case Closure and Client Communication."
+  },
+  {
+   "n": 29,
+   "title": "Workflow: Identify Mass Tort Victims",
+   "text": "Workflow: Identify Mass Tort Victims, then Review Records; Distinguish Injury Uniformity; Filing Civil Lawsuits; Bellwether Trials; Settlement."
+  },
+  {
+   "n": 30,
+   "title": "Section: Common Types of Mass Tort Cases",
+   "text": "Section divider: 'Common Types of Mass Tort Cases'."
+  },
+  {
+   "n": 31,
+   "title": "Sexual Tort",
+   "text": "Sexual Tort: A type of mass tort litigation involving numerous victims who have suffered sexual abuse or assault, often in institutional settings such as schools, religious organizations, sports programs, or workplaces."
+  },
+  {
+   "n": 32,
+   "title": "Mass Transportation Accidents",
+   "text": "Mass Transportation Accidents: Mass tort claims involving accidents where large numbers of people are injured or killed due to plane, train, or bus crashes caused by negligence or equipment failures."
+  },
+  {
+   "n": 33,
+   "title": "Consumer Fraud",
+   "text": "Consumer Fraud: These cases involve allegations that a company deceived consumers on a large scale, often leading to financial losses rather than physical injuries."
+  },
+  {
+   "n": 34,
+   "title": "Legal Processes",
+   "text": "Legal Processes: 1. Filing and Consolidation: initial filing of claims, followed by consolidation in a designated court, often through multidistrict litigation (MDL). 2. Discovery: a comprehensive information-gathering process where parties exchange evidence, documents, and witness testimonies. 3. Pre-Trial Motions: parties may file various motions to resolve issues before trial, including motions to dismiss or summary judgment. 4. Trial and Settlement: some cases go to trial, while others settle out of court, with negotiations for compensation often involving multiple plaintiffs."
+  },
+  {
+   "n": 35,
+   "title": "Challenges in Litigation: Complexity",
+   "text": "Challenges in Litigation. Complexity: Navigating the legal intricacies, coordinating multiple claims, and managing extensive evidence can be challenging."
+  },
+  {
+   "n": 36,
+   "title": "Challenges in Litigation: Resource Intensive",
+   "text": "Challenges in Litigation. Resource Intensive: Mass Tort cases often require significant resources, including legal expertise, expert witnesses, and financial backing."
+  },
+  {
+   "n": 37,
+   "title": "Challenges in Litigation: Time Constraints",
+   "text": "Challenges in Litigation. Time Constraints: Cases can take years to resolve, impacting clients' access to timely justice and compensation."
+  },
+  {
+   "n": 38,
+   "title": "Importance of Legal Representation",
+   "text": "Importance of Legal Representation: Skilled Legal Representation is crucial in Mass Tort cases to ensure that individual claims are effectively managed while leveraging the collective strength of the group. Attorneys must be adept at coordinating strategies, communicating with clients, and navigating complex legal frameworks."
+  },
+  {
+   "n": 39,
+   "title": "Section: Mass Tort vs Personal Injury",
+   "text": "Section divider: 'Mass Tort vs Personal Injury'."
+  },
+  {
+   "n": 40,
+   "title": "Personal Injury",
+   "text": "Personal Injury: Personal Injury Law encompasses individual claims made by a person who has been harmed due to someone else's negligence, intentional actions, or strict liability. Examples include car accidents, slip and fall incidents, and medical malpractice."
+  },
+  {
+   "n": 41,
+   "title": "Mass Tort vs Personal Injury: Key Differences",
+   "text": "Key Differences: Mass Tort and Personal Injury Law both involve seeking compensation for harm caused by the negligence or wrongdoing of others, but they differ in their structure, processes, and the nature of claims involved."
+  },
+  {
+   "n": 42,
+   "title": "Mass Tort vs Personal Injury: Number of Plaintiffs",
+   "text": "Number of Plaintiffs. Mass Tort: typically involves numerous plaintiffs (often hundreds or thousands) who share common issues related to a single event or product. Personal Injury: generally involves one plaintiff filing a claim against one or more defendants for individual harm, although multiple personal injury claims can arise from the same event."
+  },
+  {
+   "n": 43,
+   "title": "Mass Tort vs Personal Injury: Case Management",
+   "text": "Case Management. Mass Tort: cases are usually consolidated for efficiency under multidistrict litigation (MDL) or in a single jurisdiction to manage discovery, pre-trial motions, and trials more effectively. Personal Injury: each case is handled individually, with its own timeline, discovery process, and trial. There is no consolidation unless multiple claims arise from a similar incident."
+  },
+  {
+   "n": 44,
+   "title": "Mass Tort vs Personal Injury: Complexity",
+   "text": "Complexity. Mass Tort: often more complex due to the large number of claimants and the need for extensive evidence and expert testimony to establish causation and liability across numerous similar claims. Personal Injury: generally less complex, as cases often revolve around specific incidents, making it easier to establish liability and damages."
+  },
+  {
+   "n": 45,
+   "title": "Mass Tort vs Personal Injury: Damages",
+   "text": "Damages. Mass Tort: damages can vary widely among plaintiffs based on individual circumstances, but claims often seek compensation for similar types of harm, such as medical expenses, lost wages, and pain and suffering. Personal Injury: damages are specific to the individual plaintiff's experience, which may include medical bills, lost income, emotional distress, and other personal losses."
+  },
+  {
+   "n": 46,
+   "title": "Mass Tort vs Personal Injury: Settlement vs. Trial",
+   "text": "Settlement vs. Trial. Mass Tort: Mass Tort cases may result in global settlements that provide compensation to multiple plaintiffs, but they can also go to trial, with verdicts affecting all claimants. Personal Injury: Personal Injury cases may settle individually or proceed to trial, with outcomes specific to each claimant."
+  },
+  {
+   "n": 47,
+   "title": "Mass Tort vs Personal Injury: Comparison Table",
+   "text": "Comparison table (Mass Tort / Personal Injury). Number of Plaintiffs: Numerous / 1. Case Management: Consolidated / Individually handled. Complexity: More intricate / Less intricate. Damages: Varies based on individual circumstances / Specific to client's experience. Settlement: Global / Individual."
+  },
+  {
+   "n": 48,
+   "title": "Mass Tort vs Personal Injury: Key Takeaway",
+   "text": "Key Takeaway: While both Mass Tort and Personal Injury law focus on compensating individuals for harm caused by others, their fundamental differences in structure, complexity, and case management require different approaches from legal professionals. Understanding these distinctions is crucial when determining the best strategies to advocate for the clients effectively."
+  },
+  {
+   "n": 49,
+   "title": "Section: Mass Tort vs Class Action Suit",
+   "text": "Section divider: 'Mass Tort vs Class Action Suit'."
+  },
+  {
+   "n": 50,
+   "title": "Mass Tort vs Class Action: Preview",
+   "text": "Preview: Mass Torts and Class Action Lawsuits are both legal mechanisms used to address claims involving multiple plaintiffs, but they have distinct characteristics, processes, and implications."
+  },
+  {
+   "n": 51,
+   "title": "Class Action Suits",
+   "text": "Class Action Suits: A Class Action is a legal action where a representative plaintiff (or plaintiffs) files a lawsuit on behalf of a larger group (the class) of individuals who have been harmed by the same conduct of the defendant. The class members are treated as a single entity, and the outcome affects all class members."
+  },
+  {
+   "n": 52,
+   "title": "Mass Tort vs Class Action: Number of Plaintiffs",
+   "text": "Number of Plaintiffs. Mass Tort: involves numerous plaintiffs (often hundreds or thousands) who may have varying degrees of injury or different circumstances related to a common issue. Class Action Suit: typically involves a larger group of individuals with common claims against a defendant, often exceeding a thousand members, who are treated collectively as a single class."
+  },
+  {
+   "n": 53,
+   "title": "Mass Tort vs Class Action: Case Management",
+   "text": "Case Management. Mass Tort: each plaintiff maintains their individual claims, which can differ based on personal circumstances, injuries, and damages. Each case may be tried separately. Class Action Suit: the claims of all class members are aggregated into one lawsuit, and the outcome (settlement or judgment) applies to all members of the class, unless they opt out."
+  },
+  {
+   "n": 54,
+   "title": "Mass Tort vs Class Action: Legal Process",
+   "text": "Legal Process. Mass Tort: cases are usually consolidated in one jurisdiction for pre-trial proceedings (often through multidistrict litigation) but are ultimately decided on an individual basis, with separate trials for significant cases. Class Action Suit: the process involves certification of the class, followed by collective discovery, trial, and resolution, which applies to all members of the class. The class representative is responsible for proving the case for the entire group."
+  },
+  {
+   "n": 55,
+   "title": "Mass Tort vs Class Action: Damage Awards",
+   "text": "Damage Awards. Mass Tort: damages awarded can vary significantly among plaintiffs based on individual circumstances, leading to tailored compensation for each claimant. Class Action Suit: damages are usually calculated collectively, and the awarded amount is distributed among class members, often resulting in less individualized compensation."
+  },
+  {
+   "n": 56,
+   "title": "Mass Tort vs Class Action: Opt-Out Rights",
+   "text": "Opt-Out Rights. Mass Tort: plaintiffs in Mass Torts generally do not need to opt out; they can choose to pursue their claims individually. Class Action Suit: class members often have the right to opt out of the class action if they prefer to pursue their claims individually. This can affect their eligibility for any settlement reached in the class action."
+  },
+  {
+   "n": 57,
+   "title": "Mass Tort vs Class Action: Summary",
+   "text": "Summary: While both Mass Torts and Class Action lawsuits serve to address claims involving multiple plaintiffs, they differ significantly in structure, processes, and the treatment of individual claims. Understanding these distinctions is essential for legal professionals when advising clients and determining the most appropriate course of action for collective claims."
+  },
+  {
+   "n": 58,
+   "title": "Mass Tort vs Class Action: Summary (continued)",
+   "text": "Summary: Mass torts involve legal cases where multiple plaintiffs are harmed by the same defendant or product, leading to individual lawsuits for compensation. Unlike class actions, where claims are pooled into one lawsuit, mass torts allow each plaintiff to pursue their case separately while maintaining similar legal issues and facts."
+  },
+  {
+   "n": 59,
+   "title": "Mass Tort vs Class Action: Comparison Table",
+   "text": "Comparison table (Mass Tort / Class Action). Number of Plaintiffs: Numerous / Large group of individuals. Case Management: Individual claims / Collective action. Legal Process: Consolidated but decided individually / Considered as one. Damage Awards: Varies based on individual circumstances / Distributed among class members. Opt Out: Not necessary / Individual prerogative."
+  },
+  {
+   "n": 60,
+   "title": "Section: Funding Mass Tort Cases",
+   "text": "Section divider: 'Funding Mass Tort Cases'."
+  },
+  {
+   "n": 61,
+   "title": "Funding",
+   "text": "Funding: Funding mass tort cases can be complex due to the high costs involved in managing large numbers of plaintiffs, extensive discovery, and expert testimony."
+  },
+  {
+   "n": 62,
+   "title": "Law Firm Financing",
+   "text": "Law Firm Financing. Contingency Fee Arrangements: most mass tort cases are handled on a contingency fee basis, where law firms cover the upfront costs of litigation, and plaintiffs only pay if there is a successful recovery. The law firm recoups costs and receives a percentage of the settlement or judgment. Law Firm Capital: larger firms may have the resources to fund mass tort cases from their own reserves, but smaller firms often seek external financing."
+  },
+  {
+   "n": 63,
+   "title": "Litigation Funding Companies",
+   "text": "Litigation Funding Companies. Third-Party Financing: these companies provide capital to law firms or plaintiffs in exchange for a portion of the recovery if the case is successful. This allows firms to cover legal fees, discovery costs, and other expenses without bearing the full financial burden. Non-Recourse Loans: in some cases, the funding provided is a non-recourse loan, meaning that if the case is unsuccessful, the firm or plaintiff is not required to repay the loan."
+  },
+  {
+   "n": 64,
+   "title": "Plaintiff Financing",
+   "text": "Plaintiff Financing. Pre-Settlement Funding for Plaintiffs: plaintiffs may also seek pre-settlement loans from funding companies to cover their living expenses while waiting for their cases to resolve. This is especially common in mass tort cases where litigation can take years. Settlement Advances: after a settlement is reached, plaintiffs can obtain advances on their expected payout, allowing them to access funds before the formal payout process is completed."
+  },
+  {
+   "n": 65,
+   "title": "Insurance Policies",
+   "text": "Insurance Policies. Litigation Insurance: some firms may take out insurance policies that cover litigation costs in case the mass tort case is unsuccessful. This helps mitigate financial risk."
+  },
+  {
+   "n": 66,
+   "title": "Client Contributions",
+   "text": "Client Contributions. Upfront Payments: in rare cases, clients may contribute funds to cover initial filing fees or expenses. However, this is less common in mass torts, where contingency fees are the norm."
+  },
+  {
+   "n": 67,
+   "title": "Government Funding",
+   "text": "Government Funding: Some mass torts may attract funding from public or non-profit institutions related to public health."
+  },
+  {
+   "n": 68,
+   "title": "Considerations for Funding: High Costs of Discovery and Expert Witnesses",
+   "text": "Considerations for Funding. High Costs of Discovery and Expert Witnesses: mass tort cases involve extensive discovery, including medical records, depositions, and scientific studies, which can be very costly. Expert witness fees, especially in medical or scientific fields, can also drive up expenses."
+  },
+  {
+   "n": 69,
+   "title": "Considerations for Funding: Length of Litigation",
+   "text": "Considerations for Funding. Length of Litigation: mass tort cases often take years to resolve, and firms need to sustain operations throughout the long litigation process. Access to consistent funding ensures that firms can cover ongoing costs and pay their staff."
+  },
+  {
+   "n": 70,
+   "title": "Considerations for Funding: Risk Assessment",
+   "text": "Considerations for Funding. Risk Assessment: firms must carefully assess the risks involved in mass tort cases before committing resources. Not all cases result in favorable outcomes, so firms and third-party funders typically evaluate the strength of the claims before investing."
+  },
+  {
+   "n": 71,
+   "title": "Considerations for Funding: Return on Investment (ROI)",
+   "text": "Considerations for Funding. Return on Investment (ROI): litigation funding companies and law firms analyze potential ROI before committing funds. A strong case with high potential damages or settlement value is more likely to attract funding."
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Tolliver File",
+  "role": "Mass tort legal assistant (VA) at Calder Whitmore Mass Tort Group",
+  "caseFile": {
+   "client": "Gerald R. Tolliver, 71, U.S. Marine Corps veteran (Calder Whitmore claimant ID CL260412)",
+   "matter": "Camp Lejeune Justice Act claim: bladder cancer after exposure to contaminated water at Marine Corps Base Camp Lejeune, North Carolina (Navy administrative claim already denied; suit to be filed in the U.S. District Court for the Eastern District of North Carolina)",
+   "summary": "Gerald Ray Tolliver (DOB 05/14/1955) lives in Shallotte, North Carolina. He enlisted in the Marine Corps in 1975 and was stationed at Marine Corps Base Camp Lejeune from March 3, 1976 to August 26, 1977, living in the Hadnot Point barracks and drinking and showering in base water, before transferring to Camp Pendleton, California; he was discharged in 1979. In September 2021 a urologist at Coastal Plains Urology Associates in Wilmington diagnosed urothelial carcinoma of the bladder, confirmed by Cape Fear Pathology Group; he was treated at Brunswick Harbor Cancer Center. On June 18, 2024 he filed a Standard Form 95 administrative claim with the Department of the Navy on his own. The Navy denied it by letter dated November 19, 2026. His VFW post service officer, Doug Pressley, referred him to Calder Whitmore Mass Tort Group, and he called the firm's Camp Lejeune intake line on Friday, December 4, 2026. His wife, Bernice, and his son, Kevin, are involved and want information. Today is Monday, December 7, 2026, your first day on the firm's Camp Lejeune team. Intake lead Joy Okafor has assigned you the file: you will finish intake, screen it against the CLJA criteria and the firm playbook, collect proof of presence on base and medical records under a valid HIPAA authorization, and prepare the file for Atty. Renata Calder, who makes every legal decision. Case manager Marcus Bell is your team lead."
+  },
+  "activities": [
+   {
+    "id": "d1a1",
+    "title": "Monday Morning: The Playbook and a New Camp Lejeune File",
+    "minutes": 10,
+    "slideRefs": [
+     10,
+     14,
+     15,
+     17,
+     18,
+     20
+    ],
+    "brief": "It is 8:30 a.m. on Monday, December 7, 2026, your first day on Calder Whitmore's Camp Lejeune team. Joy Okafor has sent you the firm playbook and the Tolliver lead from Friday's ad response. Read the playbook carefully (you will use its conventions all week), then return Mr. Tolliver's call, finish the intake conversation and log it.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Calder Whitmore Firm Playbook (excerpt)",
+      "content": "CALDER WHITMORE MASS TORT GROUP - FIRM PLAYBOOK (excerpt)\nSection 1: Rules for every VA, every file\n1.1 You never give legal advice, never predict an outcome or a dollar amount, and never tell anyone they \"qualify\" or \"do not qualify\". Only Atty. Renata Calder decides eligibility. Say: \"I'm gathering the information Atty. Calder needs to review your claim.\"\n1.2 PHI (diagnoses, treatment, records) goes only to the claimant and to people named in a valid signed authorization. Family members are NOT automatically authorized.\n1.3 If it is not logged in the CMS, it did not happen. Log every call, email and document the same day.\n\nSection 2: Firm conventions (use them exactly)\n2.1 Document file name: LAST, FIRST - DOCUMENT TYPE - MM.DD.YYYY\n    Example: ALVAREZ, ROSA - HIPAA AUTHORIZATION - 12.07.2026\n    (Use the date the document is saved to the CMS.)\n2.2 Email subject: LITIGATION | LAST, FIRST | TOPIC\n    Example: CAMP LEJEUNE | ALVAREZ, ROSA | Missing DD-214\n2.3 Notes tab entry: MM/DD/YYYY - What was done. Saved in Documents tab. (your first name)\n2.4 Tasks tab entry: MM/DD/YYYY - Follow up: what, with whom, by MM/DD/YYYY. (your first name)\n    Standard follow-up window: 3 business days unless the attorney sets a date.\n\nSection 3: Camp Lejeune (CLJA) preliminary screen - record each item as MET / NOT MET / UNKNOWN\n3.1 Presence: lived, worked or was otherwise exposed at Camp Lejeune (including in utero).\n3.2 Window: exposure between 08/01/1953 and 12/31/1987. Only days inside the window count.\n3.3 Duration: at least 30 days of exposure inside the window.\n3.4 Navy claim: administrative claim (SF-95) presented to the Department of the Navy. Firm rule: if no Navy claim was presented on or before 08/10/2024, mark LATE-CLAIM FLAG and route to Atty. Calder for a timeliness review. Do not turn the caller away and do not discuss deadlines with them.\n3.5 Diagnosis: a medical record (not just the claimant's word) showing the diagnosis and its date.\nAny NOT MET, UNKNOWN or FLAG item goes to Atty. Calder. The VA never closes a lead.\n\nSection 4: Proof checklist\n4.1 Presence on base: DD-214 (service and dates) PLUS a record that shows Camp Lejeune itself - Official Military Personnel File (request on SF-180 from the National Personnel Records Center), base housing records, or civilian employment records (SF-50).\n4.2 Diagnosis: pathology report and treating physician records, requested with a valid HIPAA authorization.\n4.3 HIPAA authorization must show: the provider, Calder Whitmore Mass Tort Group as recipient, the information to be released, the purpose, an expiration date or event that has not passed, the claimant's signature and the date signed.\n\nSection 5: Fees (for your knowledge only - never quote to a claimant)\n5.1 CLJA claims are subject to the federal fee limits: no more than 20% of an administrative settlement and no more than 25% of a judgment or settlement after suit is filed."
+     },
+     {
+      "label": "Exhibit 2 - Email from Joy Okafor (intake lead)",
+      "content": "From: Joy Okafor <jokafor@calderwhitmore.example>\nTo: You <you@calderwhitmore.example>\nCc: Marcus Bell <mbell@calderwhitmore.example>\nDate: Monday, 12/07/2026 8:12 a.m.\nSubject: CAMP LEJEUNE | TOLLIVER, GERALD | New lead - please call today\n\nWelcome aboard! Your first file:\n\nGerald R. Tolliver, (910) 555-0147, gtolliver@example.example\nCame in Friday 12/04 through our Camp Lejeune TV ad / VFW referral (service officer Doug Pressley).\nSays he was a Marine at Lejeune in the 70s and has bladder cancer. Says he \"sent something to the Navy\" last year.\n\nPlease call him this morning, complete intake, and log the call per playbook 2.3. I've opened the CMS record as CL260412.\nHe already asked me on Friday whether he \"has a case\" and how much these cases pay - I told him you'd call. Remember playbook 1.1.\n\nAtty. Calder will meet him by video Thursday 12/10 at 2:00 p.m. if intake is complete.\n\nJoy"
+     },
+     {
+      "label": "Exhibit 3 - Call transcript, 12/07/2026 9:05 a.m.",
+      "content": "YOU: Good morning, Mr. Tolliver, this is [you] with Calder Whitmore Mass Tort Group returning your call about Camp Lejeune.\nTOLLIVER: Morning! Call me Gerry. Thanks for calling back.\nYOU: [verifies DOB and address]\nTOLLIVER: May 14, 1955. 2210 Brick Landing Road, Shallotte, North Carolina 28470.\nYOU: When were you at Camp Lejeune?\nTOLLIVER: Got there March 3rd, 1976, right out of infantry training. Hadnot Point barracks. Left August 26th, 1977 for Pendleton. Got out in '79.\nYOU: And your medical condition?\nTOLLIVER: Bladder cancer. Dr. Anand at Coastal Plains Urology found it in September 2021. Had surgery and chemo at Brunswick Harbor.\nYOU: You mentioned sending something to the Navy?\nTOLLIVER: Yeah, that SF-95 form, June 2024. And last month they sent me a letter saying denied. That's why Doug sent me to you.\nTOLLIVER: So, straight up - do I qualify? My buddy from my platoon got $300,000. Will I get that much?\nTOLLIVER: Oh, and do I have to pay you anything up front? I'm on a fixed income.\nTOLLIVER: Also my wife Bernice lived on base with me for a few weeks in '77. Can she sign up too?"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "who": "Gerald Tolliver (claimant)",
+      "line": "So, straight up - do I qualify? My buddy from my platoon got $300,000. Will I get that much?",
+      "prompt": "How do you answer Gerry's questions about qualifying and money?",
+      "options": [
+       "\"Based on your dates and diagnosis, yes, you qualify, and bladder cancer cases usually pay well.\"",
+       "\"I can't say whether you qualify or what a claim might be worth - Atty. Calder reviews every claim. Right now I'm gathering the information she needs, and she can talk with you about the process at your meeting.\"",
+       "\"Your buddy's case is a good guide, so expect something close to $300,000.\"",
+       "\"You probably don't qualify because the Navy already denied you.\""
+      ],
+      "answer": 1,
+      "explanation": "Playbook 1.1: a VA never tells anyone they qualify or don't, and never predicts outcomes or amounts. The training also says the firm educates clients on time frames, potential outcomes and challenges so expectations are managed (slide 17); that conversation is the attorney's, so you route it to Atty. Calder.",
+      "slideRef": 17
+     },
+     {
+      "type": "mc",
+      "who": "Gerald Tolliver (claimant)",
+      "line": "Oh, and do I have to pay you anything up front? I'm on a fixed income.",
+      "prompt": "Which reply is accurate and stays within your role?",
+      "options": [
+       "\"Yes, there is a $500 filing deposit before we start.\"",
+       "\"Mass tort cases like this are generally handled on a contingency fee basis, so there's no upfront fee and the firm is paid only if there is a recovery. Atty. Calder will go over the retainer agreement and its terms with you.\"",
+       "\"No fee ever, under any circumstances - the government pays us.\"",
+       "\"The fee is exactly 25% and you'll take home 75% of whatever you get.\""
+      ],
+      "answer": 1,
+      "explanation": "The deck says clients are generally told the case is handled on a contingency fee basis: they don't pay unless the firm wins or settles (slides 18 and 62). You can state that general point, but the specific fee terms are explained by the attorney in the retainer agreement (slide 20), and you never quote what the client will 'take home'.",
+      "slideRef": 18
+     },
+     {
+      "type": "multi",
+      "prompt": "Under the training's intake and screening steps and playbook Section 3, which facts from the call should you capture in the CMS intake today? Select ALL that apply.",
+      "options": [
+       "Dates on base (03/03/1976 to 08/26/1977) and where he lived (Hadnot Point barracks)",
+       "Diagnosis, diagnosing doctor and treating providers (bladder cancer, Dr. Anand, Coastal Plains Urology, Brunswick Harbor)",
+       "That he filed an SF-95 with the Navy in June 2024 and received a denial letter last month",
+       "Your opinion that his claim is strong",
+       "That his wife Bernice may have her own possible claim, as a separate lead",
+       "The amount his platoon buddy received, entered as his expected recovery"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       4
+      ],
+      "explanation": "The initial consultation gathers basic information about the exposure (here, presence on base) and medical conditions (slide 15), plus the playbook's screen items: presence, window, duration, Navy claim and diagnosis. Bernice is a separate person with a separate potential claim, so she gets her own lead. Opinions on strength and other people's recoveries do not belong in the record.",
+      "slideRef": 15
+     },
+     {
+      "type": "mc",
+      "who": "Gerald Tolliver (claimant)",
+      "line": "Also my wife Bernice lived on base with me for a few weeks in '77. Can she sign up too?",
+      "prompt": "What is the best response?",
+      "options": [
+       "\"A few weeks isn't enough, so she doesn't qualify.\"",
+       "\"Sure, I'll add her to your claim as a co-plaintiff.\"",
+       "\"I'd be glad to open a separate intake for Bernice. Could she call our intake line, or may I call her directly? We'll gather her own information for Atty. Calder's review.\"",
+       "\"Have her file her own SF-95 with the Navy today and she'll be fine.\""
+      ],
+      "answer": 2,
+      "explanation": "Each mass tort plaintiff keeps an individual claim (slides 7 and 53), so Bernice needs her own intake. You don't judge her eligibility (playbook 1.1 and 3.4) and you don't give her legal instructions about filing.",
+      "slideRef": 7
+     },
+     {
+      "type": "order",
+      "prompt": "Put the training's client intake and screening steps in the order the deck presents them, as they apply to the Tolliver file.",
+      "items": [
+       "Advertising and outreach: Gerry responds to the firm's Camp Lejeune ad and VFW referral",
+       "Initial client consultation: gather his dates on base, exposure and medical conditions",
+       "Medical record review: request and review his records to confirm the diagnosis",
+       "Case viability assessment by the firm",
+       "Retainer agreement signed if the attorney accepts the case"
+      ],
+      "explanation": "The deck moves from advertising and outreach (slide 14) to the initial consultation (slide 15), medical record review (slide 16), the case viability assessment (slide 19) and the retainer agreement (slide 20).",
+      "slideRef": 14
+     },
+     {
+      "type": "fields",
+      "prompt": "Log this morning's call in the CMS Notes tab using playbook convention 2.3. Assume you saved your intake form to the Documents tab. Use your own first name at the end.",
+      "fields": [
+       {
+        "label": "Notes tab entry",
+        "re": "^12/07/2026 - (?=.*tolliver)(?=.*(call|spoke|intake)).*\\. saved in documents tab\\. \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/07/2026 - Intake call with Gerald Tolliver completed; dates on base, diagnosis and Navy claim history recorded. Saved in Documents tab. (Sam)"
+       }
+      ],
+      "explanation": "Playbook 2.3: MM/DD/YYYY - What was done. Saved in Documents tab. (your first name). The date comes first, then a plain description of the work, then the location and your name, so anyone opening the file can see what happened and where the document is.",
+      "slideRef": 10
+     },
+     {
+      "type": "fields",
+      "prompt": "Write the subject line for your email to Atty. Calder confirming Thursday's consultation for Mr. Tolliver (playbook 2.2).",
+      "fields": [
+       {
+        "label": "Email subject",
+        "re": "^camp lejeune \\| tolliver, gerald \\| .*(consult|meeting|appointment|video).*$",
+        "answer": "CAMP LEJEUNE | TOLLIVER, GERALD | Consultation 12/10/2026 2:00 p.m."
+       }
+      ],
+      "explanation": "Playbook 2.2: LITIGATION | LAST, FIRST | TOPIC. The litigation name and the claimant's last name first let anyone search the inbox by matter and claimant.",
+      "slideRef": 15
+     }
+    ]
+   },
+   {
+    "id": "d1a2",
+    "title": "Screening Against the CLJA Criteria",
+    "minutes": 10,
+    "slideRefs": [
+     11,
+     13,
+     15,
+     19,
+     25,
+     29
+    ],
+    "brief": "Marcus Bell asks you to run the playbook's Section 3 preliminary screen on the Tolliver record and on the other leads from the weekend ad campaign before Atty. Calder's 11:00 a.m. intake review. Then take a call from Bernice Tolliver.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - CMS claimant record (as opened by intake)",
+      "content": "CALDER WHITMORE CMS - CLAIMANT RECORD\nClaimant ID: CL260412          Litigation: CAMP LEJEUNE (CLJA)\nName: TOLLIVER, GERALD RAY      DOB: 05/14/1956\nPhone: (910) 555-0147           Email: gtolliver@example.example\nAddress: 2210 Brick Landing Rd, Shallotte, NC 28470\nStatus/Stage: INTAKE - SCREENING\nExposure (claimant-reported): Camp Lejeune, Hadnot Point barracks, 03/03/1976 - 08/26/1977\nDiagnosis (claimant-reported): bladder cancer, 09/2021\nNavy SF-95: filed 06/18/2024 (claimant-reported)  |  Navy decision: denial letter, 11/2026 (copy not yet received)\nReferral: VFW Post service officer Doug Pressley\nDocuments tab: (empty)"
+     },
+     {
+      "label": "Exhibit 2 - Weekend lead census export",
+      "content": "CAMP LEJEUNE AD CAMPAIGN - WEEKEND LEADS (exported 12/07/2026 7:00 a.m.)\n#  Name                 DOB         Role on base         Dates on base (reported)       Navy SF-95 presented   Diagnosis (reported)\n1  TOLLIVER, Gerald     05/14/1955  Marine, barracks      03/03/1976 - 08/26/1977        06/18/2024             bladder cancer\n2  MARSH, Delphine      09/02/1961  Civilian, base exch.  02/11/1985 - 11/30/1988        07/30/2024             kidney cancer\n3  RUIZ, Hector         03/19/1966  Marine, barracks      01/15/1988 - 06/30/1990        05/02/2024             leukemia\n4  PHAM, Linh           11/08/1979  Dependent child       06/10/1984 - 06/28/1984        06/21/2024             non-Hodgkin lymphoma\n5  GRADY, Owen          02/27/1958  Marine, barracks      04/02/1979 - 10/15/1981        none                   Parkinson's disease\n6  ABERNATHY, Celeste   07/30/1940  Navy nurse, hospital  01/06/1958 - 03/14/1960        08/02/2024             multiple myeloma\n7  TOLLIVER, Bernice    10/21/1957  Spouse, housing       08/05/1977 - 08/26/1977        none                   (not stated)\n8  TOLLIVER, Gerry      05/14/1955  Marine                1976 - 1977                    06/2024                bladder cancer"
+     },
+     {
+      "label": "Exhibit 3 - Email from Marcus Bell",
+      "content": "From: Marcus Bell <mbell@calderwhitmore.example>\nTo: You\nDate: 12/07/2026 9:48 a.m.\nSubject: CAMP LEJEUNE | Weekend leads | Screen before 11:00\n\nRun playbook Section 3 on every lead in the export. For each one mark presence, window, 30 days, Navy claim and diagnosis as MET / NOT MET / UNKNOWN / FLAG.\nWatch for duplicates - the web form and the phone line both feed this export.\nDo not call anyone to tell them they're out. Everything that isn't clean goes to Atty. Calder with a one-line reason.\nAlso: DOB on CL260412 looks off versus what you took on the phone. Fix it from a document, not from memory, and note the source."
+     },
+     {
+      "label": "Exhibit 4 - Call transcript, 12/07/2026 10:20 a.m.",
+      "content": "BERNICE TOLLIVER: Hi, this is Bernice, Gerry's wife. He said to call you.\nYOU: Thank you for calling, Mrs. Tolliver. [verifies identity]\nBERNICE: We got married that summer. I moved into base housing with him on August 5th, 1977, and we left together on the 26th when he got orders to California.\nBERNICE: I never sent anything to the Navy. I didn't know I could.\nBERNICE: I've had kidney problems for years. So am I in or not? Just tell me yes or no.\nBERNICE: And while I have you - can you tell me what Gerry's doctor said about how bad his cancer is? He won't tell me everything."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "number",
+      "prompt": "Using the dates Gerry gave you (arrived 03/03/1976, left 08/26/1977), how many days passed between his arrival and his departure? (Subtract the arrival date from the departure date.)",
+      "answer": 541,
+      "tol": 1,
+      "unit": "",
+      "explanation": "From 03/03/1976 to 03/03/1977 is 365 days (the leap day, 02/29/1976, falls before his arrival), and from 03/03/1977 to 08/26/1977 is another 176 days, for 541 days. That is far more than the 30 days in playbook 3.3, and all of it falls inside the 08/01/1953 to 12/31/1987 window. Recording the exact figure, not 'about a year and a half', is what lets the attorney assess viability (slide 19)."
+     },
+     {
+      "type": "number",
+      "prompt": "After removing the duplicate row, how many UNIQUE leads in Exhibit 2 meet all of playbook 3.1-3.4 (presence, window, at least 30 days inside the window, and a Navy claim presented on or before 08/10/2024) with no NOT MET or FLAG item?",
+      "answer": 3,
+      "tol": 0,
+      "unit": "",
+      "explanation": "Row 8 duplicates row 1 (same DOB and diagnosis). Clean: Tolliver, Gerald; Marsh, Delphine (only her days through 12/31/1987 count, which is still well over 30); Abernathy, Celeste (1958-1960, SF-95 on 08/02/2024). Ruiz is entirely after the window, Pham has only 18 days, and Grady and Bernice Tolliver have no Navy claim (late-claim flag). All five still go to Atty. Calder; screening is the firm's check that multiple people were harmed in a similar way and a claim can be brought (slide 13)."
+     },
+     {
+      "type": "multi",
+      "prompt": "Which rows must go to Atty. Calder with a NOT MET or FLAG reason rather than as clean screens? Select ALL that apply.",
+      "options": [
+       "Row 2, Marsh: part of her employment was after 12/31/1987",
+       "Row 3, Ruiz: all dates on base are after 12/31/1987",
+       "Row 4, Pham: 18 days on base",
+       "Row 5, Grady: no Navy SF-95 presented",
+       "Row 6, Abernathy: exposure in the 1950s",
+       "Row 7, Bernice Tolliver: 21 days on base and no Navy claim"
+      ],
+      "answer": [
+       1,
+       2,
+       3,
+       5
+      ],
+      "explanation": "Ruiz fails the window, Pham the 30-day duration, Grady gets the late-claim flag, and Bernice is under 30 days with no Navy claim. Marsh had more than 30 days inside the window, and the 1950s are inside the 08/01/1953 to 12/31/1987 window, so neither is a problem. You still never close a lead; the attorney makes every eligibility call (slide 15, playbook 3).",
+      "slideRef": 15
+     },
+     {
+      "type": "mc",
+      "prompt": "The CMS shows DOB 05/14/1956, but Gerry told you 05/14/1955 and the census shows 1955. What do you do?",
+      "options": [
+       "Leave it; one year doesn't matter in a mass tort",
+       "Change it to 1955 now because the claimant said so on the phone",
+       "Correct it from an identity document in the file (for example his DD-214 or driver's license), log the correction and its source in the Notes tab",
+       "Delete the record and open a new one"
+      ],
+      "answer": 2,
+      "explanation": "Marcus asked you to fix it from a document, not from memory. A wrong DOB can mismatch medical and military records and stall requests later. Correcting it from a source document and logging the change is the systematic handling the deck calls for (slide 10).",
+      "slideRef": 10
+     },
+     {
+      "type": "mc",
+      "who": "Bernice Tolliver (claimant's wife)",
+      "line": "So am I in or not? Just tell me yes or no.",
+      "prompt": "How do you respond to Bernice?",
+      "options": [
+       "\"No - 21 days isn't enough, sorry.\"",
+       "\"Yes, spouses always qualify.\"",
+       "\"I can't make that decision, but I've written down your dates in base housing, that no Navy claim was filed and your kidney condition. Atty. Calder reviews every claim, and the firm will follow up with you.\"",
+       "\"You should file an SF-95 right away so you're covered.\""
+      ],
+      "answer": 2,
+      "explanation": "Even when a screen item looks NOT MET (21 days, no Navy claim), the VA records facts and routes them to the attorney (playbook 1.1 and 3.4). Telling her no, yes, or what to file would be legal advice.",
+      "slideRef": 15
+     },
+     {
+      "type": "mc",
+      "who": "Bernice Tolliver (claimant's wife)",
+      "line": "Can you tell me what Gerry's doctor said about how bad his cancer is? He won't tell me everything.",
+      "prompt": "What should you say?",
+      "options": [
+       "Read her the diagnosis notes from the CMS, since she is his wife",
+       "Explain kindly that you can't share Gerry's health information with anyone he hasn't authorized, and suggest she ask Gerry directly",
+       "Email her the records later so there is no phone record",
+       "Tell her only the stage of the cancer, not the full report"
+      ],
+      "answer": 1,
+      "explanation": "Playbook 1.2: PHI goes only to the claimant and to people named in a valid authorization; spouses are not automatically authorized. Medical records are central evidence (slides 16 and 21), and protecting them is part of handling them.",
+      "slideRef": 16
+     },
+     {
+      "type": "fields",
+      "prompt": "Enter the follow-up in the Tasks tab (playbook 2.4) for Atty. Calder's review of Bernice Tolliver's lead, due in the playbook's standard 3 business days from today.",
+      "fields": [
+       {
+        "label": "Tasks tab entry",
+        "re": "^12/07/2026 - follow up: (?=.*bernice)(?=.*(calder|attorney)).*by 12/10/2026\\. \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/07/2026 - Follow up: Bernice Tolliver lead (21 days, no Navy claim) for review with Atty. Calder, by 12/10/2026. (Sam)"
+       }
+      ],
+      "explanation": "Playbook 2.4: MM/DD/YYYY - Follow up: what, with whom, by MM/DD/YYYY. (your first name). Three business days from Monday 12/07/2026 is Thursday 12/10/2026. A dated task keeps the lead moving without you deciding its outcome.",
+      "slideRef": 29
+     }
+    ]
+   },
+   {
+    "id": "d1a3",
+    "title": "Proving Presence on Base: DD-214 and Service Records",
+    "minutes": 10,
+    "slideRefs": [
+     21,
+     22,
+     23,
+     27
+    ],
+    "brief": "Gerry emailed his documents at lunch. Review the DD-214 against the playbook's proof checklist, answer his question without giving legal advice, save and name the documents correctly, and start the records requests that will prove he was at Camp Lejeune.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Email from Gerald Tolliver",
+      "content": "From: Gerald Tolliver <gtolliver@example.example>\nTo: You\nDate: 12/07/2026 12:41 p.m.\nSubject: my papers\n\nHere's my DD-214 (photo from my phone). That's all I've got from the Marines - my footlocker with the rest burned in a house fire in 1998.\nI also found an old base housing pass for Bernice but it's torn. Also attaching the Navy's letter and my HIPAA form from 2024.\nIs the DD-214 enough to prove I was at Lejeune?\nGerry"
+     },
+     {
+      "label": "Exhibit 2 - DD-214 excerpt (claimant's copy)",
+      "content": "CERTIFICATE OF RELEASE OR DISCHARGE FROM ACTIVE DUTY (DD FORM 214) - excerpt (claimant's copy)\n1. NAME: TOLLIVER, GERALD RAY              2. DEPARTMENT: USMC\n4a. GRADE/RATE: CPL                         5. DATE OF BIRTH: 1955 05 14\n7a. PLACE OF ENTRY: RALEIGH, NC\n8a. LAST DUTY ASSIGNMENT AND MAJOR COMMAND: 1ST MARINE DIVISION, CAMP PENDLETON, CA\n12a. DATE ENTERED AD THIS PERIOD: 1975 06 09    12b. SEPARATION DATE THIS PERIOD: 1979 06 08\n18. REMARKS: (none relating to prior duty stations)\n(Note: no block on this excerpt lists Camp Lejeune.)"
+     },
+     {
+      "label": "Exhibit 3 - Records request log",
+      "content": "RECORDS REQUEST LOG - CL260412 TOLLIVER, GERALD\nItem                              Source                                   Method                     Status\nDD-214                            Claimant                                 Email 12/07/2026           RECEIVED (phone photo)\nOfficial Military Personnel File  National Personnel Records Center (NPRC)  SF-180 signed by claimant  NOT STARTED\nPathology report (09/2021)        Cape Fear Pathology Group                HIPAA authorization        NOT STARTED\nUrology records                   Coastal Plains Urology Associates        HIPAA authorization        NOT STARTED\nOncology/treatment records        Brunswick Harbor Cancer Center           HIPAA authorization        NOT STARTED\nOut-of-pocket medical expenses    Claimant                                 Expense worksheet          NOT STARTED\nNavy denial letter                Claimant                                 Email 12/07/2026           RECEIVED"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Does Gerry's DD-214 satisfy playbook 4.1 (proof of presence on base)?",
+      "options": [
+       "Yes - any DD-214 proves the veteran was at Camp Lejeune",
+       "No - it proves his Marine Corps service and dates, but it lists Camp Pendleton as his last duty assignment and does not show Camp Lejeune, so you also need a record that places him there, such as his Official Military Personnel File",
+       "No - DD-214s are never accepted in mass torts",
+       "Yes, as long as he signs a statement that he was there"
+      ],
+      "answer": 1,
+      "explanation": "Proof of exposure must show the claimant was actually exposed to the substance (slide 22). For Camp Lejeune that means presence on base during the window. A DD-214 shows service and dates but often only the last duty station, so playbook 4.1 requires a second record such as the OMPF.",
+      "slideRef": 22
+     },
+     {
+      "type": "multi",
+      "prompt": "Which records could help prove Gerry or Bernice was physically at Camp Lejeune (playbook 4.1)? Select ALL that apply.",
+      "options": [
+       "Gerry's Official Military Personnel File showing his unit and duty station at Camp Lejeune",
+       "Base housing assignment records for the Tollivers in August 1977",
+       "Gerry's VFW membership card",
+       "Bernice's base housing pass, even though it is torn",
+       "A 2021 pathology report diagnosing bladder cancer",
+       "Gerry's 1979 separation date on the DD-214"
+      ],
+      "answer": [
+       0,
+       1,
+       3
+      ],
+      "explanation": "Proof of exposure means documents tying the person to the place and time (slide 22): personnel files, housing records and passes do that. A VFW card, a pathology report and a separation date are useful elsewhere but don't place anyone on base.",
+      "slideRef": 22
+     },
+     {
+      "type": "fields",
+      "prompt": "Save Gerry's DD-214 to the CMS Documents tab today. Type the file name (playbook 2.1).",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^tolliver, gerald - (dd( - )? ?214|dd form 214) - 12\\.07\\.2026$",
+        "answer": "TOLLIVER, GERALD - DD-214 - 12.07.2026"
+       }
+      ],
+      "explanation": "Playbook 2.1: LAST, FIRST - DOCUMENT TYPE - MM.DD.YYYY, using the date saved. Consistent names let anyone find the document among thousands of claimant files, which the deck lists as a core mass tort challenge (slide 35).",
+      "slideRef": 35
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps for getting Gerry's Official Military Personnel File in the correct order.",
+      "items": [
+       "Prepare the SF-180 request with his full name, service branch, dates of service and DOB",
+       "Send it to Gerry to review and sign (the veteran signs his own request)",
+       "Submit the signed SF-180 to the National Personnel Records Center and update the request log",
+       "Calendar a follow-up in the Tasks tab",
+       "When the file arrives, check it for Camp Lejeune duty dates and save it with the firm file name"
+      ],
+      "explanation": "Records requests follow a prepare, sign, submit, track and review cycle. Collecting documentation is what readies the case for filing (slide 27), and every step is logged.",
+      "slideRef": 27
+     },
+     {
+      "type": "mc",
+      "who": "Gerald Tolliver (claimant)",
+      "line": "Is the DD-214 enough to prove I was at Lejeune?",
+      "prompt": "What is the best reply to Gerry's email?",
+      "options": [
+       "\"It's not enough, so your claim will probably fail.\"",
+       "\"Thanks, Gerry, we've saved it. Your DD-214 shows your service, and to show your time at Camp Lejeune itself we also request your full personnel file from the National Personnel Records Center. I'll send you a short form to sign today. Atty. Calder will review everything with you.\"",
+       "\"Yes, that's plenty - you're all set.\"",
+       "\"Just write a letter saying you were there and that will work.\""
+      ],
+      "answer": 1,
+      "explanation": "You explain the next step in the process without predicting the outcome or judging the evidence's legal weight (playbook 1.1). Keeping the client informed about the process is part of plaintiff education (slide 17).",
+      "slideRef": 17
+     },
+     {
+      "type": "fields",
+      "prompt": "Write the Tasks tab entry (playbook 2.4) to follow up with Gerry for his signed SF-180, due in 3 business days.",
+      "fields": [
+       {
+        "label": "Tasks tab entry",
+        "re": "^12/07/2026 - follow up: (?=.*sf ?( - )?180)(?=.*(gerald|gerry|tolliver)).*by 12/10/2026\\. \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/07/2026 - Follow up: signed SF-180 request with Gerald Tolliver, by 12/10/2026. (Sam)"
+       }
+      ],
+      "explanation": "Playbook 2.4 with the standard 3-business-day window: Monday 12/07/2026 plus three business days is Thursday 12/10/2026. A dated follow-up keeps the proof-of-exposure request moving.",
+      "slideRef": 22
+     },
+     {
+      "type": "mc",
+      "prompt": "The log shows nothing yet for personal and financial impact. Which request fits that category in the training?",
+      "options": [
+       "Gerry's high school diploma",
+       "A worksheet and receipts for his out-of-pocket medical expenses and any work time he lost during treatment",
+       "His platoon buddy's settlement letter",
+       "A list of other Marines in his unit"
+      ],
+      "answer": 1,
+      "explanation": "Slide 23: additional records such as lost wages and out-of-pocket medical expenses are gathered to show the impact on the plaintiff's life.",
+      "slideRef": 23
+     }
+    ]
+   },
+   {
+    "id": "d1a4",
+    "title": "HIPAA Authorization and Medical Records",
+    "minutes": 10,
+    "slideRefs": [
+     16,
+     21,
+     68
+    ],
+    "brief": "Gerry sent the HIPAA form he signed in 2024. Before any provider will release his records, check it against playbook 4.3, handle a records clerk's call and a request from Gerry's son, and set up a clean request.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - HIPAA authorization sent by Gerry",
+      "content": "AUTHORIZATION FOR RELEASE OF PROTECTED HEALTH INFORMATION (received from claimant 12/07/2026)\nPatient: Gerald R. Tolliver     DOB: 05/14/1955\nProvider authorized to disclose: Coastal Plains Urology Associates, 1840 Oleander Dr., Wilmington, NC 28403\nRecipient: VFW Post 9341 Service Office, Attn: Doug Pressley\nInformation to be released: All records 01/01/2019 to present, including pathology and operative reports\nPurpose: ________________\nThis authorization expires on: 12/31/2025\nI understand I may revoke this authorization in writing at any time...\nSignature: Gerald R. Tolliver (signed)       Date signed: ________"
+     },
+     {
+      "label": "Exhibit 2 - Call from the provider's records clerk",
+      "content": "Call transcript, 12/07/2026 2:40 p.m.\nTAMIKA REYES (Records, Coastal Plains Urology Associates): Hi, I'm calling about the records request you faxed for Gerald Tolliver.\nTAMIKA: I can't release anything on the authorization you sent. It names the VFW post, not your firm, it expired at the end of last year, and the date-signed line is blank.\nTAMIKA: Send me a current authorization and I'll process it. Our copy fee for paper records is $0.75 a page for the first 25 pages, then $0.50 a page after that. His file is about 64 pages. We take a firm check."
+     },
+     {
+      "label": "Exhibit 3 - Email from Kevin Tolliver (claimant's son)",
+      "content": "From: Kevin Tolliver <ktolliver@example.example>\nTo: You\nDate: 12/07/2026 2:15 p.m.\nSubject: Dad's records\n\nHi, I'm Gerry Tolliver's son. I handle a lot of Dad's paperwork. Can you email me copies of his pathology report and the urology notes once you get them? I want to make sure the dates are right. Thanks - Kevin"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Check Exhibit 1 against playbook 4.3. Which defects make it unusable for the firm? Select ALL that apply.",
+      "options": [
+       "It names the VFW post, not Calder Whitmore Mass Tort Group, as the recipient",
+       "Its expiration date (12/31/2025) has passed",
+       "The date-signed line is blank",
+       "The purpose line is blank",
+       "It is not notarized",
+       "It does not list Gerry's Social Security number"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "A HIPAA authorization must name who may receive the information, state the purpose, include an expiration date or event, and be signed and dated (playbook 4.3). Notarization and an SSN are not required. Without valid medical records there is no proof of injury or causation (slides 16 and 21).",
+      "slideRef": 21
+     },
+     {
+      "type": "mc",
+      "who": "Tamika Reyes (records clerk, Coastal Plains Urology)",
+      "line": "Send me a current authorization and I'll process it.",
+      "prompt": "What is your next step?",
+      "options": [
+       "Change the recipient and date on the old form yourself and fax it back",
+       "Ask Tamika to release the records anyway because the cancer diagnosis is urgent",
+       "Prepare a new authorization naming the firm as recipient, with a purpose and a future expiration date, send it to Gerry to sign and date, then send it to Tamika and log the request",
+       "Ask Kevin to sign a new form for his father"
+      ],
+      "answer": 2,
+      "explanation": "Only the patient (or a legal personal representative) signs, and you never alter a signed form. Medical record review requires lawful access to the records (slide 16).",
+      "slideRef": 16
+     },
+     {
+      "type": "number",
+      "who": "Tamika Reyes (records clerk, Coastal Plains Urology)",
+      "line": "$0.75 a page for the first 25 pages, then $0.50 a page after that. His file is about 64 pages.",
+      "prompt": "Marcus needs the cost for the check request. At Tamika's rates, what will 64 pages cost?",
+      "answer": 38.25,
+      "tol": 0.01,
+      "unit": "$",
+      "explanation": "25 pages x $0.75 = $18.75, plus 39 pages x $0.50 = $19.50, for a total of $38.25. Records costs are part of the discovery and documentation expenses the firm advances on a contingency file (slides 62 and 68).",
+      "slideRef": 68
+     },
+     {
+      "type": "mc",
+      "who": "Kevin Tolliver (claimant's son)",
+      "line": "Can you email me copies of his pathology report and the urology notes once you get them?",
+      "prompt": "How do you handle Kevin's request?",
+      "options": [
+       "Email him the records; he handles his dad's paperwork",
+       "Send only the pathology report, since it's just one page",
+       "Reply politely that you can't share Gerry's records without Gerry's written authorization naming Kevin, and let Gerry know Kevin asked so Gerry can decide",
+       "Ignore the email"
+      ],
+      "answer": 2,
+      "explanation": "Playbook 1.2: PHI goes only to the claimant or people named in a valid authorization. Being family or helping with paperwork is not authorization. You stay courteous and tell the client, since client communication is part of managing the file (slide 38).",
+      "slideRef": 38
+     },
+     {
+      "type": "fields",
+      "prompt": "Write the subject line for your email to Tamika Reyes sending the new authorization (playbook 2.2).",
+      "fields": [
+       {
+        "label": "Email subject",
+        "re": "^camp lejeune \\| tolliver, gerald \\| .*(hipaa|authori[sz]ation|records request|medical records).*$",
+        "answer": "CAMP LEJEUNE | TOLLIVER, GERALD | Updated HIPAA Authorization and Records Request"
+       }
+      ],
+      "explanation": "Playbook 2.2: LITIGATION | LAST, FIRST | TOPIC. Keep PHI such as the diagnosis out of the subject line; the topic only needs to say what the email is about.",
+      "slideRef": 21
+     },
+     {
+      "type": "fields",
+      "prompt": "When Gerry returns the new signed authorization on Wednesday, 12/09/2026, what file name do you give it (playbook 2.1)?",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^tolliver, gerald - hipaa authori[sz]ation( coastal plains( urology)?)? - 12\\.09\\.2026$",
+        "answer": "TOLLIVER, GERALD - HIPAA AUTHORIZATION - 12.09.2026"
+       }
+      ],
+      "explanation": "Playbook 2.1 uses the date the document is saved (12.09.2026), not today's date or the date of the old form. Correct dating shows which authorization is current, which matters because providers reject expired ones.",
+      "slideRef": 21
+     },
+     {
+      "type": "order",
+      "prompt": "Put the medical records steps for the Tolliver file in the correct order.",
+      "items": [
+       "Check the authorization against playbook 4.3 and catch the defects",
+       "Prepare a new authorization naming the firm, with a purpose and a future expiration date",
+       "Gerry signs and dates it; save it with the firm file name",
+       "Send it with the records request to each provider and log it in the request log",
+       "Receive the records, confirm the diagnosis and its date, and route them for the attorney's medical record review"
+      ],
+      "explanation": "Lawyers request and review the medical records to confirm the injury (slide 16), and medical documentation is essential for causation (slide 21). Each step depends on the one before it.",
+      "slideRef": 16
+     }
+    ]
+   },
+   {
+    "id": "d1a5",
+    "title": "The Navy Denial: Deadline, Funding Question and Status Memo",
+    "minutes": 10,
+    "slideRefs": [
+     26,
+     34,
+     37,
+     53,
+     56,
+     58,
+     62,
+     64
+    ],
+    "brief": "Late afternoon. Atty. Calder has the Navy denial letter and needs the suit deadline calendared and a status memo tonight. Gerry also texts about a funding offer and whether his case is a class action.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Navy denial letter (excerpt)",
+      "content": "DEPARTMENT OF THE NAVY\nOFFICE OF THE JUDGE ADVOCATE GENERAL - TORT CLAIMS UNIT\n(excerpt of letter, received by claimant)\n\nDate: November 19, 2026\nTo: Mr. Gerald R. Tolliver, 2210 Brick Landing Road, Shallotte, NC 28470\nRe: Camp Lejeune Justice Act claim, DON claim no. CLJA2024-118342 (fictional)\n\nYour administrative claim presented on June 18, 2024 is denied.\nIf you are dissatisfied with this decision, you may file suit in the United States District Court for the Eastern District of North Carolina. Under the Camp Lejeune Justice Act, an action must be commenced no later than 180 days after the date of this denial."
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Renata Calder",
+      "content": "From: Renata Calder <rcalder@calderwhitmore.example>\nTo: You\nCc: Marcus Bell\nDate: 12/07/2026 3:30 p.m.\nSubject: CAMP LEJEUNE | TOLLIVER, GERALD | Navy denial - deadline\n\nThanks for the screen. The Navy denial is dated 11/19/2026. Calendar the suit deadline as 180 days after the denial date and set an internal target to have the complaint ready 60 days before it. Tell me how many days we have from today.\nGerry will sign our retainer at Thursday's meeting. Send me a short status memo tonight: what's in hand, what's missing, and anything I need to decide.\nNote: this is not an MDL. Every CLJA case is filed in the Eastern District of North Carolina, so there is no transfer question - just get the file ready."
+     },
+     {
+      "label": "Exhibit 3 - Text from Gerry Tolliver",
+      "content": "Text message to the firm's Camp Lejeune line, 12/07/2026 4:05 p.m.\nGERRY TOLLIVER: Got a call from QuickBridge Case Funding (quickbridge.example). They'll advance me $15,000 now against my Lejeune case at 3% a month. Should I take it? And since the Navy said no, is this a class action now where I have to opt in?"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "fields",
+      "prompt": "Atty. Calder said to calendar the suit deadline as 180 days after the 11/19/2026 denial. What date do you calendar? (MM/DD/YYYY)",
+      "fields": [
+       {
+        "label": "Suit deadline",
+        "re": "^0?5/18/2027$",
+        "answer": "05/18/2027"
+       }
+      ],
+      "explanation": "From 11/19/2026: 11 days remain in November, then 31 (December), 31 (January), 28 (February 2027), 31 (March) and 30 (April) bring the count to 162 on April 30, and 18 more days reach 180 on May 18, 2027, a Tuesday. The attorney sets the rule and you calendar it exactly; long timelines are a known mass tort challenge (slide 37).",
+      "slideRef": 37
+     },
+     {
+      "type": "number",
+      "who": "Atty. Renata Calder",
+      "line": "Tell me how many days we have from today.",
+      "prompt": "How many days are there from today, Monday 12/07/2026, to the 05/18/2027 deadline?",
+      "answer": 162,
+      "tol": 0,
+      "unit": "",
+      "explanation": "24 days remain in December after the 7th, then 31 + 28 + 31 + 30 = 120 for January through April, plus 18 in May: 24 + 120 + 18 = 162 days. Her internal target (60 days earlier) is 03/19/2027.",
+      "slideRef": 37
+     },
+     {
+      "type": "mc",
+      "who": "Gerald Tolliver (claimant)",
+      "line": "They'll advance me $15,000 now against my Lejeune case at 3% a month. Should I take it?",
+      "prompt": "How do you respond to Gerry's question about the funding offer?",
+      "options": [
+       "\"Yes, take it - mass tort cases take years and you'll need the money.\"",
+       "\"No, those companies are scams.\"",
+       "\"That's a decision with legal and financial consequences, so I can't advise you on it. I'll let Atty. Calder know today so she can talk it through with you before you sign anything.\"",
+       "\"Take it only if they'll lower the rate to 2%.\""
+      ],
+      "answer": 2,
+      "explanation": "The training explains that plaintiffs may seek pre-settlement loans from funding companies (slide 64), but whether Gerry should take one is advice. You route it to the attorney and log the text.",
+      "slideRef": 64
+     },
+     {
+      "type": "mc",
+      "who": "Gerald Tolliver (claimant)",
+      "line": "Since the Navy said no, is this a class action now where I have to opt in?",
+      "prompt": "Which general explanation from the training is accurate to share?",
+      "options": [
+       "\"Yes, the Navy denial turns it into a class action and you'll share one award.\"",
+       "\"It's handled as your own individual claim. Many people bring similar claims and the cases are coordinated in one court, but each person's claim is decided on its own facts, so there's nothing to opt into or out of. Atty. Calder will explain the next steps on Thursday.\"",
+       "\"It's a personal injury case, so it will go to trial right away.\"",
+       "\"You have to opt out by Friday or you'll lose your claim.\""
+      ],
+      "answer": 1,
+      "explanation": "In a mass tort each plaintiff keeps an individual claim and is decided individually (slides 53 and 58), and mass tort plaintiffs don't need to opt out (slide 56). Explaining the general process is fine; legal next steps stay with the attorney.",
+      "slideRef": 58
+     },
+     {
+      "type": "number",
+      "prompt": "Playbook 5.1 (for your knowledge only): once Gerry's lawsuit is filed, what is the maximum attorney fee percentage that can apply to a judgment or settlement in his CLJA case?",
+      "answer": 25,
+      "tol": 0,
+      "unit": "%",
+      "explanation": "Under the federal fee limits that apply to CLJA claims (28 U.S.C. § 2678), fees are capped at 20% of an administrative settlement and 25% of a judgment or settlement after suit. Contingency fees are a percentage of the recovery (slide 62), but you never quote fees or net amounts to the claimant; the retainer and the attorney cover that.",
+      "slideRef": 62
+     },
+     {
+      "type": "multi",
+      "prompt": "Which items belong in tonight's status memo to Atty. Calder? Select ALL that apply.",
+      "options": [
+       "Suit deadline 05/18/2027 (162 days) and internal target 03/19/2027",
+       "Presence on base: DD-214 received but it doesn't show Camp Lejeune; SF-180 for the personnel file sent to Gerry for signature",
+       "Medical records: the 2024 authorization is unusable (wrong recipient, expired, undated, no purpose); new form out for signature; pathology, urology and oncology requests pending",
+       "Decisions for her: Gerry's QuickBridge funding question, and the Bernice Tolliver lead (21 days, no Navy claim)",
+       "Your recommendation on whether Gerry qualifies",
+       "Gerry's pathology details copied into a note to Kevin"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "The memo reports what's in hand, what's missing and what she must decide, which is the systematic case handling the deck describes (slide 10). Eligibility opinions are hers to form, and sharing PHI with Kevin is not authorized.",
+      "slideRef": 10
+     },
+     {
+      "type": "order",
+      "prompt": "Put the rest of today's Tolliver work in the correct order.",
+      "items": [
+       "Calendar the 05/18/2027 suit deadline and the 03/19/2027 internal target",
+       "Log Gerry's text in the Notes tab and flag the funding question to Atty. Calder",
+       "Send Atty. Calder the status memo",
+       "Update the CMS stage after she reviews, as she directs"
+      ],
+      "explanation": "Deadlines come first because missing one can end a claim; then the record, then the report to the attorney, and the stage changes only on the attorney's decision. Filing within the court's process (slides 26 and 34) depends on getting this pre-filing work right.",
+      "slideRef": 34
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "A legal assistant describes a mass tort to a new claimant. Which description matches the training?",
+   "options": [
+    "Numerous plaintiffs file lawsuits against one or more defendants for harm caused by the same wrongful act or product",
+    "One plaintiff sues one defendant over a car accident",
+    "A representative plaintiff sues for everyone, and the outcome binds the whole class",
+    "A criminal prosecution of a corporation by the government"
+   ],
+   "answer": 0,
+   "explanation": "Slide 6 defines a mass tort as a legal action in which numerous plaintiffs sue one or more defendants for harm caused by the same wrongful act or product.",
+   "slideRef": 6
+  },
+  {
+   "q": "Why are mass tort cases grouped together even though each plaintiff keeps an individual claim?",
+   "options": [
+    "Because all plaintiffs must accept the same award",
+    "Because the plaintiffs share similar factual and legal issues",
+    "Because the defendant asks for it",
+    "Because the plaintiffs live in the same state"
+   ],
+   "answer": 1,
+   "explanation": "Slide 7: each plaintiff retains their individual claim, but the cases are grouped because they share similar factual and legal issues.",
+   "slideRef": 7
+  },
+  {
+   "q": "Which situation is a typical source of mass tort litigation according to the training?",
+   "options": [
+    "A single slip and fall at a grocery store",
+    "A contract dispute between two businesses",
+    "Toxic exposure that harmed many people through similar conduct",
+    "A divorce"
+   ],
+   "answer": 2,
+   "explanation": "Slide 9: mass torts typically arise from large-scale incidents such as pharmaceutical injuries, environmental disasters, product liability or toxic exposure.",
+   "slideRef": 9
+  },
+  {
+   "q": "During case investigation, what does the firm gather when it researches the issue?",
+   "options": [
+    "Only the claimant's tax returns",
+    "The defendant's employee list",
+    "Information about recalls, FDA warnings, medical studies and legal actions already underway",
+    "Only news articles"
+   ],
+   "answer": 2,
+   "explanation": "Slide 12: researching the issue includes gathering information about product recalls, FDA warnings, medical studies and any legal actions already underway.",
+   "slideRef": 12
+  },
+  {
+   "q": "At the initial client consultation, what basic information does the firm gather?",
+   "options": [
+    "The claimant's product use (or exposure) and medical conditions",
+    "The claimant's preferred settlement amount",
+    "The defense attorney's name",
+    "The claimant's credit score"
+   ],
+   "answer": 0,
+   "explanation": "Slide 15: the firm interviews potential clients to see if they meet the criteria, gathering basic information about product use and medical conditions.",
+   "slideRef": 15
+  },
+  {
+   "q": "Why do lawyers request and review a potential client's medical records during screening?",
+   "options": [
+    "To calculate the contingency fee",
+    "To decide which court to file in",
+    "To find the defendant's address",
+    "To confirm the person experienced harm or injury related to the product or exposure"
+   ],
+   "answer": 3,
+   "explanation": "Slide 16: medical record review confirms that the person experienced harm or injury related to the product or drug in question.",
+   "slideRef": 16
+  },
+  {
+   "q": "A claimant asks what 'contingency fee' means. Which general explanation matches the training?",
+   "options": [
+    "They pay an hourly rate every month",
+    "They pay a flat fee before intake",
+    "They don't pay a fee unless the firm wins or settles the case",
+    "The court pays the firm"
+   ],
+   "answer": 2,
+   "explanation": "Slides 18 and 62: under a contingency fee arrangement the firm covers upfront costs and is paid a percentage only if there is a successful recovery. The attorney explains the specific terms.",
+   "slideRef": 18
+  },
+  {
+   "q": "When does a plaintiff sign a retainer agreement in the training's pre-filing process?",
+   "options": [
+    "Before any advertising",
+    "Only after a bellwether trial",
+    "Only if the class is certified",
+    "If the plaintiff's case qualifies, which creates the legal relationship for representation"
+   ],
+   "answer": 3,
+   "explanation": "Slide 20: if the plaintiff's case qualifies, they sign a retainer agreement, officially entering into a legal relationship for representation.",
+   "slideRef": 20
+  },
+  {
+   "q": "Which document category is described as 'essential for showing causation'?",
+   "options": [
+    "Medical documentation proving injury or harm related to the product",
+    "Lost-wage records",
+    "The retainer agreement",
+    "Advertising materials"
+   ],
+   "answer": 0,
+   "explanation": "Slide 21: medical documentation proving injury related to the product is gathered because it is essential for showing causation.",
+   "slideRef": 21
+  },
+  {
+   "q": "A Camp Lejeune claimant sends records placing him on base during the exposure period. Which training category do these fall under?",
+   "options": [
+    "Personal and financial impact",
+    "Research into the defendant",
+    "Proof of product use or exposure",
+    "Pre-trial motions"
+   ],
+   "answer": 2,
+   "explanation": "Slide 22: receipts, prescriptions or other proof that the plaintiff used or was exposed to the product or substance are collected. Records placing someone on base are proof of exposure.",
+   "slideRef": 22
+  },
+  {
+   "q": "When the firm researches the defendant's liability, what is it trying to establish?",
+   "options": [
+    "The defendant's advertising budget",
+    "Negligence, product defect or failure to warn consumers of risks",
+    "Where the plaintiffs went to school",
+    "The amount of each plaintiff's lost wages"
+   ],
+   "answer": 1,
+   "explanation": "Slide 24: the firm examines the defendant's liability to establish negligence, product defect or failure to warn.",
+   "slideRef": 24
+  },
+  {
+   "q": "In the training's workflow, which step comes first?",
+   "options": [
+    "Discovery Phase",
+    "Trial Preparation",
+    "Filing and Consolidation",
+    "Client Intake"
+   ],
+   "answer": 3,
+   "explanation": "Slide 28: the workflow begins with Client Intake, followed by Case Organization, the Discovery Phase, Filing and Consolidation, and so on to Case Closure.",
+   "slideRef": 28
+  },
+  {
+   "q": "Which type of mass tort typically involves financial losses rather than physical injuries?",
+   "options": [
+    "Consumer fraud",
+    "Sexual tort",
+    "Mass transportation accident",
+    "Pharmaceutical injury"
+   ],
+   "answer": 0,
+   "explanation": "Slide 33: consumer fraud cases involve large-scale deception of consumers, often leading to financial losses rather than physical injuries.",
+   "slideRef": 33
+  },
+  {
+   "q": "Which pre-trial motions does the training name as ways to resolve issues before trial?",
+   "options": [
+    "Motions for opt-out",
+    "Motions to dismiss or for summary judgment",
+    "Motions for retainer",
+    "Motions for advertising"
+   ],
+   "answer": 1,
+   "explanation": "Slide 34: parties may file various motions before trial, including motions to dismiss or for summary judgment.",
+   "slideRef": 34
+  },
+  {
+   "q": "Compared with a personal injury case, how is a mass tort usually managed?",
+   "options": [
+    "Each case is handled alone with no consolidation",
+    "Cases are consolidated, for example in an MDL or a single jurisdiction, to manage discovery, motions and trials",
+    "Cases are handled by a class representative",
+    "Cases skip discovery"
+   ],
+   "answer": 1,
+   "explanation": "Slide 43: mass torts are usually consolidated under MDL or in a single jurisdiction; personal injury cases are handled individually.",
+   "slideRef": 43
+  },
+  {
+   "q": "How do damages in a mass tort compare with damages in a personal injury case?",
+   "options": [
+    "Mass tort damages are identical for every plaintiff",
+    "Personal injury damages are shared among all victims",
+    "Mass tort damages vary with each plaintiff's circumstances but cover similar types of harm; personal injury damages are specific to the individual",
+    "Neither involves medical expenses"
+   ],
+   "answer": 2,
+   "explanation": "Slide 45: mass tort damages vary among plaintiffs but often cover similar harms such as medical expenses, lost wages and pain and suffering; personal injury damages are specific to the individual.",
+   "slideRef": 45
+  },
+  {
+   "q": "In a class action, who proves the case for the entire group?",
+   "options": [
+    "Each class member at a separate trial",
+    "The defendant",
+    "The court clerk",
+    "The class representative"
+   ],
+   "answer": 3,
+   "explanation": "Slide 54: a class action involves class certification and collective discovery, trial and resolution, and the class representative is responsible for proving the case for the entire group.",
+   "slideRef": 54
+  },
+  {
+   "q": "A mass tort claimant asks whether she must opt out to keep her own claim. What does the training say?",
+   "options": [
+    "Yes, every mass tort plaintiff must opt out by a deadline",
+    "Mass tort plaintiffs generally do not need to opt out; their claims are already individual",
+    "Opting out ends her claim",
+    "Only class representatives can opt out"
+   ],
+   "answer": 1,
+   "explanation": "Slide 56: plaintiffs in mass torts generally do not need to opt out; class members may opt out of a class action to pursue individual claims.",
+   "slideRef": 56
+  },
+  {
+   "q": "A funding company offers a firm money that need not be repaid if the case is lost. What is this called?",
+   "options": [
+    "A non-recourse loan",
+    "A settlement advance",
+    "A client contribution",
+    "A retainer"
+   ],
+   "answer": 0,
+   "explanation": "Slide 63: a non-recourse loan means that if the case is unsuccessful, the firm or plaintiff is not required to repay it.",
+   "slideRef": 63
+  },
+  {
+   "q": "Which factor does the training say makes a mass tort more likely to attract funding?",
+   "options": [
+    "A weak case with low damages",
+    "A case expected to settle in one week",
+    "A case with no expert witnesses",
+    "A strong case with high potential damages or settlement value"
+   ],
+   "answer": 3,
+   "explanation": "Slide 71: funders and firms analyze potential return on investment, and a strong case with high potential damages or settlement value is more likely to attract funding.",
+   "slideRef": 71
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Write the status memo Atty. Calder asked for at the end of the day on the Tolliver file (Activity 5). Cover what is in hand, what is missing, deadlines, and the decisions she needs to make. Use the firm's email subject convention for the memo's subject line.",
+   "modelAnswer": "Subject: CAMP LEJEUNE | TOLLIVER, GERALD | Status Memo 12/07/2026. Atty. Calder: here is where the Tolliver file (CL260412) stands. Deadline: the Navy denied Gerry's 06/18/2024 SF-95 by letter dated 11/19/2026. I calendared the suit deadline as 05/18/2027 (180 days after the denial, 162 days from today) and the internal complaint target as 03/19/2027. Screen (playbook Section 3): presence, window and duration are claimant-reported as 03/03/1976 to 08/26/1977 at Hadnot Point (541 days); Navy claim presented 06/18/2024; diagnosis is claimant-reported bladder cancer, 09/2021, with records pending. I corrected his DOB in the CMS to 05/14/1955 from the DD-214 and noted the source. In hand: DD-214 (saved as TOLLIVER, GERALD - DD-214 - 12.07.2026) and the Navy denial letter. Missing: the DD-214 lists Camp Pendleton and does not show Camp Lejeune, so I sent Gerry an SF-180 for his Official Military Personnel File (follow-up 12/10/2026). The 2024 HIPAA authorization is unusable (it names the VFW post, expired 12/31/2025, is undated and has no purpose), so a new firm authorization is out for signature; requests to Cape Fear Pathology, Coastal Plains Urology ($38.25 copy fee, 64 pages) and Brunswick Harbor will follow. The out-of-pocket expense worksheet has not been started. For your decision: (1) Gerry asked whether to take a $15,000 advance from QuickBridge Case Funding at 3% a month; I told him I can't advise and that you would discuss it. (2) Bernice Tolliver reports 21 days in base housing (08/05/1977 to 08/26/1977) and no Navy claim; the lead is logged with a follow-up for your review by 12/10/2026, and I did not tell her anything about eligibility. (3) Kevin Tolliver asked for copies of his father's records; I declined because there is no authorization naming him, and I will tell Gerry. Gerry's consultation is Thursday 12/10 at 2:00 p.m.; please let me know what to add before then.",
+   "rubric": [
+    "Uses the firm subject convention and states the 05/18/2027 deadline, 162 days remaining and the 03/19/2027 internal target correctly",
+    "Accurately reports what is in hand and what is missing: DD-214 doesn't show Camp Lejeune so an SF-180 is pending; the HIPAA authorization is defective, with its specific defects named",
+    "Lists the decisions for the attorney (funding offer, Bernice's lead, Kevin's records request) without making any eligibility or legal judgment",
+    "Protects PHI and reflects the firm conventions (file names, follow-up dates, DOB correction from a source document)"
+   ],
+   "slideRef": 27
+  },
+  {
+   "prompt": "Gerry emails on Tuesday: 'My buddy got $300,000 and he was only there a year. I was there longer, so I should get more, right? And my son Kevin wants copies of everything - just send it to him.' Write your reply to Gerry, following the training and the firm playbook.",
+   "modelAnswer": "Subject: CAMP LEJEUNE | TOLLIVER, GERALD | Your Questions. Hi Gerry, thank you for your email. I understand why your friend's result is on your mind. I'm not able to predict what any claim may be worth or compare it with someone else's. In a mass tort each person's claim is individual and depends on its own facts, so results can differ a lot from one person to the next. Atty. Calder will go over the process, the timeline and what to expect with you at your video meeting on Thursday, December 10 at 2:00 p.m. About Kevin: we protect your medical and personal information, so we can only share it with people you have authorized in writing. If you'd like Kevin to receive copies, let me know and I'll send you an authorization form that names him for your signature. Until then we'll keep your records between you and the firm. A reminder that we're still waiting on two forms from you: the signed SF-180 request for your military personnel file and the new medical records authorization. If you can return them by Thursday, that will keep things moving. Please call me with any questions. [Your first name], Calder Whitmore Mass Tort Group.",
+   "rubric": [
+    "Does not predict or compare amounts, and explains that each mass tort claim is individual",
+    "Routes outcome and process questions to Atty. Calder and names the scheduled consultation",
+    "Declines to send records to Kevin without Gerry's written authorization and offers the authorization route",
+    "Is courteous, follows the email subject convention and reminds Gerry of the outstanding SF-180 and HIPAA authorization"
+   ],
+   "slideRef": 17
+  }
+ ]
+}

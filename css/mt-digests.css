@@ -56,3 +56,26 @@ main.main-digests{max-width:none;display:flex;flex-direction:column;gap:12px;pad
   .dg-frame-box{container-type:normal;}
   .dg-frame{width:100%;}
 }
+html:root body:not(#a):not(#b) main.main-digests{padding:12px 24px 8px !important;}
+html:root body:not(#a):not(#b) main.main-digests ~ .footer-note{padding:6px 24px 10px !important;}
+
+/* 🧰 Know Your Tools: its own tab, one screen (js/mt-fit.js pages the tool cards when they do not all fit) */
+main.main-tools{max-width:none;display:flex;flex-direction:column;padding:14px 24px 10px;}
+@media (min-width:1001px) and (min-height:560px){
+  #app:has(main.main-tools){height:100vh;min-height:0;display:flex;flex-direction:column;}
+  main.main-tools{flex:1;min-height:0;}
+  main.main-tools ~ .footer-note{display:none;}
+}
+.tools-page{flex:1;min-height:0;display:flex;flex-direction:column;gap:12px;}
+.tools-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex:0 0 auto;}
+.tools-head .mono{font:800 12px/1 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#E8B84B;background:#1A2238;padding:6px 12px;border-radius:9999px;}
+.tools-head h1{margin:8px 0 4px;font:900 clamp(26px,1.3vw + 14px,38px)/1.1 'League Spartan','Inter',sans-serif;color:#1A2238;}
+.tools-head p{margin:0;font-size:17px;color:#253052;}
+.tools-body{flex:1;min-height:0;display:flex;flex-direction:column;background:#fff;border-radius:14px;padding:14px;box-shadow:inset 0 0 0 2px #1A2238;border-top:6px solid #D97724;}
+.tools-body .tools-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px;align-content:start;}
+.tools-body .tool-card{display:flex;gap:12px;padding:14px 16px;color:#1A2238;}
+.tools-body .tool-card b{display:block;font-size:18px;line-height:1.2;margin-bottom:4px;}
+.tools-body .tool-card p{margin:0 0 6px;font-size:16px;line-height:1.35;color:#1A2238;}
+.tools-body .tool-card small{display:block;font-size:14.5px;line-height:1.35;color:#253052;margin-bottom:8px;}
+.tools-body .tool-ic{font-size:30px;line-height:1;}
+@media (max-width:1000px){ .tools-head{flex-wrap:wrap;} .tools-body .tools-grid{grid-template-columns:1fr;} }

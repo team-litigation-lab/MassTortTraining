@@ -27,6 +27,18 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
   };
   const imgOk = (p) => p.waitForFunction(() => { const i = document.getElementById('dg-img'); return i && i.complete && i.naturalWidth > 0; }, null, { timeout: 5000 });
 
+  // 🧰 Know Your Tools: its own tab in the top navigation (not a step of a day), opened from the nav or the dashboard card
+  {
+    const p = await open({ width: 1366, height: 768 }, 'Tools');
+    await p.click('.nav button:has-text("Know Your Tools")'); await p.waitForSelector('main.main-tools .tool-card');
+    assert.ok((await p.locator('main.main-tools .tool-card').count()) >= 6, 'the Know Your Tools tab lists every tool');
+    assert.equal(await p.locator('.nav button.active').textContent(), '🧰 Know Your Tools', 'the tab is marked active');
+    await p.click('.tools-head .btn'); await p.waitForSelector('.day-card');
+    await p.click('.kt-card:not(.dg-card) .btn'); await p.waitForSelector('main.main-tools');
+    assert.equal(await p.evaluate(() => window.LN_COURSE.days.some((d) => d.modules.some((m) => m.kind === 'tools'))), false, 'no day deck carries Know Your Tools');
+    await p.close();
+  }
+
   // 📚 the library, worked through in full at a laptop size
   {
     const p = await open({ width: 1366, height: 768 }, 'Library');
@@ -42,8 +54,8 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
     assert.match(await p.textContent('#dg-count'), /^Slide 3 of /, 'Next and → page the digest');
     await p.keyboard.press('ArrowLeft');
     assert.match(await p.textContent('#dg-count'), /^Slide 2 of /, '← pages back');
-    const secs = await p.locator('.dg-secs button').count();
-    if (secs > 1) { await p.locator('.dg-secs button').nth(secs - 1).click(); assert.ok(!/^Slide 2 of/.test(await p.textContent('#dg-count')), 'a section jump moves the slide'); }
+    const secs = await p.locator('.dg-secs button:visible').count();   // a long list is paged: the buttons on the page showing
+    if (secs > 1) { await p.locator('.dg-secs button:visible').nth(secs - 1).click(); assert.ok(!/^Slide 2 of/.test(await p.textContent('#dg-count')), 'a section jump moves the slide'); }
     for (const [slug, n] of all) {
       await p.evaluate(([s, k]) => window.MTDigests.open(s, k), [slug, 1]); await imgOk(p);
       await p.evaluate(([s, k]) => window.MTDigests.open(s, k), [slug, n]); await imgOk(p);
@@ -65,6 +77,13 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
     if (sh > ih + 1) fail.push(`${vp.width}×${vp.height} the Case Digest Library scrolls (${sh} > ${ih})`);
     const nav = await p.evaluate(() => document.querySelector('.dg-nav').getBoundingClientRect().bottom);
     if (nav > vp.height) fail.push(`${vp.width}×${vp.height} the digest's Previous / Next bar is below the window`);
+    // each day's "Before you start" card shows whole (it is zoomed to fit, never cut off at the top or bottom)
+    for (const day of [1, 2, 3, 4, 5]) {
+      await p.evaluate((d) => window.goto('day', d), day); await p.waitForSelector('.di-card');
+      const [top, bot] = await p.evaluate(() => { const c = document.querySelector('.di-card').getBoundingClientRect(), w = document.querySelector('.di-card').parentElement.getBoundingClientRect(); return [c.top - w.top, w.bottom - c.bottom]; });
+      if (top < -1 || bot < -1) fail.push(`${vp.width}×${vp.height} Day ${day} Before you start: the card is cut off (${Math.round(top)}px / ${Math.round(bot)}px)`);
+    }
+    await p.evaluate(() => window.goto('dashboard')); await p.waitForSelector('.day-card');
     // 🗂 the case desk: every day's lab, every task's first step, every tab
     if (vp.width !== 1920) for (const day of [1, 2, 3, 4, 5]) {
       await p.evaluate((d) => { const m = window.LN_COURSE.days.find((x) => x.day === d).modules.find((x) => x.id === `d${d}-sim`); window.openModule(d, m.id); }, day);
