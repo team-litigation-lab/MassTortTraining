@@ -6,7 +6,10 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": ["/", "/index.html"]
+    "run_worker_first": [
+      "/",
+      "/index.html"
+    ]
   },
   "kv_namespaces": [
     {
@@ -16,5 +19,16 @@
   ],
   "version_metadata": {
     "binding": "CF_VERSION_METADATA"
+  },
+  "previews": {
+    "kv_namespaces": [
+      {
+        "binding": "LSH_KV",
+        "id": "7a9c8ea49ba54fe58a9e7360407860e5"
+      }
+    ],
+    "version_metadata": {
+      "binding": "CF_VERSION_METADATA"
+    }
   }
 }
