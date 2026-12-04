@@ -1,6 +1,6 @@
 /* 📐 One screen, no scrolling (js/mt-fit.js fits each panel's content): on a laptop or desktop no panel scrolls. */
 @media (min-width:1001px){
-  html:root body:not(#a):not(#b):not(#c) :is(.px-pane,.px-work,.dg-info,.overlay-body){overflow:hidden !important;}
+  html:root body:not(#a):not(#b):not(#c) :is(.px-pane,.px-work,.dg-info,.overlay-body,.obj-wrap,.ag-list,.ag-focus,.done-box){overflow:hidden !important;}
   html:root body:not(#a):not(#b):not(#c) .stage-body{overflow:hidden !important;}
   html:root body:not(#a):not(#b):not(#c) .stage-module:has(.px-box) .stage-body{overflow:hidden !important;}
   html:root body:not(#a):not(#b):not(#c) .stage-module:has(.ho-wrap) .stage-body{overflow:hidden !important;}

@@ -13,8 +13,12 @@ const STEP = 0.02;
 // panel → its zoom floor, and what it is paged by (lines of a document, or blocks)
 // outer panels first, then the panels inside them (fitting an outer panel resets what is inside it)
 const PANELS = [
-  { sel: ".stage-body", min: 0.8 },
+  { sel: ".stage-body", min: 0.8, items: ".tools-grid > *, .ho-list > *" },
   { sel: ".overlay-body", min: 0.9, items: ".overlay-body > * > li, .overlay-body > * > .sm-item, .overlay-body > *:not(ol):not(ul)" },
+  { sel: ".obj-wrap", min: 0.6 },
+  { sel: ".ag-list", min: 0.62 },
+  { sel: ".ag-focus", min: 0.75 },
+  { sel: ".stage-done .done-box", min: 0.75 },
   { sel: ".dg-info", min: 0.9, items: ".dg-chip, .dg-fact, .dg-sum, .dg-secs > b, .dg-secs > button" },
   { sel: ".px-work", min: 0.8 },
   { sel: ".px-pane", min: 0.9, lines: ".px-doc pre", items: ".px-task > *" }
@@ -30,7 +34,7 @@ function contentHeight(c){
   const top = c.getBoundingClientRect().top + c.clientTop + px(getComputedStyle(c).paddingTop);
   return Math.max(...ks.map((k) => k.getBoundingClientRect().bottom + px(getComputedStyle(k).marginBottom))) - top;
 }
-const fits = (c) => contentHeight(c) <= room(c) + 1 && c.scrollHeight <= c.clientHeight + 1;
+const fits = (c) => contentHeight(c) <= room(c) + 2 && c.scrollHeight <= c.clientHeight + 2;
 const setZoom = (c, z) => kids(c).forEach((k) => { k.style.zoom = z >= 1 ? "" : String(z); });
 
 function reset(c){
