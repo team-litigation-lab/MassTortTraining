@@ -1,0 +1,1497 @@
+{
+ "day": 4,
+ "title": "Resolution, CMO40, Finance and Costing",
+ "subtitle": "How mass torts end and what it means for the client: negotiated and global settlements, plaintiff decisions and participation thresholds, lien resolution, distribution of settlement funds and dismissal with prejudice, trials and appeals for cases that do not settle, regulatory action, trust funds and court supervision, Case Management Order 40 and its packet (cover letter, Expert Medical Declaration, Willingness to Participate Certificate, court order and opt-in form), and the finances of resolved and lost cases.",
+ "objective": "The goal of Day 4 is to understand how mass tort cases are resolved and how the money moves when they are. Participants will learn how negotiated and global settlements work, why liens must be resolved before any client is paid, how attorney fees, case costs and liens are deducted to reach the client's net recovery, and what happens to cases that do not settle. Using Case Management Order 40 from the Taxotere MDL as a worked example, they will learn how a court order can require proof of diagnosis and how the client packet (cover letter, Expert Medical Declaration, Willingness to Participate Certificate and Opt-In Form) is assembled and checked. Finally, they will compare the financial and emotional consequences of resolved and lost cases so they can support clear, accurate client communication. (The deck has no separate Objective slide; this objective is drawn from its outline: Resolution, CMO40, Finance and Costing, Court Proceedings.)",
+ "learningOutcomes": [
+  "Describe the resolution phase and the kinds of settlement offers",
+  "Explain participation thresholds and each plaintiff's right to decide",
+  "Track and resolve liens before any money is distributed",
+  "Calculate a client's net recovery from the gross settlement",
+  "Check a CMO 40 packet: declaration, certificate and opt-in form",
+  "Explain resolved and lost cases to clients without legal or tax advice"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "The deck opens with the Legal Support Help title slides and a course outline listing the day's topics: Resolution, CMO40, Finance and Costing and Court Proceedings.",
+   "keyPoints": [
+    "Day 4 follows a mass tort to its end: settlement, payment and closure of the case.",
+    "CMO40 (Case Management Order No. 40 in the Taxotere MDL) is used as a real example of a court order that shapes how cases resolve.",
+    "Finance and Costing compares what clients receive in resolved cases with what they face in lost cases."
+   ]
+  },
+  {
+   "title": "Resolution: Settlement and Lien Resolution",
+   "start": 4,
+   "end": 12,
+   "summary": "Resolution happens when most cases have been settled or resolved through trial or other legal means; plaintiffs are compensated and the defendant can move on. Settlements are negotiated after bellwether trials or during the litigation, may be global, and give each plaintiff an individual offer. Before anyone is paid, liens must be addressed, negotiated and paid from the settlement.",
+   "keyPoints": [
+    "Negotiated settlements: the defendant (usually a company) and plaintiffs' attorneys negotiate to settle the remaining cases, often after bellwether trials.",
+    "A global settlement resolves many cases at once, usually as a lump sum allocated by injury severity, medical costs, lost income and future care needs.",
+    "Each plaintiff may receive a different offer and must decide whether to accept; some mass settlements only take effect if a set percentage of plaintiffs agree.",
+    "Medical bills, health insurance claims and Medicare/Medicaid claims must be addressed before plaintiffs receive funds; attorneys may negotiate reductions.",
+    "Lienholders are paid out of the settlement before the remaining funds go to the plaintiff."
+   ]
+  },
+  {
+   "title": "Distribution of Settlement Funds and Case Dismissal",
+   "start": 13,
+   "end": 17,
+   "summary": "Fees and costs are deducted from the settlement, liens are paid, and the remainder is distributed according to each plaintiff's injury and claim. Settled lawsuits are then dismissed with prejudice; plaintiffs who reject offers may go to trial, though most cases settle.",
+   "keyPoints": [
+    "Mass tort attorneys typically work on contingency: their fee is a percentage of the settlement, and case costs such as expert and court fees are also deducted.",
+    "Compensation may cover past and future medical bills, lost wages or income, pain and suffering, loss of earning capacity and other related damages.",
+    "Once settlements are agreed and payouts made, individual lawsuits are dismissed with prejudice, so the same claim cannot be filed again.",
+    "Plaintiffs who reject offers may proceed to trial, but most cases settle during negotiation to avoid lengthy court proceedings."
+   ]
+  },
+  {
+   "title": "Trial Resolution, Regulatory Action and Court Oversight",
+   "start": 18,
+   "end": 26,
+   "summary": "Cases that do not settle go to trial, where a verdict may favor either side and either side may appeal; once appeals are exhausted the case is closed, though settlements can still happen after appeals. Resolution may also involve regulators, court-mandated trust funds, ongoing reporting and monitoring, lien negotiation, finality and court supervision.",
+   "keyPoints": [
+    "Trials may end in a verdict for the plaintiff (with damages) or for the defendant; appeals can prolong a case until the appellate court rules.",
+    "Agencies such as the FDA or EPA may be involved; regulatory action might require a company to create a victim compensation fund.",
+    "Courts may establish trust funds to pay victims over time, especially when a defendant declares bankruptcy (for example, asbestos).",
+    "Settlements can impose ongoing obligations (recalls, updated safety information, ongoing payments) and reporting to the court or regulators.",
+    "Medical and insurance liens must be resolved before distribution; once resolved, plaintiffs cannot bring future claims for the same injury; courts often supervise the process for fairness."
+   ]
+  },
+  {
+   "title": "CMO40: Key Components and Importance",
+   "start": 27,
+   "end": 37,
+   "summary": "The deck presents CMO40 as an order that structures how mass tort cases proceed: discovery deadlines, coordination and bellwether trials, individual (not class) claims, early settlement and mediation, trial scheduling and communication protocols. It credits the order with efficiency, fairness and predictability.",
+   "keyPoints": [
+    "Discovery guidelines set deadlines for document production, depositions and interrogatories.",
+    "Case coordination often allows bellwether (test) trials that help value the remaining cases.",
+    "Unlike a class action, each mass tort plaintiff keeps a separate claim and can pursue damages based on their own circumstances.",
+    "Settlement procedures, trial-readiness deadlines and communication protocols reduce delay and keep all parties informed.",
+    "Efficiency, fairness and predictability benefit both plaintiffs and defendants."
+   ]
+  },
+  {
+   "title": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate",
+   "start": 38,
+   "end": 50,
+   "summary": "A sample client packet shows how a firm implemented CMO 40 in the Taxotere (docetaxel) MDL: a cover letter explaining that plaintiffs must obtain an expert diagnosis of permanent chemotherapy-induced alopecia (PCIA) by July 1, 2024 or face dismissal with prejudice, an Expert Medical Declaration form, and a Willingness to Participate Certificate, with slides explaining each document's purpose and impact.",
+   "keyPoints": [
+    "The declaration had to come from a qualified specialist in good standing (a general practitioner would not suffice), after an in-person exam (not telemedicine), listing every document reviewed, and be physically signed under penalty of perjury.",
+    "An Expert Medical Declaration establishes the medical basis for a claim: causation, support for damages and a precursor to expert testimony.",
+    "The Willingness to Participate Certificate records, by the plaintiff's own initials and signature, that they want to continue and understand the consequences.",
+    "Its impact: informed consent, documented agreement, streamlined cases, managed expectations, credibility, ethics and transparency, community, and support for settlement negotiations."
+   ]
+  },
+  {
+   "title": "The CMO40 Packet: Court Order and Opt-In Form",
+   "start": 51,
+   "end": 53,
+   "summary": "The first page of Case Management Order No. 40 (E.D. La.) shows it was entered on Sanofi's motion requiring proof of diagnosis and applies to 'Wave 3 Plaintiffs' whose cases have not been remanded or settled. The packet's Opt-In Form for the Taxotere Resolution Program must be submitted within 90 days of the Master Settlement Agreement and makes the election irrevocable.",
+   "keyPoints": [
+    "CMO 40 applies to Wave 3 plaintiffs: not remanded, not settled, and meeting the product-identification criteria of earlier CMOs.",
+    "The court would identify cases the mediator reported as not settled under the February 9, 2024 agreement on or before June 14, 2024.",
+    "The Opt-In Form collects claimant, attorney and signature information; signing acknowledges the claimant was fully advised and that the election is irrevocable.",
+    "An opt-in form confirms the participant knows what they are consenting to and agrees voluntarily."
+   ]
+  },
+  {
+   "title": "Finance and Costing: Resolved Cases",
+   "start": 54,
+   "end": 63,
+   "summary": "For resolved (won or settled) cases the deck breaks down the money: total, gross and net settlement, legal fees, case costs, medical liens, the client's net compensation, optional structured settlements, tax implications and long-term cost planning.",
+   "keyPoints": [
+    "Gross settlement is the total awarded; net settlement is what the client receives after deductions.",
+    "Attorney's fees are typically a contingency fee of 25% to 40%; expert fees and administrative, discovery and research costs are also case costs.",
+    "Medical liens from providers or insurers must be resolved, and negotiating them down increases the client's net.",
+    "Net compensation = settlement minus attorney fees, case costs and resolved medical liens.",
+    "Structured settlements spread payments over time; physical injury compensation may not be taxable while punitive damages may be; plan for long-term medical costs."
+   ]
+  },
+  {
+   "title": "Finance and Costing: Lost Cases",
+   "start": 64,
+   "end": 71,
+   "summary": "When a case is lost, contingency clients typically owe no attorney fee, but the fee agreement controls costs; clients may still face out-of-pocket costs, unpaid medical bills, uncompensated losses, emotional strain, appeal costs and decisions about future strategy. Transparent communication and support resources matter most. The deck closes with a thank-you slide.",
+   "keyPoints": [
+    "Contingency fee: no recovery usually means no attorney fee, but check the fee agreement for clauses about case costs.",
+    "Costs that may be billed to the client include court filing fees, expert witness fees, deposition and transcript costs, and discovery costs.",
+    "Outstanding medical expenses do not disappear after a loss, and clients lose the recovery they hoped would cover income and medical losses.",
+    "Appeals add fees and costs and are not guaranteed to succeed; firms review strategy and other possible claims.",
+    "Communicate transparently: break down any outstanding costs, discuss next steps and share emotional and financial support resources."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Resolution phase",
+   "definition": "The final stage of a mass tort, reached when most cases have been settled or resolved by trial or other legal means; plaintiffs are compensated and the defendant is freed from ongoing lawsuits."
+  },
+  {
+   "term": "Negotiated settlement",
+   "definition": "An agreement reached through negotiation between the defendant and plaintiffs' attorneys, often after bellwether trials, to resolve the remaining cases."
+  },
+  {
+   "term": "Global settlement",
+   "definition": "A settlement in which a defendant resolves a large number of cases at once, usually with a lump sum allocated among plaintiffs by injury severity, medical costs, lost income and future care needs."
+  },
+  {
+   "term": "Master Settlement Agreement (MSA)",
+   "definition": "The written agreement between the defendant and plaintiffs' counsel that sets the terms of a settlement program, including eligibility, deadlines and how awards are calculated."
+  },
+  {
+   "term": "Participation threshold",
+   "definition": "A condition in some mass settlements that a set percentage of eligible plaintiffs must agree to the terms before the settlement takes effect."
+  },
+  {
+   "term": "Opt-in form",
+   "definition": "A form a claimant signs to consent to participate in a settlement program or legal action. In the Taxotere Resolution Program it had to be filed within 90 days of the MSA, and the election was irrevocable."
+  },
+  {
+   "term": "Lien",
+   "definition": "A legal claim against the settlement proceeds by a party that paid for or provided the client's care, such as a hospital, health insurer, Medicare or Medicaid."
+  },
+  {
+   "term": "Lien resolution",
+   "definition": "Identifying every lienholder, confirming the amounts relate to the injury, negotiating reductions and paying the final amounts from the settlement before the client is paid."
+  },
+  {
+   "term": "Medicare conditional payment",
+   "definition": "A payment Medicare made for injury-related care that must be repaid from a settlement. The final repayment amount is confirmed in a final demand before funds are disbursed."
+  },
+  {
+   "term": "Contingency fee",
+   "definition": "An attorney fee that is a percentage of the recovery (commonly 25% to 40%) and is owed only if there is a recovery. The signed fee agreement sets the percentage and how costs are handled."
+  },
+  {
+   "term": "Case costs",
+   "definition": "Expenses of pursuing the case, such as court filing fees, expert witness fees, deposition and transcript costs, medical records retrieval and discovery, usually reimbursed from the recovery."
+  },
+  {
+   "term": "Gross settlement",
+   "definition": "The total amount awarded or agreed for a claimant before any deductions."
+  },
+  {
+   "term": "Net settlement (net compensation)",
+   "definition": "The amount the client actually receives after attorney fees, case costs and resolved liens are deducted from the gross settlement."
+  },
+  {
+   "term": "Closing (settlement) statement",
+   "definition": "The document showing the gross award, each deduction (fee, costs, liens) and the client's net amount, which the attorney reviews with the client before disbursement."
+  },
+  {
+   "term": "Dismissal with prejudice",
+   "definition": "A final dismissal of a lawsuit that bars the plaintiff from filing the same claim again; settled mass tort cases are dismissed this way."
+  },
+  {
+   "term": "Appeal",
+   "definition": "A request that a higher court review a trial decision. Either side may appeal; once appeals are exhausted the case is legally closed."
+  },
+  {
+   "term": "Victim compensation fund",
+   "definition": "A fund, sometimes required by regulatory action, that a company sets up to pay people harmed by its product or conduct."
+  },
+  {
+   "term": "Trust fund (bankruptcy trust)",
+   "definition": "A fund established through the courts to compensate victims over time, especially when a defendant has declared bankruptcy, as in asbestos litigation."
+  },
+  {
+   "term": "Case Management Order (CMO)",
+   "definition": "A numbered order a judge issues to manage a mass tort, setting deadlines and procedures. CMO 40 in the Taxotere MDL required Wave 3 plaintiffs to prove their diagnosis with an expert declaration."
+  },
+  {
+   "term": "Expert Medical Declaration",
+   "definition": "A formal statement by a qualified medical professional giving an opinion on a patient's condition, its cause or prognosis, used to establish the medical basis of a claim."
+  },
+  {
+   "term": "Willingness to Participate Certificate",
+   "definition": "A document the plaintiff initials and signs to confirm they have been informed of the requirements and agree to continue participating in the case or program."
+  },
+  {
+   "term": "Structured settlement",
+   "definition": "An optional arrangement that pays a settlement over time instead of as a lump sum, which may offer tax advantages and ongoing financial support."
+  },
+  {
+   "term": "Punitive damages",
+   "definition": "Damages meant to punish a defendant rather than compensate the plaintiff; unlike compensation for physical injury, they may be taxable."
+  },
+  {
+   "term": "Non-Hodgkin lymphoma (NHL)",
+   "definition": "A group of blood cancers of the lymphatic system, including diffuse large B-cell lymphoma; NHL is the injury alleged in the Roundup (glyphosate) litigation."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Legal Support Help Title Slide",
+   "text": "Title slide: the Legal Support Help logo over a faded photo of a team working around a table with laptops and tablets."
+  },
+  {
+   "n": 2,
+   "title": "Mass Tort Training - Day 4",
+   "text": "Title slide: 'Mass Tort Training Day 4' beneath the Legal Support Help logo, over a photo of a team working at a shared table."
+  },
+  {
+   "n": 3,
+   "title": "Course Outline",
+   "text": "Course Outline: Resolution; CMO40; Finance and Costing; Court Proceedings."
+  },
+  {
+   "n": 4,
+   "title": "Section Divider: Resolution",
+   "text": "Section divider: 'Resolution' (shown with a fist punching through a wall)."
+  },
+  {
+   "n": 5,
+   "title": "Resolution: Overview",
+   "text": "Overview: Resolution in mass tort cases occurs when the majority of cases have been settled or resolved through trial or other legal means. The resolution phase is the culmination of the litigation process, where plaintiffs are compensated for their injuries, and the defendant can move forward without the burden of ongoing lawsuits."
+  },
+  {
+   "n": 6,
+   "title": "Settlement: Negotiated Settlements",
+   "text": "Settlement - Negotiated Settlements: Following bellwether trials or throughout the litigation process, the defendant (typically a company) and the plaintiffs' attorneys engage in negotiations to settle the remaining cases."
+  },
+  {
+   "n": 7,
+   "title": "Settlement: Global Settlements",
+   "text": "Settlement - Global Settlements: A global settlement can occur when a defendant agrees to resolve a significant number of cases simultaneously. Typically, this entails a lump-sum payment that is allocated to plaintiffs, taking into account factors like the severity of injuries, medical costs, lost income, and future care requirements."
+  },
+  {
+   "n": 8,
+   "title": "Settlement: Settlement Offers to Individual Plaintiffs",
+   "text": "Settlement - Settlement Offers to Individual Plaintiffs: Each plaintiff may receive a different settlement offer depending on their specific case details (e.g., how severely they were affected, what kind of medical treatment they required, etc.)."
+  },
+  {
+   "n": 9,
+   "title": "Settlement: Plaintiff Decision",
+   "text": "Settlement - Plaintiff Decision: Individual plaintiffs must decide whether to accept the settlement. In some cases, mass settlements require a certain percentage of plaintiffs to agree to the terms for the settlement to take effect."
+  },
+  {
+   "n": 10,
+   "title": "Lien Resolution: Resolution of Medical Liens",
+   "text": "Lien Resolution - Resolution of Medical Liens: Before plaintiffs can receive their settlement funds, any outstanding liens (medical bills, health insurance claims, Medicare/Medicaid claims) must be addressed."
+  },
+  {
+   "n": 11,
+   "title": "Lien Resolution: Negotiation of Liens",
+   "text": "Lien Resolution - Negotiation of Liens: Plaintiffs' attorneys may negotiate with lienholders to reduce the amounts owed, maximizing the compensation their clients receive."
+  },
+  {
+   "n": 12,
+   "title": "Lien Resolution: Payment of Liens",
+   "text": "Lien Resolution - Payment of Liens: After negotiation, lienholders are paid out of the settlement amount before the remaining funds are distributed to plaintiffs."
+  },
+  {
+   "n": 13,
+   "title": "Distribution of Settlement Funds: Attorney Fees and Costs",
+   "text": "Distribution of Settlement Funds - Attorney Fees and Costs: Legal fees and case costs (such as expert witness fees, court costs, etc.) are deducted from the settlement amount. Typically, mass tort attorneys work on a contingency fee basis, meaning they take a percentage of the settlement as their fee."
+  },
+  {
+   "n": 14,
+   "title": "Distribution of Settlement Funds: Plaintiff Payouts",
+   "text": "Distribution of Settlement Funds - Plaintiff Payouts: After deducting legal fees, costs, and liens, the remaining settlement funds are distributed to individual plaintiffs based on their specific injury and claim."
+  },
+  {
+   "n": 15,
+   "title": "Distribution of Settlement Funds: Types of Compensation",
+   "text": "Distribution of Settlement Funds: In mass tort cases, plaintiffs may receive compensation for: medical bills (past and future); lost wages or income; pain and suffering; loss of earning capacity; other related damages."
+  },
+  {
+   "n": 16,
+   "title": "Case Dismissal: Finalizing Settlements",
+   "text": "Case Dismissal - Finalizing Settlements: Once settlements are agreed upon and payouts are distributed, the individual lawsuits are dismissed with prejudice, meaning plaintiffs cannot file the same claim again in the future."
+  },
+  {
+   "n": 17,
+   "title": "Case Dismissal: Court Dismissal of Remaining Cases",
+   "text": "Case Dismissal - Court Dismissal of Remaining Cases: For any plaintiffs who reject settlement offers, their cases may proceed to trial. However, most cases are settled during the negotiation phase to avoid lengthy court proceedings."
+  },
+  {
+   "n": 18,
+   "title": "Trial Resolution: If Cases Do Not Settle",
+   "text": "Trial Resolution (If Cases Do Not Settle): Unsettled Cases Go to Trial: If some plaintiffs reject settlement offers, they can continue to trial. Trials may result in a verdict either in favor of the plaintiff (with an award of damages) or the defendant. Appeals: If a trial leads to a verdict, either side may appeal the decision, potentially prolonging the case until the appellate court issues a ruling."
+  },
+  {
+   "n": 19,
+   "title": "Trial Resolution: Final Appeals and Legal Closure",
+   "text": "Trial Resolution - Final Appeals and Legal Closure: Appeal Outcomes: In some cases, plaintiffs or defendants may appeal decisions reached during trials or bellwether cases. Once appeals are exhausted, the case is considered legally closed. Post-Appeal Settlements: Sometimes, settlements are reached after appeals, particularly if one side wishes to avoid further legal battles."
+  },
+  {
+   "n": 20,
+   "title": "Regulatory Involvement",
+   "text": "Regulatory: In some cases, a mass tort resolution may involve government agencies or regulatory bodies (e.g., FDA, EPA). For instance, regulatory action might require a company to create a victim compensation fund."
+  },
+  {
+   "n": 21,
+   "title": "Court-Mandated Trust Funds",
+   "text": "Court-Mandated Trust Funds: In some cases, courts may establish trust funds to compensate victims over time, especially if the defendant declares bankruptcy (e.g., asbestos litigation cases)."
+  },
+  {
+   "n": 22,
+   "title": "Ongoing Monitoring and Reporting: Reporting and Compliance",
+   "text": "Ongoing Monitoring and Reporting - Reporting and Compliance: Depending on the settlement terms, defendants may be required to report back to the court or regulatory bodies on their compliance with the settlement or regulatory actions."
+  },
+  {
+   "n": 23,
+   "title": "Ongoing Monitoring and Reporting: Monitoring Settlement Terms",
+   "text": "Ongoing Monitoring and Reporting - Monitoring Settlement Terms: Settlements might include ongoing obligations for the defendant, such as product recalls, updated safety information, or ongoing compensation payments for long-term injuries."
+  },
+  {
+   "n": 24,
+   "title": "Lien Negotiation",
+   "text": "Lien Negotiation: Medical and insurance liens must be resolved before settlement funds can be distributed."
+  },
+  {
+   "n": 25,
+   "title": "Finality of Resolution",
+   "text": "Finality of Resolution: Once the case is resolved, plaintiffs cannot bring future claims related to the same injury."
+  },
+  {
+   "n": 26,
+   "title": "Court Supervision",
+   "text": "Court Supervision: The court often oversees the settlement and resolution process to ensure fairness, particularly in large or complex mass torts."
+  },
+  {
+   "n": 27,
+   "title": "Section Divider: CMO40",
+   "text": "Section divider: 'CMO40' (shown with a fist punching through a wall)."
+  },
+  {
+   "n": 28,
+   "title": "CMO40 Key Components: Discovery Process",
+   "text": "Key Components - Discovery Process: CMO40 typically sets clear guidelines for the discovery phase, where parties exchange evidence and information. This includes deadlines for document production, depositions, and interrogatories. The goal is to minimize delays and ensure that all parties are on the same page regarding the evidence being used."
+  },
+  {
+   "n": 29,
+   "title": "CMO40 Key Components: Case Coordination",
+   "text": "Key Components - Case Coordination: In mass torts, many plaintiffs may have similar claims against the same defendants. CMO40 outlines how these cases are coordinated, often allowing for bellwether trials. These are test cases that help gauge potential outcomes for the remaining cases, facilitating more efficient settlement discussions and trial preparations."
+  },
+  {
+   "n": 30,
+   "title": "CMO40 Key Components: Individual Lawsuits",
+   "text": "Key Components - Individual Lawsuits: Unlike class actions, where claims are combined into one lawsuit, mass torts allow each plaintiff to maintain their separate claim. CMO40 reinforces this distinction, emphasizing that each plaintiff's case is handled individually, which preserves their right to pursue specific damages based on their circumstances."
+  },
+  {
+   "n": 31,
+   "title": "CMO40 Key Components: Settlement Procedures",
+   "text": "Key Components - Settlement Procedures: CMO40 often encourages early settlement negotiations. By establishing timelines and frameworks for mediation, it aims to resolve disputes without the need for prolonged litigation. This can lead to faster compensation for plaintiffs and reduce court congestion."
+  },
+  {
+   "n": 32,
+   "title": "CMO40 Key Components: Trial Scheduling",
+   "text": "Key Components - Trial Scheduling: The order typically specifies deadlines for when cases need to be ready for trial. This includes outlining the procedures for selecting which cases will go to trial first, helping manage court resources effectively."
+  },
+  {
+   "n": 33,
+   "title": "CMO40 Key Components: Communication Protocols",
+   "text": "Key Components - Communication Protocols: Clear communication guidelines among attorneys and parties are often included to facilitate the sharing of information and minimize misunderstandings. This is crucial in mass torts, where many individuals are involved, and coordination is necessary to ensure all parties are informed."
+  },
+  {
+   "n": 34,
+   "title": "Importance of CMO40: Efficiency",
+   "text": "Importance - Efficiency: By streamlining the processes involved in mass tort cases, CMO40 helps reduce the time and resources spent on litigation, benefiting both plaintiffs and defendants."
+  },
+  {
+   "n": 35,
+   "title": "Importance of CMO40: Fairness",
+   "text": "Importance - Fairness: It ensures that each plaintiff's case is treated fairly while still allowing for the collective management of similar claims. This balance is essential in protecting individual rights."
+  },
+  {
+   "n": 36,
+   "title": "Importance of CMO40: Predictability",
+   "text": "Importance - Predictability: By establishing clear timelines and procedures, CMO40 provides predictability for all parties involved, making it easier for plaintiffs to understand what to expect throughout the litigation process."
+  },
+  {
+   "n": 37,
+   "title": "CMO40 Summary",
+   "text": "Summary: In conclusion, CMO40 is essential in navigating the complexities of mass tort litigation, facilitating the efficient resolution of individual cases while safeguarding the rights of every plaintiff."
+  },
+  {
+   "n": 38,
+   "title": "CMO40 Packet: Cover Letter",
+   "text": "CMO40 Packet - Cover Letter (a sample client letter on Bachus & Schanker letterhead dated March 13, 2024, 'RE: Case Management Order 40, and Willingness to Participate'; the recipient's name and address are placeholders). Recently, Federal Judge Jane Milazzo in the Eastern District of Louisiana issued (CMO40) Case Management Order 40. This order requires all Sanofi/Taxotere hair loss plaintiffs make an appointment with a licensed dermatologist and be officially diagnosed with \"PCIA\" otherwise known as Permanent Chemotherapy Induced Alopecia. Referencing page 2 and 3 of the CMO40 order, it states plaintiff must provide an Expert Medical Declaration Confirming Permanent Chemotherapy Induced Alopecia on Physical Examination and, if Medically Necessary, Scalp Biopsy. By July 1st, 2024, plaintiff must upload a signed expert declaration, authored by a qualified physician in good standing with his or her state licensing authority. Physical examination must be performed by an expert with appropriate specialized qualifications required to diagnose the PCIA injury and its cause (such as certain dermatologists, dermatopathologists, or potentially, certain oncologists). A general practitioner, for example, will not suffice. Furthermore, the declaration shall state that, based on the expert's physical examination of Plaintiff and review of the pertinent medical records, the expert is prepared to testify that, to a reasonable degree of medical probability, the Plaintiff has suffered permanent chemotherapy induced alopecia (\"PCIA\") as alleged in her Complaint. The expert declaration must include: (i) Certification that the physician physically examined the plaintiff in person (not via telemedicine or other remote application) as well as a description of his or her findings; (ii) Identification of all documents, including lab results, pathology reports, photographs, medical records, or physical examination reviewed; and (iii) Where the physician's normal practices would require the same to rule out other forms of alopecia, said declaration must also include the gross and microscopic pathological findings, on scalp biopsy, of the plaintiff. The medical declaration shall be physically signed by the physician under penalty of perjury. Second page: This must take place in the next few weeks to continue with the Taxotere hair loss case. If you do not get a formal diagnosis of PCIA prior to the July 1st hearing, your case will be dismissed with prejudice. While we disagree with the ruling, it is binding on all plaintiffs. We know this process has been difficult. We do really believe we are getting close to the end! Please take the enclosed Expert Medical Declaration to your dermatologist and ask them to complete and sign the form. If you have any difficulties getting the form signed, please call our office immediately and we will do what we can to assist you in accomplishing this court-ordered task. After your dermatologist has completed the enclosed Expert Medical Declaration, please return it to our office immediately by email to PFS@coloradolaw.net along with your completed and signed Willingness to Participate Certificate acknowledging your ongoing participation in the Taxotere Litigation. Enclosed is a copy of the CASE MANAGEMENT ORDER #40. Please read carefully. Should you have any questions please contact Brett Baker in client services or Mildred Mora (phone numbers shown). Best Regards, Bachus & Schanker."
+  },
+  {
+   "n": 39,
+   "title": "CMO40 Packet: Expert Medical Declaration Form",
+   "text": "CMO40 Packet - Expert Medical Declaration (form): Based on my knowledge, training, experience and education, and my in-person physical examination, the patient history and review of pertinent records, it is my medical opinion within a reasonable degree of medical probability (that medically it is more likely true than not true) that ____ (Patient Name) has permanent chemotherapy induced alopecia. Additional Comments: ___. Physician Printed Name; Physician Signature; Physician Title; Date."
+  },
+  {
+   "n": 40,
+   "title": "Expert Medical Declaration: Definition",
+   "text": "Expert Medical Declaration: An Expert Medical Declaration is a formal document prepared by a qualified medical professional that provides evidence related to a patient's condition, treatment, or prognosis. This declaration is often used in legal contexts, particularly in mass tort cases, to establish the medical basis for claims made by plaintiffs."
+  },
+  {
+   "n": 41,
+   "title": "Expert Medical Declaration: Significance in Legal Contexts",
+   "text": "Expert Medical Declaration - Significance in Legal Contexts: Establishing Causation: Demonstrates the link between the defendant's actions and the plaintiff's injuries in mass tort cases. Supporting Claims for Damages: Offers medical justification for the damages claimed, quantifying economic and non-economic losses. Expert Testimony: Serves as a precursor to expert testimony in court, where experts elaborate on findings and address questions."
+  },
+  {
+   "n": 42,
+   "title": "CMO40 Packet: Willingness to Participate Certificate Form",
+   "text": "CMO40 Packet - Willingness to Participate Certificate (form): WILLINGNESS TO PARTICIPATE CERTIFICATE. ONLY SIGN THIS SHEET IF YOU ARE WILLING TO PARTICIPATE. ___ (Initial) I am willing to continue with the Taxotere hair loss case. ___ (Initial) I understand to continue with the Taxotere hair loss case, I must be formally diagnosed with \"PCIA\" known as Permanent Chemotherapy Induced Alopecia prior to the July 1st, 2024, or my case will be dismissed with prejudice. ___ (Initial) I agree to read all instructions in CMO40 attached. Printed Plaintiff's Name; Plaintiff's Signature; Date."
+  },
+  {
+   "n": 43,
+   "title": "Willingness to Participate Certificate: Definition",
+   "text": "Willingness to Participate Certificate: A Willingness to Participate Certificate is a document that typically signifies an individual's or an organization's readiness to engage in a specific program, study, trial, or project. This certificate may be required in various contexts, such as research studies, clinical trials, or community programs. It serves to confirm that the participant has been informed of the relevant details and agrees to participate under the outlined conditions."
+  },
+  {
+   "n": 44,
+   "title": "Willingness to Participate Certificate: Role in Mass Tort Cases",
+   "text": "WTP Certificate: A Willingness to Participate Certificate plays a crucial role for several reasons in Mass Tort Cases. Its significance extends to the legal, ethical, and procedural aspects of mass tort litigation."
+  },
+  {
+   "n": 45,
+   "title": "Willingness to Participate Certificate Impact: Establishing Participant Readiness",
+   "text": "WTP - Impact - Establishing Participant Readiness: Informed Consent: The certificate ensures that individuals understand the nature of the mass tort claim, the legal processes involved, and the potential risks and benefits of participating. This is vital in cases involving medical treatments or exposure to harmful substances. Documenting Agreement: It provides documented evidence that plaintiffs are willing to participate, which can be important in future legal proceedings to demonstrate consent and understanding."
+  },
+  {
+   "n": 46,
+   "title": "Willingness to Participate Certificate Impact: Facilitating Legal Proceedings",
+   "text": "WTP - Impact - Facilitating Legal Proceedings: Streamlining Cases: In mass torts, a large number of individuals may be involved. Having a standardized certificate helps streamline the process by clearly documenting the willingness of multiple plaintiffs to join the case. Managing Expectations: The certificate helps set clear expectations about participation, responsibilities, and potential outcomes, which can be crucial for maintaining communication among plaintiffs and their attorneys."
+  },
+  {
+   "n": 47,
+   "title": "Willingness to Participate Certificate Impact: Enhancing Credibility",
+   "text": "WTP - Impact - Enhancing Credibility: Strengthening Claims: A willingness to participate certificate enhances the credibility of the plaintiffs' claims. It shows that they are not only aware of their rights but also actively engaged in seeking justice for the harm they have suffered. Defending Against Challenges: Defendants in mass tort cases often challenge the legitimacy of claims. A well-documented willingness to participate can counter such arguments, reinforcing the authenticity of the plaintiffs' positions."
+  },
+  {
+   "n": 48,
+   "title": "Willingness to Participate Certificate Impact: Ethical Considerations",
+   "text": "WTP - Impact - Ethical Considerations: Protecting Participants: The certificate demonstrates a commitment to ethical standards in research or litigation. It shows that the legal team is taking steps to ensure that participants are not coerced and fully understand what their involvement entails. Transparency: This document promotes transparency in the mass tort process, allowing plaintiffs to know exactly what they are signing up for and what implications their participation may have."
+  },
+  {
+   "n": 49,
+   "title": "Willingness to Participate Certificate Impact: Building a Supportive Community",
+   "text": "WTP - Impact - Building a Supportive Community: Fostering Solidarity: In mass tort cases, participants often share similar experiences and injuries. The process of signing a willingness to participate certificate can foster a sense of community among plaintiffs, encouraging them to support each other throughout the litigation process. Encouraging Further Participation: Seeing others commit to the case can encourage additional individuals to join, strengthening the overall case against the defendants."
+  },
+  {
+   "n": 50,
+   "title": "Willingness to Participate Certificate Impact: Documentation for Settlement Negotiations",
+   "text": "WTP - Impact - Documentation for Settlement Negotiations: Aid in Negotiations: During settlement discussions, having documented proof of participants' willingness to engage can serve as a powerful tool for attorneys to advocate for fair compensation based on the collective harm suffered. Structuring Settlements: This documentation can also help in structuring any settlement offers by demonstrating the breadth of participation and the legitimacy of the claims made by the group."
+  },
+  {
+   "n": 51,
+   "title": "CMO40 Packet: Court Order (Case Management Order No. 40)",
+   "text": "CMO40 Packet - Court Order CMO40 (first page of the order shown; the case number is redacted): UNITED STATES DISTRICT COURT, EASTERN DISTRICT OF LOUISIANA. IN RE: TAXOTERE (DOCETAXEL) PRODUCTS LIABILITY LITIGATION. THIS DOCUMENT RELATES TO: ALL CASES. CASE MANAGEMENT ORDER NO. 40. Before the Court is a Motion for Entry of an Order Requiring Proof of Diagnosis filed by Defendants sanofi-aventis U.S. LLC and Sanofi U.S. Services Inc. (collectively \"Sanofi\") (Rec. Doc. 16607). For the reasons set forth in the foregoing Order and Reasons, Sanofi's Motion is GRANTED IN PART. Accordingly, the Court enters the following Case Management Order: I. Wave 3 Plaintiffs. a. Criteria. This Order applies to all \"Wave 3 Plaintiffs.\" Wave 3 Plaintiffs are those whose cases i. have not been remanded, ii. have not settled, and iii. satisfy the eligibility criteria for transfer as set forth in Case Management Order No. 33 ¶ 3(a) (Sanofi-only Product Identification) and the exclusion criteria set forth in ¶ 4(a) (CMO 12A, Single-Manufacturer Product Identification). b. Identification of non-settling cases. On or before June 14, 2024, the Court will identify all cases the court-appointed mediator in this matter indicates were not settled in the agreement dated February 9, 2024."
+  },
+  {
+   "n": 52,
+   "title": "CMO40 Packet: Opt-In Form",
+   "text": "CMO40 Packet - Opt In Form (image): OPT-IN FORM. TAXOTERE RESOLUTION PROGRAM - NOTICE OF INTENT TO OPT IN FORM. This form applies to all Enrolled Participants who wish to participate in the Taxotere Resolution Program. This Form must be submitted within 90 days of the Parties' execution of the Master Settlement Agreement as part of the Claim Package Submission process. CLAIMANT INFORMATION: Claimant Name (Last, First, Middle). ATTORNEY INFORMATION: Attorney Name; Firm Name; Telephone Number; Email. SIGNATURE: By signing this form, I acknowledge that: 1. I have been fully advised of my rights under the Master Settlement Agreement; 2. I elect to participate in the Program and UNDERSTAND that such election is irrevocable. Signature; Date (month/day/year); Printed Name (First, MI, Last)."
+  },
+  {
+   "n": 53,
+   "title": "Opt-In Form: Definition",
+   "text": "Opt In Form: An Opt-In Form is a document used to obtain consent from individuals to participate in a program, study, mailing list, or legal action, such as a mass tort case. This form is essential for ensuring that participants are aware of what they are consenting to and that they agree to participate voluntarily."
+  },
+  {
+   "n": 54,
+   "title": "Section Divider: Finance and Costing",
+   "text": "Section divider: 'Finance and Costing' (shown with a fist punching through a wall)."
+  },
+  {
+   "n": 55,
+   "title": "Win or Lose",
+   "text": "Photo slide: 'Win' over a group of cheering business people and 'Lose' over a distressed woman holding her head, introducing the financial outcomes of resolved and lost cases."
+  },
+  {
+   "n": 56,
+   "title": "Resolved Cases: Settlement Amount",
+   "text": "Resolved Cases - Settlement Amount: Total Settlement: The agreed-upon amount during settlement negotiations. Gross vs. Net Settlement: a. Gross Settlement: Total amount awarded. b. Net Settlement: Amount received by the client after deductions."
+  },
+  {
+   "n": 57,
+   "title": "Resolved Cases: Legal Fees",
+   "text": "Resolved Cases - Legal Fees: Attorney's Fees: Typically based on a contingency fee (commonly 25%-40% of the settlement). Expert Fees: Costs associated with hiring experts (medical professionals, economists, etc.) to strengthen the case."
+  },
+  {
+   "n": 58,
+   "title": "Resolved Cases: Case Costs",
+   "text": "Resolved Cases - Case Costs: Administrative Costs: Expenses for managing the case (court filing fees, travel, document production, etc.). Discovery and Research: Costs incurred during the evidence-gathering process."
+  },
+  {
+   "n": 59,
+   "title": "Resolved Cases: Medical Liens and Bills",
+   "text": "Resolved Cases - Medical Liens and Bills: Medical Liens: Liens placed by healthcare providers or insurance companies on the settlement amount must be resolved. Negotiations: Efforts to reduce the amount of medical liens to maximize the client's net settlement."
+  },
+  {
+   "n": 60,
+   "title": "Resolved Cases: Client's Net Compensation",
+   "text": "Resolved Cases - Client's Net Compensation: Amount received after deducting attorney fees, case costs, and resolving medical liens."
+  },
+  {
+   "n": 61,
+   "title": "Resolved Cases: Structured Settlements (Optional)",
+   "text": "Resolved Cases - Structured Settlements (Optional): Payments spread over time instead of a lump sum, offering potential tax advantages and ongoing financial support."
+  },
+  {
+   "n": 62,
+   "title": "Resolved Cases: Tax Implications",
+   "text": "Resolved Cases - Tax Implications: Certain parts of the settlement may not be taxable (e.g., physical injury compensation), while others may be (e.g., punitive damages)."
+  },
+  {
+   "n": 63,
+   "title": "Resolved Cases: Long-Term Cost Management",
+   "text": "Resolved Cases - Long-Term Cost Management: Ongoing Support: Planning for long-term financial impacts, especially for ongoing medical treatments or disabilities. Future Liabilities: Awareness of potential future costs that may arise from the injury or issue."
+  },
+  {
+   "n": 64,
+   "title": "Lost Cases: Legal Fees",
+   "text": "Lost Cases - Legal Fees: Contingency Fees: If the case is lost, clients typically do not owe any attorney's fees, as most mass tort attorneys work on a contingency fee basis. However, it's essential to clarify the fee agreement beforehand, as some firms may have clauses regarding costs incurred during the case. Retainer Fees: In some cases, clients may have paid a retainer fee, which is non-refundable, even if the case is unsuccessful."
+  },
+  {
+   "n": 65,
+   "title": "Lost Cases: Case Valuation (Out-of-Pocket Expenses)",
+   "text": "Lost Cases - Case Valuation: Out-of-Pocket Expenses: Clients may be responsible for any costs incurred during the litigation process. This can include: Court Filing Fees: Fees associated with filing documents in court. Expert Witness Fees: Payments made to experts who provided testimony or reports during the case. Deposition Costs: Costs related to recording depositions, including transcriptions. Discovery Costs: Expenses incurred during the discovery process, such as document retrieval and analysis, which may be billed to the client."
+  },
+  {
+   "n": 66,
+   "title": "Lost Cases: Medical Liens and Bills",
+   "text": "Lost Cases - Medical Liens and Bills: Outstanding Medical Expenses: Clients may still be responsible for any medical expenses incurred during the litigation. If the case was related to injuries, ongoing treatment costs can continue to accumulate. Medical Liens: If medical providers placed liens on the potential recovery, those liens remain in effect even after a loss. Clients may need to negotiate these liens or face the obligation to pay."
+  },
+  {
+   "n": 67,
+   "title": "Lost Cases: Financial Impact on Clients",
+   "text": "Lost Cases - Financial Impact on Clients: Loss of Potential Recovery: A lost case means clients do not receive any financial compensation for their injuries, pain, suffering, or other damages claimed, which can lead to significant financial hardship. Uncompensated Losses: Clients may experience loss of income and ongoing medical expenses without the benefit of compensation to cover these costs."
+  },
+  {
+   "n": 68,
+   "title": "Lost Cases: Emotional and Psychological Costs",
+   "text": "Lost Cases - Emotional and Psychological Costs: Emotional Impact: Losing a case can be emotionally devastating for clients, leading to stress, anxiety, or depression. The financial burden can exacerbate these feelings. Loss of Trust in the Legal System: Clients may feel disillusioned or distrustful of the legal process or their attorneys, which can affect future legal decisions."
+  },
+  {
+   "n": 69,
+   "title": "Lost Cases: Appeals and Additional Costs",
+   "text": "Lost Cases - Appeals and Additional Costs: Consideration of Appeals: If there are grounds for an appeal, clients may incur additional legal fees and costs associated with pursuing an appellate process. This involves further legal analysis, additional documentation, and potential hearings. Financial Risk of Appeals: Clients need to assess the financial risks versus potential benefits when considering an appeal, as not all appeals result in a favorable outcome."
+  },
+  {
+   "n": 70,
+   "title": "Lost Cases: Future Legal Strategy",
+   "text": "Lost Cases - Future Legal Strategy: Reviewing Case Strategy: After a lost case, it's crucial to analyze what went wrong and how future strategies can be improved. This may involve additional costs for legal consultations or expert evaluations. Potential for Other Claims: Depending on the circumstances, there may be opportunities to pursue other claims or legal actions related to the case, which could involve additional costs."
+  },
+  {
+   "n": 71,
+   "title": "Lost Cases: Communication with Clients",
+   "text": "Lost Cases - Communication with Clients: Transparent Communication: Keeping clients informed about the financial implications of a lost case is essential. This includes a breakdown of any outstanding costs and a discussion about the next steps. Support Resources: Providing information on emotional and financial support resources can help clients cope with the aftermath of a lost case."
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Haskell File",
+  "role": "Mass tort legal assistant (VA) at Calder Whitmore Mass Tort Group",
+  "caseFile": {
+   "client": "Dale Thomas Haskell, 67, retired county road-maintenance foreman and cattle-property owner, Brenham, Texas",
+   "matter": "Roundup (glyphosate) weed killer litigation - non-Hodgkin lymphoma (diffuse large B-cell lymphoma); MDL No. 2741 (N.D. Cal.); claim package, lien resolution and projected settlement statement in a settlement program (simulated terms)",
+   "summary": "Dale Thomas Haskell, 67 (DOB 04/22/1959), is a retired county road-maintenance foreman who owns a 60-acre cattle property outside Brenham, Washington County, Texas. From 1994 to 2020 he sprayed Roundup concentrate from a backpack sprayer and a 25-gallon ATV tank along his fence lines and pastures several times a year. In February 2021 he found a lump in his neck; an excisional lymph node biopsy at Bluebonnet Regional Medical Center on 03/15/2021 confirmed diffuse large B-cell lymphoma, a type of non-Hodgkin lymphoma. His hematologist-oncologist, Dr. Priya Raman of Bluebonnet Cancer Center, treated him with six cycles of R-CHOP chemotherapy (April to August 2021); he has been in remission since and has PET scans every year. His primary care provider is Ellen Ward, FNP-C. His treatment was paid by his former employer's plan, Gulf Coast Health Plan, until he moved to Medicare in April 2024. Dale signed with the firm in June 2023 after a TV advertisement; his case was filed in the Roundup MDL (MDL No. 2741, Northern District of California). His daughter Karen is an authorized contact for scheduling only. Firm claimant ID: CW-RU-04417. Today is Thursday, December 10, 2026. A settlement program covering the firm's Roundup NHL inventory has just opened (a training simulation: its terms, amounts and deadlines are fictional). Today you will check Dale's claim packet, start lien resolution, prepare a projected settlement statement for Atty. Renata Calder and handle Dale's questions without giving legal or tax advice."
+  },
+  "activities": [
+   {
+    "id": "d4a1",
+    "title": "The Settlement Program Opens",
+    "minutes": 10,
+    "slideRefs": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     16,
+     52
+    ],
+    "brief": "It is 8:30 a.m. on Thursday, December 10, 2026. Atty. Calder has emailed the team about a new settlement program for the firm's Roundup NHL clients, and the program notice is in the shared drive. Dale Haskell has already left a voicemail. Read the exhibits, work out what the program means for Dale's file and calendar the key deadline.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Email from Atty. Calder",
+      "content": "From: Renata Calder <rcalder@calderwhitmore.example>\nTo: Roundup Team <roundup-team@calderwhitmore.example>\nCc: Marcus Bell <mbell@calderwhitmore.example>\nDate: Thursday, December 10, 2026 7:52 a.m.\nSubject: ROUNDUP | Inventory settlement program - next steps\n\nTeam,\nThe settlement program for our Roundup NHL inventory is open. It is a global resolution: one lump sum, allocated among eligible claimants on a points grid (diagnosis type, severity and treatment, age at diagnosis, documented exposure, lost income and future care). Every client will get an individual award, and every client decides for himself or herself whether to opt in.\n\nThe deal only becomes effective if at least 93% of eligible claimants opt in, so complete, accurate packets matter.\n\nPlease do NOT discuss award amounts with any client and do not tell anyone whether to opt in. I will call each client personally. Start with Dale Haskell (CW-RU-04417): his consult with me is Monday 12/14 at 10:00 a.m.\n\nRemember: no client is paid until liens are resolved.\n- RC\n\n[TRAINING SIMULATION: the settlement program, its terms, amounts and deadlines are fictional and do not describe any actual Roundup settlement.]"
+     },
+     {
+      "label": "Exhibit 2 - Program notice (excerpt)",
+      "content": "ROUNDUP NHL INVENTORY SETTLEMENT PROGRAM - NOTICE TO PARTICIPATING COUNSEL\n[TRAINING SIMULATION: the settlement program, its terms, amounts and deadlines are fictional and do not describe any actual Roundup settlement.]\n\n1. Master Settlement Agreement (MSA) executed: November 20, 2026.\n2. Opt-In: Each eligible claimant must submit a signed Notice of Intent to Opt In within 90 days of the MSA execution date as part of the Claim Package. An opt-in election is IRREVOCABLE.\n3. Claim Package contents: (a) Opt-In Form signed by the claimant; (b) Willingness to Participate Certificate initialed and signed by the claimant; (c) Physician Diagnosis Declaration (see Section 5); (d) pathology report confirming NHL; (e) proof of use.\n4. Walk-away: The MSA is void unless 93% of eligible claimants opt in.\n5. Physician Diagnosis Declaration: signed by a board-certified hematologist, oncologist or hematopathologist after an IN-PERSON examination or review of the original pathology (not via telemedicine); must list every record reviewed; must be physically signed under penalty of perjury and dated.\n6. Liens: No award will be released until counsel certifies that all health care liens (private plans, Medicare, Medicaid, providers) have been resolved or are fully held back.\n7. Dismissal: Upon payment, each claimant's action will be dismissed WITH PREJUDICE."
+     },
+     {
+      "label": "Exhibit 3 - CMS claimant record",
+      "content": "CALDER WHITMORE MASS TORT GROUP - CMS CLAIMANT RECORD\nClaimant: HASKELL, DALE THOMAS          Claimant ID: CW-RU-04417\nDOB: 04/22/1959 (age 67)                Phone: (979) 555-0163\nAddress: 2280 Old Chappell Hill Rd, Brenham, TX 77833\nEmail: dale.haskell@example.com\nLitigation: ROUNDUP (glyphosate) - NHL  Venue: MDL No. 2741 (N.D. Cal.)\nInjury: Diffuse large B-cell lymphoma (NHL), dx 03/15/2021\nExposure: Roundup concentrate, own property, 1994 - 2020\nTreating: Dr. Priya Raman, MD (Hematology/Oncology), Bluebonnet Cancer Center\n          Ellen Ward, FNP-C (Primary care), Brenham Family Clinic\nInsurance: Gulf Coast Health Plan (to 03/2024); Medicare (from 04/2024)\nAuthorized contacts: Karen Haskell (daughter) - SCHEDULING ONLY. No POA on file.\nFee agreement: signed 06/12/2023 - 35% of gross recovery (see Documents tab)\nCase stage: SETTLEMENT PROGRAM - CLAIM PACKAGE IN PROGRESS\nAssigned: Atty. Renata Calder | Case manager: Marcus Bell"
+     },
+     {
+      "label": "Exhibit 4 - Voicemail transcript (8:14 a.m.)",
+      "content": "VOICEMAIL - (979) 555-0163 - 12/10/2026 8:14 a.m. - 0:48\n\"Yeah, this is Dale Haskell. My buddy at the feed store says Roundup is finally paying everybody and he got a letter with a number on it. I didn't get any number. How much am I getting, and should I just sign up before the money runs out? Call me back. Thanks.\" "
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Atty. Calder calls the program a 'global resolution' with a lump sum allocated on a points grid. According to the training, what is a global settlement?",
+      "options": [
+       "A settlement in which one plaintiff's verdict is automatically applied to every other plaintiff",
+       "A settlement in which a defendant resolves a significant number of cases at once, usually with a lump sum allocated among plaintiffs by factors such as injury severity, medical costs, lost income and future care",
+       "A settlement that only applies to plaintiffs who live outside the United States",
+       "A class action in which all claims are merged into one lawsuit with one plaintiff"
+      ],
+      "answer": 1,
+      "explanation": "A global settlement occurs when a defendant agrees to resolve a significant number of cases simultaneously, typically with a lump sum allocated to plaintiffs based on severity of injuries, medical costs, lost income and future care requirements. Each plaintiff still receives an individual offer.",
+      "slideRef": 7
+     },
+     {
+      "type": "number",
+      "prompt": "The MSA was executed on November 20, 2026, and Opt-In Forms are due within 90 days of that date (the deadline is February 18, 2027). Counting from today, Thursday, December 10, 2026, how many calendar days remain until February 18, 2027?",
+      "answer": 70,
+      "tol": 0,
+      "unit": "",
+      "explanation": "December 10 to December 31 is 21 days, January adds 31 and February 1 to 18 adds 18: 21 + 31 + 18 = 70 days. Calendar the deadline and an internal reminder well before it, because an incomplete packet risks the claimant's participation.",
+      "slideRef": 52
+     },
+     {
+      "type": "multi",
+      "prompt": "Dale's individual award will be set on the program's grid. According to the training, which factors typically drive how much an individual plaintiff is offered? Select ALL that apply.",
+      "options": [
+       "How severely he was affected by the NHL",
+       "The kind of medical treatment he required (six cycles of R-CHOP)",
+       "Lost income",
+       "Future care requirements",
+       "How quickly he returns your phone calls",
+       "Which television advertisement brought him to the firm"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "Each plaintiff may receive a different offer depending on case details such as how severely they were affected and what treatment they required, and global settlements are allocated by severity, medical costs, lost income and future care. Responsiveness and the source of the lead are not damages factors.",
+      "slideRef": 8
+     },
+     {
+      "type": "mc",
+      "prompt": "You return Dale's call. Which reply follows the firm's rules?",
+      "who": "Dale Haskell, claimant",
+      "line": "My buddy got a letter with a number on it. What's my number, and should I just sign up before the money runs out?",
+      "options": [
+       "\"Most people in your situation get around six figures, so I'd sign up now.\"",
+       "\"I can't tell you an amount or whether to opt in - that's Atty. Calder's conversation with you, and it's set for Monday, December 14 at 10:00 a.m. The program deadline is not until February, so nothing is lost by waiting for that call. I'll note your questions for her.\"",
+       "\"Your buddy's number is probably close to yours, since everyone gets the same amount in a global settlement.\"",
+       "\"Don't sign anything - these programs are usually a bad deal.\""
+      ],
+      "answer": 1,
+      "explanation": "The VA never quotes or predicts settlement amounts and never tells a claimant whether to accept; each plaintiff makes that decision with the attorney's advice. Awards are individual, so a friend's number tells Dale nothing about his. Confirm the scheduled attorney call and log the questions.",
+      "slideRef": 9
+     },
+     {
+      "type": "order",
+      "prompt": "Put the life of Dale's claim in the program in the order the training describes resolution.",
+      "items": [
+       "Defendant and plaintiffs' attorneys negotiate a settlement for the remaining cases",
+       "Dale receives an individual offer and decides, with Atty. Calder's advice, whether to accept (opt in)",
+       "Outstanding liens (health plan, Medicare, providers) are negotiated and paid from the settlement",
+       "Attorney fees and case costs are deducted and the remaining funds are distributed to Dale",
+       "Dale's lawsuit is dismissed with prejudice"
+      ],
+      "explanation": "Settlements are negotiated, then each plaintiff decides whether to accept. Liens must be resolved and paid before plaintiffs receive funds; fees and costs are deducted and the remainder is paid out; once payouts are distributed the individual lawsuits are dismissed with prejudice.",
+      "slideRef": 12
+     },
+     {
+      "type": "mc",
+      "prompt": "The notice says the MSA is void unless 93% of eligible claimants opt in. What does that mean for the team's work?",
+      "options": [
+       "Nothing: the defendant must pay no matter how many claimants participate",
+       "It is a participation threshold: the settlement only takes effect if enough plaintiffs agree, so every eligible client must receive accurate information and a complete packet in time to make a decision (without being pressured either way)",
+       "It means the firm must opt clients in on their behalf to reach 93%",
+       "It means only 93% of each client's award will be paid"
+      ],
+      "answer": 1,
+      "explanation": "Some mass settlements require a certain percentage of plaintiffs to agree before the settlement takes effect. The team's job is accurate, complete, timely packets. The decision still belongs to each client, so no one is opted in or pressured.",
+      "slideRef": 9
+     },
+     {
+      "type": "fields",
+      "prompt": "Add a Tasks tab entry in Dale's file to follow up on his Opt-In deadline with Atty. Calder. Use the firm's Tasks format and the program deadline.",
+      "fields": [
+       {
+        "label": "Tasks tab entry",
+        "re": "^12/10/2026 - follow( - | )?up: (?=.*opt( - | )?in)(?=.*calder).+ by 02/18/2027\\.? \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/10/2026 - Follow up: Dale Haskell's signed Opt-In decision and claim package, with Atty. Calder, by 02/18/2027. (Alex)"
+       }
+      ],
+      "explanation": "Tasks entries follow `MM/DD/YYYY - Follow up: what, with whom, by MM/DD/YYYY. (your first name)`. Here the 'what' is the Opt-In decision, the 'whom' is Atty. Calder, and the 'by' date is the program deadline of 02/18/2027 (90 days after the November 20, 2026 MSA).",
+      "slideRef": 52
+     }
+    ]
+   },
+   {
+    "id": "d4a2",
+    "title": "Checking Dale's Claim Packet",
+    "minutes": 10,
+    "slideRefs": [
+     30,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     45,
+     48,
+     52,
+     53
+    ],
+    "brief": "Dale's returned packet arrived in this morning's mail scan. Before anything goes to the program, check each document against the program's requirements (modeled on the CMO 40 packet you studied), flag defects and route anything that needs a legal decision to Atty. Calder. Today's received date for file naming is 12.10.2026.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Physician Diagnosis Declaration (as returned)",
+      "content": "PHYSICIAN DIAGNOSIS DECLARATION   [TRAINING SIMULATION: the settlement program, its terms, amounts and deadlines are fictional and do not describe any actual Roundup settlement.]\nBased on my knowledge, training, experience and education, and my examination, the patient history and review of pertinent records, it is my medical opinion within a reasonable degree of medical probability (more likely true than not) that  DALE T. HASKELL  (Patient Name) has been diagnosed with non-Hodgkin lymphoma (diffuse large B-cell lymphoma).\n\nExamination: Video visit, 12/02/2026\nRecords reviewed: ______________________ (left blank)\nAdditional comments: \"Hx DLBCL 2021, in remission.\"\n\nPhysician printed name: Ellen Ward, FNP-C\nPhysician title: Family Nurse Practitioner, Brenham Family Clinic\nPhysician signature: [ink signature present]\nDate: ________ (blank)"
+     },
+     {
+      "label": "Exhibit 6 - Willingness to Participate Certificate and Opt-In Form (as returned)",
+      "content": "WILLINGNESS TO PARTICIPATE CERTIFICATE - ONLY SIGN IF YOU ARE WILLING TO PARTICIPATE\n DTH  (Initial) I am willing to continue with my Roundup NHL claim.\n ____ (Initial) I understand my claim package must include a Physician Diagnosis Declaration meeting Section 5 of the program notice, or my claim may be rejected.\n DTH  (Initial) I agree to read all program instructions attached.\nPrinted Plaintiff's Name: Dale T. Haskell    Plaintiff's Signature: [signed]    Date: 12/04/2026\n\nNOTICE OF INTENT TO OPT IN FORM\nClaimant Name - Last: Haskell  First: Dale  Middle: (blank)\nAttorney Information: (blank)   Firm Name: (blank)   Telephone/Email: (blank)\nBy signing this form, I acknowledge that: 1. I have been fully advised of my rights under the Master Settlement Agreement; 2. I elect to participate in the Program and UNDERSTAND that such election is irrevocable.\nSignature: [signed]   Date: 12/04/2026   Printed Name: Dale Haskell\n\nFirm cover letter sent 11/30/2026 (excerpt): \"Please initial and sign the Willingness to Participate Certificate now. Do NOT sign the Opt-In Form until you have spoken with Atty. Calder at your consultation.\"\nFirm convention: file name LAST, FIRST - DOCUMENT TYPE - MM.DD.YYYY (date received)."
+     },
+     {
+      "label": "Exhibit 7 - Phone call transcript (10:05 a.m.)",
+      "content": "CALL - Karen Haskell (daughter, authorized for SCHEDULING ONLY) - 12/10/2026 10:05 a.m.\nKAREN: Hi, I'm Dale's daughter. I mailed his papers back for him. Dad's hands shake a lot since the chemo, so if anything's missing, can I just initial it for him? I've been signing his checks for years.\nVA: Thank you for calling. Let me check what we have.\nKAREN: Also, Ellen at the family clinic did the doctor form over video so Dad didn't have to drive. That's fine, right?"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Compare the Physician Diagnosis Declaration (Exhibit 5) with Section 5 of the program notice and the CMO 40 requirements you studied. Which defects must be cured before it can be submitted? Select ALL that apply.",
+      "options": [
+       "It is signed by a family nurse practitioner rather than a qualified specialist (hematologist, oncologist or hematopathologist)",
+       "The examination was a video visit (telemedicine) rather than in person",
+       "The list of records reviewed is blank",
+       "The declaration is not dated",
+       "It is signed in ink",
+       "It names the patient as Dale T. Haskell"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "Like CMO 40, the program requires a qualified specialist (a general practitioner will not suffice), an in-person exam rather than telemedicine, identification of every document reviewed, and a dated declaration physically signed under penalty of perjury. The ink signature and patient name are not defects.",
+      "slideRef": 38
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you answer Karen's request?",
+      "who": "Karen Haskell, Dale's daughter",
+      "line": "Dad's hands shake a lot since the chemo, so if anything's missing, can I just initial it for him? I've been signing his checks for years.",
+      "options": [
+       "\"Sure, as long as you use his initials.\"",
+       "\"Thank you for helping him. The certificate and opt-in form have to be initialed and signed by your dad himself, because they confirm his own informed consent. There's no power of attorney on file, so I'll ask Atty. Calder how to handle it if signing is hard for him, and I'll call you about scheduling.\"",
+       "\"Yes, family members can sign anything for a claimant over 65.\"",
+       "\"Just sign his name and we'll notarize it here.\""
+      ],
+      "answer": 1,
+      "explanation": "A Willingness to Participate Certificate documents the plaintiff's own informed consent and agreement, so someone else's initials defeat its purpose. Karen is authorized only for scheduling, and whether anyone else can sign (for example under a power of attorney) is a legal question for the attorney.",
+      "slideRef": 45
+     },
+     {
+      "type": "mc",
+      "prompt": "The Opt-In Form (Exhibit 6) is signed and dated 12/04/2026, although the firm's cover letter told Dale not to sign it until his consultation with Atty. Calder on 12/14. What should you do?",
+      "options": [
+       "Submit it to the program today so Dale is counted toward the 93% threshold",
+       "Fill in the blank middle name and attorney section yourself and submit it",
+       "Do not submit it. Hold it in the Documents tab, note it, and alert Atty. Calder today, because an opt-in election is irrevocable and Dale has not yet been advised of his rights under the MSA",
+       "Shred it and mail Dale a blank form without telling anyone"
+      ],
+      "answer": 2,
+      "explanation": "The Opt-In Form states that the claimant has been fully advised of his rights and that the election is irrevocable. Dale has not had his consultation, so submitting it could lock him in without informed consent. The VA holds the form and escalates; the attorney decides how to proceed.",
+      "slideRef": 52
+     },
+     {
+      "type": "mc",
+      "prompt": "Karen asks whether the video visit with Ellen Ward 'is fine'. What is the accurate, non-advice answer?",
+      "options": [
+       "\"Yes, any licensed provider can sign it, in person or by video.\"",
+       "\"The program's instructions call for a specialist (a hematologist, oncologist or hematopathologist) and an in-person exam or pathology review rather than a video visit. I'm flagging it for Atty. Calder and Marcus so we can help arrange the right physician.\"",
+       "\"No, so your dad's case is over.\"",
+       "\"It doesn't matter who signs as long as the form is notarized.\""
+      ],
+      "answer": 1,
+      "explanation": "Repeating a written requirement is not legal advice; deciding what it means for Dale's claim is the attorney's job. CMO 40 required an in-person examination (not telemedicine) by a qualified expert, and the simulated program has the same rule, so the declaration must be redone and the issue escalated.",
+      "slideRef": 39
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps to cure the Physician Diagnosis Declaration in order.",
+      "items": [
+       "Log the defects in the Notes tab and alert Marcus and Atty. Calder",
+       "Request a new declaration appointment with Dr. Priya Raman (hematology/oncology), using Dale's current HIPAA authorization",
+       "Send Dr. Raman's office the blank declaration and the list of records to review (pathology report, treatment records)",
+       "Check the returned declaration: specialist, in-person exam, records listed, dated, physically signed",
+       "Save it with the firm's file name, add it to the claim package and update the Tasks tab"
+      ],
+      "explanation": "Document and escalate first, then get the right physician with a valid authorization, give the physician what is needed, check the result against every requirement before relying on it, and only then file and calendar. The CMO 40 cover letter followed the same pattern: take the declaration to a qualified physician, return it promptly, and call the firm with any difficulty.",
+      "slideRef": 40
+     },
+     {
+      "type": "fields",
+      "prompt": "Save Dale's Willingness to Participate Certificate (received today) in the Documents tab. Type the file name using the firm's convention.",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^haskell, dale( t\\.?| thomas)? - willingness to participate (certificate|cert\\.?) - 12\\.10\\.2026$",
+        "answer": "HASKELL, DALE - WILLINGNESS TO PARTICIPATE CERTIFICATE - 12.10.2026"
+       }
+      ],
+      "explanation": "The convention is `LAST, FIRST - DOCUMENT TYPE - MM.DD.YYYY`, using dots in the date. Name the document type plainly so anyone can find it, and save it even though one initial is missing: the defect is logged and cured separately.",
+      "slideRef": 42
+     },
+     {
+      "type": "mc",
+      "prompt": "One initial is missing on the Willingness to Participate Certificate: the line acknowledging the Physician Diagnosis Declaration requirement. Why does that line matter?",
+      "options": [
+       "It doesn't; initials are optional",
+       "It documents that Dale understands the requirement and its consequences (informed consent), which protects him and supports the credibility of his claim if it is challenged",
+       "It is only there to help the firm collect its fee",
+       "It replaces the need for a physician declaration"
+      ],
+      "answer": 1,
+      "explanation": "The certificate's impact includes informed consent (the plaintiff understands the processes, risks and benefits) and documented agreement that can later demonstrate consent and understanding. A missing acknowledgment is a gap to cure with Dale himself.",
+      "slideRef": 45
+     }
+    ]
+   },
+   {
+    "id": "d4a3",
+    "title": "Starting Lien Resolution",
+    "minutes": 10,
+    "slideRefs": [
+     10,
+     11,
+     12,
+     24,
+     59
+    ],
+    "brief": "Marcus has asked you to open the lien tracker for Dale. Three lienholders have responded. Review what they asserted, flag anything that does not belong, and handle the call from the health plan's recovery agent. You do not negotiate liens; the attorney does. You gather, check and organize.",
+    "exhibits": [
+     {
+      "label": "Exhibit 8 - Lien tracker (CMS export)",
+      "content": "LIEN TRACKER - HASKELL, DALE (CW-RU-04417) - as of 12/10/2026\n#  Lienholder                         Type            Asserted     Status\n1  Gulf Coast Health Plan             Private plan    $48,600.00   Itemization received 12/08\n2  Medicare (BCRC)                    Conditional     $12,350.00   Conditional payment letter 11/30 - NOT a final demand\n3  Bluebonnet Cancer Center           Provider        $3,200.00    Balance statement received\n                                                      ----------\n                                      TOTAL ASSERTED  $__________"
+     },
+     {
+      "label": "Exhibit 9 - Gulf Coast Health Plan itemization (excerpt)",
+      "content": "GULF COAST HEALTH PLAN - SUBROGATION ITEMIZATION - Member: HASKELL, DALE\nDate of service  Provider                         Description                         Paid\n03/15/2021       Bluebonnet Regional Med. Ctr.     Excisional lymph node biopsy          $7,900.00\n04/2021-08/2021  Bluebonnet Cancer Center          R-CHOP chemotherapy, cycles 1-6      $29,650.00\n09/14/2021       Bluebonnet Imaging                PET/CT scan                           $2,850.00\n09/14/2021       Bluebonnet Imaging                PET/CT scan                           $2,850.00\n06/05/2018       Brenham Orthopedics               Right knee arthroscopy                $6,200.00\n02/2022-03/2024  Brenham Family Clinic             Office visits                           -$850.00 (adj.)\n                                                                       TOTAL ASSERTED   $48,600.00"
+     },
+     {
+      "label": "Exhibit 10 - Phone call transcript (11:20 a.m.)",
+      "content": "CALL - Trent Moller, Subrogation Specialist, Gulf Coast Health Plan, (713) 555-0148 - 12/10/2026 11:20 a.m.\nTRENT: I'm closing out the Haskell file. Just email me his whole medical file from your system and tell me what he's settling for, and I'll finalize our number today.\nVA: Let me make sure I send you the right thing."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "number",
+      "prompt": "Complete the TOTAL ASSERTED line on the lien tracker (Exhibit 8). What is the total amount, in dollars, that the three lienholders have asserted?",
+      "answer": 64150,
+      "tol": 0,
+      "unit": "$",
+      "explanation": "$48,600 + $12,350 + $3,200 = $64,150. This is only the asserted total: before Dale can receive settlement funds, every lien must be addressed and the amounts confirmed or negotiated down.",
+      "slideRef": 10
+     },
+     {
+      "type": "multi",
+      "prompt": "Review the lien items. Which should you flag for Marcus and Atty. Calder? Select ALL that apply.",
+      "options": [
+       "The 06/05/2018 right knee arthroscopy ($6,200): it predates the 2021 diagnosis and is unrelated to NHL",
+       "The second 09/14/2021 PET/CT scan line ($2,850): it appears to be a duplicate charge",
+       "The Medicare amount: it comes from a conditional payment letter, not a final demand, so it is not yet the amount to pay",
+       "The R-CHOP chemotherapy cycles 1-6 (2021)",
+       "The 03/15/2021 excisional lymph node biopsy"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Liens should cover only injury-related care, so the unrelated knee surgery and the apparent duplicate scan are flagged for the attorney to dispute; negotiating liens down increases the client's net. The Medicare figure is conditional until a final demand is issued. The biopsy and chemotherapy are NHL treatment and belong on the lien.",
+      "slideRef": 59
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you respond to the recovery agent?",
+      "who": "Trent Moller, Gulf Coast Health Plan",
+      "line": "Just email me his whole medical file from your system and tell me what he's settling for, and I'll finalize our number today.",
+      "options": [
+       "Email him the full Medical Records tab and the projected award, since he needs it to close the file",
+       "Tell him you can't share the medical file or any settlement figure. Ask him to put the request in writing and say you'll send it to Atty. Calder, who decides what is disclosed under the authorization on file, and that the firm is requesting a corrected itemization",
+       "Hang up; health plans have no right to be paid",
+       "Give him the settlement amount verbally but not the records"
+      ],
+      "answer": 1,
+      "explanation": "Protect PHI and share only the minimum necessary, as authorized. Settlement figures are confidential and are disclosed only at the attorney's direction. The health plan's lien is real, but negotiating it is the attorney's job, so the request goes to Atty. Calder in writing.",
+      "slideRef": 11
+     },
+     {
+      "type": "mc",
+      "prompt": "Dale's award is approved before the Medicare final demand arrives. Under the training (and the program notice), when can his money be released?",
+      "options": [
+       "Immediately; liens can be dealt with later out of Dale's own pocket",
+       "Only after the liens have been addressed: negotiated, finalized and paid (or the full amount held back) from the settlement",
+       "Only after Dale's lawsuit has been tried to verdict",
+       "As soon as Dale signs a receipt"
+      ],
+      "answer": 1,
+      "explanation": "Before plaintiffs can receive settlement funds, outstanding liens (medical bills, health insurance claims, Medicare/Medicaid claims) must be addressed, and lienholders are paid from the settlement before the remainder is distributed.",
+      "slideRef": 24
+     },
+     {
+      "type": "order",
+      "prompt": "Put the lien resolution steps for Dale's file in order.",
+      "items": [
+       "Identify every potential lienholder (Gulf Coast Health Plan, Medicare, Bluebonnet Cancer Center)",
+       "Request itemized statements and Medicare's conditional payment information",
+       "Flag unrelated or duplicate charges for the attorney",
+       "Atty. Calder negotiates reductions with each lienholder",
+       "Obtain final lien amounts in writing (including Medicare's final demand)",
+       "Pay the lienholders from the settlement before Dale's net is distributed"
+      ],
+      "explanation": "You cannot negotiate what you have not identified and itemized. The attorney negotiates using the flagged disputes, the final amounts are confirmed in writing, and lienholders are paid from the settlement before the client receives the rest.",
+      "slideRef": 12
+     },
+     {
+      "type": "fields",
+      "prompt": "Write the email subject line for your written request to Gulf Coast Health Plan for a corrected, itemized lien statement.",
+      "fields": [
+       {
+        "label": "Email subject",
+        "re": "^roundup( \\(glyphosate\\))? \\| haskell, dale \\| (?=.*lien).+$",
+        "answer": "ROUNDUP | HASKELL, DALE | Corrected Itemized Lien Request"
+       }
+      ],
+      "explanation": "Email subjects follow `LITIGATION | LAST, FIRST | TOPIC`. Naming the litigation and claimant keeps the thread findable in a large inventory, and the topic says exactly what is being requested.",
+      "slideRef": 59
+     }
+    ]
+   },
+   {
+    "id": "d4a4",
+    "title": "The Projected Settlement Statement",
+    "minutes": 10,
+    "slideRefs": [
+     13,
+     14,
+     15,
+     56,
+     57,
+     58,
+     60,
+     61,
+     62
+    ],
+    "brief": "Atty. Calder wants a projected settlement statement for Monday's consultation, built from the program's estimated award for Dale's tier, the case cost ledger and Marcus's projected lien figures. A template draft has already been started. Check it against the fee agreement, correct it, and log your work.",
+    "exhibits": [
+     {
+      "label": "Exhibit 11 - Fee agreement (excerpt) and cost ledger",
+      "content": "CONTINGENCY FEE AGREEMENT - HASKELL, DALE - signed 06/12/2023\n3. Attorney's fee: thirty-five percent (35%) of the GROSS recovery, whether by settlement or verdict.\n4. Case costs: Firm advances all case costs. Costs are reimbursed from the client's share after the attorney's fee is calculated. If there is NO recovery, Client owes no attorney's fee and no reimbursement of case costs.\n\nCASE COST LEDGER - CW-RU-04417\nExpert pathology review ............ $3,900.00\nMedical records retrieval .......... $1,140.00\nFederal court filing fee ........... $405.00\nPostage / courier .................. $95.00\nTOTAL COSTS ........................ $5,540.00"
+     },
+     {
+      "label": "Exhibit 12 - Draft projected settlement statement (template)",
+      "content": "PROJECTED SETTLEMENT STATEMENT - DRAFT - HASKELL, DALE   [TRAINING SIMULATION: the settlement program, its terms, amounts and deadlines are fictional and do not describe any actual Roundup settlement.]\nEstimated gross award (program Tier B estimate) ........ $185,000.00\nLess attorney's fee (40%) .............................. ($74,000.00)\nLess case costs ........................................ ($5,540.00)\nLess liens (projected, per Marcus 12/10):\n   Gulf Coast Health Plan (after disputes/reduction) ... ($31,800.00)\n   Medicare (after disputing 2 unrelated claims) ....... ($11,980.00)\n   Bluebonnet Cancer Center ............................ ($2,400.00)\nPROJECTED NET TO CLIENT ................................ $__________\nNote from Marcus: \"Template defaults to 40% - check against the signed agreement.\" "
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "What is wrong with the attorney's fee line in the draft?",
+      "who": "Atty. Renata Calder",
+      "line": "Before I look at the numbers, is the fee line right for Dale's agreement?",
+      "options": [
+       "Nothing; 40% is within the common 25% to 40% range",
+       "It uses the template's 40% default; Dale's signed agreement sets the fee at 35% of the gross recovery, so the line must be recalculated",
+       "The fee should be calculated on the net after liens",
+       "Contingency fees are never deducted in mass torts"
+      ],
+      "answer": 1,
+      "explanation": "Contingency fees are commonly 25% to 40%, but the signed fee agreement controls. Dale's agreement says 35% of the gross recovery, so the template default must be corrected before the attorney reviews the statement with the client.",
+      "slideRef": 57
+     },
+     {
+      "type": "number",
+      "prompt": "Using Dale's fee agreement, what is the correct attorney's fee on the estimated gross award of $185,000?",
+      "answer": 64750,
+      "tol": 0,
+      "unit": "$",
+      "explanation": "35% x $185,000 = $64,750. The fee is calculated on the gross recovery, as the agreement states, and costs are reimbursed separately afterward.",
+      "slideRef": 13
+     },
+     {
+      "type": "number",
+      "prompt": "With the corrected fee, the $5,540 in case costs and the three projected liens ($31,800 + $11,980 + $2,400), what is Dale's projected net to client?",
+      "answer": 68530,
+      "tol": 0,
+      "unit": "$",
+      "explanation": "$185,000 - $64,750 (fee) - $5,540 (costs) - $31,800 - $11,980 - $2,400 (liens) = $68,530. Net compensation is what the client receives after attorney fees, case costs and resolved medical liens are deducted.",
+      "slideRef": 60
+     },
+     {
+      "type": "multi",
+      "prompt": "Which items are deducted from Dale's gross award to reach his net? Select ALL that apply.",
+      "options": [
+       "The 35% contingency fee",
+       "Reimbursed case costs (expert review, records, filing fee, postage)",
+       "Resolved health plan, Medicare and provider liens",
+       "Dale's future Medicare premiums",
+       "Dale's property taxes on the ranch",
+       "A tip for the claims administrator"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Gross minus legal fees, case costs and liens equals the net settlement distributed to the client. The client's unrelated personal expenses are not settlement deductions.",
+      "slideRef": 14
+     },
+     {
+      "type": "mc",
+      "prompt": "Dale calls back while you are working.",
+      "who": "Dale Haskell, claimant",
+      "line": "Somebody told me I'll owe the IRS half of whatever I get. Is that true?",
+      "options": [
+       "\"Yes, settlements are always taxed at 50%.\"",
+       "\"No, settlements are never taxable, so don't worry about it.\"",
+       "\"I can't give tax advice. Generally, how a settlement is taxed depends on what it pays for, and Atty. Calder can go over that on Monday. For your own situation it's a good idea to talk with a tax professional. I'll add your question to her notes.\"",
+       "\"Ask your buddy at the feed store what he's doing.\""
+      ],
+      "answer": 2,
+      "explanation": "The training notes that some parts of a settlement may not be taxable (for example, compensation for physical injury) while others may be (for example, punitive damages). Applying that to Dale is tax advice, so the VA gives no answer, routes the question to the attorney and suggests a tax professional.",
+      "slideRef": 62
+     },
+     {
+      "type": "mc",
+      "prompt": "Atty. Calder asks you to add a line to the statement's cover note explaining the structured settlement option she will mention. Which description matches the training?",
+      "options": [
+       "A required arrangement in every mass tort",
+       "An optional arrangement that pays the settlement over time instead of as a lump sum, which may offer tax advantages and ongoing financial support",
+       "A way to avoid paying liens",
+       "A loan against a future settlement"
+      ],
+      "answer": 1,
+      "explanation": "Structured settlements are optional: payments are spread over time instead of a lump sum, offering potential tax advantages and ongoing financial support. Whether one suits Dale is for the attorney and his advisers to decide.",
+      "slideRef": 61
+     },
+     {
+      "type": "fields",
+      "prompt": "Log your work in the Notes tab. Use the firm's Notes format and include the corrected projected net.",
+      "fields": [
+       {
+        "label": "Notes tab entry",
+        "re": "^12/10/2026 - (?=.*settlement statement)(?=.*68,?530).+ saved in (the )?documents tab\\.? \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/10/2026 - Prepared projected settlement statement for Atty. Calder's review; corrected fee to 35% per fee agreement; projected net to client $68,530. Saved in Documents tab. (Alex)"
+       }
+      ],
+      "explanation": "Notes follow `MM/DD/YYYY - What was done. Saved in Documents tab. (your first name)`. Recording the fee correction and the projected net leaves an audit trail for the attorney and case manager. The figure is a projection for attorney review, not a promise to the client.",
+      "slideRef": 56
+     }
+    ]
+   },
+   {
+    "id": "d4a5",
+    "title": "Dale's Questions: Rejecting, Finality and Losing",
+    "minutes": 10,
+    "slideRefs": [
+     16,
+     17,
+     18,
+     19,
+     25,
+     64,
+     65,
+     66,
+     67,
+     68,
+     71
+    ],
+    "brief": "At 3:40 p.m. Dale calls again. He is frustrated and talking about turning the program down and going to trial. Handle the call without giving advice, document it, and set up Atty. Calder's follow-up. Then prepare the closing checklist the team will use if Dale does accept.",
+    "exhibits": [
+     {
+      "label": "Exhibit 13 - Phone call transcript (3:40 p.m.)",
+      "content": "CALL - Dale Haskell - 12/10/2026 3:40 p.m.\nDALE: I've been thinking. Forget the program. I'll turn it down and take Roundup to trial like those folks on the news. And if I lose, how much am I going to owe you people? I can't afford a bill.\nDALE: And another thing: if I take the money and the lymphoma comes back in five years, can I sue them again then?\nDALE: Honestly this whole thing has me sick to my stomach. My wife says I haven't slept in a week.\nDALE: Oh, and I still owe Bluebonnet Cancer Center about $2,400 from my 2021 treatment. If there's no settlement, does that just go away?"
+     },
+     {
+      "label": "Exhibit 14 - Firm closing checklist (blank) and CMS stage list",
+      "content": "CALDER WHITMORE - SETTLED CLAIM CLOSING CHECKLIST\n[ ] Award final and settlement statement signed by client after attorney review\n[ ] Liens resolved: final amounts confirmed and paid from settlement\n[ ] Fee and costs deducted; net disbursed to client per signed statement\n[ ] Stipulation / order of dismissal WITH PREJUDICE filed\n[ ] CMS stage updated to CLOSED - SETTLED; file closed\nCMS stage options: SETTLEMENT PROGRAM - CLAIM PACKAGE IN PROGRESS | OPT-IN SUBMITTED | AWARD ISSUED | LIENS IN RESOLUTION | DISBURSED | CLOSED - SETTLED | TRIAL TRACK"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "What is the best response to Dale's first question?",
+      "who": "Dale Haskell, claimant",
+      "line": "Forget the program. I'll turn it down and go to trial. And if I lose, how much am I going to owe you people?",
+      "options": [
+       "\"Trial is a great idea; juries love these cases.\"",
+       "\"Please don't turn it down; it's the best deal you'll get.\"",
+       "\"Whether to accept is your decision, made with Atty. Calder's advice, and I'll make sure she covers trial versus the program with you on Monday. Your signed fee agreement covers what happens to fees and costs if there's no recovery, and she'll walk you through it. I'm noting all of this for her right now.\"",
+       "\"If you lose you'll owe the full 35% anyway.\""
+      ],
+      "answer": 2,
+      "explanation": "Each plaintiff decides whether to accept, and plaintiffs who reject offers may proceed to trial. The VA neither steers the decision nor interprets the agreement. Under a contingency agreement clients typically owe no fee if the case is lost, but the training stresses that the fee agreement controls, so the attorney explains it.",
+      "slideRef": 64
+     },
+     {
+      "type": "multi",
+      "prompt": "For your note to Atty. Calder, which statements accurately describe what can happen to a plaintiff who rejects a settlement offer, according to the training? Select ALL that apply.",
+      "options": [
+       "The case may proceed to trial",
+       "A trial may end in a verdict for the plaintiff (with damages) or for the defendant",
+       "Either side may appeal a verdict, which can prolong the case until the appellate court rules",
+       "Settlements are sometimes still reached after appeals",
+       "A trial is guaranteed to produce a larger award than the program",
+       "The judge automatically awards the program amount if the plaintiff loses"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "For plaintiffs who reject offers, cases may proceed to trial; verdicts can go either way, either side may appeal, and settlements can occur after appeals. Nothing about trial is guaranteed, which is why most cases settle during negotiation.",
+      "slideRef": 18
+     },
+     {
+      "type": "mc",
+      "prompt": "How should you handle Dale's question about suing again if the lymphoma returns?",
+      "who": "Dale Haskell, claimant",
+      "line": "If I take the money and the lymphoma comes back in five years, can I sue them again then?",
+      "options": [
+       "\"Sure, you can always file again later.\"",
+       "\"That's an important question, and Atty. Calder needs to answer it for you. In general, when cases are resolved through a settlement they are dismissed with prejudice, which means the same claim can't be filed again. That's exactly why she'll go over it with you before you decide.\"",
+       "\"Only if you didn't cash the check.\"",
+       "\"Don't worry about that; it never happens.\""
+      ],
+      "answer": 1,
+      "explanation": "Once settlements are agreed and payouts distributed, lawsuits are dismissed with prejudice, and resolved plaintiffs cannot bring future claims for the same injury. Stating that general rule and routing the specific question to the attorney gives accurate information without giving legal advice.",
+      "slideRef": 25
+     },
+     {
+      "type": "mc",
+      "prompt": "Dale asks whether his $2,400 balance at Bluebonnet Cancer Center 'just goes away' if there is no settlement. Which statement from the training is accurate?",
+      "options": [
+       "Yes, medical bills are cancelled automatically when a case is lost",
+       "No. Outstanding medical expenses remain the client's responsibility even if the case is lost, and the attorney should be the one to discuss how that affects him",
+       "The firm always pays the client's medical bills if the case is lost",
+       "The defendant must pay all medical bills regardless of outcome"
+      ],
+      "answer": 1,
+      "explanation": "Clients may still be responsible for medical expenses incurred during the litigation even after a loss, and liens or balances do not simply disappear. The VA notes the question for the attorney rather than advising Dale on his debt.",
+      "slideRef": 66
+     },
+     {
+      "type": "mc",
+      "prompt": "Dale says the stress has him 'sick to his stomach' and not sleeping. What does the training's guidance on client communication suggest you do?",
+      "options": [
+       "Tell him to stop worrying because he will definitely get paid",
+       "Acknowledge how stressful this is, keep him informed about next steps (his Monday call), note his concerns for Atty. Calder, and share the firm's list of emotional and financial support resources",
+       "End the call quickly; emotions are not part of the legal process",
+       "Recommend a specific medication"
+      ],
+      "answer": 1,
+      "explanation": "Litigation, especially a loss or a hard decision, can cause stress, anxiety and depression. Transparent communication about next steps and information on emotional and financial support resources help clients cope. Promising an outcome or giving medical advice is never appropriate.",
+      "slideRef": 71
+     },
+     {
+      "type": "order",
+      "prompt": "If Dale accepts, put the firm's closing checklist (Exhibit 14) in the correct order.",
+      "items": [
+       "Award final and settlement statement signed by Dale after Atty. Calder's review",
+       "Liens resolved: final amounts confirmed and paid from the settlement",
+       "Fee and costs deducted; net disbursed to Dale per the signed statement",
+       "Stipulation or order of dismissal with prejudice filed",
+       "CMS stage updated to CLOSED - SETTLED and the file closed"
+      ],
+      "explanation": "Liens are paid from the settlement before the remaining funds are distributed, and the lawsuit is dismissed with prejudice once settlements are agreed and payouts are distributed. Close the CMS record last, so the file shows every step completed.",
+      "slideRef": 16
+     },
+     {
+      "type": "fields",
+      "prompt": "Add a Tasks tab entry so Atty. Calder follows up with Dale about his questions (trial vs. program, finality, costs if he loses, the Bluebonnet balance) at or before his consultation.",
+      "fields": [
+       {
+        "label": "Tasks tab entry",
+        "re": "^12/10/2026 - follow( - | )?up: (?=.*calder).+ by 12/14/2026\\.? \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/10/2026 - Follow up: Dale Haskell's questions on rejecting the program, finality, costs if lost and the Bluebonnet balance, with Atty. Calder, by 12/14/2026. (Alex)"
+       }
+      ],
+      "explanation": "Use `MM/DD/YYYY - Follow up: what, with whom, by MM/DD/YYYY. (your first name)`. The consultation on Monday, December 14, 2026 is the natural deadline, and naming every open question means nothing is missed when the attorney calls.",
+      "slideRef": 71
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "According to the training, when does the resolution phase of a mass tort occur?",
+   "options": [
+    "As soon as the first lawsuit is filed",
+    "When the JPML first creates the MDL",
+    "When the majority of cases have been settled or resolved through trial or other legal means",
+    "Only after every plaintiff has gone to trial"
+   ],
+   "answer": 2,
+   "explanation": "Resolution occurs when the majority of cases have been settled or resolved through trial or other legal means. It is the culmination of the litigation, in which plaintiffs are compensated and the defendant can move forward.",
+   "slideRef": 5
+  },
+  {
+   "q": "A defendant agrees to resolve thousands of cases at once with a lump sum allocated among plaintiffs by injury severity, medical costs, lost income and future care. What is this called?",
+   "options": [
+    "A global settlement",
+    "A bellwether trial",
+    "A dismissal with prejudice",
+    "A structured settlement"
+   ],
+   "answer": 0,
+   "explanation": "A global settlement resolves a significant number of cases simultaneously, typically through a lump-sum payment allocated to plaintiffs by severity of injuries, medical costs, lost income and future care requirements.",
+   "slideRef": 7
+  },
+  {
+   "q": "A settlement program states it is void unless 95% of eligible plaintiffs agree. What does this illustrate?",
+   "options": [
+    "That the defendant must pay each plaintiff 95% of their damages",
+    "That attorneys may accept offers on behalf of clients",
+    "That 5% of plaintiffs will automatically go to trial",
+    "That some mass settlements require a certain percentage of plaintiffs to agree before the settlement takes effect"
+   ],
+   "answer": 3,
+   "explanation": "Individual plaintiffs must decide whether to accept, and in some cases mass settlements require a certain percentage of plaintiffs to agree to the terms for the settlement to take effect.",
+   "slideRef": 9
+  },
+  {
+   "q": "A claimant's award is approved, but Medicare and her health plan have open claims. What must happen before she receives her settlement funds?",
+   "options": [
+    "Nothing; liens are the client's personal problem",
+    "The outstanding liens must be addressed, and lienholders are paid out of the settlement before the remainder is distributed",
+    "Her case must be tried to verdict",
+    "She must sign a new retainer"
+   ],
+   "answer": 1,
+   "explanation": "Before plaintiffs receive settlement funds, outstanding liens (medical bills, health insurance claims, Medicare/Medicaid claims) must be addressed. After negotiation, lienholders are paid from the settlement before the remaining funds are distributed.",
+   "slideRef": 10
+  },
+  {
+   "q": "How are attorneys typically paid in mass tort cases, according to the training?",
+   "options": [
+    "By the hour, billed monthly to the client",
+    "A flat fee paid at intake",
+    "On a contingency fee basis: a percentage of the settlement, with case costs also deducted from the settlement",
+    "By the defendant directly, regardless of outcome"
+   ],
+   "answer": 2,
+   "explanation": "Mass tort attorneys typically work on contingency, taking a percentage of the settlement as their fee, and legal fees and case costs such as expert witness and court fees are deducted from the settlement amount.",
+   "slideRef": 13
+  },
+  {
+   "q": "After a settlement is agreed and the client is paid, her lawsuit is 'dismissed with prejudice.' What does that mean?",
+   "options": [
+    "She cannot file the same claim again in the future",
+    "The judge was biased against her",
+    "She can refile within one year",
+    "The case is paused until the next bellwether"
+   ],
+   "answer": 0,
+   "explanation": "Once settlements are agreed and payouts distributed, individual lawsuits are dismissed with prejudice, meaning plaintiffs cannot file the same claim again. This is the finality of resolution.",
+   "slideRef": 16
+  },
+  {
+   "q": "A plaintiff rejects his settlement offer. Which outcome does the training describe?",
+   "options": [
+    "His case is automatically dismissed with prejudice",
+    "He is paid the average award anyway",
+    "He must join a class action",
+    "His case may proceed to trial, where the verdict may favor either side and either side may appeal"
+   ],
+   "answer": 3,
+   "explanation": "Plaintiffs who reject settlement offers can continue to trial. Trials may end in a verdict for the plaintiff (with damages) or the defendant, and either side may appeal, which can prolong the case until the appellate court rules.",
+   "slideRef": 18
+  },
+  {
+   "q": "According to the training, when might a court establish a trust fund to compensate victims over time?",
+   "options": [
+    "Whenever a plaintiff requests a structured settlement",
+    "Especially when the defendant declares bankruptcy, as in asbestos litigation",
+    "Only when the FDA orders a recall",
+    "Only for cases with fewer than ten plaintiffs"
+   ],
+   "answer": 1,
+   "explanation": "Courts may establish trust funds to compensate victims over time, especially if the defendant declares bankruptcy. Asbestos litigation is the classic example.",
+   "slideRef": 21
+  },
+  {
+   "q": "Which is an example of an ongoing settlement obligation that a defendant might have to monitor and report on?",
+   "options": [
+    "Paying the plaintiffs' attorneys' hourly rates",
+    "Selecting bellwether cases",
+    "Product recalls, updated safety information or ongoing compensation payments for long-term injuries",
+    "Filing each plaintiff's fact sheet"
+   ],
+   "answer": 2,
+   "explanation": "Settlements might include ongoing obligations for the defendant, such as product recalls, updated safety information or ongoing compensation for long-term injuries, and defendants may have to report compliance to the court or regulators.",
+   "slideRef": 23
+  },
+  {
+   "q": "How does the training describe the role of bellwether trials in coordinating mass tort cases?",
+   "options": [
+    "They are test cases that help gauge potential outcomes for the remaining cases, making settlement discussions and trial preparation more efficient",
+    "They are the trials of the plaintiffs with the largest damages only",
+    "They decide every remaining case automatically",
+    "They replace the need for discovery"
+   ],
+   "answer": 0,
+   "explanation": "Coordination often allows for bellwether trials: test cases that help gauge potential outcomes for the remaining cases and make settlement discussions and trial preparation more efficient.",
+   "slideRef": 29
+  },
+  {
+   "q": "How does a mass tort differ from a class action, as the training explains it?",
+   "options": [
+    "Mass torts have only one plaintiff",
+    "In a mass tort, all claims are combined into one lawsuit",
+    "Class actions always pay more",
+    "In a mass tort each plaintiff keeps a separate claim, preserving the right to pursue damages based on their own circumstances"
+   ],
+   "answer": 3,
+   "explanation": "Unlike class actions, where claims are combined into one lawsuit, mass torts let each plaintiff maintain a separate claim, and each case is handled individually.",
+   "slideRef": 30
+  },
+  {
+   "q": "In the CMO 40 cover letter (Taxotere MDL), which physician would NOT suffice to sign the Expert Medical Declaration confirming permanent chemotherapy-induced alopecia?",
+   "options": [
+    "A board-certified dermatologist",
+    "A general practitioner",
+    "A dermatopathologist",
+    "A qualified oncologist with the appropriate specialized qualifications"
+   ],
+   "answer": 1,
+   "explanation": "The exam had to be performed by an expert with the specialized qualifications to diagnose PCIA and its cause, such as certain dermatologists, dermatopathologists or possibly oncologists. The letter states that a general practitioner will not suffice.",
+   "slideRef": 38
+  },
+  {
+   "q": "Under CMO 40, which declaration would be defective?",
+   "options": [
+    "One physically signed by the physician under penalty of perjury",
+    "One that lists the pathology reports and photographs the physician reviewed",
+    "One based on a telemedicine (video) examination of the plaintiff",
+    "One that includes scalp biopsy findings where the physician's normal practice requires them"
+   ],
+   "answer": 2,
+   "explanation": "The declaration had to certify that the physician examined the plaintiff in person (not via telemedicine or another remote application), identify all documents reviewed, include biopsy findings where normal practice required them, and be physically signed under penalty of perjury.",
+   "slideRef": 38
+  },
+  {
+   "q": "Which is a significance of an Expert Medical Declaration in a mass tort case, according to the training?",
+   "options": [
+    "Establishing causation: it demonstrates the link between the defendant's actions and the plaintiff's injuries",
+    "It replaces the need for the plaintiff's signature",
+    "It determines the attorney's fee percentage",
+    "It dismisses the case with prejudice"
+   ],
+   "answer": 0,
+   "explanation": "An Expert Medical Declaration helps establish causation, supports damages claims by quantifying economic and non-economic losses, and serves as a precursor to expert testimony.",
+   "slideRef": 41
+  },
+  {
+   "q": "Why do firms collect a Willingness to Participate Certificate from each plaintiff?",
+   "options": [
+    "To transfer the case to a different court",
+    "To calculate the client's lien amounts",
+    "To let a family member sign on the client's behalf",
+    "To document the plaintiff's informed consent and agreement to continue, which can later demonstrate consent and understanding"
+   ],
+   "answer": 3,
+   "explanation": "The certificate ensures plaintiffs understand the claim, the processes and the risks and benefits (informed consent), and gives documented evidence of their willingness to participate. That is why the plaintiff must initial and sign it personally.",
+   "slideRef": 45
+  },
+  {
+   "q": "The Taxotere Resolution Program Opt-In Form had to be submitted within how long, and what did signing it mean?",
+   "options": [
+    "Within 30 days of the verdict; the election could be withdrawn at any time",
+    "Within 90 days of the parties' execution of the Master Settlement Agreement; the election to participate is irrevocable",
+    "Within one year of diagnosis; the form only requested information",
+    "At any time before trial; signing made the attorney the claimant"
+   ],
+   "answer": 1,
+   "explanation": "The form applied to enrolled participants, had to be submitted within 90 days of the MSA's execution as part of the claim package, and the claimant acknowledged being fully advised and that the election is irrevocable.",
+   "slideRef": 52
+  },
+  {
+   "q": "A client's case settles for $200,000. After the fee, costs and liens, she receives $96,000. Which terms describe these two figures?",
+   "options": [
+    "$200,000 is the net settlement; $96,000 is the gross settlement",
+    "Both are the gross settlement",
+    "$200,000 is the gross settlement; $96,000 is the net settlement",
+    "$96,000 is the attorney's fee"
+   ],
+   "answer": 2,
+   "explanation": "The gross settlement is the total amount awarded; the net settlement is the amount the client receives after deductions such as attorney fees, case costs and liens.",
+   "slideRef": 56
+  },
+  {
+   "q": "What contingency fee range does the training give as common in mass tort cases?",
+   "options": [
+    "25% to 40% of the settlement",
+    "5% to 10% of the settlement",
+    "50% to 60% of the settlement",
+    "A flat $5,000 per case"
+   ],
+   "answer": 0,
+   "explanation": "Attorney's fees are typically a contingency fee, commonly 25% to 40% of the settlement. The client's signed fee agreement sets the actual percentage.",
+   "slideRef": 57
+  },
+  {
+   "q": "According to the training's slide on tax implications, which part of a settlement may be taxable?",
+   "options": [
+    "Compensation for physical injury",
+    "Reimbursement of past medical bills for the physical injury",
+    "None; settlements are never taxable",
+    "Punitive damages"
+   ],
+   "answer": 3,
+   "explanation": "Certain parts of a settlement may not be taxable (for example, physical injury compensation), while others may be (for example, punitive damages). The VA passes tax questions to the attorney and the client's own tax professional.",
+   "slideRef": 62
+  },
+  {
+   "q": "A client on a standard contingency fee agreement loses at trial. What does the training say about attorney's fees?",
+   "options": [
+    "The client owes the full contingency percentage of the amount demanded",
+    "The client typically owes no attorney's fee, but the fee agreement should be checked because some firms have clauses about case costs",
+    "The client owes the defendant's attorney's fees",
+    "The client owes double fees if they appeal"
+   ],
+   "answer": 1,
+   "explanation": "If the case is lost, clients typically do not owe attorney's fees under a contingency agreement, but it is essential to clarify the fee agreement beforehand because some firms have clauses about costs incurred during the case.",
+   "slideRef": 64
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Write a short status memo (email) to Atty. Calder on Dale Haskell's claim package before his Monday, December 14 consultation. Cover the Opt-In deadline, every defect you found in the packet, what you did about each, and what needs her decision.",
+   "modelAnswer": "Subject: ROUNDUP | HASKELL, DALE | Claim package status before 12/14 consult. Atty. Calder, here is where Dale Haskell's (CW-RU-04417) claim package stands. The Opt-In deadline is 02/18/2027, 90 days after the 11/20/2026 MSA, which leaves 70 days from today; it is calendared in the Tasks tab. Three items need attention. (1) Opt-In Form: Dale signed and dated it 12/04/2026, before his consultation and against our cover-letter instructions. Because the election is irrevocable and he has not yet been advised of his rights, I have NOT submitted it. It is saved in the Documents tab; the middle name and attorney section are also blank. Please advise how you want to handle it after Monday. (2) Physician Diagnosis Declaration: it was signed by Ellen Ward, FNP-C, after a video visit, with the records-reviewed list blank and no date. The program, like CMO 40, requires a qualified specialist, an in-person exam or pathology review, every record reviewed listed, and a dated wet signature under penalty of perjury. I am asking Dr. Priya Raman's office (hematology/oncology) for an appointment under Dale's current HIPAA authorization and will check the new declaration against every requirement. (3) Willingness to Participate Certificate: one initial is missing (the declaration acknowledgment). Karen Haskell offered to initial for him because of his tremor; I told her it must be Dale's own initials and signature, since she is authorized for scheduling only and there is no POA on file. Please let me know if you want to explore an accommodation. Dale's questions for you are in the Notes tab (amount, trial vs. program, finality, taxes, the Bluebonnet balance). I gave no amounts or advice. Liens: total asserted $64,150; disputes flagged on Gulf Coast (2018 knee surgery, duplicate PET scan) and Medicare is still conditional. The projected settlement statement (fee corrected to 35%, projected net $68,530) is in the Documents tab for your review.",
+   "rubric": [
+    "States the Opt-In deadline correctly (02/18/2027, 90 days from the 11/20/2026 MSA, 70 days from 12/10/2026) and that it is calendared",
+    "Identifies the prematurely signed, irrevocable Opt-In Form, does not submit it, and asks for the attorney's decision",
+    "Lists the declaration defects (non-specialist FNP, video exam, blank records list, undated) and the cure plan with a qualified specialist and a valid HIPAA authorization",
+    "Handles the missing WTP initial correctly (only Dale signs; Karen is scheduling-only with no POA), uses the firm's subject format, and confirms no amounts or advice were given to the client"
+   ],
+   "slideRef": 39
+  },
+  {
+   "prompt": "Dale emails you after seeing a draft number from another client: 'If the award is $185,000, why would I get so much less? And can I just skip paying the insurance back?' Write your reply to Dale. Do not quote his projected figures or give legal or tax advice.",
+   "modelAnswer": "Subject: ROUNDUP | HASKELL, DALE | Your settlement questions. Hi Mr. Haskell, thank you for your email. These are good questions, and Atty. Calder will go through your projected settlement statement line by line with you at your consultation on Monday, December 14 at 10:00 a.m. I'm not able to discuss amounts or give legal or tax advice, but I can explain in general how a settlement statement works. The award is the gross amount. Several things come out of it before the client receives the net amount: the attorney's fee set in the fee agreement you signed in 2023, the case costs the firm advanced for your claim (such as the expert review, medical records and filing fee), and any liens. A lien is a claim by someone who paid for your injury-related care, such as your former health plan, Medicare or a treating provider. Liens have to be resolved before any settlement money can be paid out; the program requires this too. The firm works to make sure only charges related to your lymphoma are included and to reduce what is owed where possible, which increases what you receive. Whether and how each lien is paid is something Atty. Calder will explain, so please bring this question to Monday's call. I have added your questions to her notes. If you have more questions before then, please call me. Best regards.",
+   "rubric": [
+    "Does not quote Dale's projected award, deductions or net, and does not promise an outcome or give legal or tax advice",
+    "Correctly explains gross vs. net and the three categories of deduction: the contingency fee under his signed agreement, case costs and liens",
+    "Explains that liens must be resolved before funds are distributed and that unrelated charges are disputed or reduced to increase the client's net, without telling him he can skip repayment",
+    "Routes the questions to Atty. Calder (Monday 12/14 consultation), logs them, and uses the firm's email subject format and a professional, empathetic tone"
+   ],
+   "slideRef": 60
+  }
+ ]
+}

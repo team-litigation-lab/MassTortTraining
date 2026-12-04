@@ -1,53 +1,46 @@
-# LSH Business Law Track
+# LSH Mass Tort Track
 
-Business Law Training (5 days) runs on the standard LSH course engine, in the same format as the Real Estate Law, Family Law, CM and EA / PA courses:
-- the Elite dashboard design;
-- big and bold type (`css/bl-bold.css`);
+Mass Tort Training (5 days) runs on the standard LSH course engine, in the same format as the Business Law, Real Estate Law, Family Law, CM and EA / PA courses:
+- the Elite dashboard, restyled to the **LSH Nexus** design standard (`css/lsh-nexus.css`, visual layer only: navy `#1A2238`, gold `#E8B84B → #D49A2A`, Plus Jakarta Sans, Merriweather hero titles);
+- big and bold type (`css/mt-bold.css`);
+- **one screen, no scrolling**: every panel's content is fitted to its panel, and a long work document is paged instead of scrolled (`js/mt-fit.js`, `css/mt-fit.css`);
 - the standard EA PA Scorecard and Admin shell;
 - standard routing: trainees sign in once on the LSH Training Portal and open the course from there.
 
-Inside the course, a trainee goes from the Day cards to the day's **Before you start** objectives page, then through the day's steps one at a time. Each slide of the deck is a step, followed by the Practice Lab, the Knowledge Check and the Handouts. The course also has Presenter view with speaker's notes, the 🏅 Scorecard and the Admin batch scorecard.
+Inside the course, a trainee goes from the Day cards to the day's **Before you start** objectives page, then through the day's steps one at a time: each slide of the deck, the Practice Lab, the Knowledge Check and the Handouts. The course also has Presenter view with speaker's notes, the 🏅 Scorecard and the Admin batch scorecard.
 
-| Day | Title | Slides | Practice Lab |
+| Day | Title | Slides | Practice Lab (litigation) |
 |---|---|---|---|
-| 1 | Business Law Foundations and Legal Assistant Responsibilities | 94 | The Thornquist File |
-| 2 | Entity Formation, Governance & Intellectual Property | 108 | The Lindqvist File |
-| 3 | Contracts, Transactions & Bankruptcy | 111 | The Takahara File |
-| 4 | Business Litigation, Compliance & Mergers | 106 | The Valdivia File |
-| 5 | Legal Tech, Case Management & Certification | 102 | The Halvorsen File |
+| 1 | Mass Tort Foundations, Case Types and Funding | 71 | The Tolliver File (Camp Lejeune) |
+| 2 | Mass Tort Characteristics, Documents That Matter, the Plaintiff Fact Sheet, Bellwether Trials and MDL | 75 | The Prescott File (Hair Relaxer MDL) |
+| 3 | Mass Tort Case Structure, Progression and Court Proceedings | 70 | The Haskins File (Philips CPAP MDL) |
+| 4 | Resolution, CMO40, Finance and Costing | 71 | The Haskell File (Roundup MDL) |
+| 5 | Cases Involving Death, Lost Cases, Appeals and Sample Mass Torts | 81 | The Pruitt File (Paragard MDL) |
 
-- **Practice Lab:** each day has 5 activities on one client file at the fictional Ashford Business Law Group in Los Angeles, supervised by Atty. Victoria Ashford. Each activity takes about 10 minutes and mixes single-choice, select-all and ordering tasks. The lab is scored out of 100.
+The closing "Thank you" slides are left out of the day decks: each day goes on to its Practice Lab and Knowledge Check.
+
+- **📚 Case Digests:** a separate card on the dashboard (beside 🧰 Know Your Tools) with a dropdown of all 20 case digests, grouped by kind. Picking one opens the Case Digest Library on one screen: the case's facts and its sections on the left, the digest's slides on the right (← → keys, the arrows, or a click on either half of the slide). Each trainee's furthest slide per digest is saved, so ✓ marks follow them. Slides: `digests/<slug>/NN.webp`; facts: `content/digests.json`.
+- **🗂 Practice Lab, the case desk:** each day is a full shift on one claimant file at the fictional Calder Whitmore Mass Tort Group in Houston, supervised by Atty. Renata Calder. The left side is the claimant's file in the CMS with the task brief and the work documents in tabs (emails, call transcripts, CMS records, medical and pharmacy records, orders, logs); the right side is the task, with a shift clock. Tasks mix decisions, select-all, ordering, typed CMS entries / file names / email subjects (checked against the firm's conventions), date and deadline math, and calls where a claimant, provider or the attorney speaks to you. Five tasks of about 10 minutes, scored out of 100.
 - **Knowledge Check:** each day has 20 questions, with feedback on every answer, scored out of 100. The pass mark is 80 on every graded piece.
-- **Legal review:** the slides have not been corrected yet; every day's `updates` is empty. Where a slide is wrong or outdated, the Practice Lab and Knowledge Check test the current California or federal rule. To correct a slide in the deck, use the slide-correction steps below.
+- **Legal review:** the slides have not been corrected; every day's `updates` is empty. Where a slide is wrong or outdated, the Practice Lab and Knowledge Check test the current rule. Slides flagged for correction: Day 1 slides 26, 43, 52; Day 2 slides 6, 26, 37, 68, 71–72; Day 3 slides 40–42; Day 4 slides 28–37, 64–66; Day 5 slides 20, 49, 53, 64, 72, 74.
 
 ## Edit content
-Each day lives in `content/dayN.json`, which holds:
-- the slide text and sections;
-- the objectives (`learningOutcomes`);
-- the legal `updates`;
-- `practiceLab` and `knowledgeCheck`.
+Each day lives in `content/dayN.json` (slides, sections, `learningOutcomes`, `updates`, `practiceLab`, `knowledgeCheck`, `takeaways`). A Practice Lab task is `mc`, `multi`, `order`, `fields` (typed answers, each with a `re` rule and a model `answer`) or `number` (`answer`, `tol`, `unit`); any task can carry `who` + `line` (someone speaking to the trainee). After any edit, rebuild:
 
-After any edit, rebuild:
+    python3 scripts/build_course.py        # validates every day (counts, answer indexes, slide refs, each typed answer against its own rule)
+    python3 tools/build_platform.py        # writes decks/mt-dayN, handouts, js/cs-course.js, js/mt-practice.js, js/mt-digests-data.js, js/cs-decks.js
 
-    python3 scripts/build_course.py        # validates every day (counts, answer indexes, slide references, archived originals)
-    python3 tools/build_platform.py        # writes decks/bl-dayN, handouts, js/cs-course.js, js/bl-practice.js, js/cs-decks.js
-
-Use `--no-images` to skip re-encoding the slide images and the PDF handouts when only text changed.
-
-## Slide corrections
-- **Corrections:** `content/slide_revisions/dayN.json`. Each entry is a set of text patches drawn over the original slide.
-- **Originals:** `assets/slides/original/dayN/K.webp` is the untouched copy of each corrected slide (never edited). Re-rendering creates it.
-- **Re-render:** `python3 tools/revise_slides.py [N:K ...]`. This needs Node with Playwright, plus Pillow. Then add the change to the day's `updates` and run `tools/build_platform.py`.
+Use `--no-images` to skip re-encoding the slide images and the PDF handouts when only text changed. To add a case digest, put its slides in `digests/<slug>/01.webp …` (1280×720) and its facts in `content/digests.json`, then rebuild.
 
 ## Hosting
-- **Worker:** the Cloudflare Worker is `businesslawtraining` (`wrangler.json`). Workers Builds deploys every push to `main`.
-- **Storage:** the shared `LSH_KV` namespace, under the `bl:` prefix.
-- **Portal tickets:** only tickets for the Portal topic `BUSINESS LAW` are accepted.
+- **Worker:** the Cloudflare Worker is `masstorttraining` (`wrangler.json`). Workers Builds deploys every push to `main`.
+- **Storage:** the shared `LSH_KV` namespace, under the `mt:` prefix.
+- **Portal tickets:** only tickets for the Portal topic `MASS TORT` are accepted.
 - **Secrets on the Worker:** `MASTER_ADMIN_PASSWORD`, and `PORTAL_SSO_SECRET` (the same value the Training Portal signs its tickets with).
-- **The Portal side:** the Training Portal needs this course in its LSH Academy Index, pointing at the Worker's address.
+- **The Portal side:** the Training Portal needs this course in its LSH Academy Index (topic `MASS TORT`, id `mt`, prefix `mt:`), pointing at the Worker's address.
 
 ## Checks
-`.github/workflows/checks.yml` runs the site check, the SSO rules, a Worker dry-run build and the browser smoke, fit and contrast tests. To run them locally, start a fresh server for each run (it keeps trainee records in memory):
+`.github/workflows/checks.yml` runs the site check, the SSO rules, a Worker dry-run build and the browser smoke, fit, contrast, library (Case Digests and the case desk) and no-scroll tests. To run them locally, start a fresh server for each run (it keeps trainee records in memory):
 
     MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal node .github/scripts/server.mjs 8787 &
     node .github/scripts/smoke.cjs http://localhost:8787/

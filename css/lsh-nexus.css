@@ -1,0 +1,142 @@
+/* ============================================================
+   🎨 LSH Nexus design standard: visual layer only, loaded last.
+   Brand tokens (midnight navy #1A2238 / #1E2742, slate navy #253052 / #2B3654, gold #E8B84B → #D49A2A,
+   LSH burnt orange #D97724, canvas #F4F6F9), Plus Jakarta Sans for UI and reading copy, Merriweather for the
+   hero workshop title and Knowledge Check titles, JetBrains Mono / tabular numerals for counters and scores.
+   Radii: 14px outer cards, 12px lesson / directory cards, 8px inner bars and fields, pills 9999px.
+   No routes, ids, handlers, storage keys or scoring are touched here: only colour, type, radius and spacing.
+   ============================================================ */
+html:root:root:root{
+  --nx-navy:#1A2238; --nx-navy-2:#1E2742; --nx-slate:#253052; --nx-slate-2:#2B3654;
+  --nx-gold:#E8B84B; --nx-gold-2:#E5A93B; --nx-gold-grad:linear-gradient(135deg,#E8B84B 0%,#D49A2A 100%);
+  --nx-orange:#D97724; --nx-canvas:#F4F6F9; --nx-line:#E2E8F0; --nx-head:#1A2238; --nx-body:#1E293B; --nx-muted:#64748B;
+  --nx-sans:'Plus Jakarta Sans','Inter',system-ui,sans-serif; --nx-serif:'Merriweather',Georgia,serif;
+  --nx-mono:'JetBrains Mono','IBM Plex Mono',ui-monospace,monospace;
+  /* the engine's own tokens, mapped onto the Nexus palette */
+  --navy:#1A2238 !important; --navy-deep:#141A2C !important; --navy-soft:#253052 !important;
+  --dk-navy:#1A2238 !important; --dk-navy-2:#253052 !important; --dk-gold:#E5A93B !important; --dk-gold-soft:#F3D58E !important;
+  --dk-mono:var(--nx-mono) !important;
+  --gold:linear-gradient(135deg,#E8B84B 0%,#D49A2A 100%) !important; --gold-hover:linear-gradient(135deg,#F0C665 0%,#DDA537 100%) !important;
+  --gold-ink:#1A2238 !important; --btn-gold:linear-gradient(135deg,#E8B84B 0%,#D49A2A 100%) !important; --btn-gold-ink:#1A2238 !important;
+  --orange:#D97724 !important; --bg:#F4F6F9 !important; --line:#E2E8F0 !important; --ink:#1E293B !important;
+  --font-ui:'Plus Jakarta Sans','Inter',system-ui,sans-serif !important;
+}
+html:root body:not(#a):not(#b):not(#c){background-color:#F4F6F9 !important;font-family:var(--nx-sans) !important;}
+html:root body:not(#a):not(#b):not(#c) :is(button,input,select,textarea){font-family:var(--nx-sans) !important;}
+/* the U.S. flag watermark stays, washed back to a soft blue-slate tint (~13%) */
+html:root body:not(#a):not(#b):not(#c)::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:rgba(244,246,249,.55);}
+html:root body:not(#a):not(#b):not(#c) #app{position:relative;z-index:1;}
+.mono,.step-count,.px-head .mono,.dg-prog .mono,.stat .num,.lsc-score,.completion-ribbon{font-variant-numeric:tabular-nums;}
+
+/* ---------- top bar: navy, gold track title, a dark pill dock with a gold active tab ---------- */
+html:root body:not(#a):not(#b):not(#c) .topbar{background:#1A2238 !important;border-bottom:1px solid rgba(255,255,255,.12) !important;}
+html:root body:not(#a):not(#b):not(#c) .topbar::before{display:none !important;}
+html:root body:not(#a):not(#b):not(#c) .topbar-inner{min-height:56px !important;padding-top:6px !important;padding-bottom:6px !important;}
+html:root body:not(#a):not(#b):not(#c) .topbar .brand{gap:14px !important;}
+html:root body:not(#a):not(#b):not(#c) .topbar .brand-text b{font-family:var(--nx-sans) !important;font-weight:800 !important;letter-spacing:.08em !important;font-size:15px !important;
+  background:none !important;-webkit-text-fill-color:#E8B84B !important;color:#E8B84B !important;text-transform:uppercase !important;}
+html:root body:not(#a):not(#b):not(#c) .topbar .nav{background:rgba(255,255,255,.06) !important;border-radius:10px !important;padding:4px !important;gap:2px !important;}
+html:root body:not(#a):not(#b):not(#c) .topbar .nav button{font-family:var(--nx-sans) !important;font-weight:700 !important;font-size:13px !important;border-radius:8px !important;color:#CBD5E1 !important;background:transparent !important;border:0 !important;}
+html:root body:not(#a):not(#b):not(#c) .topbar .nav button:hover{color:#fff !important;background:rgba(255,255,255,.08) !important;}
+html:root body:not(#a):not(#b):not(#c) .topbar .nav button.active{background:var(--nx-gold-grad) !important;color:#1A2238 !important;}
+html:root body:not(#a):not(#b):not(#c) .topbar .who{color:#CBD5E1 !important;font-family:var(--nx-sans) !important;font-weight:600 !important;}
+
+/* ---------- dashboard hero: navy card, warm amber glow on the right, Merriweather title flanked by ✨ ---------- */
+html:root body:not(#a):not(#b):not(#c) main.main-dash .dash-top{background:radial-gradient(120% 140% at 100% 50%,rgba(232,184,75,.22) 0%,rgba(232,184,75,0) 45%),#1A2238 !important;
+  border-radius:14px !important;border:1px solid rgba(255,255,255,.12) !important;}
+html:root body:not(#a):not(#b):not(#c) main.main-dash .dash-top h1{font-family:var(--nx-serif) !important;font-weight:700 !important;font-size:clamp(26px,1vw + 16px,30px) !important;color:#fff !important;letter-spacing:-.01em !important;}
+html:root body:not(#a):not(#b):not(#c) main.main-dash .dash-top :is(p,.dash-sub,.dash-hero-sub){font-family:var(--nx-sans) !important;font-weight:600 !important;color:#E2E8F0 !important;}
+html:root body:not(#a):not(#b):not(#c) main.main-dash .dash-top :is(.dash-kicker,.eyebrow,.track-pill){color:#E8B84B !important;font-family:var(--nx-sans) !important;font-weight:700 !important;letter-spacing:.08em !important;}
+
+/* utility bars (🧰 Know Your Tools, 📚 Case Digests): #1E2742 cards, white-outlined pill title look, gold CTA */
+html:root body:not(#a):not(#b):not(#c) main.main-dash .kt-card{background:#1E2742 !important;border:1px solid rgba(255,255,255,.12) !important;border-left:4px solid #E8B84B !important;border-radius:14px !important;}
+html:root body:not(#a):not(#b):not(#c) main.main-dash .kt-card b{font-family:var(--nx-sans) !important;font-weight:800 !important;}
+html:root body:not(#a):not(#b):not(#c) main.main-dash .kt-card small{color:#CBD5E1 !important;font-family:var(--nx-sans) !important;}
+html:root body:not(#a):not(#b):not(#c) main.main-dash .kt-card .btn.btn-ghost{background:var(--nx-gold-grad) !important;color:#1A2238 !important;border:0 !important;border-radius:9999px !important;}
+html:root body:not(#a):not(#b):not(#c) main.main-dash .kt-card .btn.btn-ghost:hover{filter:brightness(1.06);}
+html:root body:not(#a):not(#b):not(#c) .dg-pick select{border-radius:8px !important;border-color:#E5A93B !important;font-family:var(--nx-sans) !important;color:#1A2238 !important;}
+
+/* Day cards: white, 12px, 1.5px #E2E8F0, a gold top line, navy title, navy action bar */
+html:root body:not(#a):not(#b):not(#c) .dash-main .module-card.day-card{background:#fff !important;border:1.5px solid #E2E8F0 !important;border-top:3px solid #E8B84B !important;border-radius:12px !important;box-shadow:0 10px 24px -18px rgba(26,34,56,.55) !important;}
+html:root body:not(#a):not(#b):not(#c) .dash-main .module-card.day-card .mh-day{color:#B7791F !important;font-family:var(--nx-sans) !important;font-weight:700 !important;letter-spacing:.08em !important;}
+html:root body:not(#a):not(#b):not(#c) .dash-main .module-card.day-card .mh-title{font-family:var(--nx-sans) !important;font-weight:700 !important;color:#1A2238 !important;border-radius:8px !important;border-color:#1A2238 !important;}
+html:root body:not(#a):not(#b):not(#c) .dash-main .module-card.day-card .module-start-btn{background:#1A2238 !important;color:#E8B84B !important;font-family:var(--nx-sans) !important;font-weight:800 !important;letter-spacing:.08em !important;}
+html:root body:not(#a):not(#b):not(#c) .dash-main .module-card.day-card .module-finish-btn{font-family:var(--nx-sans) !important;font-weight:700 !important;color:#1A2238 !important;}
+/* the stats band */
+html:root body:not(#a):not(#b):not(#c) main.main-dash .dash-side :is(.stat,.card.stat){background:#1E2742 !important;border:1px solid rgba(255,255,255,.12) !important;border-radius:12px !important;}
+html:root body:not(#a):not(#b):not(#c) main.main-dash .dash-side .stat .num{font-family:var(--nx-mono) !important;color:#fff !important;}
+html:root body:not(#a):not(#b):not(#c) main.main-dash .dash-side .stat .lbl{font-family:var(--nx-sans) !important;color:#CBD5E1 !important;}
+
+/* ---------- the lesson player (Daydeck): navy stage, white title over a 60×3 gold bar, slate sub-banner ---------- */
+html:root body:not(#a):not(#b):not(#c) .stage{background:#1A2238 !important;border-radius:14px !important;border:1px solid rgba(255,255,255,.12) !important;}
+html:root body:not(#a):not(#b):not(#c) .stage-title{font-family:var(--nx-sans) !important;font-weight:800 !important;color:#fff !important;text-shadow:none !important;letter-spacing:-.01em !important;
+  border-bottom:0 !important;background:linear-gradient(#E8B84B,#E8B84B) bottom center/60px 3px no-repeat !important;}
+html:root body:not(#a):not(#b):not(#c) .stage-banner{background:#2B3654 !important;border-bottom:3px solid #E8B84B !important;border-radius:8px !important;font-family:var(--nx-sans) !important;color:#E8B84B !important;letter-spacing:.08em !important;}
+html:root body:not(#a):not(#b):not(#c) .stage :is(.stage-kicker,.stage-eyebrow){color:#E8B84B !important;font-family:var(--nx-sans) !important;}
+html:root body:not(#a):not(#b):not(#c) .day-headline h1{font-family:var(--nx-sans) !important;font-weight:800 !important;color:#1A2238 !important;}
+html:root body:not(#a):not(#b):not(#c) .day-headline .mono{color:#B7791F !important;}
+/* the bottom dock: a light pill bar, white Previous, gold Next */
+html:root body:not(#a):not(#b):not(#c) .player-bar{background:#F8FAFC !important;border:1px solid #E2E8F0 !important;border-radius:12px !important;}
+html:root body:not(#a):not(#b):not(#c) .player-bar .btn{border-radius:9999px !important;font-family:var(--nx-sans) !important;font-weight:700 !important;}
+html:root body:not(#a):not(#b):not(#c) .player-bar .btn:not(.btn-primary):not(.next-btn){background:#fff !important;border:1px solid #CBD5E1 !important;color:#1A2238 !important;}
+html:root body:not(#a):not(#b):not(#c) .player-bar :is(.next-btn,.btn-primary){background:var(--nx-gold-grad) !important;color:#1A2238 !important;border:0 !important;}
+html:root body:not(#a):not(#b):not(#c) .player-bar .step-count{font-family:var(--nx-mono) !important;color:#1A2238 !important;}
+/* primary CTAs everywhere: the gold gradient with navy ink */
+html:root body:not(#a):not(#b):not(#c) :is(.stage,.px-box,.stage-bar,.dg-nav,.di-card) .btn-primary{background:var(--nx-gold-grad) !important;color:#1A2238 !important;border:0 !important;}
+
+/* the day's "Before you start" card */
+html:root body:not(#a):not(#b):not(#c) .di-card .di-title{font-family:var(--nx-serif) !important;font-weight:700 !important;color:#1A2238 !important;}
+html:root body:not(#a):not(#b):not(#c) .di-card .di-kicker{color:#B7791F !important;font-family:var(--nx-sans) !important;letter-spacing:.08em !important;}
+
+/* ---------- Practice Lab, Knowledge Check (assessment sheet look) ---------- */
+html:root body:not(#a):not(#b):not(#c) .px-card{border-radius:14px !important;}
+html:root body:not(#a):not(#b):not(#c) .px-card.px-intro{border-top:3px solid #E8B84B !important;}
+html:root body:not(#a):not(#b):not(#c) .px-card.px-intro h3{font-family:var(--nx-serif) !important;font-weight:700 !important;color:#1A2238 !important;}
+html:root body:not(#a):not(#b):not(#c) .stage-module:has(#px-d1-check,#px-d2-check,#px-d3-check,#px-d4-check,#px-d5-check) .stage-title::before{content:"✍️ ";}
+html:root body:not(#a):not(#b):not(#c) .stage-module:has(#px-d1-check,#px-d2-check,#px-d3-check,#px-d4-check,#px-d5-check) .stage-title{font-family:var(--nx-serif) !important;font-weight:700 !important;}
+html:root body:not(#a):not(#b):not(#c) .px-head .mono{color:#E8B84B !important;font-family:var(--nx-mono) !important;}
+html:root body:not(#a):not(#b):not(#c) .px-q{font-family:var(--nx-sans) !important;color:#1A2238 !important;}
+html:root body:not(#a):not(#b):not(#c) :is(.px-card p,.px-card li,.px-opt,.px-say,.px-task p){font-family:var(--nx-sans) !important;color:#1E293B !important;}
+html:root body:not(#a):not(#b):not(#c) .px-opt{border-radius:12px !important;border:1.5px solid #E2E8F0 !important;}
+html:root body:not(#a):not(#b):not(#c) .px-opt:hover:not(:disabled){border-color:#E5A93B !important;background:#FFFBEB !important;}
+html:root body:not(#a):not(#b):not(#c) .px-line{background:#FFFBEB !important;border:1px solid #FDE68A !important;box-shadow:inset 3px 0 0 #E5A93B !important;border-radius:8px !important;}
+html:root body:not(#a):not(#b):not(#c) .px-who{color:#92400E !important;font-family:var(--nx-mono) !important;}
+html:root body:not(#a):not(#b):not(#c) :is(.px-fields .field input,.px-num input){border-radius:8px !important;border:1px solid #CBD5E1 !important;font-family:var(--nx-sans) !important;}
+/* the case desk */
+html:root body:not(#a):not(#b):not(#c) .px-file{box-shadow:inset 0 0 0 1.5px #1A2238,0 14px 28px -20px rgba(0,0,0,.6) !important;}
+html:root body:not(#a):not(#b):not(#c) .px-cms{background:#1A2238 !important;}
+html:root body:not(#a):not(#b):not(#c) .px-cms-logo{background:var(--nx-gold-grad) !important;color:#1A2238 !important;border-radius:9999px !important;}
+html:root body:not(#a):not(#b):not(#c) .px-cms .px-cms-date{color:#E8B84B !important;font-family:var(--nx-mono) !important;}
+html:root body:not(#a):not(#b):not(#c) .px-tabs{background:#F4F6F9 !important;border-bottom-color:#1A2238 !important;}
+html:root body:not(#a):not(#b):not(#c) .px-tab{font-family:var(--nx-sans) !important;color:#1A2238 !important;border-radius:8px 8px 0 0 !important;}
+html:root body:not(#a):not(#b):not(#c) .px-tab.on{border-color:#1A2238 !important;box-shadow:inset 0 3px 0 #E8B84B !important;}
+html:root body:not(#a):not(#b):not(#c) .px-doc-h{border-bottom-color:#E8B84B !important;font-family:var(--nx-sans) !important;}
+html:root body:not(#a):not(#b):not(#c) .px-doc pre{font-family:var(--nx-mono) !important;}
+html:root body:not(#a):not(#b):not(#c) .px-task h4{font-family:var(--nx-sans) !important;color:#1A2238 !important;}
+html:root body:not(#a):not(#b):not(#c) .px-task .px-hint{background:#EFF6FF !important;border:1px solid #BFDBFE !important;color:#1E3A8A !important;border-radius:8px !important;}
+
+/* ---------- 📚 the Case Digest Library ---------- */
+html:root body:not(#a):not(#b):not(#c) .dg-title .mono{background:#1A2238 !important;color:#E8B84B !important;border-radius:9999px !important;font-family:var(--nx-sans) !important;letter-spacing:.08em !important;font-size:12px !important;}
+html:root body:not(#a):not(#b):not(#c) .dg-title h1{font-family:var(--nx-serif) !important;font-weight:700 !important;color:#1A2238 !important;}
+html:root body:not(#a):not(#b):not(#c) .dg-info{border-radius:14px !important;border-top:3px solid #E8B84B !important;box-shadow:inset 0 0 0 1.5px #E2E8F0,0 14px 28px -20px rgba(0,0,0,.5) !important;}
+html:root body:not(#a):not(#b):not(#c) .dg-chip{background:#1A2238 !important;border-radius:9999px !important;font-family:var(--nx-sans) !important;}
+html:root body:not(#a):not(#b):not(#c) :is(.dg-fact b,.dg-secs > b){color:#B45309 !important;font-family:var(--nx-sans) !important;letter-spacing:.08em !important;}
+html:root body:not(#a):not(#b):not(#c) :is(.dg-fact span,.dg-sum,.dg-secs button){font-family:var(--nx-sans) !important;color:#1E293B !important;}
+html:root body:not(#a):not(#b):not(#c) .dg-secs button{border-radius:8px !important;}
+html:root body:not(#a):not(#b):not(#c) .dg-secs button span{background:#1A2238 !important;font-family:var(--nx-mono) !important;}
+html:root body:not(#a):not(#b):not(#c) .dg-secs button.on{border-color:#E5A93B !important;background:#FFFBEB !important;box-shadow:inset 4px 0 0 #E8B84B !important;}
+html:root body:not(#a):not(#b):not(#c) .dg-frame{box-shadow:0 0 0 2px #1A2238,0 24px 50px -24px rgba(0,0,0,.6) !important;border-radius:14px !important;}
+html:root body:not(#a):not(#b):not(#c) .dg-nav{background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:8px 10px;}
+html:root body:not(#a):not(#b):not(#c) .dg-nav .btn{border-radius:9999px !important;}
+html:root body:not(#a):not(#b):not(#c) .dg-nav .btn-ghost{background:#fff !important;border:1px solid #CBD5E1 !important;color:#1A2238 !important;}
+html:root body:not(#a):not(#b):not(#c) .dg-prog em{background:var(--nx-gold-grad) !important;}
+html:root body:not(#a):not(#b):not(#c) .dg-tools .btn{border-radius:9999px !important;font-family:var(--nx-sans) !important;}
+
+/* footer */
+html:root body:not(#a):not(#b):not(#c) .footer-note{background:#1A2238 !important;color:#CBD5E1 !important;font-family:var(--nx-sans) !important;border-top:1px solid rgba(255,255,255,.12) !important;}
+
+/* the frame around the stage and the dock: navy into gold (was orange) */
+html:root:root:root{--dk-frame:linear-gradient(135deg,#1A2238 0%,#253052 45%,#E5A93B 100%) !important;}
+/* the LSH monogram stays top-left in the top bar on every view, the dashboard included */
+html:root body:not(#a):not(#b):not(#c).lsh-logo-in-hero .topbar .brand-mark{display:block !important;}
+html:root body:not(#a):not(#b):not(#c).lsh-logo-in-hero .topbar .brand{gap:14px !important;}

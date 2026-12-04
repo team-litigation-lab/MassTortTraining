@@ -1,0 +1,22 @@
+/* 📐 One screen, no scrolling (js/mt-fit.js fits each panel's content): on a laptop or desktop no panel scrolls. */
+@media (min-width:1001px){
+  html:root body:not(#a):not(#b):not(#c) :is(.px-pane,.px-work,.dg-info,.overlay-body){overflow:hidden !important;}
+  html:root body:not(#a):not(#b):not(#c) .stage-body{overflow:hidden !important;}
+  html:root body:not(#a):not(#b):not(#c) .stage-module:has(.px-box) .stage-body{overflow:hidden !important;}
+  html:root body:not(#a):not(#b):not(#c) .stage-module:has(.ho-wrap) .stage-body{overflow:hidden !important;}
+  html:root body:not(#a):not(#b):not(#c) .stage-agenda .stage-body,html:root body:not(#a):not(#b):not(#c) .stage-done .stage-body{overflow:hidden !important;}
+  .px-work .px-step{flex:0 0 auto !important;}
+  .px-work{justify-content:flex-start;}
+}
+/* ◀ Page 1 of N ▶ at the foot of a paged panel */
+.fit-nav{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px;padding-top:8px;border-top:1px solid #E2E8F0;flex:0 0 auto;}
+.fit-nav b{font:800 14px/1 'JetBrains Mono','IBM Plex Mono',monospace;font-variant-numeric:tabular-nums;color:#1A2238;background:#FFFBEB;border:1px solid #FDE68A;border-radius:9999px;padding:6px 14px;}
+.fit-nav button{border:1px solid #CBD5E1;background:#fff;color:#1A2238;border-radius:9999px;min-width:44px;height:32px;cursor:pointer;font-size:14px;font-weight:800;}
+.fit-nav button:hover:not(:disabled){background:linear-gradient(135deg,#E8B84B 0%,#D49A2A 100%);border-color:#D49A2A;}
+.fit-nav button:focus-visible{outline:3px solid #E8B84B;outline-offset:2px;}
+.fit-nav button:disabled{opacity:.35;cursor:default;}
+.overlay-body .fit-nav,.stage-body .fit-nav{border-top-color:rgba(255,255,255,.2);}
+.dg-info .fit-nav{margin-top:auto;}
+.fit-nav.fit-nav-in{display:inline-flex;float:right;margin:0;padding:0;border:0;gap:6px;}
+.fit-nav.fit-nav-in b{font-size:12.5px;padding:4px 10px;}
+.fit-nav.fit-nav-in button{min-width:34px;height:26px;font-size:12px;}

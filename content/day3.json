@@ -1,0 +1,1461 @@
+{
+ "day": 3,
+ "title": "Mass Tort Case Structure, Progression and Court Proceedings",
+ "subtitle": "How a mass tort moves from start to finish: the statute of limitations, the discovery rule, tolling and repose; the seven stages from intake, evaluation and filing through discovery, bellwether trials, settlement and distribution; how cases progress and how long they take; and the court proceedings, from filing, venue and MDL consolidation to pleadings, pretrial motions, trials, appeals and final resolution.",
+ "objective": "The goal of Day 3 is to understand how a mass tort case is structured, how it progresses and how it moves through the courts. Participants will learn why the statute of limitations and its exceptions (the discovery rule, tolling and the statute of repose) control whether a claim can be filed; follow the seven stages of a mass tort from case intake and evaluation through filing, discovery, bellwether trials, settlement and the distribution of funds; and recognize the court proceedings involved, including venue, MDL consolidation, pleadings, pretrial motions, trials for unsettled cases, appeals and final resolution, together with the legal assistant's part in each stage.",
+ "learningOutcomes": [
+  "Explain the statute of limitations, the discovery rule, tolling and repose",
+  "Calculate and calendar filing deadlines, escalating any earlier trigger date",
+  "Take a claimant file through intake, screening and a complete retainer",
+  "Verify product use and request records with the right HIPAA authorization",
+  "Describe the seven stages of a mass tort, from intake to disbursement",
+  "Explain MDL proceedings, bellwethers, settlement and appeals within your role"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "The deck opens with the Legal Support Help logo, the Day 3 title slide and a course outline with three parts: Case Structure, Progression and Court Proceedings. The deck has no separate Objective slide.",
+   "keyPoints": [
+    "Day 3 follows a mass tort case from the first ad a claimant sees to the final distribution of funds.",
+    "Case Structure covers the seven stages: intake, evaluation, filing, discovery, bellwether trials, settlement negotiations, and distribution and disbursement.",
+    "Progression covers records review, uniformity among claimants, consolidation, bellwethers, resolution and typical timelines.",
+    "Court Proceedings covers filing and venue, MDL consolidation, pleadings, discovery, pretrial motions, trials, settlement, appeals and final resolution."
+   ]
+  },
+  {
+   "title": "The Process: Mass Torts and the Statute of Limitations",
+   "start": 4,
+   "end": 14,
+   "summary": "After the divider 'The Process', the deck defines mass torts and why they matter, then spends most of the section on the statute of limitations: timely filing, tolling agreements, the discovery rule, examples by type of mass tort, tolling for minors and fraud, the statute of repose, and typical time ranges by claim type.",
+   "keyPoints": [
+    "Mass torts arise from harm to large groups, such as defective drugs or harmful products, usually against major corporations; most get little media coverage.",
+    "The statute of limitations limits how long a plaintiff has to file after the injury or its discovery; missing it can get a case dismissed regardless of merit.",
+    "The discovery rule can start the clock when harm is discovered, which matters for latent injuries from drugs, toxic exposure and medical devices; for devices the clock may start at complications or notice of the defect.",
+    "The limitations period can be tolled (paused) for minors, for fraud, or by a tolling agreement between the parties; a separate statute of repose can cut off claims based on the product's sale or manufacture date.",
+    "Limits vary by state and claim, typically 1 to 6 years: personal injury often 2-4 years, product liability typically 2-3, medical malpractice often 2-3."
+   ]
+  },
+  {
+   "title": "Case Structure: The Seven Stages of a Mass Tort",
+   "start": 15,
+   "end": 36,
+   "summary": "The Case Structure section maps the seven stages of a mass tort and explains each one: case intake (advertising, screening, eligibility, retainer), case evaluation (medical records, injury assessment, product verification), claim filing and MDL consolidation, fact and expert discovery, bellwether trials, settlement negotiations, distribution of funds after lien resolution, and the post-settlement process.",
+   "keyPoints": [
+    "Intake runs from targeted advertising and lead generation through initial contact and screening, eligibility assessment and a signed retainer with complete consent forms.",
+    "Evaluation collects and reviews medical records to link the injury to the product, assesses the severity and type of injury, and confirms the plaintiff used the product within the relevant timeframe.",
+    "Each case is filed individually but can be consolidated into an MDL for discovery; discovery includes depositions, corporate documents and experts on causation and injury severity.",
+    "Bellwether test cases go to trial first and their outcomes shape settlement; each plaintiff can accept or reject an offer.",
+    "Liens must be resolved before funds are paid out, net of attorney fees and costs; the case is then closed and clients are kept informed through disbursement."
+   ]
+  },
+  {
+   "title": "Progression",
+   "start": 37,
+   "end": 45,
+   "summary": "The Progression section explains how a mass tort moves forward: the lawyer reviews records for every plaintiff, looks for uniformity among claimants to establish causation, consolidates filings, uses bellwether trials, and moves toward resolution or continued litigation. It closes with the factors that affect pace and a typical timeline.",
+   "keyPoints": [
+    "Lawyers review a large volume of records and statements for all plaintiffs, not just one, to judge whether the case is viable.",
+    "Uniformity matters: similar injuries from the same product help establish causation across claimants.",
+    "Bellwether results guide the rest of the litigation; settlement can take months or years, and cases that do not settle may proceed to trial individually.",
+    "Pace depends on size and complexity, MDL centralization, the defendant's strategy and bellwether results.",
+    "Typical timeline: 1-3 years for investigation, recruitment and discovery; 4-5 years for bellwethers and settlements; 5+ years for unresolved cases that go to trial."
+   ]
+  },
+  {
+   "title": "Court Proceedings",
+   "start": 46,
+   "end": 67,
+   "summary": "The Court Proceedings section walks through each court stage: individual case filing and venue, MDL consolidation by a panel of federal judges before a single MDL judge, pleadings, discovery, pretrial motions including Daubert challenges, bellwether selection and the trial process, settlement conferences and offers, trial for unsettled cases after return to their original courts, appeals, and final resolution.",
+   "keyPoints": [
+    "Each plaintiff files a separate lawsuit against the defendant; cases can be filed in state or federal court, and many end up in a federal MDL.",
+    "A panel of federal judges picks one district court to handle pretrial activity such as discovery and motions, and one MDL judge oversees it to avoid conflicting rulings.",
+    "Pleadings, discovery (documents and depositions) and pretrial motions (dismissal, summary judgment, Daubert) come before any trial.",
+    "Bellwether cases are chosen by the court and the parties to represent the broader issues; unsettled cases return to their original courts for individual trials.",
+    "Either party can appeal; the appellate court can affirm, reverse or remand. Each plaintiff's case stays individual for evidence, injury and compensation."
+   ]
+  },
+  {
+   "title": "Things to Consider and Closing",
+   "start": 68,
+   "end": 70,
+   "summary": "The deck closes with 'Things to Consider': plaintiffs are paid their settlement or judgment amounts only after every legal step, including lien resolution, is complete. Mass tort proceedings are designed to handle many cases fairly and efficiently while letting each plaintiff pursue justice for an individual injury.",
+   "keyPoints": [
+    "Funds are distributed only after all legal steps, including lien resolution, are complete.",
+    "Mass tort proceedings balance judicial efficiency with each plaintiff's individual claim.",
+    "The deck ends with a thank-you slide."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Mass tort",
+   "definition": "A civil action in which many people are harmed by the same product, drug, device or event, usually by a large corporation. Each plaintiff keeps an individual case, even when the cases are grouped together."
+  },
+  {
+   "term": "Statute of limitations (SOL)",
+   "definition": "The deadline for filing a lawsuit, set by each state and type of claim (typically 1 to 6 years). A case filed late can be dismissed regardless of its merit. The attorney decides the date; the legal assistant calendars it and tracks it."
+  },
+  {
+   "term": "Discovery rule",
+   "definition": "A rule that can start the limitations clock when the plaintiff discovers (or reasonably should have discovered) the injury and its likely cause, rather than on the date of exposure. It matters most for latent injuries from drugs, toxic exposure and medical devices."
+  },
+  {
+   "term": "Latent injury",
+   "definition": "An injury that develops or becomes known long after the exposure, such as a cancer diagnosed years after using a product."
+  },
+  {
+   "term": "Tolling",
+   "definition": "Pausing the limitations clock, for example while the plaintiff is a minor or where fraud concealed the claim."
+  },
+  {
+   "term": "Tolling agreement",
+   "definition": "A written agreement between the parties to pause the statute of limitations, often to allow time for settlement talks. It exists only if the parties sign one; staff never assume one applies."
+  },
+  {
+   "term": "Statute of repose",
+   "definition": "A separate, fixed cutoff that bars product claims a set number of years after the product was sold or made, whenever the injury happened."
+  },
+  {
+   "term": "Lead generation",
+   "definition": "Targeted advertising and marketing campaigns a firm uses to attract potential plaintiffs, who then reach the intake team."
+  },
+  {
+   "term": "Intake screening",
+   "definition": "The first contact with a potential client, gathering details of the injury, product use and timelines to see whether the claim fits the litigation."
+  },
+  {
+   "term": "Eligibility criteria",
+   "definition": "The requirements a claimant must meet for a particular mass tort, such as using a listed product during a set period and having a qualifying injury. Staff screen against them; only the attorney decides whether a claimant qualifies."
+  },
+  {
+   "term": "Retainer agreement",
+   "definition": "The contract in which the client hires the firm, usually on contingency, signed with the authorizations and consent forms the case needs."
+  },
+  {
+   "term": "HIPAA authorization",
+   "definition": "A signed form allowing a named provider to release a patient's protected health information (PHI) to the firm. It must be signed, unexpired and name the right provider."
+  },
+  {
+   "term": "Product verification (proof of use)",
+   "definition": "Documents showing the claimant used the product in question within the relevant timeframe, such as pharmacy or supplier records, prescriptions, physician notes, registration records and serial numbers."
+  },
+  {
+   "term": "DME supplier",
+   "definition": "A durable medical equipment company that delivers and services devices such as CPAP machines. Its delivery tickets and invoices often show the model and serial number of the device a patient received."
+  },
+  {
+   "term": "Multidistrict litigation (MDL)",
+   "definition": "A federal procedure (28 U.S.C. 1407) that transfers similar cases from many districts to one court for coordinated pretrial proceedings such as discovery and motions."
+  },
+  {
+   "term": "Judicial Panel on Multidistrict Litigation (JPML)",
+   "definition": "The panel of federal judges that decides whether to centralize cases in an MDL and picks the district court and judge to handle them."
+  },
+  {
+   "term": "MDL judge (transferee judge)",
+   "definition": "The single judge who oversees the centralized pretrial proceedings, so similar cases do not get conflicting rulings."
+  },
+  {
+   "term": "Pleadings",
+   "definition": "The formal papers that start a case: the plaintiff's complaint and the defendant's answer, often followed by motions to dismiss."
+  },
+  {
+   "term": "Fact and expert discovery",
+   "definition": "The exchange of evidence before trial. Fact discovery covers documents, medical records and depositions; expert discovery covers the medical and technical experts on causation and injury severity."
+  },
+  {
+   "term": "Daubert standard",
+   "definition": "The federal test a judge uses to decide whether expert testimony is reliable enough to be admitted. Either side can move to exclude an expert under it."
+  },
+  {
+   "term": "Bellwether trial",
+   "definition": "An early trial of a representative case, chosen by the court and the parties, to show how juries respond to the evidence and to guide settlement."
+  },
+  {
+   "term": "Global settlement",
+   "definition": "A defendant's offer to resolve a large group of claims at once, usually through a program that values each claim by injury severity, medical expenses, lost wages and other factors. Each plaintiff still decides whether to accept."
+  },
+  {
+   "term": "Lien resolution",
+   "definition": "Identifying and settling medical or insurance claims against a plaintiff's recovery before any settlement funds are paid out."
+  },
+  {
+   "term": "Remand",
+   "definition": "Sending a case back to another court: from the MDL to its original (transferor) court for trial, or from an appellate court back to the trial court for further proceedings."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Legal Support Help",
+   "text": "Opening slide: the Legal Support Help (LSH) logo over a faded photo of a team working around a table with laptops and tablets."
+  },
+  {
+   "n": 2,
+   "title": "Mass Tort Training - Day 3",
+   "text": "Title slide: 'Mass Tort, Training Day 3' under the Legal Support Help logo, over the same photo of a team working at a shared table."
+  },
+  {
+   "n": 3,
+   "title": "Course Outline",
+   "text": "Course Outline: Case Structure; Progression; Court Proceedings."
+  },
+  {
+   "n": 4,
+   "title": "Section Divider: The Process",
+   "text": "Section divider: 'The Process' (shown with a fist breaking through a wall)."
+  },
+  {
+   "n": 5,
+   "title": "Mass Tort: What These Cases Are",
+   "text": "Mass Tort: Mass tort cases arise from issues affecting large groups, like defective drugs or harmful products, often involving major corporations as defendants. These cases can gain significant media attention."
+  },
+  {
+   "n": 6,
+   "title": "Mass Tort: Why These Cases Matter",
+   "text": "Mass Tort: Since these kinds of claims impact numerous individuals, they hold the potential to raise awareness, influence policies, enhance safety, and deter large corporations from persisting in careless practices. Nevertheless, most mass tort cases receive little to no media coverage. Despite their lack of attention, these cases are connected to legal matters that cause significant suffering for those involved."
+  },
+  {
+   "n": 7,
+   "title": "Statute of Limitations: Timely Filing",
+   "text": "Statute of Limitations - Timely Filing: Mass tort plaintiffs must be aware of the statute of limitations in their jurisdiction, which limits the time frame for filing a lawsuit after they've been injured or discovered the injury. Missing this deadline could result in the case being dismissed, regardless of its merit."
+  },
+  {
+   "n": 8,
+   "title": "Statute of Limitations: Tolling Agreements",
+   "text": "Statute of Limitations - Tolling Agreements: In some cases, the parties may agree to toll (or pause) the statute of limitations to allow time for settlement negotiations without the risk of the deadline expiring."
+  },
+  {
+   "n": 9,
+   "title": "Statute of Limitations: Why It Is Crucial in Mass Torts",
+   "text": "Statute of Limitations: In mass tort cases, the statute of limitations is crucial for determining a plaintiff's ability to take legal action. Understanding these deadlines, along with exceptions like the discovery rule and tolling, is crucial due to the complexities of injury discovery and multiple plaintiffs. Filing within these limits is essential to maintain legal rights and seek compensation."
+  },
+  {
+   "n": 10,
+   "title": "Statute of Limitations: Examples by Type of Mass Tort",
+   "text": "Examples of Statute of Limitations by Type of Mass Tort: Pharmaceutical Drug Cases: plaintiffs may not discover harm from a defective drug until long after they began using it, invoking the discovery rule. Toxic Exposure (e.g., asbestos, lead, or chemicals): often, symptoms from exposure take years to develop, making the discovery rule critical in these cases. Defective Medical Devices: the statute may begin when the plaintiff experiences complications or is notified that the device was defective. Consumer Product Defects: for defective consumer products, the statute typically begins at the time of injury, but it may vary based on when the plaintiff realized the defect caused the harm."
+  },
+  {
+   "n": 11,
+   "title": "Statute of Limitations: Time Limits and the Discovery Rule",
+   "text": "Statute of Limitations: The statute of limitations in mass tort cases sets the time limit for plaintiffs to file their lawsuits. It varies by state and the type of case, typically ranging from 1 to 6 years. The clock often starts from the date of injury but may begin when the harm is discovered, especially in cases involving latent injuries, like defective drugs or toxic exposure (known as the discovery rule)."
+  },
+  {
+   "n": 12,
+   "title": "Statute of Limitations: Tolling, Repose and Dismissal",
+   "text": "Statute of Limitations: In some cases, the statute of limitations can be tolled (paused), such as for minors or if fraud is involved. A separate statute of repose may apply, limiting claims based on the product's sale or manufacturing date. Missing the deadline usually results in dismissal of the case. It's critical for plaintiffs to file promptly to preserve their legal rights."
+  },
+  {
+   "n": 13,
+   "title": "Statute of Limitations: Time Frame for Filing",
+   "text": "Statute of Limitations - Time Frame for Filing: Varies by Jurisdiction: each state has its own statute of limitations for different types of legal claims, such as personal injury, product liability, or wrongful death. These time limits typically range from 1 to 6 years, but the specifics depend on the state."
+  },
+  {
+   "n": 14,
+   "title": "Statute of Limitations: Typical Ranges",
+   "text": "Statute of Limitations - Typical Ranges: Personal Injury: often 2-4 years from the date of injury. Product Liability: typically 2-3 years. Medical Malpractice: often 2-3 years from the date of injury or discovery."
+  },
+  {
+   "n": 15,
+   "title": "Section Divider: Case Structure",
+   "text": "Section divider: 'Case Structure'."
+  },
+  {
+   "n": 16,
+   "title": "Mass Tort: The Seven Stages",
+   "text": "Mass Tort process diagram: 1 Case Intake; 2 Case Evaluation; 3 Filing the Claim; 4 Discovery Phase; 5 Bellwether Trials; 6 Settlement Negotiations; 7 Distribution and Disbursement; followed by the Post-Settlement Process."
+  },
+  {
+   "n": 17,
+   "title": "Case Intake: Advertising and Lead Generation",
+   "text": "Case Intake - Advertising and Lead Generation: Law firms attract potential plaintiffs through targeted marketing campaigns."
+  },
+  {
+   "n": 18,
+   "title": "Case Intake: Initial Contact and Screening",
+   "text": "Case Intake - Initial Contact and Screening: Gather basic information from potential clients, including details about the injury, product use, and timelines."
+  },
+  {
+   "n": 19,
+   "title": "Case Intake: Eligibility Assessment",
+   "text": "Case Intake - Eligibility Assessment: Determine whether the plaintiff meets the criteria for the mass tort (product use, injury timeline, etc.)."
+  },
+  {
+   "n": 20,
+   "title": "Case Intake: Retention Agreement",
+   "text": "Case Intake - Retention Agreement: Sign a retainer agreement with the plaintiff, ensuring all legal documentation and consent forms are complete."
+  },
+  {
+   "n": 21,
+   "title": "Case Evaluation: Medical Records Collection",
+   "text": "Case Evaluation - Medical Records Collection: Request and review the plaintiff's medical history and records to establish a link between the injury and the defective product or drug."
+  },
+  {
+   "n": 22,
+   "title": "Case Evaluation: Injury Assessment",
+   "text": "Case Evaluation - Injury Assessment: Analyze the severity and type of injury to determine potential compensation."
+  },
+  {
+   "n": 23,
+   "title": "Case Evaluation: Product/Drug Verification",
+   "text": "Case Evaluation - Product/Drug Verification: Confirm that the plaintiff used the product or drug in question within the relevant timeframe."
+  },
+  {
+   "n": 24,
+   "title": "Claim Filing: Case Filing",
+   "text": "Claim Filing - Case Filing: Each plaintiff's case is filed individually, often in federal court, but can be consolidated into a Multi-District Litigation (MDL)."
+  },
+  {
+   "n": 25,
+   "title": "Claim Filing: Consolidation",
+   "text": "Claim Filing - Consolidation: Although cases are individual, they may be grouped together for the discovery phase under the MDL process to streamline proceedings."
+  },
+  {
+   "n": 26,
+   "title": "Discovery Phase: Fact Discovery",
+   "text": "Discovery Phase - Fact Discovery: Gather evidence through depositions, medical expert reports, corporate documents, and testimonies related to the product's design, manufacturing, and marketing."
+  },
+  {
+   "n": 27,
+   "title": "Discovery Phase: Expert Discovery",
+   "text": "Discovery Phase - Expert Discovery: Both sides will typically hire medical experts to support or refute claims regarding causation and injury severity."
+  },
+  {
+   "n": 28,
+   "title": "Bellwether Trials: Selection of Test Cases",
+   "text": "Bellwether Trials - Selection of Test Cases: A few representative cases, known as bellwether trials, are selected to go to trial first. These cases help gauge how juries might respond to the broader litigation."
+  },
+  {
+   "n": 29,
+   "title": "Bellwether Trials: Trial Outcomes",
+   "text": "Bellwether Trials - Trial Outcomes: The outcomes of these trials often influence settlement negotiations for the remaining cases."
+  },
+  {
+   "n": 30,
+   "title": "Settlement Negotiations: Global Settlement Discussions",
+   "text": "Settlement Negotiations - Global Settlement Discussions: After bellwether trials, defendants may opt for settlement rather than risk ongoing trials. Settlement values are often determined by injury severity, medical expenses, and other damages."
+  },
+  {
+   "n": 31,
+   "title": "Settlement Negotiations: Settlement Offers",
+   "text": "Settlement Negotiations - Settlement Offers: Plaintiffs are offered compensation based on specific criteria, such as the extent of the injury and the strength of their case."
+  },
+  {
+   "n": 32,
+   "title": "Settlement Negotiations: Negotiation and Approval",
+   "text": "Settlement Negotiations - Negotiation and Approval: Each plaintiff can accept or reject the settlement offer. Negotiators may advocate for better terms if necessary."
+  },
+  {
+   "n": 33,
+   "title": "Distribution of Settlement Funds: Lien Resolution",
+   "text": "Distribution of Settlement Funds - Lien Resolution: Before funds are disbursed, any liens (e.g., medical or insurance claims) must be resolved. This ensures all outstanding debts related to the injury are settled."
+  },
+  {
+   "n": 34,
+   "title": "Distribution of Settlement Funds: Payment Distribution",
+   "text": "Distribution of Settlement Funds - Payment Distribution: Once liens are cleared, the settlement funds are distributed to the plaintiffs, minus attorney fees and other case-related costs."
+  },
+  {
+   "n": 35,
+   "title": "Post-Settlement Process: Case Closure",
+   "text": "Post-Settlement Process - Case Closure: Ensure all necessary documents are signed, and the case is formally closed."
+  },
+  {
+   "n": 36,
+   "title": "Post-Settlement Process: Client Follow-Up",
+   "text": "Post-Settlement Process - Client Follow-Up: Maintain communication with clients, providing updates on the disbursement and ensuring they receive their settlement."
+  },
+  {
+   "n": 37,
+   "title": "Section Divider: Progression",
+   "text": "Section divider: 'Progression'."
+  },
+  {
+   "n": 38,
+   "title": "Reviewing Records",
+   "text": "Reviewing Records: To assess whether you have a viable case, your lawyer will need to examine a substantial number of documents, including statements from the plaintiffs and claims regarding the injuries you've sustained. This review will encompass not only your circumstances but also those of all the other plaintiffs involved."
+  },
+  {
+   "n": 39,
+   "title": "Distinguishing Uniformity",
+   "text": "Distinguishing Uniformity: Mass tort lawyers must identify consistencies among clients for a case to qualify as a 'Mass Tort.' When plaintiffs claim a medical device caused their injuries, the lawyer looks for similarities among claimants to establish causation, as all plaintiffs typically have identical or nearly identical injuries."
+  },
+  {
+   "n": 40,
+   "title": "Filing Federal Lawsuits",
+   "text": "Filing Federal Lawsuits: Lawyers consolidate mass tort claims by filing them together, thus making it faster and more convenient for everyone involved. The courts prefer the consolidation because it streamlines the process. Mass tort cases are filed and tried in federal court, not civil court. Regardless of where plaintiffs live in the country, they're filed together."
+  },
+  {
+   "n": 41,
+   "title": "Bellwether Trials: Sample Jury Trials",
+   "text": "Bellwether Trials: Before full hearings, courts conduct 'bellwether trials' as sample jury trials. Lawyers select the most serious and similar cases, sometimes involving individuals facing death. These trials help judges and juries gauge potential outcomes for other cases, and their results are crucial: if a bellwether case favors the defense, the remaining cases may not proceed to trial."
+  },
+  {
+   "n": 42,
+   "title": "Resolution",
+   "text": "Resolution: The final phase of a mass tort is settlement, which can take months or years due to case complexity. Settling is often preferable to lengthy and costly trials, which can lead to appeals regardless of the outcome. Once settled, the court allocates compensation based on each plaintiff's specific damages."
+  },
+  {
+   "n": 43,
+   "title": "Case Resolution or Trial Continuation?",
+   "text": "Case Resolution or Trial Continuation? Resolution: if a majority of cases are settled, the mass tort concludes, and remaining plaintiffs are paid out. Ongoing Litigation: if no settlement is reached, remaining cases proceed to trial individually. Some cases may go back to court if settlements aren't satisfactory or if they fall outside of the bellwether case outcomes."
+  },
+  {
+   "n": 44,
+   "title": "Key Factors Affecting Mass Tort Case Progression",
+   "text": "Key Factors Affecting Mass Tort Case Progression: Size and Complexity: larger cases take longer due to numerous plaintiffs and extensive discovery. MDL Centralization: streamlines cases, but pace varies with the number of lawsuits. Defendant's Strategy: delays may occur if defendants favor bellwether trials. Negotiations & Settlements: favorable bellwether trials can accelerate settlement discussions."
+  },
+  {
+   "n": 45,
+   "title": "Typical Timeline",
+   "text": "Typical Timeline: 1-3 years for initial investigation, client recruitment, and discovery; 4-5 years for bellwether trials and settlements; 5+ years for unresolved cases that go to trial."
+  },
+  {
+   "n": 46,
+   "title": "Section Divider: Court Proceedings",
+   "text": "Section divider: 'Court Proceedings'."
+  },
+  {
+   "n": 47,
+   "title": "Case Investigation & Client Recruitment: The Court Stages",
+   "text": "Case Investigation & Client Recruitment, followed by: Filing Claims; Discovery Phase; Bellwether Trials; Settlement Negotiations; Disbursement; Case Resolution/Trial Continuation."
+  },
+  {
+   "n": 48,
+   "title": "Case Filing: Individual Case Filing",
+   "text": "Case Filing - Individual Case Filing: Although part of a mass tort, each plaintiff files a separate lawsuit. Plaintiffs sue the defendant (the company responsible for the product, drug, or device that caused harm) individually but are grouped due to common issues."
+  },
+  {
+   "n": 49,
+   "title": "Case Filing: Venue Selection",
+   "text": "Case Filing - Venue Selection: Cases can be filed in state or federal courts, depending on the jurisdiction and nature of the case. Many mass torts end up in Multi-District Litigation (MDL) at the federal level."
+  },
+  {
+   "n": 50,
+   "title": "Pre-Trial Proceedings: MDL Consolidation (Who Is Consolidated)",
+   "text": "Pre-Trial Proceedings - MDL Consolidation (if applicable): Cases that involve a large number of plaintiffs from different jurisdictions are often consolidated into an MDL."
+  },
+  {
+   "n": 51,
+   "title": "Pre-Trial Proceedings: MDL Consolidation (Choosing the Court)",
+   "text": "Pre-Trial Proceedings - MDL Consolidation (if applicable): A panel of federal judges selects a single district court to centralize pre-trial activities, like discovery and motion hearings, for efficiency and consistency."
+  },
+  {
+   "n": 52,
+   "title": "Pre-Trial Proceedings: MDL Consolidation (The MDL Judge)",
+   "text": "Pre-Trial Proceedings - MDL Consolidation (if applicable): A single judge, known as the MDL judge, oversees the proceedings to avoid conflicting rulings in similar cases."
+  },
+  {
+   "n": 53,
+   "title": "Pre-Trial Proceedings: Pleadings",
+   "text": "Pre-Trial Proceedings - Pleadings: Pleadings consist of plaintiffs filing complaints regarding allegations and harm from a product or drug. Defendants reply with answers and may file motions to dismiss or for summary judgment if claims are deemed unmeritorious. Additional motions may address jurisdiction, claim sufficiency, or standing."
+  },
+  {
+   "n": 54,
+   "title": "Pre-Trial Proceedings: Discovery",
+   "text": "Pre-Trial Proceedings - Discovery: Both sides engage in discovery, where they exchange evidence, including medical records, documents about the product's development, marketing strategies, and corporate practices. Depositions of witnesses, experts, and corporate executives are conducted to gather sworn testimony."
+  },
+  {
+   "n": 55,
+   "title": "Pre-Trial Proceedings: Pretrial Motions",
+   "text": "Pre-Trial Proceedings - Pretrial Motions: Defendants often file motions to dismiss or motions for summary judgment, claiming that there's not enough evidence to proceed to trial. Plaintiffs may file motions to consolidate their cases or motions to exclude certain evidence under the Daubert Standard (which determines the admissibility of expert testimony)."
+  },
+  {
+   "n": 56,
+   "title": "Bellwether Trials: Selection of Cases",
+   "text": "Bellwether Trials - Selection of Cases: The court and both parties select representative cases that reflect the broader issues present in most of the lawsuits. These cases may be chosen based on the types of injuries, geographic regions, or other factors."
+  },
+  {
+   "n": 57,
+   "title": "Bellwether Trials: Trial Process",
+   "text": "Bellwether Trials - Trial Process: Jury Selection; Opening Statements; Presentation of Evidence; Cross-Examinations; Closing Arguments; Jury Deliberation and Verdict."
+  },
+  {
+   "n": 58,
+   "title": "Settlement Negotiations: Settlement Conferences",
+   "text": "Settlement Negotiations - Settlement Conferences: Often, following bellwether trials, the court may hold settlement conferences where both parties discuss potential resolutions for the remaining cases."
+  },
+  {
+   "n": 59,
+   "title": "Settlement Negotiations: Mass Settlement Offers",
+   "text": "Settlement Negotiations - Mass Settlement Offers: Defendants may propose a global settlement for the remaining plaintiffs, offering compensation based on the severity of injuries, medical expenses, lost wages, and other factors."
+  },
+  {
+   "n": 60,
+   "title": "Settlement Negotiations: Individual Case Settlements",
+   "text": "Settlement Negotiations - Individual Case Settlements: Even though plaintiffs are part of a mass tort, each plaintiff must decide whether to accept or reject a settlement offer. Legal teams work with each client to assess the fairness of the offer based on their unique situation."
+  },
+  {
+   "n": 61,
+   "title": "Trial for Unsettled Cases: Cases That Don't Settle",
+   "text": "Trial for Unsettled Cases - Cases that don't settle: If some cases remain unsettled after bellwether trials, they will be returned to their original courts and proceed to trial individually, either in state or federal court."
+  },
+  {
+   "n": 62,
+   "title": "Trial for Unsettled Cases: Trial Process",
+   "text": "Trial for Unsettled Cases - Trial Process: These trials follow a typical civil trial format, similar to the bellwether trials but on an individual basis. Plaintiffs who do not accept settlement offers must proceed with trial preparation, including finalizing witness lists, gathering evidence, and arguing their case before a jury."
+  },
+  {
+   "n": 63,
+   "title": "Appeals: Appeal Process",
+   "text": "Appeals - Appeal Process: After a trial, either party can appeal the court's decision if they believe there were errors in the legal process, including issues with jury instructions, evidence admissibility, or procedural issues."
+  },
+  {
+   "n": 64,
+   "title": "Appeals: Appellate Review",
+   "text": "Appeals - Appellate Review: Appeals are reviewed by a higher court, which examines whether the original trial court correctly applied the law. The appellate court may affirm the decision, reverse it, or send the case back to the trial court for further proceedings."
+  },
+  {
+   "n": 65,
+   "title": "Final Resolution: Case Resolution",
+   "text": "Final Resolution - Case Resolution: After settlements are finalized, and any appeals are resolved, the case is formally closed. Plaintiffs who accepted settlements will receive their compensation, and cases that went to trial are either upheld or reversed based on the appeals."
+  },
+  {
+   "n": 66,
+   "title": "Final Resolution: Distribution of Settlement Funds",
+   "text": "Final Resolution - Distribution of Settlement Funds: Once all necessary legal steps are completed (including lien resolution), plaintiffs receive their settlement or judgment amounts."
+  },
+  {
+   "n": 67,
+   "title": "Key Points in Court Proceedings",
+   "text": "Key Points in Court Proceedings: MDL Centralization: key to efficiency in handling many cases at once. Bellwether Trials: serve as a guide for potential outcomes and settlements. Individual Focus: despite the collective nature of the case, each plaintiff's case is treated individually in terms of evidence, injury, and compensation."
+  },
+  {
+   "n": 68,
+   "title": "Section Divider: Things to Consider",
+   "text": "Section divider: 'Things to Consider'."
+  },
+  {
+   "n": 69,
+   "title": "Things to Consider: Distribution of Settlement Funds",
+   "text": "Distribution of Settlement Funds: Once all necessary legal steps are completed (including lien resolution), plaintiffs receive their settlement or judgment amounts."
+  },
+  {
+   "n": 70,
+   "title": "Things to Consider: Closing Thought",
+   "text": "Mass tort court proceedings are designed to fairly handle a multitude of cases while ensuring judicial efficiency. This allows plaintiffs to pursue justice for their individual injuries through a streamlined process."
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Haskins File",
+  "role": "Mass tort legal assistant (VA) at Calder Whitmore Mass Tort Group",
+  "caseFile": {
+   "client": "Gloria Haskins, 63, retired school cafeteria manager, Pasadena, Texas (Harris County)",
+   "matter": "Philips recalled CPAP / BiPAP / ventilator litigation (June 2021 recall over PE-PUR sound-abatement foam; MDL No. 3014, W.D. Pa.): personal-injury claim, lung cancer",
+   "summary": "Gloria Haskins (DOB 05/22/1963) was diagnosed with obstructive sleep apnea after an overnight study at Bayou City Sleep Center in March 2017. Her pulmonologist, Dr. Anand Mehta of Gulf Coast Pulmonary Associates, prescribed CPAP, and the DME supplier Gulf Coast Home Respiratory delivered a Philips DreamStation Auto CPAP on 04/11/2017. She used it nightly. After Philips announced its recall on June 14, 2021, she registered the machine with the recall program, and in February 2022 she received a replacement unit and sent the original back. A CT scan at Bay Area Imaging on 01/06/2025 showed a nodule in her right lung 'suspicious for malignancy', and a biopsy on 03/18/2025 confirmed stage IIA lung adenocarcinoma. She is treated at Sabine Pointe Cancer Center. She is a former smoker who quit in 2004. Gloria saw a 'Philips CPAP Lawsuit' ad online and called the firm's intake line on 12/02/2026; Joy Okafor ran the first screening on 12/03. Her daughter, Keisha Haskins, helps with paperwork but is not yet listed as an authorized contact. Gloria e-signed the retainer on 12/07/2026, but page 7, the HIPAA authorization, came back blank. Today is Wednesday, December 9, 2026. Marcus Bell has assigned the file to you: finish screening, lock down the limitations date with Atty. Renata Calder, prove which device Gloria used, get the medical records moving, and prepare the file for the attorney's filing decision. Only Atty. Calder decides eligibility, deadlines and where to file."
+  },
+  "activities": [
+   {
+    "id": "d3a1",
+    "title": "Intake Screening: Is the Haskins File Complete?",
+    "minutes": 10,
+    "slideRefs": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "brief": "It is 8:30 a.m. on Wednesday, December 9. Marcus has moved Gloria Haskins' new lead to your queue. Read Joy's intake notes, the firm's Philips CPAP screening checklist and the CMS record, then close the intake gaps. You gather facts and documents; Atty. Calder decides whether Gloria qualifies.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Intake call notes (Joy Okafor, 12/03/2026)",
+      "content": "CALDER WHITMORE MASS TORT GROUP - INTAKE NOTES\nLitigation: PHILIPS CPAP\nLead source: online ad 'Philips CPAP Lawsuit' (clicked 12/02/2026 7:14 p.m.)\nCall: 12/03/2026 10:05 a.m., Joy Okafor\n\nPNC: Gloria Haskins   DOB: 05/22/1963   Cell: (713) 555-0148   Email: ghaskins@mail.example\nAddress: 2207 Strawberry Glen Dr., Pasadena, TX 77502\n\nDevice: 'Philips DreamStation, the gray one with the dial.' Got it in 2017 from her medical supply company (she thinks 'Gulf Coast something'). Used every night. Registered on the recall website in 2021. Got a replacement in early 2022.\nPrescribing doctor: Dr. Anand Mehta (pulmonology). Sleep study: Bayou City Sleep Center, 03/2017.\nInjury: lung cancer. 'They found a spot in January 2025 and did the biopsy in March.' Treating at Sabine Pointe Cancer Center.\nSmoking: former smoker, quit 2004.\nOther: daughter Keisha Haskins, (281) 555-0177, helps her with paperwork. Gloria wants Keisha to be able to call us. NO authorized-contact form on file yet.\n\nQuestions from Gloria (not answered, told her an attorney reviews every file):\n- 'Do I qualify?'\n- 'My neighbor said these cases pay $50,000. Is that right?'\n\nNext steps: retainer packet sent by e-sign 12/04/2026. Ask Gloria for a photo of the device label (model and serial number)."
+     },
+     {
+      "label": "Exhibit 2 - Firm screening checklist: Philips CPAP docket (per Atty. Calder)",
+      "content": "PHILIPS CPAP DOCKET - SCREENING CHECKLIST (internal; Atty. Calder makes every eligibility decision)\n\n1. DEVICE: claimant used a device on the recall list. Firm list includes DreamStation (CPAP/BiPAP), DreamStation Go, System One (REMstar), Trilogy 100/200 ventilators and A-Series BiPAP. NOT on the recall list: DreamStation 2. Confirm the model from a document, not from memory.\n2. USE: use began before the 06/14/2021 recall and lasted at least 12 months (firm criterion).\n3. INJURY: diagnosis of a docket injury after use began (attorney confirms the injury list).\n4. PROOF OF USE: at least one of: DME supplier delivery record or invoice; prescription or physician note ordering the device; recall registration confirmation; photo of the device label showing model and serial number.\n5. PAPERWORK: signed retainer, signed HIPAA authorizations, completed questionnaire. A file stays in stage 'Intake - Screening' until all three are complete.\n6. DATES: every injury and diagnosis date goes to Atty. Calder the day you learn it, for the limitations calendar.\n\nNever tell a claimant they 'qualify' or 'don't qualify'. Never estimate case value."
+     },
+     {
+      "label": "Exhibit 3 - CMS claimant record (12/09/2026, 8:30 a.m.)",
+      "content": "CMS - CLAIMANT RECORD\nClaimant: HASKINS, GLORIA   Claimant ID: PHC20412   Litigation: PHILIPS CPAP\nStage: Intake - Screening\nAssigned: Marcus Bell (case manager); you (legal assistant)\n\nDOCUMENTS TAB\n- HASKINS, GLORIA - RETAINER AGREEMENT - 12.07.2026 (e-signed pages 1-6; page 7 HIPAA AUTHORIZATION: BLANK, no signature or date)\n- HASKINS, GLORIA - INTAKE QUESTIONNAIRE - 12.07.2026 (complete)\n- Device label photo: NOT RECEIVED\n- Proof of use document: NONE\n\nAUTHORIZED CONTACTS: Gloria Haskins only\n\nNOTES TAB (latest)\n12/03/2026 - Initial screening call; retainer packet to follow by e-sign. Saved in Documents tab. (Joy)"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the case intake steps for Gloria's file in the order the training presents them.",
+      "items": [
+       "Advertising and lead generation: Gloria clicks the firm's 'Philips CPAP Lawsuit' ad",
+       "Initial contact and screening: Joy gathers details of the injury, the device use and the timeline",
+       "Eligibility assessment: the facts are checked against the Philips CPAP criteria for Atty. Calder's decision",
+       "Retention agreement: the retainer is signed with every legal document and consent form complete"
+      ],
+      "explanation": "Case intake runs from targeted marketing and lead generation, to initial contact and screening, to the eligibility assessment, to a signed retainer with all documentation and consent forms complete. Gloria's file is stuck at the last step because the consent form (the HIPAA authorization) is blank.",
+      "slideRef": 17
+     },
+     {
+      "type": "multi",
+      "prompt": "Compare Exhibits 1 to 3 with the screening checklist. Which items are still OPEN on Gloria's file today? Select ALL that apply.",
+      "options": [
+       "A signed HIPAA authorization (page 7 came back blank)",
+       "A proof-of-use document (DME record, prescription, registration confirmation or label photo)",
+       "The approximate diagnosis timeline (spot found January 2025, biopsy March 2025)",
+       "Confirmation of the device model from a document rather than Gloria's memory",
+       "Gloria's date of birth and contact details",
+       "An authorized-contact form if Gloria wants Keisha to be able to speak with the firm"
+      ],
+      "answer": [
+       0,
+       1,
+       3,
+       5
+      ],
+      "explanation": "The checklist requires signed HIPAA authorizations, at least one proof-of-use document and a model confirmed from a document. None is in the CMS yet. Gloria asked for Keisha to be a contact but no form is on file. Her DOB, contact details and the diagnosis timeline were already captured at intake (the exact dates still go to Atty. Calder for the limitations calendar).",
+      "slideRef": 19
+     },
+     {
+      "type": "mc",
+      "who": "Gloria Haskins (claimant)",
+      "line": "Good morning! I signed everything on Monday. So do I qualify? My neighbor said these Philips cases pay fifty thousand dollars.",
+      "prompt": "What is the best reply?",
+      "options": [
+       "'Yes, you qualify: you used a DreamStation and you have lung cancer, which is on our list.'",
+       "'Thank you for signing. I can't tell you whether you qualify or what a case might be worth; Atty. Calder reviews every file and decides. What I can do is get your paperwork complete, and one page still needs your signature.'",
+       "'Fifty thousand is about right for lung cancer cases, but it depends on your records.'",
+       "'You probably don't qualify because you used to smoke, but we'll keep trying.'"
+      ],
+      "answer": 1,
+      "explanation": "Eligibility is the attorney's decision, and staff never estimate case value or promise an outcome. The VA stays warm and useful: she explains who decides and moves the file forward, here by telling Gloria that page 7 (the HIPAA authorization) still needs her signature.",
+      "slideRef": 19
+     },
+     {
+      "type": "mc",
+      "who": "Keisha Haskins (claimant's daughter)",
+      "line": "Hi, I'm Gloria's daughter. Mom's in chemo today. Can you read me what her pathology report says so I can help her fill out the forms?",
+      "prompt": "There is no authorized-contact form or HIPAA authorization for Keisha on file. What do you do?",
+      "options": [
+       "Read her the report, since she is family and is trying to help",
+       "Confirm only the diagnosis, not the stage",
+       "Politely explain that you can't discuss Gloria's information without Gloria's written permission, offer to send Gloria the authorized-contact form, and log the call",
+       "Email Keisha the whole file so she can complete the forms herself"
+      ],
+      "answer": 2,
+      "explanation": "Gloria's health information is PHI, and family members get it only with the client's written authorization. The VA protects the PHI, offers the fix (the authorized-contact form that Gloria signs), and logs the call. Being family, or helping, is not an authorization.",
+      "slideRef": 20
+     },
+     {
+      "type": "mc",
+      "prompt": "Marcus asks whether the file's stage can move from 'Intake - Screening' to 'Case Evaluation' today. What is the right answer?",
+      "options": [
+       "Yes, because the retainer was e-signed on 12/07/2026",
+       "Yes, as long as you note that the HIPAA page is missing",
+       "Only if Gloria confirms by phone that she agrees to release her records",
+       "No. Under the checklist the file stays in Intake - Screening until the signed HIPAA authorization (and the other required paperwork) is in, and evaluation needs authorizations to request records anyway"
+      ],
+      "answer": 3,
+      "explanation": "The retention step is complete only when all legal documentation and consent forms are complete. A verbal OK is not a HIPAA authorization, and without one no provider will release records for the evaluation stage.",
+      "slideRef": 20
+     },
+     {
+      "type": "fields",
+      "prompt": "Write the CMS Notes entry for this morning's intake review (firm format: MM/DD/YYYY - What was done. Saved in Documents tab. (your first name)). Mention the open items.",
+      "fields": [
+       {
+        "label": "Notes entry",
+        "re": "^12/09/2026 - .*(hipaa|authori[sz]ation|proof|screen|intake).*saved in documents tab\\.? \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/09/2026 - Reviewed intake screening for Gloria Haskins; open items are the signed HIPAA authorization (page 7 blank), proof of use, device label photo and an authorized contact form for Keisha. Saved in Documents tab. (Alex)"
+       }
+      ],
+      "explanation": "Notes entries follow the firm format exactly: date, what was done, where it is saved and your first name. A good entry tells the next person what is still open, so nobody re-asks Gloria for what she already gave.",
+      "slideRef": 18
+     }
+    ]
+   },
+   {
+    "id": "d3a2",
+    "title": "The Limitations Clock",
+    "minutes": 10,
+    "slideRefs": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "brief": "At 9:15 a.m. Atty. Calder emails her limitations calendaring for Gloria's file. While saving the portal printouts Gloria uploaded last night, you notice a date she did not have. Calendar the deadlines, catch the problem and route it to her. You calculate and flag dates; the attorney decides which date controls.",
+    "exhibits": [
+     {
+      "label": "Exhibit 4 - Email from Atty. Calder",
+      "content": "From: Renata Calder <rcalder@calderwhitmore.example>\nTo: Legal Assistant; Marcus Bell\nDate: 12/09/2026 9:15 a.m.\nSubject: PHILIPS CPAP | HASKINS, GLORIA | Limitations calendaring\n\nFor Gloria Haskins I am using a two-year personal-injury limitations period (Texas resident, Texas injury). Based on the intake notes, I'm treating the biopsy date, 03/18/2025, as the date she discovered the injury, so calendar the limitations date as 03/18/2027.\n\nFirm rule: we file no later than 90 days before the calendared limitations date. Calendar that internal target too.\n\nThere is NO tolling agreement in this matter. Do not assume the deadline can be paused.\n\nIf you see any earlier date in the records suggesting she knew about the cancer sooner, tell me the same day. I make the call on which date controls. - RC"
+     },
+     {
+      "label": "Exhibit 5 - Patient portal printouts uploaded by Gloria (12/08/2026)",
+      "content": "BAY AREA IMAGING - CT CHEST WITH CONTRAST\nPatient: HASKINS, GLORIA   DOB: 05/22/1963\nDate of service: 01/06/2025\nImpression: 2.1 cm spiculated nodule, right upper lobe, SUSPICIOUS FOR MALIGNANCY. Recommend tissue sampling. Results discussed with patient by Dr. Mehta by phone 01/07/2025.\n\nSABINE POINTE CANCER CENTER - SURGICAL PATHOLOGY\nPatient: HASKINS, GLORIA   DOB: 05/22/1963\nSpecimen collected: 03/18/2025   Report signed: 03/20/2025\nDiagnosis: Invasive adenocarcinoma of the lung, right upper lobe. Stage IIA.\nHistory: obstructive sleep apnea on CPAP since 2017; former smoker (quit 2004)."
+     },
+     {
+      "label": "Exhibit 6 - Call transcript, 10:02 a.m.",
+      "content": "Caller: Gloria Haskins\nGloria: Hi, it's Gloria. I got your text about signing page 7. Could we do all the paperwork after the holidays? I start my next chemo round Monday and my daughter's travelling.\nGloria: Also, Keisha read online that the lawyers can just 'pause' the deadline. Is that true?\n[Call continues]"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "number",
+      "prompt": "Using Atty. Calder's calendared limitations date of 03/18/2027, how many days are left from today, Wednesday 12/09/2026? (Count the days from 12/09/2026 to 03/18/2027; do not count today.)",
+      "answer": 99,
+      "tol": 0,
+      "unit": "",
+      "explanation": "22 days remain in December (31 - 9), plus 31 in January, 28 in February 2027 (not a leap year) and 18 in March: 22 + 31 + 28 + 18 = 99 days. The statute of limitations limits the time frame for filing, and missing it can get the case dismissed regardless of merit, so the count is calendared and tracked.",
+      "slideRef": 7
+     },
+     {
+      "type": "fields",
+      "prompt": "Type the firm's internal target filing date: 90 days before the calendared limitations date of 03/18/2027 (MM/DD/YYYY).",
+      "fields": [
+       {
+        "label": "Internal target filing date",
+        "re": "^12[/.]18[/.]2026$",
+        "answer": "12/18/2026"
+       }
+      ],
+      "explanation": "Count back 90 days from 03/18/2027: 18 days back to 02/28, 28 more to 01/31 (46), 31 more to 12/31 (77), and 13 more to 12/18/2026 (90). That is a Friday, only nine days away. The internal target gives the team a cushion before the real deadline.",
+      "slideRef": 13
+     },
+     {
+      "type": "mc",
+      "prompt": "Exhibit 5 shows a CT on 01/06/2025 'suspicious for malignancy', discussed with Gloria on 01/07/2025, two months before the biopsy date Atty. Calder used. What do you do?",
+      "options": [
+       "Nothing. Atty. Calder already picked 03/18/2025, and the CT was only 'suspicious'",
+       "Change the calendared limitations date to 01/06/2027 yourself and tell no one, to be safe",
+       "Email Atty. Calder today with the CT date, the 01/07/2025 phone discussion and the page reference, note that a two-year period from that date would end around 01/06/2027, and ask how she wants it calendared",
+       "Call Gloria and ask her which date she thinks she 'discovered' the cancer, then use her answer"
+      ],
+      "answer": 2,
+      "explanation": "Under the discovery rule the clock can start when the harm is discovered, and the date of discovery is a legal judgment for the attorney. Atty. Calder asked to hear about any earlier date the same day. The VA flags the facts and the arithmetic, and the attorney decides. Quietly changing the calendar, or asking the client to pick her own date, are both wrong.",
+      "slideRef": 11
+     },
+     {
+      "type": "number",
+      "prompt": "If Atty. Calder decides the clock started on 01/06/2025 (CT date) and keeps the two-year period, the limitations date would be 01/06/2027. How many days would be left from today, 12/09/2026?",
+      "answer": 28,
+      "tol": 0,
+      "unit": "",
+      "explanation": "22 days remain in December plus 6 in January = 28 days. Under that date the firm's 90-day internal target has already passed, which is why the flag cannot wait. Deadlines like this are why the training stresses understanding the discovery rule.",
+      "slideRef": 9
+     },
+     {
+      "type": "multi",
+      "prompt": "Keisha 'read online that the lawyers can pause the deadline'. According to the training, which of these can toll (pause) the statute of limitations or delay when the clock starts? Select ALL that apply.",
+      "options": [
+       "The discovery rule, for injuries discovered later (the clock may start at discovery)",
+       "The claimant being a minor",
+       "Fraud",
+       "A tolling agreement signed by the parties",
+       "The claimant's chemotherapy schedule or holiday travel",
+       "The statute of repose"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "The training lists the discovery rule, tolling for minors or fraud, and tolling agreements between the parties. A busy schedule pauses nothing. The statute of repose is the opposite: a separate cutoff based on the product's sale or manufacture date. Atty. Calder confirmed there is no tolling agreement in Gloria's matter.",
+      "slideRef": 12
+     },
+     {
+      "type": "mc",
+      "who": "Gloria Haskins (claimant)",
+      "line": "Could we do all the paperwork after the holidays? And can't the lawyers just pause the deadline?",
+      "prompt": "What is the best reply?",
+      "options": [
+       "'I understand, and I'm sorry about the timing. I can't give legal advice, but your case has filing deadlines, and page 7 takes two minutes to sign on your phone. I'll make it as easy as possible and let Atty. Calder know about your question on the deadline. She'll speak with you about it.'",
+       "'Sure, January is fine. The lawyers can always pause the deadline.'",
+       "'Your deadline is March 18, 2027, so you have plenty of time.'",
+       "'If you don't sign today you'll lose your case.'"
+      ],
+      "answer": 0,
+      "explanation": "The VA is kind, keeps the file moving, and routes the legal question to the attorney. She does not promise that a deadline can be paused (there is no tolling agreement), does not state a deadline the attorney is still deciding, and does not scare the client with a legal conclusion.",
+      "slideRef": 8
+     },
+     {
+      "type": "fields",
+      "prompt": "Write the CMS Tasks entry for your follow-up with Atty. Calder on which limitations date controls, due by 12/10/2026 (firm format: MM/DD/YYYY - Follow up: what, with whom, by MM/DD/YYYY. (your first name)).",
+      "fields": [
+       {
+        "label": "Tasks entry",
+        "re": "^(?=.*calder)12/09/2026 - follow up: .*by 12/10/2026\\.? \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/09/2026 - Follow up: decision on the controlling limitations date given the CT of 01/06/2025, with Atty. Calder, by 12/10/2026. (Alex)"
+       }
+      ],
+      "explanation": "A Tasks entry states what, with whom and by when in the firm format. A deadline question like this one gets a short follow-up date, because under one reading only 28 days remain.",
+      "slideRef": 9
+     }
+    ]
+   },
+   {
+    "id": "d3a3",
+    "title": "Proving the Device: Model, Serial Number and Supplier Records",
+    "minutes": 10,
+    "slideRefs": [
+     10,
+     19,
+     21,
+     23
+    ],
+    "brief": "At 11:00 a.m. Gloria texts a photo of the label on 'her CPAP', and the DME supplier calls back about your records request. Compare the device documents, identify which machine Gloria actually used from 2017 to 2022, and get the supplier records released properly. This is product verification: proving the claimant used the recalled product within the relevant timeframe.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Gulf Coast Home Respiratory delivery ticket (copy from Gloria's files)",
+      "content": "GULF COAST HOME RESPIRATORY - DELIVERY / SET-UP TICKET\nPatient: Gloria Haskins   DOB: 05/22/1963\nOrdering physician: Anand Mehta, MD (Gulf Coast Pulmonary Associates)\nDelivered: 04/11/2017\nItem: Philips Respironics DreamStation Auto CPAP   Model DSX500T11\nSerial no.: J1749382B6F\nHumidifier: DreamStation heated humidifier\nPatient signature: G. Haskins\n\nACCOUNT NOTE 02/15/2022: Patient reports replacement unit received from manufacturer's recall program; original unit returned by patient."
+     },
+     {
+      "label": "Exhibit 8 - Gloria's text and photo, plus her 2021 recall registration email",
+      "content": "TEXT from Gloria Haskins, 12/09/2026 11:02 a.m.: 'Here's the label off my CPAP!'\nPhoto transcription (label on the machine on her nightstand):\n  Philips Respironics DreamStation Auto CPAP (remediated)\n  SN: J2186604C1A\n  Date of manufacture: 2021-11\n\nEMAIL Gloria forwarded (saved in her inbox):\n  Date: 07/02/2021\n  Subject: Your device registration is confirmed\n  'Thank you for registering your device. Device: DreamStation. Serial number: J1749382B6F.'"
+     },
+     {
+      "label": "Exhibit 9 - Call transcript with the DME records clerk, 11:20 a.m.",
+      "content": "Caller: Tamara Pruitt, Records, Gulf Coast Home Respiratory, (713) 555-0190\nTamara: I'm calling about the request your office faxed yesterday for Gloria Haskins. I can't release anything on it. The authorization attached names Bayou City Sleep Center, not us, and it isn't signed or dated. Send me a HIPAA authorization signed by the patient that names Gulf Coast Home Respiratory, and I'll release her delivery and service records, with model and serial numbers, within about five business days. Our copy fee is $25."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Which serial number identifies the device Gloria used from April 2017 until February 2022?",
+      "options": [
+       "J2186604C1A, the label Gloria just photographed",
+       "J1749382B6F, which matches on both the DME delivery ticket and the 2021 recall registration",
+       "Neither, so the device cannot be identified",
+       "Both, because they are the same machine"
+      ],
+      "answer": 1,
+      "explanation": "The photographed unit was manufactured in November 2021 and is marked 'remediated': it is the replacement Gloria received in February 2022, after the original was returned. The DME ticket and the registration email independently match serial J1749382B6F, the machine she used during the relevant timeframe. Product verification means confirming use of the product in question within that timeframe.",
+      "slideRef": 23
+     },
+     {
+      "type": "number",
+      "prompt": "For the information sheet, how many months did Gloria use the original DreamStation? Count whole months from April 2017 (delivery) to February 2022 (replacement received).",
+      "answer": 58,
+      "tol": 1,
+      "unit": "",
+      "explanation": "April 2017 to April 2022 would be 60 months; February 2022 is two months earlier, so 58 months. That easily meets the firm's 12-month use criterion, and the use began before the 06/14/2021 recall, but the attorney still makes the eligibility call.",
+      "slideRef": 19
+     },
+     {
+      "type": "multi",
+      "prompt": "Which documents in the file help prove that Gloria used the recalled device in the relevant timeframe? Select ALL that apply.",
+      "options": [
+       "The Gulf Coast Home Respiratory delivery ticket showing model and serial number J1749382B6F",
+       "The 07/02/2021 recall registration confirmation listing the same serial number",
+       "The photo of the 2021 replacement unit's label",
+       "Dr. Mehta's prescription or note ordering CPAP in 2017 (once received)",
+       "Gloria's statement on the intake call that she 'used it every night', standing alone",
+       "The DME account note recording that the original unit was returned in February 2022"
+      ],
+      "answer": [
+       0,
+       1,
+       3,
+       5
+      ],
+      "explanation": "Supplier records, the registration with the matching serial number, the prescribing physician's order and the account note on the replacement together document which device was used and for how long. The replacement's label proves nothing about the original, and a claimant's statement alone is not documentary proof of use.",
+      "slideRef": 23
+     },
+     {
+      "type": "mc",
+      "prompt": "Suppose the only device in a different claimant's file were a DreamStation 2. Using the firm checklist, what should you do?",
+      "options": [
+       "Tell the claimant they do not qualify",
+       "Change the model to 'DreamStation' in the CMS, since the names are almost the same",
+       "Close the file without telling anyone",
+       "Note that the DreamStation 2 is not on the firm's recall list, confirm the model from a document, and flag it to Atty. Calder for her decision"
+      ],
+      "answer": 3,
+      "explanation": "The DreamStation 2 was not part of the June 2021 recall, which is why the checklist lists it separately. The VA documents and flags; only the attorney decides, and nobody ever edits facts to fit the criteria.",
+      "slideRef": 19
+     },
+     {
+      "type": "mc",
+      "who": "Tamara Pruitt (DME records clerk)",
+      "line": "Send me a HIPAA authorization signed by the patient that names Gulf Coast Home Respiratory, and I'll release her records. Our copy fee is $25.",
+      "prompt": "What is the right next step?",
+      "options": [
+       "Ask Tamara to make an exception because the firm represents Gloria",
+       "Re-send yesterday's authorization with Gloria's name typed on the signature line",
+       "Prepare a HIPAA authorization naming Gulf Coast Home Respiratory, send it to Gloria for e-signature, then fax it with the request and the $25 fee approval, update the records-request log and calendar a follow-up",
+       "Ask Keisha to sign it for her mother, since Gloria is in chemo"
+      ],
+      "answer": 2,
+      "explanation": "A HIPAA authorization must name the provider releasing the records and be signed and dated by the patient. Typing a name or having an unauthorized relative sign is improper. Then the request is logged and a follow-up is calendared so it does not stall.",
+      "slideRef": 21
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps for getting Gloria's DME supplier records in order.",
+      "items": [
+       "Confirm the supplier's name, records contact and Gloria's dates of service",
+       "Prepare a HIPAA authorization naming Gulf Coast Home Respiratory and get Gloria's signature",
+       "Send the request with the signed authorization and log it in the records-request log",
+       "Calendar a follow-up for five business days out",
+       "Receive the records, check model, serial number and dates, save them in the Documents tab and add a Notes entry"
+      ],
+      "explanation": "Records requests run: identify the provider, get the right signed authorization, send and log, calendar the follow-up, then review, save and note what comes in. Yesterday's request skipped the second step, which is why it was rejected.",
+      "slideRef": 21
+     },
+     {
+      "type": "fields",
+      "prompt": "Tamara sends the DME records later today. Type the file name for the Documents tab (firm format: LAST, FIRST - DOCUMENT TYPE - MM.DD.YYYY; document type: DME RECORDS).",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^haskins, gloria - dme (supplier )?records - 12\\.09\\.2026$",
+        "answer": "HASKINS, GLORIA - DME RECORDS - 12.09.2026"
+       }
+      ],
+      "explanation": "The firm file name is LAST, FIRST - DOCUMENT TYPE - MM.DD.YYYY, with dots in the date. Consistent names let anyone on the team find the proof of use in seconds.",
+      "slideRef": 23
+     },
+     {
+      "type": "fields",
+      "prompt": "Email Marcus about the two serial numbers. Type the subject line (firm format: LITIGATION | LAST, FIRST | TOPIC; litigation: PHILIPS CPAP).",
+      "fields": [
+       {
+        "label": "Email subject",
+        "re": "^philips (recalled )?cpap \\| haskins, gloria \\| .*(serial|device|label).*$",
+        "answer": "PHILIPS CPAP | HASKINS, GLORIA | Serial Number Discrepancy"
+       }
+      ],
+      "explanation": "The firm subject format is LITIGATION | LAST, FIRST | TOPIC. A clear topic ('Serial Number Discrepancy') tells Marcus at a glance that the photo shows the replacement unit, not the recalled one.",
+      "slideRef": 23
+     }
+    ]
+   },
+   {
+    "id": "d3a4",
+    "title": "Medical Records, PHI and the Injury Picture",
+    "minutes": 10,
+    "slideRefs": [
+     21,
+     22,
+     26,
+     38,
+     39
+    ],
+    "brief": "It is 1:30 p.m. Gloria has e-signed the HIPAA authorizations. Marcus left a draft email in the shared outbox for you to check before it goes, and Atty. Calder wants the records requests moving today. Review the log, catch the PHI problems and set up the evaluation records. You collect and organize; the attorney and experts judge causation.",
+    "exhibits": [
+     {
+      "label": "Exhibit 10 - Records-request log (12/09/2026, 1:30 p.m.)",
+      "content": "RECORDS-REQUEST LOG - HASKINS, GLORIA (PHC20412)\nProvider | Records needed | Status\n1. Bayou City Sleep Center | 2017 sleep study, CPAP order | RECEIVED 12/08/2026 (portal copy from claimant)\n2. Gulf Coast Pulmonary Associates (Dr. Anand Mehta) | 2017 to present office notes, CPAP prescription, 01/07/2025 call note | NOT SENT\n3. Bay Area Imaging | CT chest 01/06/2025, all imaging 2024 to present | RECEIVED 12/08/2026 (portal copy from claimant)\n4. Sabine Pointe Cancer Center | Pathology, oncology notes, treatment 2025 to present | NOT SENT\n5. Gulf Coast Home Respiratory | Delivery and service records 2017 to 2022 | REJECTED 12/08/2026 (wrong authorization, unsigned)\n6. Pasadena Family Pharmacy | Medication history 2015 to present | NOT SENT\n\nHIPAA authorizations signed by Gloria 12/09/2026 1:12 p.m.: one per provider, 2 through 6."
+     },
+     {
+      "label": "Exhibit 11 - Draft email in the shared outbox (not yet sent)",
+      "content": "From: Marcus Bell <mbell@calderwhitmore.example>\nTo: gloria.hawkins@mail.example\nCc: keisha.haskins@mail.example\nSubject: Gloria - forms\nAttachments: HASKINS, GLORIA - PATHOLOGY REPORT - 12.08.2026.pdf; HASKINS, GLORIA - HIPAA AUTHORIZATIONS - 12.09.2026.pdf\n\nHi Gloria, attached are your signed authorizations and your pathology report for your records. Thanks! Marcus\n\n[CMS note: the firm's Philips CPAP docket also has a claimant named GLORIA HAWKINS (PHC20388), email gloria.hawkins@mail.example. Gloria Haskins' email on file: ghaskins@mail.example. Authorized contacts for Haskins: Gloria Haskins only.]"
+     },
+     {
+      "label": "Exhibit 12 - Oncology consult excerpt, Sabine Pointe Cancer Center (portal copy)",
+      "content": "Date: 04/02/2025   Provider: Lena Okafor-Ruiz, MD (Oncology)\nHPI: 61-year-old woman with stage IIA adenocarcinoma, right upper lobe. OSA on CPAP since 2017 (Philips device, registered in the 2021 recall).\nSocial history: former smoker, about 20 pack-years, quit 2004. No occupational exposures reported.\nPatient asks whether her CPAP caused the cancer. Discussed that causation cannot be determined in clinic.\nPlan: lobectomy, then adjuvant chemotherapy."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Check the draft email in Exhibit 11 before it is sent. Which problems must be fixed? Select ALL that apply.",
+      "options": [
+       "The To: address belongs to a different claimant (Gloria HAWKINS) because of email autofill",
+       "Keisha is copied but is not an authorized contact",
+       "The pathology report (PHI) is attached when Gloria does not need it sent back to her",
+       "The subject line does not follow the firm format",
+       "The email is signed 'Marcus' instead of 'Atty. Calder'",
+       "The authorizations were signed on 12/09/2026, which is too recent to send"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "Sending PHI to the wrong claimant or to an unauthorized relative is a HIPAA problem; send only the minimum PHI needed; and subjects follow LITIGATION | LAST, FIRST | TOPIC. Marcus may sign his own emails, and a same-day signature is fine. If this had already gone out, the VA would report it to Marcus and the attorney immediately as a possible breach.",
+      "slideRef": 21
+     },
+     {
+      "type": "fields",
+      "prompt": "Retype the subject line for the corrected email to Gloria confirming that her signed authorizations were received (firm format: LITIGATION | LAST, FIRST | TOPIC).",
+      "fields": [
+       {
+        "label": "Email subject",
+        "re": "^philips (recalled )?cpap \\| haskins, gloria \\| .*(hipaa|authori[sz]ation).*$",
+        "answer": "PHILIPS CPAP | HASKINS, GLORIA | Signed HIPAA Authorizations Received"
+       }
+      ],
+      "explanation": "The litigation name, the claimant's LAST, FIRST and a specific topic. Using the claimant's surname in the subject also helps the sender notice an autofilled address for a different claimant.",
+      "slideRef": 21
+     },
+     {
+      "type": "number",
+      "prompt": "Using Exhibit 10, how many providers are marked NOT SENT or REJECTED, meaning they need a request sent today with the new signed authorizations?",
+      "answer": 4,
+      "tol": 0,
+      "unit": "",
+      "explanation": "Lines 2, 4 and 6 are NOT SENT and line 5 was REJECTED: 4 providers. Lines 1 and 3 have portal copies from Gloria, which are a start, though Atty. Calder may still want complete provider records. Medical records collection builds the link between the injury and the product.",
+      "slideRef": 21
+     },
+     {
+      "type": "mc",
+      "prompt": "The oncology note records about 20 pack-years of smoking (quit 2004). How do you handle this in the file and in your summary for Atty. Calder?",
+      "options": [
+       "Record it accurately with the page reference and flag it for Atty. Calder, without drawing any conclusion about causation",
+       "Leave it out of the summary, because it hurts the case",
+       "Tell Gloria her smoking probably caused the cancer, so she isn't disappointed later",
+       "Close the file, because smokers are excluded"
+      ],
+      "answer": 0,
+      "explanation": "Injury assessment and causation are for the attorney and the experts (on both sides, experts address causation and injury severity). The VA reports every fact accurately, the helpful and the harmful, and never hides a fact or tells a client what caused her illness.",
+      "slideRef": 22
+     },
+     {
+      "type": "order",
+      "prompt": "Put the case evaluation steps for Gloria's file in the order the training presents them.",
+      "items": [
+       "Medical records collection: request and review records to link the injury to the device",
+       "Injury assessment: analyze the severity and type of injury (stage IIA lung adenocarcinoma, surgery, chemotherapy)",
+       "Product verification: confirm she used the recalled DreamStation within the relevant timeframe",
+       "Send the organized records and summary to Atty. Calder, who assesses whether the case is viable"
+      ],
+      "explanation": "The Case Evaluation stage covers medical records collection, then injury assessment, then product or drug verification; the lawyer then examines the documents to assess whether the case is viable. In practice the steps overlap, which is why you have been working on device proof and records the same day.",
+      "slideRef": 21
+     },
+     {
+      "type": "mc",
+      "who": "Marcus Bell (case manager)",
+      "line": "Atty. Calder wants every Philips lung-cancer file coded the same way in the CMS injury field. Why does she care so much about consistency across claimants?",
+      "prompt": "Which answer reflects the training?",
+      "options": [
+       "It makes the CMS look neater for audits",
+       "Consistent coding means every claimant will receive the same settlement amount",
+       "The court requires every claimant to have an identical diagnosis",
+       "Mass tort lawyers look for consistencies among claimants, such as similar injuries from the same device, to help establish causation and to review all plaintiffs' records together"
+      ],
+      "answer": 3,
+      "explanation": "The training explains that lawyers must identify consistencies among clients, such as similar injuries from the same medical device, to establish causation, and they review every plaintiff's records, not just one. Coding does not decide compensation, which stays individual.",
+      "slideRef": 39
+     },
+     {
+      "type": "fields",
+      "prompt": "Write the Notes entry for sending today's four records requests (firm format: MM/DD/YYYY - What was done. Saved in Documents tab. (your first name)).",
+      "fields": [
+       {
+        "label": "Notes entry",
+        "re": "^12/09/2026 - .*(request|records).*saved in documents tab\\.? \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/09/2026 - Sent records requests with signed HIPAA authorizations to Gulf Coast Pulmonary Associates, Sabine Pointe Cancer Center, Gulf Coast Home Respiratory and Pasadena Family Pharmacy; updated the records request log. Saved in Documents tab. (Alex)"
+       }
+      ],
+      "explanation": "Each request is logged and noted in the firm format, so anyone on the team can see what went out, to whom and when, and chase it on the follow-up date.",
+      "slideRef": 38
+     }
+    ]
+   },
+   {
+    "id": "d3a5",
+    "title": "Preparing for Filing and Explaining the Road Ahead",
+    "minutes": 10,
+    "slideRefs": [
+     16,
+     24,
+     25,
+     40,
+     44,
+     45,
+     48,
+     49,
+     50,
+     51,
+     52,
+     60,
+     61
+    ],
+    "brief": "At 3:45 p.m. Atty. Calder replies about the limitations date and tells you how to prepare Gloria's case for filing. Then Gloria calls with questions about what happens next. Update the CMS, assemble the filing information and answer Gloria within your role: you can explain the general process; you cannot predict outcomes or give legal advice.",
+    "exhibits": [
+     {
+      "label": "Exhibit 13 - Email from Atty. Calder",
+      "content": "From: Renata Calder <rcalder@calderwhitmore.example>\nTo: Legal Assistant; Marcus Bell\nDate: 12/09/2026 3:45 p.m.\nSubject: PHILIPS CPAP | HASKINS, GLORIA | Filing plan\n\nGood catch on the CT. To be safe I am now calendaring the limitations date as 01/06/2027 (two years from the CT). I have reviewed the file and I'm accepting the case. Move the CMS stage to 'Filing'.\n\nI'll decide the filing route this week after I check with co-counsel on what remains open in MDL No. 3014 (W.D. Pa.) and in the settlement programs. Whatever the route, keep the target of filing by 12/18/2026.\n\nPlease assemble a one-page filing information sheet from documents in the file: plaintiff's full name and state of residence; device model and serial number; dates of use; injury and diagnosis dates; treating providers. Flag anything you cannot document. - RC"
+     },
+     {
+      "label": "Exhibit 14 - Call transcript, 4:10 p.m.",
+      "content": "Caller: Gloria Haskins\nGloria: Keisha says my case will be in Pittsburgh. Will I have to fly up there for a trial? I'm not well enough to travel.\nGloria: And when do I get paid? If Philips offers money, does the lawyer just take it for me?"
+     },
+     {
+      "label": "Exhibit 15 - CMS stage list (Philips CPAP docket)",
+      "content": "Stage field options, in order:\nIntake - Screening\nCase Evaluation\nFiling\nDiscovery\nBellwether / Trial\nSettlement\nDisbursement\nClosed"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "fields",
+      "prompt": "Write the CMS Notes entry recording the stage change Atty. Calder approved and the filing target (firm format: MM/DD/YYYY - What was done. Saved in Documents tab. (your first name)).",
+      "fields": [
+       {
+        "label": "Notes entry",
+        "re": "^(?=.*filing)(?=.*12/18/2026)12/09/2026 - .*saved in documents tab\\.? \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/09/2026 - Updated case stage to Filing per Atty. Calder; limitations date now calendared as 01/06/2027 and filing target 12/18/2026; filing information sheet prepared for her review. Saved in Documents tab. (Alex)"
+       }
+      ],
+      "explanation": "The note records the stage change, who approved it, the new limitations date and the 12/18/2026 target, in the firm format. Stages move only on the attorney's instruction.",
+      "slideRef": 24
+     },
+     {
+      "type": "multi",
+      "prompt": "Which items belong on the filing information sheet Atty. Calder asked for? Select ALL that apply.",
+      "options": [
+       "Gloria Haskins, resident of Texas",
+       "Philips DreamStation Auto CPAP, model DSX500T11, serial J1749382B6F",
+       "Dates of use: April 2017 to February 2022",
+       "Injury: lung adenocarcinoma, stage IIA; CT 01/06/2025; biopsy 03/18/2025",
+       "Gloria's full Social Security number in the body of the sheet that becomes part of a public filing",
+       "Your estimate of what the case is worth"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "Each plaintiff files an individual case against the company responsible for the device, so the sheet carries her own documented facts: residence, the recalled device (the original serial, not the replacement), dates of use and the injury dates. Full SSNs never go in public filings, and staff never value a case.",
+      "slideRef": 48
+     },
+     {
+      "type": "mc",
+      "who": "Gloria Haskins (claimant)",
+      "line": "Keisha says my case will be in Pittsburgh. Will I have to fly up there for a trial?",
+      "prompt": "Which reply is accurate and within your role?",
+      "options": [
+       "'Yes. Every mass tort case is filed and tried in federal court in Pittsburgh, so you will have to travel.'",
+       "'No, you will never have to go to court.'",
+       "'I can't predict what will happen in your case, and Atty. Calder will explain it. In general, when cases are grouped in an MDL, one judge handles the pretrial work like discovery and motions, and most cases never reach trial. Cases that do go to trial are usually sent back to their home courts. I'll let Atty. Calder know you're worried about travel.'",
+       "'Your case will definitely settle, so don't worry about it.'"
+      ],
+      "answer": 2,
+      "explanation": "An MDL centralizes pretrial activity (discovery and motions) before one judge. Cases that remain unsettled are returned to their original courts for individual trials, in state or federal court, so the claim that all mass torts are 'tried in federal court' is not accurate. The VA explains the general process, promises nothing and routes Gloria's concern to the attorney.",
+      "slideRef": 61
+     },
+     {
+      "type": "mc",
+      "who": "Gloria Haskins (claimant)",
+      "line": "If Philips offers money, does the lawyer just take it for me?",
+      "prompt": "What is the accurate answer, in your role?",
+      "options": [
+       "'Yes, the lawyers accept or reject offers for all the plaintiffs together.'",
+       "'Settlement decisions are yours. If there is ever an offer, Atty. Calder will go over it with you, and you decide whether to accept or reject it. I can't say whether or when there will be one.'",
+       "'Offers are always accepted automatically once the bellwether trials end.'",
+       "'You'll get paid within 30 days of filing.'"
+      ],
+      "answer": 1,
+      "explanation": "Even in a mass tort, each plaintiff decides whether to accept or reject a settlement offer, and the legal team helps her assess its fairness for her situation. The VA never predicts timing or amounts.",
+      "slideRef": 60
+     },
+     {
+      "type": "order",
+      "prompt": "Gloria asks 'what happens after filing?' Gloria's intake is done. Put the remaining stages of a mass tort in the order the training's Case Structure diagram shows.",
+      "items": [
+       "Case evaluation",
+       "Filing the claim",
+       "Discovery phase",
+       "Bellwether trials",
+       "Settlement negotiations",
+       "Distribution and disbursement"
+      ],
+      "explanation": "After case intake, the training's stages run: case evaluation, filing the claim, discovery, bellwether trials, settlement negotiations, and distribution and disbursement, followed by the post-settlement process. Gloria's file is moving from evaluation into filing today.",
+      "slideRef": 16
+     },
+     {
+      "type": "mc",
+      "prompt": "Gloria asks how long these cases take. Which general answer matches the training's typical timeline, without predicting her case?",
+      "options": [
+       "'About six months from filing to payment.'",
+       "'Exactly five years from the recall.'",
+       "'There is no way to know anything about timing, so I can't say.'",
+       "'Mass torts often take years: typically 1 to 3 years for investigation, client recruitment and discovery, 4 to 5 years for bellwethers and settlements, and longer for cases that go to trial. Atty. Calder can tell you more about where this litigation stands.'"
+      ],
+      "answer": 3,
+      "explanation": "The training's typical timeline is 1-3 years for investigation, recruitment and discovery, 4-5 years for bellwether trials and settlements, and 5+ years for unresolved cases that go to trial. Pace depends on size, MDL centralization, the defendant's strategy and bellwether results. Where this particular litigation stands is for the attorney to explain.",
+      "slideRef": 45
+     },
+     {
+      "type": "fields",
+      "prompt": "Type the value you select in the CMS Stage field now (use the exact wording from Exhibit 15).",
+      "fields": [
+       {
+        "label": "Stage",
+        "re": "^filing$",
+        "answer": "Filing"
+       }
+      ],
+      "explanation": "Atty. Calder accepted the case and directed the move to 'Filing', the stage after 'Case Evaluation' in the firm's list. The stage moves only on her instruction.",
+      "slideRef": 24
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "Which description best fits a mass tort, as the training defines it?",
+   "options": [
+    "A criminal case brought by the government against a corporation",
+    "Civil cases arising from harm to large groups, such as defective drugs or harmful products, often against major corporations",
+    "A single lawsuit filed by one representative on behalf of a whole class",
+    "A dispute between two businesses over a contract"
+   ],
+   "answer": 1,
+   "explanation": "Mass torts arise from issues affecting large groups, like defective drugs or harmful products, often with major corporations as defendants. Each plaintiff keeps an individual case.",
+   "slideRef": 5
+  },
+  {
+   "q": "A strong, well-documented claim is filed one week after the statute of limitations expired. According to the training, what is the likely result?",
+   "options": [
+    "The court extends the deadline because the claim has merit",
+    "The defendant must pay a late-filing fee",
+    "The case could be dismissed, regardless of its merit",
+    "The case is automatically moved to the MDL"
+   ],
+   "answer": 2,
+   "explanation": "Missing the limitations deadline could result in dismissal regardless of the case's merit. That is why staff calendar and track the date the attorney sets.",
+   "slideRef": 7
+  },
+  {
+   "q": "During settlement talks, the plaintiff's firm and the defendant sign an agreement to pause the limitations clock. What is this called?",
+   "options": [
+    "A tolling agreement",
+    "A statute of repose",
+    "A bellwether order",
+    "A lien resolution"
+   ],
+   "answer": 0,
+   "explanation": "Parties may agree to toll (pause) the statute of limitations so they can negotiate without the deadline expiring. A tolling agreement exists only if the parties actually sign one.",
+   "slideRef": 8
+  },
+  {
+   "q": "For a defective medical device, when may the limitations period begin, according to the training's examples?",
+   "options": [
+    "On the date the device was manufactured, in every case",
+    "On the date the plaintiff first saw a lawyer's advertisement",
+    "Only on the date the lawsuit is filed",
+    "When the plaintiff experiences complications or is notified that the device was defective"
+   ],
+   "answer": 3,
+   "explanation": "For defective medical devices, the statute may begin when the plaintiff experiences complications or is notified that the device was defective. The attorney applies the state's rule to the facts.",
+   "slideRef": 10
+  },
+  {
+   "q": "A product was sold 20 years ago and the injury appeared last month. Which rule might bar the claim based on the sale date, even though the injury is new?",
+   "options": [
+    "The discovery rule",
+    "Tolling for minors",
+    "A statute of repose",
+    "The Daubert standard"
+   ],
+   "answer": 2,
+   "explanation": "A separate statute of repose may apply, limiting claims based on the product's sale or manufacturing date. It is a hard cutoff, unlike the discovery rule, which can delay the start of the clock.",
+   "slideRef": 12
+  },
+  {
+   "q": "A losing party believes the trial judge gave the jury the wrong instructions. What can it do, and what can the higher court decide?",
+   "options": [
+    "Nothing; jury verdicts in mass torts are final",
+    "Ask the MDL panel to retry the case",
+    "Appeal; the appellate court can affirm, reverse, or send the case back to the trial court for further proceedings",
+    "Refile the same case in another state"
+   ],
+   "answer": 2,
+   "explanation": "Either party can appeal over errors such as jury instructions, evidence admissibility or procedure. The appellate court reviews whether the law was correctly applied and may affirm, reverse or remand.",
+   "slideRef": 64
+  },
+  {
+   "q": "In the training's seven-stage diagram, which stage comes right after 'Filing the Claim'?",
+   "options": [
+    "Case Evaluation",
+    "Bellwether Trials",
+    "Settlement Negotiations",
+    "Discovery Phase"
+   ],
+   "answer": 3,
+   "explanation": "The order is case intake, case evaluation, filing the claim, discovery phase, bellwether trials, settlement negotiations, and distribution and disbursement.",
+   "slideRef": 16
+  },
+  {
+   "q": "An intake caller used the product but only for a short time after the period the litigation covers. At which intake step is this weighed?",
+   "options": [
+    "Eligibility assessment, which checks the claimant against the criteria (product use, injury timeline, etc.), with the attorney deciding",
+    "Advertising and lead generation",
+    "Lien resolution",
+    "Appellate review"
+   ],
+   "answer": 0,
+   "explanation": "The eligibility assessment determines whether the claimant meets the mass tort's criteria, such as product use and injury timeline. Staff screen and flag; the attorney decides.",
+   "slideRef": 19
+  },
+  {
+   "q": "What must be true before the retention step of intake is complete?",
+   "options": [
+    "The client has verbally agreed to hire the firm",
+    "The retainer agreement is signed and all legal documentation and consent forms are complete",
+    "The case has been filed in federal court",
+    "The defendant has been served"
+   ],
+   "answer": 1,
+   "explanation": "The retention step means signing a retainer agreement and making sure all legal documentation and consent forms, such as HIPAA authorizations, are complete.",
+   "slideRef": 20
+  },
+  {
+   "q": "A claimant's DME invoice shows the recalled device was delivered three years before the injury. Which case evaluation step does this document support?",
+   "options": [
+    "Injury assessment",
+    "Product/drug verification",
+    "Bellwether selection",
+    "Settlement offers"
+   ],
+   "answer": 1,
+   "explanation": "Product or drug verification confirms that the plaintiff used the product or drug in question within the relevant timeframe. Supplier and pharmacy records are typical proof.",
+   "slideRef": 23
+  },
+  {
+   "q": "Cases from many federal districts involving the same device are centralized in one district. What is that court mainly responsible for?",
+   "options": [
+    "Coordinated pretrial proceedings, such as discovery and motion hearings, for efficiency and consistency",
+    "Deciding every case's damages in one combined jury trial",
+    "Paying settlement funds to plaintiffs",
+    "Hearing appeals from state courts"
+   ],
+   "answer": 0,
+   "explanation": "A panel of federal judges selects a single district court to centralize pretrial activities like discovery and motions, and one MDL judge oversees them to avoid conflicting rulings. (MDL transfer under 28 U.S.C. 1407 is for pretrial proceedings.)",
+   "slideRef": 51
+  },
+  {
+   "q": "During expert discovery in a device mass tort, what do the medical experts typically address?",
+   "options": [
+    "The firm's advertising budget",
+    "Jury selection",
+    "The claimant's retainer terms",
+    "Causation and injury severity"
+   ],
+   "answer": 3,
+   "explanation": "Both sides typically hire medical experts to support or refute claims regarding causation and injury severity.",
+   "slideRef": 27
+  },
+  {
+   "q": "How are bellwether cases chosen, according to the Court Proceedings section?",
+   "options": [
+    "The defendant picks the weakest cases",
+    "The first cases filed always go first",
+    "The court and both parties select representative cases reflecting the broader issues, for example by injury type or geographic region",
+    "Plaintiffs volunteer and the jury chooses"
+   ],
+   "answer": 2,
+   "explanation": "The court and both parties select representative cases reflecting the broader issues in most of the lawsuits, chosen by injury type, region or other factors. Their outcomes often influence settlement of the rest.",
+   "slideRef": 56
+  },
+  {
+   "q": "A settlement is final, but the claimant's health insurer has a lien for treatment of the injury. What must happen before funds are disbursed?",
+   "options": [
+    "The lien must be resolved first",
+    "The claimant is paid in full and the insurer is ignored",
+    "The case returns to the MDL judge for trial",
+    "The settlement is automatically cancelled"
+   ],
+   "answer": 0,
+   "explanation": "Before funds are disbursed, any liens (such as medical or insurance claims) must be resolved. Then funds are distributed net of attorney fees and case-related costs.",
+   "slideRef": 33
+  },
+  {
+   "q": "Why do mass tort lawyers look for uniformity among claimants who used the same medical device?",
+   "options": [
+    "To make sure every claimant receives the same payment",
+    "To identify similar injuries that help establish causation across the group",
+    "Because only identical diagnoses can be filed",
+    "To decide which claimants can skip the retainer"
+   ],
+   "answer": 1,
+   "explanation": "Lawyers must identify consistencies among clients for a case to qualify as a mass tort; similarities among claimants help establish causation. Compensation is still individual.",
+   "slideRef": 39
+  },
+  {
+   "q": "According to the training's typical timeline, about how long do bellwether trials and settlements usually take?",
+   "options": [
+    "1-2 months",
+    "6-12 months",
+    "1-3 years",
+    "4-5 years"
+   ],
+   "answer": 3,
+   "explanation": "Typical timeline: 1-3 years for initial investigation, client recruitment and discovery; 4-5 years for bellwether trials and settlements; 5+ years for unresolved cases that go to trial.",
+   "slideRef": 45
+  },
+  {
+   "q": "A plaintiff's case was centralized in a federal MDL for pretrial proceedings and did not settle after the bellwether trials. Where does it usually go for trial?",
+   "options": [
+    "It stays with the MDL judge, because all mass torts must be tried in the MDL court",
+    "It is returned (remanded) to its original court for an individual trial",
+    "It is dismissed automatically",
+    "It goes straight to the appellate court"
+   ],
+   "answer": 1,
+   "explanation": "Unsettled cases are returned to their original courts and tried individually, in state or federal court. An MDL transfer covers pretrial proceedings, so the idea that every mass tort is tried in the MDL court is not accurate.",
+   "slideRef": 61
+  },
+  {
+   "q": "Which motion asks the judge to exclude an expert's testimony as unreliable?",
+   "options": [
+    "A Daubert motion",
+    "A motion to consolidate",
+    "A tolling motion",
+    "A lien motion"
+   ],
+   "answer": 0,
+   "explanation": "Parties may move to exclude evidence under the Daubert standard, which determines the admissibility of expert testimony. Defendants also often move to dismiss or for summary judgment.",
+   "slideRef": 55
+  },
+  {
+   "q": "After the defendant answers the complaints, it argues that a group of plaintiffs lacks standing. In which part of the proceedings does this arise?",
+   "options": [
+    "Lien resolution",
+    "Distribution",
+    "Pleadings and related motions",
+    "Client follow-up"
+   ],
+   "answer": 2,
+   "explanation": "In the pleadings stage plaintiffs file complaints, defendants answer and may move to dismiss or for summary judgment, and additional motions may address jurisdiction, claim sufficiency or standing.",
+   "slideRef": 53
+  },
+  {
+   "q": "A defendant makes a global settlement offer. A client asks whether she has to take it because 'everyone else is'. What does the training say?",
+   "options": [
+    "Yes; global settlements bind every plaintiff automatically",
+    "Only the MDL judge can decide for her",
+    "Her attorney accepts or rejects it for her without discussion",
+    "Each plaintiff decides whether to accept or reject; the legal team helps her assess its fairness for her situation"
+   ],
+   "answer": 3,
+   "explanation": "Even in a mass tort, each plaintiff must decide whether to accept or reject a settlement offer, and legal teams work with each client to assess its fairness. Staff route the question to the attorney and never advise.",
+   "slideRef": 60
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Write a short status memo to Atty. Calder at the end of Wednesday, December 9, on the Haskins file. Cover the limitations dates, the device proof, the records status and anything that needs her decision.",
+   "modelAnswer": "To: Atty. Renata Calder. Re: PHILIPS CPAP | HASKINS, GLORIA (PHC20412), status 12/09/2026. Limitations: per your 3:45 p.m. email the limitations date is now calendared as 01/06/2027 (two years from the CT at Bay Area Imaging, discussed with Gloria by Dr. Mehta on 01/07/2025), with the filing target of 12/18/2026; the earlier calendar entry of 03/18/2027 has been replaced and noted. There is no tolling agreement. Device proof: the Gulf Coast Home Respiratory delivery ticket (04/11/2017, DreamStation Auto CPAP, model DSX500T11, serial J1749382B6F) matches Gloria's 07/02/2021 recall registration. The label photo she texted (serial J2186604C1A, made 11/2021, 'remediated') is the replacement unit she received in February 2022, so I have not used it as proof of use. Use ran about 58 months, April 2017 to February 2022. Records: Gloria signed HIPAA authorizations at 1:12 p.m. I sent requests to Gulf Coast Pulmonary, Sabine Pointe Cancer Center, Gulf Coast Home Respiratory ($25 fee) and Pasadena Family Pharmacy, logged them and calendared follow-ups. The sleep study and CT are in as portal copies. For your review: the oncology note records about 20 pack-years of smoking (quit 2004); I have recorded it without comment. I stopped a draft email that would have sent Gloria's pathology report to another claimant (Gloria Hawkins) with Keisha copied; nothing was sent. Keisha is not yet an authorized contact. Gloria asked whether she must travel for a trial and whether settlement offers are accepted for her; I gave only general process information and told her you would speak with her. The filing information sheet is in the Documents tab.",
+   "rubric": [
+    "States both limitations dates accurately (01/06/2027 now calendared, replacing 03/18/2027), the 12/18/2026 target, and that there is no tolling agreement",
+    "Identifies the correct device (serial J1749382B6F, matched by DME ticket and registration) and explains why the photographed replacement unit is not proof of use",
+    "Reports the records status and the HIPAA and PHI issues (signed authorizations, four requests, the stopped wrong-recipient email, Keisha not authorized)",
+    "Reports the smoking history and Gloria's questions neutrally and leaves every legal judgment (causation, filing route, advice) to the attorney"
+   ],
+   "slideRef": 9
+  },
+  {
+   "prompt": "Write the follow-up email to Gloria Haskins after today's calls. Confirm what you received, explain what is still needed from her and what happens next, and respond to her questions about travel and settlement within your role.",
+   "modelAnswer": "To: ghaskins@mail.example. Subject: PHILIPS CPAP | HASKINS, GLORIA | Next Steps. Dear Ms. Haskins, thank you for signing your HIPAA authorizations today, especially during your treatment. We have now requested your records from Dr. Mehta's office, Sabine Pointe Cancer Center, Gulf Coast Home Respiratory and Pasadena Family Pharmacy, and we will follow up with each office for you. We also have your 2017 delivery ticket and your 2021 recall registration, which identify your original DreamStation; you don't need to send anything more about the machine you have now. One item is still open: if you would like your daughter Keisha to be able to speak with us about your case, please sign the authorized-contact form I will send separately. Until then, we can only discuss your case with you. Atty. Calder has reviewed your file and is preparing it for filing. You asked about travelling for a trial and about settlement offers. I can't give legal advice or predict what will happen, but Atty. Calder will call you to talk through both. In general, many cases are handled together for the pretrial stage, and any settlement offer would be your decision to accept or reject after she reviews it with you. If you have any questions, please call me at the office. Best regards, Alex, Legal Assistant, Calder Whitmore Mass Tort Group.",
+   "rubric": [
+    "Uses the firm subject format and Gloria's correct email address, and includes no unnecessary PHI or attachments",
+    "Confirms what was received and requested, and clearly states the open item (authorized-contact form for Keisha) and why it is needed",
+    "Answers the travel and settlement questions with general, accurate process information (pretrial grouping; settlement is her decision) and routes them to Atty. Calder",
+    "Makes no promises about eligibility, outcome, timing or money and gives no legal advice; the tone is warm and professional"
+   ],
+   "slideRef": 60
+  }
+ ]
+}

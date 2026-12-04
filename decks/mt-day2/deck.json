@@ -1,0 +1,423 @@
+{
+ "title": "Mass Tort Training · Day 2",
+ "sections": [
+  [
+   1,
+   3,
+   "Overview"
+  ],
+  [
+   4,
+   14,
+   "Key Characteristics"
+  ],
+  [
+   15,
+   26,
+   "Documents That Matter"
+  ],
+  [
+   27,
+   30,
+   "Limited Authorization"
+  ],
+  [
+   31,
+   51,
+   "Plaintiff Fact Sheet"
+  ],
+  [
+   52,
+   61,
+   "Bellwether Trials"
+  ],
+  [
+   62,
+   75,
+   "Multi District Litigation"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "mt-day2",
+   "n": 1
+  },
+  {
+   "src": "mt-day2",
+   "n": 2
+  },
+  {
+   "src": "mt-day2",
+   "n": 3
+  },
+  {
+   "src": "mt-day2",
+   "n": 4
+  },
+  {
+   "src": "mt-day2",
+   "n": 5
+  },
+  {
+   "src": "mt-day2",
+   "n": 6
+  },
+  {
+   "src": "mt-day2",
+   "n": 7
+  },
+  {
+   "src": "mt-day2",
+   "n": 8
+  },
+  {
+   "src": "mt-day2",
+   "n": 9
+  },
+  {
+   "src": "mt-day2",
+   "n": 10
+  },
+  {
+   "src": "mt-day2",
+   "n": 11
+  },
+  {
+   "src": "mt-day2",
+   "n": 12
+  },
+  {
+   "src": "mt-day2",
+   "n": 13
+  },
+  {
+   "src": "mt-day2",
+   "n": 14
+  },
+  {
+   "src": "mt-day2",
+   "n": 15
+  },
+  {
+   "src": "mt-day2",
+   "n": 16
+  },
+  {
+   "src": "mt-day2",
+   "n": 17
+  },
+  {
+   "src": "mt-day2",
+   "n": 18
+  },
+  {
+   "src": "mt-day2",
+   "n": 19
+  },
+  {
+   "src": "mt-day2",
+   "n": 20
+  },
+  {
+   "src": "mt-day2",
+   "n": 21
+  },
+  {
+   "src": "mt-day2",
+   "n": 22
+  },
+  {
+   "src": "mt-day2",
+   "n": 23
+  },
+  {
+   "src": "mt-day2",
+   "n": 24
+  },
+  {
+   "src": "mt-day2",
+   "n": 25
+  },
+  {
+   "src": "mt-day2",
+   "n": 26
+  },
+  {
+   "src": "mt-day2",
+   "n": 27
+  },
+  {
+   "src": "mt-day2",
+   "n": 28
+  },
+  {
+   "src": "mt-day2",
+   "n": 29
+  },
+  {
+   "src": "mt-day2",
+   "n": 30
+  },
+  {
+   "src": "mt-day2",
+   "n": 31
+  },
+  {
+   "src": "mt-day2",
+   "n": 32
+  },
+  {
+   "src": "mt-day2",
+   "n": 33
+  },
+  {
+   "src": "mt-day2",
+   "n": 34
+  },
+  {
+   "src": "mt-day2",
+   "n": 35
+  },
+  {
+   "src": "mt-day2",
+   "n": 36
+  },
+  {
+   "src": "mt-day2",
+   "n": 37
+  },
+  {
+   "src": "mt-day2",
+   "n": 38
+  },
+  {
+   "src": "mt-day2",
+   "n": 39
+  },
+  {
+   "src": "mt-day2",
+   "n": 40
+  },
+  {
+   "src": "mt-day2",
+   "n": 41
+  },
+  {
+   "src": "mt-day2",
+   "n": 42
+  },
+  {
+   "src": "mt-day2",
+   "n": 43
+  },
+  {
+   "src": "mt-day2",
+   "n": 44
+  },
+  {
+   "src": "mt-day2",
+   "n": 45
+  },
+  {
+   "src": "mt-day2",
+   "n": 46
+  },
+  {
+   "src": "mt-day2",
+   "n": 47
+  },
+  {
+   "src": "mt-day2",
+   "n": 48
+  },
+  {
+   "src": "mt-day2",
+   "n": 49
+  },
+  {
+   "src": "mt-day2",
+   "n": 50
+  },
+  {
+   "src": "mt-day2",
+   "n": 51
+  },
+  {
+   "src": "mt-day2",
+   "n": 52
+  },
+  {
+   "src": "mt-day2",
+   "n": 53
+  },
+  {
+   "src": "mt-day2",
+   "n": 54
+  },
+  {
+   "src": "mt-day2",
+   "n": 55
+  },
+  {
+   "src": "mt-day2",
+   "n": 56
+  },
+  {
+   "src": "mt-day2",
+   "n": 57
+  },
+  {
+   "src": "mt-day2",
+   "n": 58
+  },
+  {
+   "src": "mt-day2",
+   "n": 59
+  },
+  {
+   "src": "mt-day2",
+   "n": 60
+  },
+  {
+   "src": "mt-day2",
+   "n": 61
+  },
+  {
+   "src": "mt-day2",
+   "n": 62
+  },
+  {
+   "src": "mt-day2",
+   "n": 63
+  },
+  {
+   "src": "mt-day2",
+   "n": 64
+  },
+  {
+   "src": "mt-day2",
+   "n": 65
+  },
+  {
+   "src": "mt-day2",
+   "n": 66
+  },
+  {
+   "src": "mt-day2",
+   "n": 67
+  },
+  {
+   "src": "mt-day2",
+   "n": 68
+  },
+  {
+   "src": "mt-day2",
+   "n": 69
+  },
+  {
+   "src": "mt-day2",
+   "n": 70
+  },
+  {
+   "src": "mt-day2",
+   "n": 71
+  },
+  {
+   "src": "mt-day2",
+   "n": 72
+  },
+  {
+   "src": "mt-day2",
+   "n": 73
+  },
+  {
+   "src": "mt-day2",
+   "n": 74
+  },
+  {
+   "src": "mt-day2",
+   "n": 75
+  }
+ ],
+ "titles": [
+  "Legal Support Help",
+  "Mass Tort Training - Day 2",
+  "Course Outline",
+  "Key Characteristics",
+  "Key Characteristics: Multiple Plaintiffs",
+  "Key Characteristics: Common Defendant(s)",
+  "Key Characteristics: Shared Legal Issues",
+  "Key Characteristics: Individualized Damages",
+  "Key Characteristics: Focus on Causation and Liability",
+  "Key Characteristics: Significant Financial Stakes",
+  "Key Characteristics: Coordination Among Plaintiffs' Attorneys",
+  "Key Characteristics: Extensive Discovery Process",
+  "Key Characteristics: Consolidated Litigation",
+  "Key Characteristics: Litigation Can Span Years",
+  "Documents that Matter",
+  "Docs that Matter: Why Documentation Is Essential",
+  "Medical Records: History, Diagnosis and Treatment",
+  "Medical Records: Prescriptions, Visits and Specialists",
+  "Proof of Product or Exposure: Receipts and Labels",
+  "Proof of Product or Exposure: Usage and Employment Records",
+  "Personal Injury Documentation",
+  "Financial Documents",
+  "Legal Documents",
+  "Insurance Information",
+  "Regulatory or Product Information",
+  "Conclusion: Funding Mass Tort Cases",
+  "Limited Authorization",
+  "Limited Authorization: Purpose",
+  "Sample Forms: Disability Claims and Employment Records Authorizations",
+  "Sample Forms: Health Information and Mental Health Records Authorizations",
+  "Plaintiff Fact Sheet",
+  "PFS: Definition",
+  "PFS: Content Varies",
+  "Conclusion: Why Documentation Matters",
+  "Sample PFS: Pages 1-2 (Instructions and Core Case Information)",
+  "Sample PFS: Pages 3-4 (Injury, Representative Capacity, Personal Information)",
+  "Sample PFS: Pages 3-4 (Repeated)",
+  "Sample PFS: Pages 5-6 (Family, Education, Employment, Military)",
+  "Sample PFS: Pages 7-8 (Claims, Lawsuits, Convictions, Computer Use, Bankruptcy)",
+  "Sample PFS: Pages 9-10 (Claim Information: Hypertension and Olmesartan Use)",
+  "Sample PFS: Pages 11-12 (Packaging, Advertising, Defendant Contact, Injury and Treatment)",
+  "PFS: Typical Scope",
+  "PFS Purpose: Streamlines Information Gathering",
+  "PFS Purpose: Facilitates Case Evaluation",
+  "PFS Purpose: Enhances Discovery Process",
+  "PFS Purpose: Promotes Transparency and Communication",
+  "PFS Purpose: Identifies Patterns and Trends",
+  "PFS Purpose: Supports Settlement Negotiations",
+  "PFS Purpose: Legal Compliance",
+  "PFS Purpose: Facilitates Communication with Experts",
+  "PFS Purpose: Improves Client Management",
+  "Bellwether Trials",
+  "Bellwether Trials: Definition",
+  "Bellwether Trials: How Cases Are Chosen",
+  "Bellwether Trials: Trial Process",
+  "Bellwether Trials: Impact on Litigation",
+  "Bellwether Trials: Challenges",
+  "Bellwether Purpose: Guide Settlement Discussions",
+  "Bellwether Purpose: Test Legal Theories",
+  "Bellwether Purpose: Establish Precedent",
+  "Conclusion: Bellwether Trials",
+  "Multi District Litigation",
+  "MDL: Definition",
+  "MDL: Why It Exists",
+  "MDL Purpose: Efficiency",
+  "MDL Purpose: Consistency",
+  "MDL Purpose: Resource Management",
+  "MDL Process: Filing for MDL",
+  "MDL Process: Transfer of Cases",
+  "MDL Process: Discovery and Pretrial Proceedings",
+  "MDL Process: Bellwether Trials",
+  "MDL Process: Remand",
+  "MDL Process: Benefits of MDL",
+  "MDL Process: Challenges",
+  "Conclusion: Multi-District Litigation"
+ ],
+ "handouts": {
+  "mt-day2": "/handouts/mt-day2.pdf"
+ },
+ "updates": {}
+}

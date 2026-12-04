@@ -1,0 +1,393 @@
+{
+ "title": "Mass Tort Training · Day 3",
+ "sections": [
+  [
+   1,
+   3,
+   "Overview"
+  ],
+  [
+   4,
+   14,
+   "The Process: Mass Torts and the Statute of Limitations"
+  ],
+  [
+   15,
+   36,
+   "Case Structure: The Seven Stages of a Mass Tort"
+  ],
+  [
+   37,
+   45,
+   "Progression"
+  ],
+  [
+   46,
+   67,
+   "Court Proceedings"
+  ],
+  [
+   68,
+   70,
+   "Things to Consider and Closing"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "mt-day3",
+   "n": 1
+  },
+  {
+   "src": "mt-day3",
+   "n": 2
+  },
+  {
+   "src": "mt-day3",
+   "n": 3
+  },
+  {
+   "src": "mt-day3",
+   "n": 4
+  },
+  {
+   "src": "mt-day3",
+   "n": 5
+  },
+  {
+   "src": "mt-day3",
+   "n": 6
+  },
+  {
+   "src": "mt-day3",
+   "n": 7
+  },
+  {
+   "src": "mt-day3",
+   "n": 8
+  },
+  {
+   "src": "mt-day3",
+   "n": 9
+  },
+  {
+   "src": "mt-day3",
+   "n": 10
+  },
+  {
+   "src": "mt-day3",
+   "n": 11
+  },
+  {
+   "src": "mt-day3",
+   "n": 12
+  },
+  {
+   "src": "mt-day3",
+   "n": 13
+  },
+  {
+   "src": "mt-day3",
+   "n": 14
+  },
+  {
+   "src": "mt-day3",
+   "n": 15
+  },
+  {
+   "src": "mt-day3",
+   "n": 16
+  },
+  {
+   "src": "mt-day3",
+   "n": 17
+  },
+  {
+   "src": "mt-day3",
+   "n": 18
+  },
+  {
+   "src": "mt-day3",
+   "n": 19
+  },
+  {
+   "src": "mt-day3",
+   "n": 20
+  },
+  {
+   "src": "mt-day3",
+   "n": 21
+  },
+  {
+   "src": "mt-day3",
+   "n": 22
+  },
+  {
+   "src": "mt-day3",
+   "n": 23
+  },
+  {
+   "src": "mt-day3",
+   "n": 24
+  },
+  {
+   "src": "mt-day3",
+   "n": 25
+  },
+  {
+   "src": "mt-day3",
+   "n": 26
+  },
+  {
+   "src": "mt-day3",
+   "n": 27
+  },
+  {
+   "src": "mt-day3",
+   "n": 28
+  },
+  {
+   "src": "mt-day3",
+   "n": 29
+  },
+  {
+   "src": "mt-day3",
+   "n": 30
+  },
+  {
+   "src": "mt-day3",
+   "n": 31
+  },
+  {
+   "src": "mt-day3",
+   "n": 32
+  },
+  {
+   "src": "mt-day3",
+   "n": 33
+  },
+  {
+   "src": "mt-day3",
+   "n": 34
+  },
+  {
+   "src": "mt-day3",
+   "n": 35
+  },
+  {
+   "src": "mt-day3",
+   "n": 36
+  },
+  {
+   "src": "mt-day3",
+   "n": 37
+  },
+  {
+   "src": "mt-day3",
+   "n": 38
+  },
+  {
+   "src": "mt-day3",
+   "n": 39
+  },
+  {
+   "src": "mt-day3",
+   "n": 40
+  },
+  {
+   "src": "mt-day3",
+   "n": 41
+  },
+  {
+   "src": "mt-day3",
+   "n": 42
+  },
+  {
+   "src": "mt-day3",
+   "n": 43
+  },
+  {
+   "src": "mt-day3",
+   "n": 44
+  },
+  {
+   "src": "mt-day3",
+   "n": 45
+  },
+  {
+   "src": "mt-day3",
+   "n": 46
+  },
+  {
+   "src": "mt-day3",
+   "n": 47
+  },
+  {
+   "src": "mt-day3",
+   "n": 48
+  },
+  {
+   "src": "mt-day3",
+   "n": 49
+  },
+  {
+   "src": "mt-day3",
+   "n": 50
+  },
+  {
+   "src": "mt-day3",
+   "n": 51
+  },
+  {
+   "src": "mt-day3",
+   "n": 52
+  },
+  {
+   "src": "mt-day3",
+   "n": 53
+  },
+  {
+   "src": "mt-day3",
+   "n": 54
+  },
+  {
+   "src": "mt-day3",
+   "n": 55
+  },
+  {
+   "src": "mt-day3",
+   "n": 56
+  },
+  {
+   "src": "mt-day3",
+   "n": 57
+  },
+  {
+   "src": "mt-day3",
+   "n": 58
+  },
+  {
+   "src": "mt-day3",
+   "n": 59
+  },
+  {
+   "src": "mt-day3",
+   "n": 60
+  },
+  {
+   "src": "mt-day3",
+   "n": 61
+  },
+  {
+   "src": "mt-day3",
+   "n": 62
+  },
+  {
+   "src": "mt-day3",
+   "n": 63
+  },
+  {
+   "src": "mt-day3",
+   "n": 64
+  },
+  {
+   "src": "mt-day3",
+   "n": 65
+  },
+  {
+   "src": "mt-day3",
+   "n": 66
+  },
+  {
+   "src": "mt-day3",
+   "n": 67
+  },
+  {
+   "src": "mt-day3",
+   "n": 68
+  },
+  {
+   "src": "mt-day3",
+   "n": 69
+  },
+  {
+   "src": "mt-day3",
+   "n": 70
+  }
+ ],
+ "titles": [
+  "Legal Support Help",
+  "Mass Tort Training - Day 3",
+  "Course Outline",
+  "Section Divider: The Process",
+  "Mass Tort: What These Cases Are",
+  "Mass Tort: Why These Cases Matter",
+  "Statute of Limitations: Timely Filing",
+  "Statute of Limitations: Tolling Agreements",
+  "Statute of Limitations: Why It Is Crucial in Mass Torts",
+  "Statute of Limitations: Examples by Type of Mass Tort",
+  "Statute of Limitations: Time Limits and the Discovery Rule",
+  "Statute of Limitations: Tolling, Repose and Dismissal",
+  "Statute of Limitations: Time Frame for Filing",
+  "Statute of Limitations: Typical Ranges",
+  "Section Divider: Case Structure",
+  "Mass Tort: The Seven Stages",
+  "Case Intake: Advertising and Lead Generation",
+  "Case Intake: Initial Contact and Screening",
+  "Case Intake: Eligibility Assessment",
+  "Case Intake: Retention Agreement",
+  "Case Evaluation: Medical Records Collection",
+  "Case Evaluation: Injury Assessment",
+  "Case Evaluation: Product/Drug Verification",
+  "Claim Filing: Case Filing",
+  "Claim Filing: Consolidation",
+  "Discovery Phase: Fact Discovery",
+  "Discovery Phase: Expert Discovery",
+  "Bellwether Trials: Selection of Test Cases",
+  "Bellwether Trials: Trial Outcomes",
+  "Settlement Negotiations: Global Settlement Discussions",
+  "Settlement Negotiations: Settlement Offers",
+  "Settlement Negotiations: Negotiation and Approval",
+  "Distribution of Settlement Funds: Lien Resolution",
+  "Distribution of Settlement Funds: Payment Distribution",
+  "Post-Settlement Process: Case Closure",
+  "Post-Settlement Process: Client Follow-Up",
+  "Section Divider: Progression",
+  "Reviewing Records",
+  "Distinguishing Uniformity",
+  "Filing Federal Lawsuits",
+  "Bellwether Trials: Sample Jury Trials",
+  "Resolution",
+  "Case Resolution or Trial Continuation?",
+  "Key Factors Affecting Mass Tort Case Progression",
+  "Typical Timeline",
+  "Section Divider: Court Proceedings",
+  "Case Investigation & Client Recruitment: The Court Stages",
+  "Case Filing: Individual Case Filing",
+  "Case Filing: Venue Selection",
+  "Pre-Trial Proceedings: MDL Consolidation (Who Is Consolidated)",
+  "Pre-Trial Proceedings: MDL Consolidation (Choosing the Court)",
+  "Pre-Trial Proceedings: MDL Consolidation (The MDL Judge)",
+  "Pre-Trial Proceedings: Pleadings",
+  "Pre-Trial Proceedings: Discovery",
+  "Pre-Trial Proceedings: Pretrial Motions",
+  "Bellwether Trials: Selection of Cases",
+  "Bellwether Trials: Trial Process",
+  "Settlement Negotiations: Settlement Conferences",
+  "Settlement Negotiations: Mass Settlement Offers",
+  "Settlement Negotiations: Individual Case Settlements",
+  "Trial for Unsettled Cases: Cases That Don't Settle",
+  "Trial for Unsettled Cases: Trial Process",
+  "Appeals: Appeal Process",
+  "Appeals: Appellate Review",
+  "Final Resolution: Case Resolution",
+  "Final Resolution: Distribution of Settlement Funds",
+  "Key Points in Court Proceedings",
+  "Section Divider: Things to Consider",
+  "Things to Consider: Distribution of Settlement Funds",
+  "Things to Consider: Closing Thought"
+ ],
+ "handouts": {
+  "mt-day3": "/handouts/mt-day3.pdf"
+ },
+ "updates": {}
+}

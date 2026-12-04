@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&family=League+Spartan:wght@700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&family=League+Spartan:wght@700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Merriweather:wght@700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
 /* The base tokens and building blocks are the CM course's (Case-Management-Training/index.html), so the two
    programs look the same; the classes keep their names there (.topbar, .card, .module-card, .page-hero). */
@@ -652,11 +652,14 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/mt-bold.css?v=2026.12.03b">   <!-- 🔠 big and bold: the LSH type standard -->
 <link rel="stylesheet" href="/css/mt-desk.css?v=2026.12.07a">   <!-- 🗂 the Practice Lab case desk -->
 <link rel="stylesheet" href="/css/mt-digests.css?v=2026.12.07a">   <!-- 📚 the Case Digest Library -->
+<link rel="stylesheet" href="/css/mt-fit.css?v=2026.12.04a">   <!-- 📐 one screen, no scrolling -->
+<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04a">   <!-- 🎨 the LSH Nexus design standard (visual layer only), last -->
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.03a"></script>
 <script src="/js/cs-practice.js?v=2026.11.27a"></script>
 <script src="/js/mt-digests-data.js?v=2026.12.07a"></script>
 <script src="/js/mt-digests.js?v=2026.12.07a"></script>
+<script src="/js/mt-fit.js?v=2026.12.04a"></script>
 <script src="/js/mt-practice.js?v=2026.12.03a"></script>
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
@@ -965,8 +968,9 @@ function dashBanner(){
 // recorded class at the foot), then the stats band (progress, scores and My Score Card) under the cards.
 function openModule(day, id){
   const d = dayByNum(day); if(!d) return;
-  const i = d.modules.findIndex((m) => m.id === id); if(i < 0) return;
-  state.dayNum = day; state.step = i + 1; goto("player");
+  // a lesson deck takes one step per slide, so find the module's own first step (not its index among the modules)
+  const i = stepsOf(d).findIndex((x) => x.module && x.module.id === id); if(i < 0) return;
+  state.dayNum = day; state.step = i; goto("player");
 }
 function footModule(d){ return d.modules.find((m) => m.kind === "video") || d.modules.find((m) => m.kind === "practice"); }
 function dayStatusLine(d, st, sc){

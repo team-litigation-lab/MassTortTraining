@@ -2,6280 +2,4444 @@
    CS_DECKS: deck id -> its title and slides ({ n, img, title, section, text, from, handout, notes }), shown by a "slides" module.
    A lesson deck holds the most important slides; "from" names the full deck and slide, "handout" is its PDF. */
 window.CS_DECKS = {
- "bl-day1": {
-  "title": "Business Law Training · Day 1",
+ "mt-day1": {
+  "title": "Mass Tort Training · Day 1",
   "slides": [
    {
     "n": 1,
-    "img": "/decks/bl-day1/01.webp",
-    "title": "Business Law Training - Day 1",
+    "img": "/decks/mt-day1/01.webp",
+    "title": "Legal Support Help",
     "section": "Overview",
     "text": [
-     "Title slide: 'Business Law Training, Day 1' with the Legal Support Help logo, beside a photo of two business people shaking hands over a desk with a brass scale of justice and a stack of law books."
+     "Opening slide: the Legal Support Help (LSH) logo over a photo of a team working around a table with laptops and tablets."
     ],
-    "from": "Business Law Training · Day 1, slide 1",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Welcome to Day 1 of the Business Law training: Business Law Foundations and Legal Assistant Responsibilities. Foundations of business law for legal support staff: what business law covers and its key vocabulary, the main business entities (sole proprietorships, partnerships, LLCs, corporations and professional entities), the client intake and entity selection workflows, forming the entity and filing its Articles, EIN and state tax registration, public records searches, and due diligence."
+    "from": "Mass Tort Training · Day 1, slide 1",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Welcome to Day 1 of the Mass Tort training: Mass Tort Foundations, Case Types and Funding. What a mass tort is and how firms establish eligibility before filing (investigation, intake and screening, plaintiff education, retainer, documentation, research into the defendant and MDL consideration), the mass tort workflow, common case types and legal processes, how mass torts differ from personal injury cases and class actions, and how mass tort cases are funded."
    },
    {
     "n": 2,
-    "img": "/decks/bl-day1/02.webp",
-    "title": "Objective",
+    "img": "/decks/mt-day1/02.webp",
+    "title": "Mass Tort Training - Day 1",
     "section": "Overview",
     "text": [
-     "Objective: The goal is to achieve a foundational comprehension of Business Law, particularly regarding different types of business entities, their legal attributes, and the legal assistant's responsibilities in the entity formation process. Participants will learn to: identify suitable entity types based on client requirements; prepare standard formation documents; understand essential compliance obligations for continued business operations. (Shown beside a statue of Lady Justice and a gavel.)"
+     "Title slide: 'Mass Tort Training, Day 1' beneath the Legal Support Help logo."
     ],
-    "from": "Business Law Training · Day 1, slide 2",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Overview: Objective: The goal is to achieve a foundational comprehension of Business Law, particularly regarding different types of business entities, their legal attributes, and the legal assistant's responsibilities in the entity formation process. Participants will learn to: identify suitable entity types based on client requirements; prepare standard formation documents; understand essential compliance obligations for continued business operations. (Shown beside a statue of Lady Justice and a gavel.)"
+    "from": "Mass Tort Training · Day 1, slide 2",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Overview: Title slide: 'Mass Tort Training, Day 1' beneath the Legal Support Help logo."
    },
    {
     "n": 3,
-    "img": "/decks/bl-day1/03.webp",
-    "title": "Table of Contents",
+    "img": "/decks/mt-day1/03.webp",
+    "title": "Course Outline",
     "section": "Overview",
     "text": [
-     "Table of Contents: Business Law Foundations and Legal Assistant Responsibilities. Business Law and Its Principles; Types of Business Entities; Overview of Business Formation; Filing Articles of Organization/Incorporation; EIN and Tax Registration Basics; Client Intake / Entity Selection Workflows; Public Records Search; Due Diligence Techniques; Contracts."
+     "Course Outline: Introduction and Overview; Common Types of Mass Tort Cases; Mass Tort vs Personal Injury Cases; Mass Tort vs Class Action Suits; Funding for Mass Tort."
     ],
-    "from": "Business Law Training · Day 1, slide 3",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Overview: Table of Contents: Business Law Foundations and Legal Assistant Responsibilities. Business Law and Its Principles; Types of Business Entities; Overview of Business Formation; Filing Articles of Organization/Incorporation; EIN and Tax Registration Basics; Client Intake / Entity Selection Workflows; Public Records Search; Due Diligence Techniques; Contracts."
+    "from": "Mass Tort Training · Day 1, slide 3",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Overview: Course Outline: Introduction and Overview; Common Types of Mass Tort Cases; Mass Tort vs Personal Injury Cases; Mass Tort vs Class Action Suits; Funding for Mass Tort."
    },
    {
     "n": 4,
-    "img": "/decks/bl-day1/04.webp",
-    "title": "Business Law Overview",
-    "section": "Business Law and Its Principles",
+    "img": "/decks/mt-day1/04.webp",
+    "title": "Objective",
+    "section": "Overview",
     "text": [
-     "Business Law overview. Business Law, also known as Commercial Law, governs the rights, relations, and conduct of persons and businesses engaged in commerce, trade, and sales. It includes both Private Law and Public Law elements, covering areas such as: Entity Formation and Structure (LLCs, Corporations, etc.); Contracts and Agreements; Employment Law; Compliance and Regulatory Requirements; Taxation and Reporting; Intellectual Property; Mergers and Acquisitions. Business Law ensures fairness, protects business interests, provides legal remedies, and fosters ethical practices. (Shown with a gavel on a chalkboard reading 'Business Law'.)"
+     "Objective: The training offers a comprehensive overview of Mass Tort Litigation, including its definition, processes, and best practices. Participants will learn to identify potential claims, understand the roles of plaintiffs and defendants, navigate discovery, and apply strategies for effective case management and client communication."
     ],
-    "from": "Business Law Training · Day 1, slide 4",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Business Law and Its Principles: Business Law overview. Business Law, also known as Commercial Law, governs the rights, relations, and conduct of persons and businesses engaged in commerce, trade, and sales. It includes both Private Law and Public Law elements, covering areas such as: Entity Formation and Structure (LLCs, Corporations, etc.); Contracts and Agreements; Employment Law; Compliance and Regulatory Requirements; Taxation and Reporting; Intellectual Property; Mergers and Acquisitions. Business Law ensures fairness, protects business interests, provides legal remedies, and fosters ethical practices. (Shown with a gavel on a chalkboard reading 'Business Law'.)"
+    "from": "Mass Tort Training · Day 1, slide 4",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Overview: Objective: The training offers a comprehensive overview of Mass Tort Litigation, including its definition, processes, and best practices. Participants will learn to identify potential claims, understand the roles of plaintiffs and defendants, navigate discovery, and apply strategies for effective case management and client communication."
    },
    {
     "n": 5,
-    "img": "/decks/bl-day1/05.webp",
-    "title": "Business Law Principles: Why It Matters in a Legal Setting",
-    "section": "Business Law and Its Principles",
+    "img": "/decks/mt-day1/05.webp",
+    "title": "Section: Introduction and Overview",
+    "section": "Introduction and Overview",
     "text": [
-     "Business Law principles. In a legal setting, Business Law is critical for: advising clients on selecting the proper business entity based on liability, taxation, and operational needs; drafting and filing essential documents such as Articles of Organization or Incorporation; ensuring compliance with state and federal regulations; protecting business interests through contracts and legal agreements; assisting in transactions such as forming partnerships, dissolving entities, or transferring ownership."
+     "Section divider: 'Introduction and Overview'."
     ],
-    "from": "Business Law Training · Day 1, slide 5",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Business Law and Its Principles: Business Law principles. In a legal setting, Business Law is critical for: advising clients on selecting the proper business entity based on liability, taxation, and operational needs; drafting and filing essential documents such as Articles of Organization or Incorporation; ensuring compliance with state and federal regulations; protecting business interests through contracts and legal agreements; assisting in transactions such as forming partnerships, dissolving entities, or transferring ownership."
+    "from": "Mass Tort Training · Day 1, slide 5",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Section divider: 'Introduction and Overview'."
    },
    {
     "n": 6,
-    "img": "/decks/bl-day1/06.webp",
-    "title": "Business Law Principles: How Legal Assistants Support Attorneys",
-    "section": "Business Law and Its Principles",
+    "img": "/decks/mt-day1/06.webp",
+    "title": "Mass Tort: Definition",
+    "section": "Introduction and Overview",
     "text": [
-     "Business Law principles. For legal assistants, understanding Business Law helps support attorneys by: managing deadlines and filing requirements; communicating with state agencies; organizing and maintaining business records; helping with due diligence and regulatory research."
+     "Mass Tort: A Mass Tort refers to a legal action where numerous plaintiffs file lawsuits against one or more defendants due to harm caused by the same wrongful act or product."
     ],
-    "from": "Business Law Training · Day 1, slide 6",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Business Law and Its Principles: Business Law principles. For legal assistants, understanding Business Law helps support attorneys by: managing deadlines and filing requirements; communicating with state agencies; organizing and maintaining business records; helping with due diligence and regulatory research."
+    "from": "Mass Tort Training · Day 1, slide 6",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Introduction and Overview: Mass Tort: A Mass Tort refers to a legal action where numerous plaintiffs file lawsuits against one or more defendants due to harm caused by the same wrongful act or product."
    },
    {
     "n": 7,
-    "img": "/decks/bl-day1/07.webp",
-    "title": "Business Law Glossary: Formation & Structure Terms",
-    "section": "Business Law Glossary",
+    "img": "/decks/mt-day1/07.webp",
+    "title": "Introduction: A Coordinated Civil Lawsuit",
+    "section": "Introduction and Overview",
     "text": [
-     "Business Law Glossary - Formation & Structure Terms (Term: Definition; Example / Notes). Articles of Incorporation: legal document that forms a corporation; filed with the state. Bylaws: internal rules for managing a corporation; dictates board duties and voting. Corporation: a separate legal entity owned by shareholders; offers limited liability. LLC (Limited Liability Company): business structure combining liability protection and tax benefits; common for small to mid-sized businesses. Operating Agreement: internal document outlining LLC operations; covers members' rights and duties. Partnership: business jointly owned by two or more people; partners share profits and liabilities. Joint Venture: temporary business arrangement between entities; each retains legal independence."
+     "Introduction: It is a civil lawsuit that involves multiple parties filing against one or more defendants through a coordinated legal process. While each plaintiff retains their individual claim, the cases are grouped together because they share similar factual and legal issues."
     ],
-    "from": "Business Law Training · Day 1, slide 7",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Business Law Glossary - Formation & Structure Terms (Term: Definition; Example / Notes). Articles of Incorporation: legal document that forms a corporation; filed with the state. Bylaws: internal rules for managing a corporation; dictates board duties and voting. Corporation: a separate legal entity owned by shareholders; offers limited liability. LLC (Limited Liability Company): business structure combining liability protection and tax benefits; common for small to mid-sized businesses. Operating Agreement: internal document outlining LLC operations; covers members' rights and duties. Partnership: business jointly owned by two or more people; partners share profits and liabilities. Joint Venture: temporary business arrangement between entities; each retains legal independence."
+    "from": "Mass Tort Training · Day 1, slide 7",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Introduction and Overview: Introduction: It is a civil lawsuit that involves multiple parties filing against one or more defendants through a coordinated legal process. While each plaintiff retains their individual claim, the cases are grouped together because they share similar factual and legal issues."
    },
    {
     "n": 8,
-    "img": "/decks/bl-day1/08.webp",
-    "title": "Business Law Glossary: Contracts & Transactions",
-    "section": "Business Law Glossary",
+    "img": "/decks/mt-day1/08.webp",
+    "title": "Introduction: The Goal of Mass Torts",
+    "section": "Introduction and Overview",
     "text": [
-     "Business Law Glossary - Contracts & Transactions (Term: Definition; Example / Notes). Contract: a legally enforceable agreement; must include offer, acceptance, consideration. Breach of Contract: violation of contract terms; can result in damages or legal action. Rescission: canceling a contract and restoring original conditions; often due to misrepresentation or fraud. Damages: monetary compensation for loss or injury; can be compensatory, punitive, or nominal. Warranty: promise about product/service quality; can be implied or explicitly stated. Indemnity: compensation for loss or liability; common in service or subcontracting agreements."
+     "Introduction: The goal is to tackle harm from negligence or product defects, where individual damages vary, complicating lawsuits compared to class actions. Mass torts enable shared evidence and streamlined legal processes, easing the court burden."
     ],
-    "from": "Business Law Training · Day 1, slide 8",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Business Law Glossary - Contracts & Transactions (Term: Definition; Example / Notes). Contract: a legally enforceable agreement; must include offer, acceptance, consideration. Breach of Contract: violation of contract terms; can result in damages or legal action. Rescission: canceling a contract and restoring original conditions; often due to misrepresentation or fraud. Damages: monetary compensation for loss or injury; can be compensatory, punitive, or nominal. Warranty: promise about product/service quality; can be implied or explicitly stated. Indemnity: compensation for loss or liability; common in service or subcontracting agreements."
+    "from": "Mass Tort Training · Day 1, slide 8",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Introduction and Overview: Introduction: The goal is to tackle harm from negligence or product defects, where individual damages vary, complicating lawsuits compared to class actions. Mass torts enable shared evidence and streamlined legal processes, easing the court burden."
    },
    {
     "n": 9,
-    "img": "/decks/bl-day1/09.webp",
-    "title": "Business Law Glossary: Liability & Compliance",
-    "section": "Business Law Glossary",
+    "img": "/decks/mt-day1/09.webp",
+    "title": "Introduction: Where Mass Torts Come From",
+    "section": "Introduction and Overview",
     "text": [
-     "Business Law Glossary - Liability & Compliance (Term: Definition; Example / Notes). Fiduciary Duty: duty to act in another's best interest; directors owe fiduciary duties to shareholders. Limited Liability: protection of personal assets from business debts; available in LLCs and corporations. Vicarious Liability: responsibility for another's actions; employers may be liable for employees' misconduct. Piercing the Veil: holding owners personally liable despite corporate structure; happens when the corporate form is abused. Undercapitalization: insufficient funds to cover liabilities; can result in veil-piercing in litigation."
+     "Introduction: Mass Tort cases typically arise from large-scale incidents, such as pharmaceutical injuries, environmental disasters, product liability, or toxic exposure, where multiple individuals have been harmed by similar conduct."
     ],
-    "from": "Business Law Training · Day 1, slide 9",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Business Law Glossary - Liability & Compliance (Term: Definition; Example / Notes). Fiduciary Duty: duty to act in another's best interest; directors owe fiduciary duties to shareholders. Limited Liability: protection of personal assets from business debts; available in LLCs and corporations. Vicarious Liability: responsibility for another's actions; employers may be liable for employees' misconduct. Piercing the Veil: holding owners personally liable despite corporate structure; happens when the corporate form is abused. Undercapitalization: insufficient funds to cover liabilities; can result in veil-piercing in litigation."
+    "from": "Mass Tort Training · Day 1, slide 9",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Introduction and Overview: Introduction: Mass Tort cases typically arise from large-scale incidents, such as pharmaceutical injuries, environmental disasters, product liability, or toxic exposure, where multiple individuals have been harmed by similar conduct."
    },
    {
     "n": 10,
-    "img": "/decks/bl-day1/10.webp",
-    "title": "Business Law Glossary: Employment & Operations",
-    "section": "Business Law Glossary",
+    "img": "/decks/mt-day1/10.webp",
+    "title": "Introduction: Managing a Mass Tort Case",
+    "section": "Introduction and Overview",
     "text": [
-     "Business Law Glossary - Employment & Operations (Term: Definition; Example / Notes). Employment Agreement: contract defining employer-employee relationship; lists duties, pay, and benefits. Non-Compete Clause: restricts a person from competing with a former employer; must be reasonable in scope and duration. Registered Agent: receives legal notices on behalf of the business; must be listed in state business filings. Quorum: minimum attendance required to conduct official business; applies to board meetings and shareholder votes. Franchise: legal relationship where one party operates under another's brand; McDonald's, Subway, etc."
+     "Introduction: Managing a Mass Tort case requires a systematic approach to ensure efficient handling of numerous claims while addressing the unique aspects of each plaintiff's situation and outcomes for their clients."
     ],
-    "from": "Business Law Training · Day 1, slide 10",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Business Law Glossary - Employment & Operations (Term: Definition; Example / Notes). Employment Agreement: contract defining employer-employee relationship; lists duties, pay, and benefits. Non-Compete Clause: restricts a person from competing with a former employer; must be reasonable in scope and duration. Registered Agent: receives legal notices on behalf of the business; must be listed in state business filings. Quorum: minimum attendance required to conduct official business; applies to board meetings and shareholder votes. Franchise: legal relationship where one party operates under another's brand; McDonald's, Subway, etc."
+    "from": "Mass Tort Training · Day 1, slide 10",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Introduction and Overview: Introduction: Managing a Mass Tort case requires a systematic approach to ensure efficient handling of numerous claims while addressing the unique aspects of each plaintiff's situation and outcomes for their clients."
    },
    {
     "n": 11,
-    "img": "/decks/bl-day1/11.webp",
-    "title": "Business Law Glossary: Transactions & Commercial Law",
-    "section": "Business Law Glossary",
+    "img": "/decks/mt-day1/11.webp",
+    "title": "Section: Establish Eligibility Criteria",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "Business Law Glossary - Transactions & Commercial Law (Term: Definition; Example / Notes). Capital: money/assets invested in a business; can include startup funding, property. Equity: ownership interest in a company; founders often hold equity in startups. UCC (Uniform Commercial Code): governs commercial transactions in the U.S.; includes rules on sales, negotiable instruments. Negotiable Instrument: a signed document promising payment to a specified person; examples: checks, promissory notes. Trade Secret: confidential business information that provides a competitive edge; protected indefinitely as long as it stays secret."
+     "Section divider: 'Establish Eligibility Criteria'."
     ],
-    "from": "Business Law Training · Day 1, slide 11",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Business Law Glossary - Transactions & Commercial Law (Term: Definition; Example / Notes). Capital: money/assets invested in a business; can include startup funding, property. Equity: ownership interest in a company; founders often hold equity in startups. UCC (Uniform Commercial Code): governs commercial transactions in the U.S.; includes rules on sales, negotiable instruments. Negotiable Instrument: a signed document promising payment to a specified person; examples: checks, promissory notes. Trade Secret: confidential business information that provides a competitive edge; protected indefinitely as long as it stays secret."
+    "from": "Mass Tort Training · Day 1, slide 11",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Section divider: 'Establish Eligibility Criteria'."
    },
    {
     "n": 12,
-    "img": "/decks/bl-day1/12.webp",
-    "title": "Business Law Glossary: Intellectual Property & End of Business",
-    "section": "Business Law Glossary",
+    "img": "/decks/mt-day1/12.webp",
+    "title": "Case Investigation and Research: Research the Issue",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "Business Law Glossary - Intellectual Property & End of Business (Term: Definition; Example / Notes). Intellectual Property: legal protection for intangible creations; includes copyrights, patents, and trademarks. Merger: two companies combine into one; can be mutual or hostile. Dissolution: legal termination of a business entity; includes settling debts and distributing assets. Winding Up: the process of closing a business's affairs; step prior to dissolution. Statute of Limitations: timeframe for bringing legal action; varies by claim and jurisdiction. Void Contract: a contract with no legal effect; e.g., contracts for illegal activities."
+     "Case Investigation and Research. Research the Issue: The law firm investigates the product, drug, or harmful exposure causing the injuries. This includes gathering information about product recalls, FDA warnings, medical studies, or any legal actions already underway."
     ],
-    "from": "Business Law Training · Day 1, slide 12",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Business Law Glossary - Intellectual Property & End of Business (Term: Definition; Example / Notes). Intellectual Property: legal protection for intangible creations; includes copyrights, patents, and trademarks. Merger: two companies combine into one; can be mutual or hostile. Dissolution: legal termination of a business entity; includes settling debts and distributing assets. Winding Up: the process of closing a business's affairs; step prior to dissolution. Statute of Limitations: timeframe for bringing legal action; varies by claim and jurisdiction. Void Contract: a contract with no legal effect; e.g., contracts for illegal activities."
+    "from": "Mass Tort Training · Day 1, slide 12",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Case Investigation and Research. Research the Issue: The law firm investigates the product, drug, or harmful exposure causing the injuries. This includes gathering information about product recalls, FDA warnings, medical studies, or any legal actions already underway."
    },
    {
     "n": 13,
-    "img": "/decks/bl-day1/13.webp",
-    "title": "Types of Business Entities: Sole Proprietorship",
-    "section": "Sole Proprietorships and Partnerships",
+    "img": "/decks/mt-day1/13.webp",
+    "title": "Case Investigation and Research: Legal Viability",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "Sole Proprietorship: a business owned and operated by one individual, with no legal separation between the owner and the business. Formation: no formal filing required (except business license/DBA if applicable). Liability: owner is personally liable for all debts and legal obligations. Taxes: pass-through taxation; income reported on the owner's personal tax return (Schedule C). Pros: simple and inexpensive to form; full control by the owner; minimal regulatory burden. Cons: unlimited personal liability; harder to raise capital; business dies with the owner. Example: a freelance graphic designer or local bakery run by one person."
+     "Case Investigation and Research. Legal Viability: The firm assesses whether the case qualifies as a mass tort, considering if multiple people were harmed in a similar way and whether a legal claim can be brought against a defendant (e.g., a manufacturer or corporation)."
     ],
-    "from": "Business Law Training · Day 1, slide 13",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Sole Proprietorships and Partnerships: Sole Proprietorship: a business owned and operated by one individual, with no legal separation between the owner and the business. Formation: no formal filing required (except business license/DBA if applicable). Liability: owner is personally liable for all debts and legal obligations. Taxes: pass-through taxation; income reported on the owner's personal tax return (Schedule C). Pros: simple and inexpensive to form; full control by the owner; minimal regulatory burden. Cons: unlimited personal liability; harder to raise capital; business dies with the owner. Example: a freelance graphic designer or local bakery run by one person."
+    "from": "Mass Tort Training · Day 1, slide 13",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Case Investigation and Research. Legal Viability: The firm assesses whether the case qualifies as a mass tort, considering if multiple people were harmed in a similar way and whether a legal claim can be brought against a defendant (e.g., a manufacturer or corporation)."
    },
    {
     "n": 14,
-    "img": "/decks/bl-day1/14.webp",
-    "title": "Types of Business Entities: Partnership (GP and LP)",
-    "section": "Sole Proprietorships and Partnerships",
+    "img": "/decks/mt-day1/14.webp",
+    "title": "Client Intake and Screening: Advertising and Outreach",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "Partnership: a partnership is a business entity formed when two or more people agree to share profits and responsibilities in a business. General Partnership (GP): an arrangement where all partners equally share in the management, profits, and liabilities of the business. Limited Partnership (LP): a partnership that includes at least one general partner (with full liability) and one or more limited partners (investors with limited liability)."
+     "Client Intake and Screening. Advertising and Outreach: Law firms often advertise or reach out to potential plaintiffs who may have been harmed by a specific product or drug."
     ],
-    "from": "Business Law Training · Day 1, slide 14",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Sole Proprietorships and Partnerships: Partnership: a partnership is a business entity formed when two or more people agree to share profits and responsibilities in a business. General Partnership (GP): an arrangement where all partners equally share in the management, profits, and liabilities of the business. Limited Partnership (LP): a partnership that includes at least one general partner (with full liability) and one or more limited partners (investors with limited liability)."
+    "from": "Mass Tort Training · Day 1, slide 14",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Client Intake and Screening. Advertising and Outreach: Law firms often advertise or reach out to potential plaintiffs who may have been harmed by a specific product or drug."
    },
    {
     "n": 15,
-    "img": "/decks/bl-day1/15.webp",
-    "title": "Partnership: General Partnership Key Characteristics",
-    "section": "Sole Proprietorships and Partnerships",
+    "img": "/decks/mt-day1/15.webp",
+    "title": "Client Intake and Screening: Initial Client Consultation",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "General Partnership (GP) - key characteristics. Formation: no formal filing required in most states (can be oral or written, though written is best practice). Liability: each partner is personally liable for business debts and legal claims, including those incurred by other partners. Management: all partners typically have equal control unless otherwise agreed. Taxation: pass-through taxation (profits/losses reported on each partner's tax return)."
+     "Client Intake and Screening. Initial Client Consultation: The law firm interviews potential clients to determine if they meet the criteria for the mass tort. This may involve gathering basic information about the product use and medical conditions."
     ],
-    "from": "Business Law Training · Day 1, slide 15",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Sole Proprietorships and Partnerships: General Partnership (GP) - key characteristics. Formation: no formal filing required in most states (can be oral or written, though written is best practice). Liability: each partner is personally liable for business debts and legal claims, including those incurred by other partners. Management: all partners typically have equal control unless otherwise agreed. Taxation: pass-through taxation (profits/losses reported on each partner's tax return)."
+    "from": "Mass Tort Training · Day 1, slide 15",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Client Intake and Screening. Initial Client Consultation: The law firm interviews potential clients to determine if they meet the criteria for the mass tort. This may involve gathering basic information about the product use and medical conditions."
    },
    {
     "n": 16,
-    "img": "/decks/bl-day1/16.webp",
-    "title": "Partnership: General Partnership - Legal Assistant Role",
-    "section": "Sole Proprietorships and Partnerships",
+    "img": "/decks/mt-day1/16.webp",
+    "title": "Client Intake and Screening: Medical Record Review",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "General Partnership (GP) - Legal Assistant Role: draft or review Partnership Agreements; verify state rules on registration or business licenses; maintain internal documents such as meeting notes and profit allocations."
+     "Client Intake and Screening. Medical Record Review: Lawyers typically request and review the potential client's medical records to confirm that they experienced harm or injury related to the product or drug in question."
     ],
-    "from": "Business Law Training · Day 1, slide 16",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Sole Proprietorships and Partnerships: General Partnership (GP) - Legal Assistant Role: draft or review Partnership Agreements; verify state rules on registration or business licenses; maintain internal documents such as meeting notes and profit allocations."
+    "from": "Mass Tort Training · Day 1, slide 16",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Client Intake and Screening. Medical Record Review: Lawyers typically request and review the potential client's medical records to confirm that they experienced harm or injury related to the product or drug in question."
    },
    {
     "n": 17,
-    "img": "/decks/bl-day1/17.webp",
-    "title": "Partnership: Limited Partnership Key Characteristics",
-    "section": "Sole Proprietorships and Partnerships",
+    "img": "/decks/mt-day1/17.webp",
+    "title": "Plaintiff Education: Informing Clients",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "Limited Partnership (LP) - key characteristics. Formation: requires formal state filing (typically Certificate of Limited Partnership). Liability: General Partner(s) have full personal liability and management control; Limited Partner(s) have liability limited to their investment and no management role. Management: only general partners manage the business. Taxation: pass-through, but can be structured differently for limited partners."
+     "Plaintiff Education. Informing Clients: The law firm educates clients on the mass tort process, including the time frames, potential outcomes, and legal rights. It's important to manage expectations and inform clients about the challenges of mass tort litigation."
     ],
-    "from": "Business Law Training · Day 1, slide 17",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Sole Proprietorships and Partnerships: Limited Partnership (LP) - key characteristics. Formation: requires formal state filing (typically Certificate of Limited Partnership). Liability: General Partner(s) have full personal liability and management control; Limited Partner(s) have liability limited to their investment and no management role. Management: only general partners manage the business. Taxation: pass-through, but can be structured differently for limited partners."
+    "from": "Mass Tort Training · Day 1, slide 17",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Plaintiff Education. Informing Clients: The law firm educates clients on the mass tort process, including the time frames, potential outcomes, and legal rights. It's important to manage expectations and inform clients about the challenges of mass tort litigation."
    },
    {
     "n": 18,
-    "img": "/decks/bl-day1/18.webp",
-    "title": "Corporation (Inc.): Key Features",
-    "section": "Corporations and LLCs",
+    "img": "/decks/mt-day1/18.webp",
+    "title": "Plaintiff Education: Contingency Agreements",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "Corporation (Inc.): a corporation is a separate legal entity formed under state law that can own property, enter into contracts, sue or be sued, and exist independently from its owners (shareholders). Key features of a corporation: Legal Personhood - the corporation is distinct from its owners. Limited Liability - shareholders are typically not personally liable for business debts. Perpetual Existence - continues regardless of ownership changes. Formal Structure - requires a board of directors, officers, bylaws, and annual meetings."
+     "Plaintiff Education. Contingency Agreements: Clients are generally informed that the case will be handled on a contingency fee basis, meaning they don't pay unless the firm wins or settles the case."
     ],
-    "from": "Business Law Training · Day 1, slide 18",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Corporations and LLCs: Corporation (Inc.): a corporation is a separate legal entity formed under state law that can own property, enter into contracts, sue or be sued, and exist independently from its owners (shareholders). Key features of a corporation: Legal Personhood - the corporation is distinct from its owners. Limited Liability - shareholders are typically not personally liable for business debts. Perpetual Existence - continues regardless of ownership changes. Formal Structure - requires a board of directors, officers, bylaws, and annual meetings."
+    "from": "Mass Tort Training · Day 1, slide 18",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Plaintiff Education. Contingency Agreements: Clients are generally informed that the case will be handled on a contingency fee basis, meaning they don't pay unless the firm wins or settles the case."
    },
    {
     "n": 19,
-    "img": "/decks/bl-day1/19.webp",
-    "title": "Types of Corporations: C-Corporation",
-    "section": "Corporations and LLCs",
+    "img": "/decks/mt-day1/19.webp",
+    "title": "Case Assessment and Retainer Agreement: Case Viability Assessment",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "Types of corporations: 1. C-Corporation (C-Corp): the default corporate structure under IRS rules. Characteristics: taxed as a separate entity; double taxation - profits are taxed at the corporate level, and again when distributed as dividends; no limit on number or type of shareholders; suitable for larger businesses, especially those planning to attract investors or go public."
+     "Case Assessment and Retainer Agreement. Case Viability Assessment: The firm evaluates the plaintiff's case to ensure it is strong enough to join the mass tort. This includes confirming that the harm was caused by the product in question."
     ],
-    "from": "Business Law Training · Day 1, slide 19",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Corporations and LLCs: Types of corporations: 1. C-Corporation (C-Corp): the default corporate structure under IRS rules. Characteristics: taxed as a separate entity; double taxation - profits are taxed at the corporate level, and again when distributed as dividends; no limit on number or type of shareholders; suitable for larger businesses, especially those planning to attract investors or go public."
+    "from": "Mass Tort Training · Day 1, slide 19",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Case Assessment and Retainer Agreement. Case Viability Assessment: The firm evaluates the plaintiff's case to ensure it is strong enough to join the mass tort. This includes confirming that the harm was caused by the product in question."
    },
    {
     "n": 20,
-    "img": "/decks/bl-day1/20.webp",
-    "title": "Types of Corporations: S-Corporation",
-    "section": "Corporations and LLCs",
+    "img": "/decks/mt-day1/20.webp",
+    "title": "Case Assessment and Retainer Agreement: Retainer Agreement",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "Types of corporations: S-Corporation (S-Corp): a corporation that elects special tax status with the IRS (via Form 2553). Characteristics: avoids double taxation - profits/losses pass through to shareholders' personal returns. Must meet IRS eligibility requirements: U.S.-based; maximum of 100 shareholders; all shareholders must be U.S. individuals or certain trusts/estates; only one class of stock. Still a corporation under state law with formalities."
+     "Case Assessment and Retainer Agreement. Retainer Agreement: If the plaintiff's case qualifies, they sign a retainer agreement with the law firm, officially entering into a legal relationship for representation."
     ],
-    "from": "Business Law Training · Day 1, slide 20",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Corporations and LLCs: Types of corporations: S-Corporation (S-Corp): a corporation that elects special tax status with the IRS (via Form 2553). Characteristics: avoids double taxation - profits/losses pass through to shareholders' personal returns. Must meet IRS eligibility requirements: U.S.-based; maximum of 100 shareholders; all shareholders must be U.S. individuals or certain trusts/estates; only one class of stock. Still a corporation under state law with formalities."
+    "from": "Mass Tort Training · Day 1, slide 20",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Case Assessment and Retainer Agreement. Retainer Agreement: If the plaintiff's case qualifies, they sign a retainer agreement with the law firm, officially entering into a legal relationship for representation."
    },
    {
     "n": 21,
-    "img": "/decks/bl-day1/21.webp",
-    "title": "Limited Liability Company (LLC): Features",
-    "section": "Corporations and LLCs",
+    "img": "/decks/mt-day1/21.webp",
+    "title": "Collecting Documentation: Medical Records",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "Limited Liability Company (LLC): an LLC is a hybrid business structure that combines the liability protection of a corporation with the tax flexibility and simplicity of a partnership or sole proprietorship. Table (Feature: Description). Legal Status: separate legal entity from its owners (called members). Liability Protection: members are not personally liable for the debts or liabilities of the LLC. Taxation: pass-through taxation by default (profits/losses flow through to members). Management Structure: can be member-managed or manager-managed. Formalities: fewer corporate formalities than corporations (no annual meetings required in many states). Flexible Ownership: no limit on number of members; members can be individuals, corporations, or other LLCs."
+     "Collecting Documentation. Medical Records: Medical documentation proving injury or harm related to the product is gathered. This is essential for showing causation."
     ],
-    "from": "Business Law Training · Day 1, slide 21",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Corporations and LLCs: Limited Liability Company (LLC): an LLC is a hybrid business structure that combines the liability protection of a corporation with the tax flexibility and simplicity of a partnership or sole proprietorship. Table (Feature: Description). Legal Status: separate legal entity from its owners (called members). Liability Protection: members are not personally liable for the debts or liabilities of the LLC. Taxation: pass-through taxation by default (profits/losses flow through to members). Management Structure: can be member-managed or manager-managed. Formalities: fewer corporate formalities than corporations (no annual meetings required in many states). Flexible Ownership: no limit on number of members; members can be individuals, corporations, or other LLCs."
+    "from": "Mass Tort Training · Day 1, slide 21",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Collecting Documentation. Medical Records: Medical documentation proving injury or harm related to the product is gathered. This is essential for showing causation."
    },
    {
     "n": 22,
-    "img": "/decks/bl-day1/22.webp",
-    "title": "LLC: Tax Options",
-    "section": "Corporations and LLCs",
+    "img": "/decks/mt-day1/22.webp",
+    "title": "Collecting Documentation: Proof of Product Use",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "Tax options for an LLC (LLC Type: Default Tax Status; Optional Tax Election). Single-Member LLC: disregarded entity (like sole proprietorship); can elect to be taxed as a C-Corp or S-Corp. Multi-Member LLC: partnership (default); can elect C-Corp or S-Corp tax treatment."
+     "Collecting Documentation. Proof of Product Use: Receipts, prescriptions, or other proof that the plaintiff used or was exposed to the product or substance are collected."
     ],
-    "from": "Business Law Training · Day 1, slide 22",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Corporations and LLCs: Tax options for an LLC (LLC Type: Default Tax Status; Optional Tax Election). Single-Member LLC: disregarded entity (like sole proprietorship); can elect to be taxed as a C-Corp or S-Corp. Multi-Member LLC: partnership (default); can elect C-Corp or S-Corp tax treatment."
+    "from": "Mass Tort Training · Day 1, slide 22",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Collecting Documentation. Proof of Product Use: Receipts, prescriptions, or other proof that the plaintiff used or was exposed to the product or substance are collected."
    },
    {
     "n": 23,
-    "img": "/decks/bl-day1/23.webp",
-    "title": "LLC: Legal Assistant Responsibilities",
-    "section": "Corporations and LLCs",
+    "img": "/decks/mt-day1/23.webp",
+    "title": "Collecting Documentation: Personal and Financial Impact",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "LLC - Legal Assistant Responsibilities. Legal assistant tasks: file Articles of Organization; assist in drafting Operating Agreements; ensure name availability and compliance with state naming rules; coordinate EIN application and manage filing deadlines; monitor annual reporting or franchise tax requirements."
+     "Collecting Documentation. Personal and Financial Impact: Additional records, such as lost wages or out-of-pocket medical expenses, are gathered to show the impact on the plaintiff's life."
     ],
-    "from": "Business Law Training · Day 1, slide 23",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Corporations and LLCs: LLC - Legal Assistant Responsibilities. Legal assistant tasks: file Articles of Organization; assist in drafting Operating Agreements; ensure name availability and compliance with state naming rules; coordinate EIN application and manage filing deadlines; monitor annual reporting or franchise tax requirements."
+    "from": "Mass Tort Training · Day 1, slide 23",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Collecting Documentation. Personal and Financial Impact: Additional records, such as lost wages or out-of-pocket medical expenses, are gathered to show the impact on the plaintiff's life."
    },
    {
     "n": 24,
-    "img": "/decks/bl-day1/24.webp",
-    "title": "Professional Entities (PLLC & PC)",
-    "section": "Professional Entities, LLPs and Entity Comparison",
+    "img": "/decks/mt-day1/24.webp",
+    "title": "Initial Research into Defendant: Research Defendant's Liability",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "Professional Entities (PLLC & PC): Professional Entities are required when the services offered can only be legally provided by licensed individuals under state law. Most states prohibit traditional LLCs or corporations from offering professional services."
+     "Initial Research into Defendant. Research Defendant's Liability: The firm examines the liability of the defendant (e.g., manufacturer, distributor) to establish negligence, product defect, or failure to warn consumers of risks."
     ],
-    "from": "Business Law Training · Day 1, slide 24",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Professional Entities, LLPs and Entity Comparison: Professional Entities (PLLC & PC): Professional Entities are required when the services offered can only be legally provided by licensed individuals under state law. Most states prohibit traditional LLCs or corporations from offering professional services."
+    "from": "Mass Tort Training · Day 1, slide 24",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Initial Research into Defendant. Research Defendant's Liability: The firm examines the liability of the defendant (e.g., manufacturer, distributor) to establish negligence, product defect, or failure to warn consumers of risks."
    },
    {
     "n": 25,
-    "img": "/decks/bl-day1/25.webp",
-    "title": "Professional Entities: Professional Limited Liability Company (PLLC)",
-    "section": "Professional Entities, LLPs and Entity Comparison",
+    "img": "/decks/mt-day1/25.webp",
+    "title": "Initial Research into Defendant: Establishing Common Facts",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "Professional Entities - two common types: 1. Professional Limited Liability Company (PLLC): a form of LLC specifically for licensed professionals. Key features: offers limited liability protection for business debts; owners must be licensed in the profession; usually requires proof of licensure when filing; may still be subject to personal liability for malpractice; must comply with state professional regulations."
+     "Initial Research into Defendant. Establishing Common Facts: If the mass tort involves multiple plaintiffs, common facts across the cases (such as product defects or corporate negligence) are identified."
     ],
-    "from": "Business Law Training · Day 1, slide 25",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Professional Entities, LLPs and Entity Comparison: Professional Entities - two common types: 1. Professional Limited Liability Company (PLLC): a form of LLC specifically for licensed professionals. Key features: offers limited liability protection for business debts; owners must be licensed in the profession; usually requires proof of licensure when filing; may still be subject to personal liability for malpractice; must comply with state professional regulations."
+    "from": "Mass Tort Training · Day 1, slide 25",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Initial Research into Defendant. Establishing Common Facts: If the mass tort involves multiple plaintiffs, common facts across the cases (such as product defects or corporate negligence) are identified."
    },
    {
     "n": 26,
-    "img": "/decks/bl-day1/26.webp",
-    "title": "Professional Entities: Legal Assistant Tasks",
-    "section": "Professional Entities, LLPs and Entity Comparison",
+    "img": "/decks/mt-day1/26.webp",
+    "title": "Pre-Filing Strategy and MDL Consideration: Consideration of MDL",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "Professional Entities - Legal Assistant Tasks: confirm licensing status of members; assist with state-specific PLLC formation documents; file Articles of Organization for PLLC with appropriate licensing board approval if required; help prepare a PLLC Operating Agreement."
+     "Pre-Filing Strategy and MDL Consideration. Consideration of MDL: If there are already consolidated lawsuits in a specific jurisdiction (Multi-District Litigation), the firm may prepare to file within that MDL for streamlined pretrial processes."
     ],
-    "from": "Business Law Training · Day 1, slide 26",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Professional Entities, LLPs and Entity Comparison: Professional Entities - Legal Assistant Tasks: confirm licensing status of members; assist with state-specific PLLC formation documents; file Articles of Organization for PLLC with appropriate licensing board approval if required; help prepare a PLLC Operating Agreement."
+    "from": "Mass Tort Training · Day 1, slide 26",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Pre-Filing Strategy and MDL Consideration. Consideration of MDL: If there are already consolidated lawsuits in a specific jurisdiction (Multi-District Litigation), the firm may prepare to file within that MDL for streamlined pretrial processes."
    },
    {
     "n": 27,
-    "img": "/decks/bl-day1/27.webp",
-    "title": "Limited Liability Partnership (LLP)",
-    "section": "Professional Entities, LLPs and Entity Comparison",
+    "img": "/decks/mt-day1/27.webp",
+    "title": "Pre-Filing Strategy and MDL Consideration: Conclusion",
+    "section": "Establish Eligibility Criteria: The Pre-Filing Process",
     "text": [
-     "Limited Liability Partnership (LLP): an LLP is a partnership entity that provides limited liability protection to all partners while allowing them to participate in the management of the business. Table (Feature: Description). Legal Status: a separate legal entity formed by registration with the state. Ownership: two or more licensed professionals or business partners. Management: all partners can participate in day-to-day operations. Liability Protection: partners are not personally liable for business debts or other partners' misconduct. Taxation: pass-through taxation (profits/losses go to individual partners' tax returns)."
+     "Pre-Filing Strategy and MDL Consideration. Conclusion: The pre-process of a mass tort case involves client intake, investigation, research, and documentation gathering to ensure the case has merit and is prepared for filing. By thoroughly vetting cases and building a strategy, law firms can effectively pursue mass tort litigation while helping plaintiffs seek compensation for their injuries."
     ],
-    "from": "Business Law Training · Day 1, slide 27",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Professional Entities, LLPs and Entity Comparison: Limited Liability Partnership (LLP): an LLP is a partnership entity that provides limited liability protection to all partners while allowing them to participate in the management of the business. Table (Feature: Description). Legal Status: a separate legal entity formed by registration with the state. Ownership: two or more licensed professionals or business partners. Management: all partners can participate in day-to-day operations. Liability Protection: partners are not personally liable for business debts or other partners' misconduct. Taxation: pass-through taxation (profits/losses go to individual partners' tax returns)."
+    "from": "Mass Tort Training · Day 1, slide 27",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Establish Eligibility Criteria: The Pre-Filing Process: Pre-Filing Strategy and MDL Consideration. Conclusion: The pre-process of a mass tort case involves client intake, investigation, research, and documentation gathering to ensure the case has merit and is prepared for filing. By thoroughly vetting cases and building a strategy, law firms can effectively pursue mass tort litigation while helping plaintiffs seek compensation for their injuries."
    },
    {
     "n": 28,
-    "img": "/decks/bl-day1/28.webp",
-    "title": "Comparison Table of Business Entities",
-    "section": "Professional Entities, LLPs and Entity Comparison",
+    "img": "/decks/mt-day1/28.webp",
+    "title": "Workflow: From Client Intake to Case Closure",
+    "section": "Workflow",
     "text": [
-     "Comparison table of business entities (Sole Proprietorship; General Partnership; Limited Partnership; LLP; LLC; C-Corp; S-Corp; Professional Entities). Legal status: sole proprietorship and GP - not a separate entity; LP - separate entity (in most states); LLP, LLC, C-Corp, S-Corp, professional entities - separate legal entity. Liability protection: sole proprietorship - none; GP - none; LP - GP unlimited, LP limited; LLP - yes, protection from other partners' actions; LLC - yes, limited to investment; C-Corp and S-Corp - yes, shareholders not personally liable; professional entities - yes, but personal liability for malpractice may still apply. Management: sole owner; shared equally unless agreed; GP controls, LP passive; all partners manage equally; members or managers; board of directors and officers (C-Corp and S-Corp); licensed professionals only, managed like LLC or corp. Taxation: pass-through (sole proprietorship, GP, LP, LLP); LLC - pass-through (or elect C/S); C-Corp - double taxation; S-Corp - pass-through (with IRS election); professional entities - pass-through or corporate tax (based on election). Formation formalities: minimal, local license; minimal, recommended to have agreement; requires state filing (LP, LLP, LLC, C-Corp); S-Corp - requires state filing plus IRS Form 2553; professional entities - require licensing board approval plus state filing. Ownership limitations: sole proprietorship - yes; GP - 2+ partners; LP - 1+ GP, 1+ LP; LLP - 2+ licensed professionals (in some states); LLC - no limit; C-Corp - no limit; S-Corp - 100 or fewer U.S. individuals, 1 stock class; professional entities - must be licensed professionals. Ideal for: freelancers, solo businesses; friends/family businesses; investors plus managers; professional firms (law, accounting); small-to-medium businesses; startups, larger firms, venture capital; small U.S.-based businesses; licensed professions (law, medicine, CPA, etc.). Continuity: ends at death; ends at death/exit unless agreement says otherwise; may continue with LPs; often continues; can continue with member provisions; perpetual (C-Corp, S-Corp, professional entities). Governing document: none required; partnership agreement (GP, LP, LLP); operating agreement (LLC); corporate bylaws (C-Corp); corporate bylaws plus S-election (S-Corp); operating agreement (PLLC) / bylaws (PC). State restrictions: few (sole proprietorship, GP, LLC, C-Corp); varies by state (LP); often limited to professionals (LLP); S-Corp eligibility limits; restricted to licensed professionals (professional entities)."
+     "Workflow (flowchart): Client Intake; Case Organization; Discovery Phase; Filing and Consolidation; Pre-Trial Motions and Negotiations; Trial Preparation; Trial Phase; Post-Trial Actions; Case Closure and Client Communication."
     ],
-    "from": "Business Law Training · Day 1, slide 28",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Professional Entities, LLPs and Entity Comparison: Comparison table of business entities (Sole Proprietorship; General Partnership; Limited Partnership; LLP; LLC; C-Corp; S-Corp; Professional Entities). Legal status: sole proprietorship and GP - not a separate entity; LP - separate entity (in most states); LLP, LLC, C-Corp, S-Corp, professional entities - separate legal entity. Liability protection: sole proprietorship - none; GP - none; LP - GP unlimited, LP limited; LLP - yes, protection from other partners' actions; LLC - yes, limited to investment; C-Corp and S-Corp - yes, shareholders not personally liable; professional entities - yes, but personal liability for malpractice may still apply. Management: sole owner; shared equally unless agreed; GP controls, LP passive; all partners manage equally; members or managers; board of directors and officers (C-Corp and S-Corp); licensed professionals only, managed like LLC or corp. Taxation: pass-through (sole proprietorship, GP, LP, LLP); LLC - pass-through (or elect C/S); C-Corp - double taxation; S-Corp - pass-through (with IRS election); professional entities - pass-through or corporate tax (based on election). Formation formalities: minimal, local license; minimal, recommended to have agreement; requires state filing (LP, LLP, LLC, C-Corp); S-Corp - requires state filing plus IRS Form 2553; professional entities - require licensing board approval plus state filing. Ownership limitations: sole proprietorship - yes; GP - 2+ partners; LP - 1+ GP, 1+ LP; LLP - 2+ licensed professionals (in some states); LLC - no limit; C-Corp - no limit; S-Corp - 100 or fewer U.S. individuals, 1 stock class; professional entities - must be licensed professionals. Ideal for: freelancers, solo businesses; friends/family businesses; investors plus managers; professional firms (law, accounting); small-to-medium businesses; startups, larger firms, venture capital; small U.S.-based businesses; licensed professions (law, medicine, CPA, etc.). Continuity: ends at death; ends at death/exit unless agreement says otherwise; may continue with LPs; often continues; can continue with member provisions; perpetual (C-Corp, S-Corp, professional entities). Governing document: none required; partnership agreement (GP, LP, LLP); operating agreement (LLC); corporate bylaws (C-Corp); corporate bylaws plus S-election (S-Corp); operating agreement (PLLC) / bylaws (PC). State restrictions: few (sole proprietorship, GP, LLC, C-Corp); varies by state (LP); often limited to professionals (LLP); S-Corp eligibility limits; restricted to licensed professionals (professional entities)."
+    "from": "Mass Tort Training · Day 1, slide 28",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Workflow (flowchart): Client Intake; Case Organization; Discovery Phase; Filing and Consolidation; Pre-Trial Motions and Negotiations; Trial Preparation; Trial Phase; Post-Trial Actions; Case Closure and Client Communication."
    },
    {
     "n": 29,
-    "img": "/decks/bl-day1/29.webp",
-    "title": "Common Business Contract Terms (1)",
-    "section": "Common Business Contract Terms and Drafting",
+    "img": "/decks/mt-day1/29.webp",
+    "title": "Workflow: Identify Mass Tort Victims",
+    "section": "Workflow",
     "text": [
-     "Common business contract terms (Term: Definition). Amendment: a change, correction, clarification, or deletion to an agreement you have already signed. Asset: something valuable that belongs to a business entity, organization, or private individual. Contractor: a person or company that is hired to do work for another person. Doing Business As (DBA): a name under which a company does business that is not the legal name of the company as shown in its company statutes. Entity Number: the identification number assigned to a business entity by the state (usually by the Secretary of State). Legal Entity: refers to any business, organization, or individual that's required to meet legal obligations as set by local, state, and federal laws; it can own property, sign contracts, sue or be sued, and be held accountable for its actions."
+     "Workflow: Identify Mass Tort Victims, then Review Records; Distinguish Injury Uniformity; Filing Civil Lawsuits; Bellwether Trials; Settlement."
     ],
-    "from": "Business Law Training · Day 1, slide 29",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Common Business Contract Terms and Drafting: Common business contract terms (Term: Definition). Amendment: a change, correction, clarification, or deletion to an agreement you have already signed. Asset: something valuable that belongs to a business entity, organization, or private individual. Contractor: a person or company that is hired to do work for another person. Doing Business As (DBA): a name under which a company does business that is not the legal name of the company as shown in its company statutes. Entity Number: the identification number assigned to a business entity by the state (usually by the Secretary of State). Legal Entity: refers to any business, organization, or individual that's required to meet legal obligations as set by local, state, and federal laws; it can own property, sign contracts, sue or be sued, and be held accountable for its actions."
+    "from": "Mass Tort Training · Day 1, slide 29",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Workflow: Identify Mass Tort Victims, then Review Records; Distinguish Injury Uniformity; Filing Civil Lawsuits; Bellwether Trials; Settlement."
    },
    {
     "n": 30,
-    "img": "/decks/bl-day1/30.webp",
-    "title": "Common Business Contract Terms (2)",
-    "section": "Common Business Contract Terms and Drafting",
+    "img": "/decks/mt-day1/30.webp",
+    "title": "Section: Common Types of Mass Tort Cases",
+    "section": "Common Types of Mass Tort Cases",
     "text": [
-     "Common business contract terms (Term: Definition). Lessee: a person who is granted a lease; a person who rents property from another. Lessor: the person who grants a lease; rents property to another. Limited Liability Company (LLC): a business structure that offers limited liability protection and pass-through taxation. Registered Agent: a person or entity who has been appointed to receive important tax and legal documents on behalf of a company. S Corporation (S-Corp): a business structure that is permitted under the tax code to pass its taxable income, credits, deductions, and losses directly to its shareholders. Shareholder: a person who owns stock in a corporation. Sole Proprietorship: an unincorporated business with only one owner. Stock: one of the equal parts into which a company's capital is divided; represents ownership in a corporation. Written Consent: a document signed by either the shareholders or directors of a corporation in lieu of holding a formal meeting to make a corporate decision."
+     "Section divider: 'Common Types of Mass Tort Cases'."
     ],
-    "from": "Business Law Training · Day 1, slide 30",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Common Business Contract Terms and Drafting: Common business contract terms (Term: Definition). Lessee: a person who is granted a lease; a person who rents property from another. Lessor: the person who grants a lease; rents property to another. Limited Liability Company (LLC): a business structure that offers limited liability protection and pass-through taxation. Registered Agent: a person or entity who has been appointed to receive important tax and legal documents on behalf of a company. S Corporation (S-Corp): a business structure that is permitted under the tax code to pass its taxable income, credits, deductions, and losses directly to its shareholders. Shareholder: a person who owns stock in a corporation. Sole Proprietorship: an unincorporated business with only one owner. Stock: one of the equal parts into which a company's capital is divided; represents ownership in a corporation. Written Consent: a document signed by either the shareholders or directors of a corporation in lieu of holding a formal meeting to make a corporate decision."
+    "from": "Mass Tort Training · Day 1, slide 30",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Section divider: 'Common Types of Mass Tort Cases'."
    },
    {
     "n": 31,
-    "img": "/decks/bl-day1/31.webp",
-    "title": "Common Business Contract Terms (3)",
-    "section": "Common Business Contract Terms and Drafting",
+    "img": "/decks/mt-day1/31.webp",
+    "title": "Sexual Tort",
+    "section": "Common Types of Mass Tort Cases",
     "text": [
-     "Common business contract terms (Term: Definition). Asset Purchase Agreement: legal document that outlines the terms and conditions of a transaction between a buyer and a seller for the purchase and sale of specific assets. Client Services Agreement: legal document between a party and a service provider that outlines the terms of the relationship with the client. Employee Handbook: a document that outlines the core values of a company and its policies and guidelines for employee conduct and expectations. Employment Agreement: a contract between an employer and an employee that defines the terms and conditions of employment. Equipment Lease Agreement: a contractual agreement between the owner of the equipment and a lessee who wants to use the equipment for a specific period in exchange for payments."
+     "Sexual Tort: A type of mass tort litigation involving numerous victims who have suffered sexual abuse or assault, often in institutional settings such as schools, religious organizations, sports programs, or workplaces."
     ],
-    "from": "Business Law Training · Day 1, slide 31",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Common Business Contract Terms and Drafting: Common business contract terms (Term: Definition). Asset Purchase Agreement: legal document that outlines the terms and conditions of a transaction between a buyer and a seller for the purchase and sale of specific assets. Client Services Agreement: legal document between a party and a service provider that outlines the terms of the relationship with the client. Employee Handbook: a document that outlines the core values of a company and its policies and guidelines for employee conduct and expectations. Employment Agreement: a contract between an employer and an employee that defines the terms and conditions of employment. Equipment Lease Agreement: a contractual agreement between the owner of the equipment and a lessee who wants to use the equipment for a specific period in exchange for payments."
+    "from": "Mass Tort Training · Day 1, slide 31",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Common Types of Mass Tort Cases: Sexual Tort: A type of mass tort litigation involving numerous victims who have suffered sexual abuse or assault, often in institutional settings such as schools, religious organizations, sports programs, or workplaces."
    },
    {
     "n": 32,
-    "img": "/decks/bl-day1/32.webp",
-    "title": "Common Business Contract Terms (4)",
-    "section": "Common Business Contract Terms and Drafting",
+    "img": "/decks/mt-day1/32.webp",
+    "title": "Mass Transportation Accidents",
+    "section": "Common Types of Mass Tort Cases",
     "text": [
-     "Common business contract terms (Term: Definition). Secured Promissory Note: an agreement where the borrower puts something of value up as collateral to safeguard the value of the loan. Shareholders Agreement: an arrangement among a company's shareholders that describes how the company should be operated and outlines shareholders' rights and obligations. Stock Purchase Agreement: a contract under which a seller transfers stock of a corporation to a buyer. Unsecured Promissory Note: an obligation for payment without any property securing the payment. Website Terms Agreement: an agreement where you let the public know the terms, rules, and guidelines for using your website or mobile app."
+     "Mass Transportation Accidents: Mass tort claims involving accidents where large numbers of people are injured or killed due to plane, train, or bus crashes caused by negligence or equipment failures."
     ],
-    "from": "Business Law Training · Day 1, slide 32",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Common Business Contract Terms and Drafting: Common business contract terms (Term: Definition). Secured Promissory Note: an agreement where the borrower puts something of value up as collateral to safeguard the value of the loan. Shareholders Agreement: an arrangement among a company's shareholders that describes how the company should be operated and outlines shareholders' rights and obligations. Stock Purchase Agreement: a contract under which a seller transfers stock of a corporation to a buyer. Unsecured Promissory Note: an obligation for payment without any property securing the payment. Website Terms Agreement: an agreement where you let the public know the terms, rules, and guidelines for using your website or mobile app."
+    "from": "Mass Tort Training · Day 1, slide 32",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Common Types of Mass Tort Cases: Mass Transportation Accidents: Mass tort claims involving accidents where large numbers of people are injured or killed due to plane, train, or bus crashes caused by negligence or equipment failures."
    },
    {
     "n": 33,
-    "img": "/decks/bl-day1/33.webp",
-    "title": "Contract Drafting Process Sample Flow Chart",
-    "section": "Common Business Contract Terms and Drafting",
+    "img": "/decks/mt-day1/33.webp",
+    "title": "Consumer Fraud",
+    "section": "Common Types of Mass Tort Cases",
     "text": [
-     "Contract drafting process - sample flow chart: an infinity-loop diagram showing the contract lifecycle as a continuous cycle: Initiate, Draft, Share, Review, Negotiate, Finalize, Approve, Sign, Store, and Amend/Renew, which leads back to the start."
+     "Consumer Fraud: These cases involve allegations that a company deceived consumers on a large scale, often leading to financial losses rather than physical injuries."
     ],
-    "from": "Business Law Training · Day 1, slide 33",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Common Business Contract Terms and Drafting: Contract drafting process - sample flow chart: an infinity-loop diagram showing the contract lifecycle as a continuous cycle: Initiate, Draft, Share, Review, Negotiate, Finalize, Approve, Sign, Store, and Amend/Renew, which leads back to the start."
+    "from": "Mass Tort Training · Day 1, slide 33",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Common Types of Mass Tort Cases: Consumer Fraud: These cases involve allegations that a company deceived consumers on a large scale, often leading to financial losses rather than physical injuries."
    },
    {
     "n": 34,
-    "img": "/decks/bl-day1/34.webp",
-    "title": "Pre-Intake Phase: The Beginning of the Intake Process",
-    "section": "Pre-Intake, Scheduling and Onboarding",
+    "img": "/decks/mt-day1/34.webp",
+    "title": "Legal Processes",
+    "section": "Common Types of Mass Tort Cases",
     "text": [
-     "The Pre-intake Phase; the beginning of the Intake Process. Process: 1. Lead will contact the law firm in the form of: a. call; b. email; c. text message; d. website chat. 2. Response method to the lead: a. receptionist method; b. attorney; c. paralegal; d. in-house/virtual assistant."
+     "Legal Processes: 1. Filing and Consolidation: initial filing of claims, followed by consolidation in a designated court, often through multidistrict litigation (MDL). 2. Discovery: a comprehensive information-gathering process where parties exchange evidence, documents, and witness testimonies. 3. Pre-Trial Motions: parties may file various motions to resolve issues before trial, including motions to dismiss or summary judgment. 4. Trial and Settlement: some cases go to trial, while others settle out of court, with negotiations for compensation often involving multiple plaintiffs."
     ],
-    "from": "Business Law Training · Day 1, slide 34",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Pre-Intake, Scheduling and Onboarding: The Pre-intake Phase; the beginning of the Intake Process. Process: 1. Lead will contact the law firm in the form of: a. call; b. email; c. text message; d. website chat. 2. Response method to the lead: a. receptionist method; b. attorney; c. paralegal; d. in-house/virtual assistant."
+    "from": "Mass Tort Training · Day 1, slide 34",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Common Types of Mass Tort Cases: Legal Processes: 1. Filing and Consolidation: initial filing of claims, followed by consolidation in a designated court, often through multidistrict litigation (MDL). 2. Discovery: a comprehensive information-gathering process where parties exchange evidence, documents, and witness testimonies. 3. Pre-Trial Motions: parties may file various motions to resolve issues before trial, including motions to dismiss or summary judgment. 4. Trial and Settlement: some cases go to trial, while others settle out of court, with negotiations for compensation often involving multiple plaintiffs."
    },
    {
     "n": 35,
-    "img": "/decks/bl-day1/35.webp",
-    "title": "Pre-Intake Phase: New Client Intake Process",
-    "section": "Pre-Intake, Scheduling and Onboarding",
+    "img": "/decks/mt-day1/35.webp",
+    "title": "Challenges in Litigation: Complexity",
+    "section": "Common Types of Mass Tort Cases",
     "text": [
-     "Pre-intake phase: it is a process whereby the firm collects information about a lead and sees if it's a potential new client (PNC). New Client Intake Process graphic: 1. Qualify lead - check the qualification of a new potential client and see if the lead is qualified. 2. Conduct conflict check - before proceeding, conduct a conflict check to ensure there are no conflicts of interest that would prevent them from representing the client. 3. Follow up - if the lead meets the qualifications, proceed to save the PNC's information and initiate a follow-up using the firm's means of communication to schedule a consultation. 4. Inform lead - inform the lead if they are unqualified."
+     "Challenges in Litigation. Complexity: Navigating the legal intricacies, coordinating multiple claims, and managing extensive evidence can be challenging."
     ],
-    "from": "Business Law Training · Day 1, slide 35",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Pre-Intake, Scheduling and Onboarding: Pre-intake phase: it is a process whereby the firm collects information about a lead and sees if it's a potential new client (PNC). New Client Intake Process graphic: 1. Qualify lead - check the qualification of a new potential client and see if the lead is qualified. 2. Conduct conflict check - before proceeding, conduct a conflict check to ensure there are no conflicts of interest that would prevent them from representing the client. 3. Follow up - if the lead meets the qualifications, proceed to save the PNC's information and initiate a follow-up using the firm's means of communication to schedule a consultation. 4. Inform lead - inform the lead if they are unqualified."
+    "from": "Mass Tort Training · Day 1, slide 35",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Common Types of Mass Tort Cases: Challenges in Litigation. Complexity: Navigating the legal intricacies, coordinating multiple claims, and managing extensive evidence can be challenging."
    },
    {
     "n": 36,
-    "img": "/decks/bl-day1/36.webp",
-    "title": "Scheduling Consultation",
-    "section": "Pre-Intake, Scheduling and Onboarding",
+    "img": "/decks/mt-day1/36.webp",
+    "title": "Challenges in Litigation: Resource Intensive",
+    "section": "Common Types of Mass Tort Cases",
     "text": [
-     "Scheduling consultation: this is one of the most common tasks a legal assistant should know. You will be responsible for scheduling any client/PNC-Attorney meetings. Here are some things you will need to put your eye on when scheduling: 1. Attorney's availability. 2. Conflict check. 3. Urgency of the meeting."
+     "Challenges in Litigation. Resource Intensive: Mass Tort cases often require significant resources, including legal expertise, expert witnesses, and financial backing."
     ],
-    "from": "Business Law Training · Day 1, slide 36",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Pre-Intake, Scheduling and Onboarding: Scheduling consultation: this is one of the most common tasks a legal assistant should know. You will be responsible for scheduling any client/PNC-Attorney meetings. Here are some things you will need to put your eye on when scheduling: 1. Attorney's availability. 2. Conflict check. 3. Urgency of the meeting."
+    "from": "Mass Tort Training · Day 1, slide 36",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Common Types of Mass Tort Cases: Challenges in Litigation. Resource Intensive: Mass Tort cases often require significant resources, including legal expertise, expert witnesses, and financial backing."
    },
    {
     "n": 37,
-    "img": "/decks/bl-day1/37.webp",
-    "title": "Scheduling Consultation: Notes for Legal Assistant",
-    "section": "Pre-Intake, Scheduling and Onboarding",
+    "img": "/decks/mt-day1/37.webp",
+    "title": "Challenges in Litigation: Time Constraints",
+    "section": "Common Types of Mass Tort Cases",
     "text": [
-     "Scheduling consultation - notes for legal assistant: it is always your responsibility to always check the Attorney's availability when scheduling a meeting. You also need to make sure that there will be no conflicts with the scheduled appointments and identify the urgency of the meeting so you'll get to decide if the meeting should be done immediately or can be done the following days."
+     "Challenges in Litigation. Time Constraints: Cases can take years to resolve, impacting clients' access to timely justice and compensation."
     ],
-    "from": "Business Law Training · Day 1, slide 37",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Pre-Intake, Scheduling and Onboarding: Scheduling consultation - notes for legal assistant: it is always your responsibility to always check the Attorney's availability when scheduling a meeting. You also need to make sure that there will be no conflicts with the scheduled appointments and identify the urgency of the meeting so you'll get to decide if the meeting should be done immediately or can be done the following days."
+    "from": "Mass Tort Training · Day 1, slide 37",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Common Types of Mass Tort Cases: Challenges in Litigation. Time Constraints: Cases can take years to resolve, impacting clients' access to timely justice and compensation."
    },
    {
     "n": 38,
-    "img": "/decks/bl-day1/38.webp",
-    "title": "Appointment Scheduling Procedure",
-    "section": "Pre-Intake, Scheduling and Onboarding",
+    "img": "/decks/mt-day1/38.webp",
+    "title": "Importance of Legal Representation",
+    "section": "Common Types of Mass Tort Cases",
     "text": [
-     "Appointment scheduling procedure (Step: Action; Notes). 1: Call the client/PNC on their registered mobile number; use contact info from the system. 2: If unreachable, leave a voice message requesting a callback; maintain professionalism, mention reason for call. 3: Send a follow-up email after the call; especially important for email-preferring clients. 4: Clearly state the purpose of the communication (scheduling a consultation); transparency builds trust. 5: Offer the best available attorney time slots; allow client to choose what works best for them. 6: If client prefers email, send a calendar link invite; use tools like Calendly or Outlook if applicable. 7: Once a date and time is confirmed, inform client you will calendar it and they should watch for the email invite; mention it will contain the meeting link. 8: Calendar the meeting immediately to block the time; prevent double-booking. 9: Call or text the client/PNC to confirm they received the meeting invitation; final confirmation step to ensure clarity and attendance."
+     "Importance of Legal Representation: Skilled Legal Representation is crucial in Mass Tort cases to ensure that individual claims are effectively managed while leveraging the collective strength of the group. Attorneys must be adept at coordinating strategies, communicating with clients, and navigating complex legal frameworks."
     ],
-    "from": "Business Law Training · Day 1, slide 38",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Pre-Intake, Scheduling and Onboarding: Appointment scheduling procedure (Step: Action; Notes). 1: Call the client/PNC on their registered mobile number; use contact info from the system. 2: If unreachable, leave a voice message requesting a callback; maintain professionalism, mention reason for call. 3: Send a follow-up email after the call; especially important for email-preferring clients. 4: Clearly state the purpose of the communication (scheduling a consultation); transparency builds trust. 5: Offer the best available attorney time slots; allow client to choose what works best for them. 6: If client prefers email, send a calendar link invite; use tools like Calendly or Outlook if applicable. 7: Once a date and time is confirmed, inform client you will calendar it and they should watch for the email invite; mention it will contain the meeting link. 8: Calendar the meeting immediately to block the time; prevent double-booking. 9: Call or text the client/PNC to confirm they received the meeting invitation; final confirmation step to ensure clarity and attendance."
+    "from": "Mass Tort Training · Day 1, slide 38",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Common Types of Mass Tort Cases: Importance of Legal Representation: Skilled Legal Representation is crucial in Mass Tort cases to ensure that individual claims are effectively managed while leveraging the collective strength of the group. Attorneys must be adept at coordinating strategies, communicating with clients, and navigating complex legal frameworks."
    },
    {
     "n": 39,
-    "img": "/decks/bl-day1/39.webp",
-    "title": "Initial PNC Meeting and Onboarding (1)",
-    "section": "Pre-Intake, Scheduling and Onboarding",
+    "img": "/decks/mt-day1/39.webp",
+    "title": "Section: Mass Tort vs Personal Injury",
+    "section": "Mass Tort vs Personal Injury",
     "text": [
-     "Initial PNC meeting and onboarding: 1. The process of contract drafting begins with an initial consultation or meeting between the client and the attorney(s) or legal team. During this meeting, the attorney gathers information about the client's legal needs, objectives, and any relevant details about the case."
+     "Section divider: 'Mass Tort vs Personal Injury'."
     ],
-    "from": "Business Law Training · Day 1, slide 39",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Pre-Intake, Scheduling and Onboarding: Initial PNC meeting and onboarding: 1. The process of contract drafting begins with an initial consultation or meeting between the client and the attorney(s) or legal team. During this meeting, the attorney gathers information about the client's legal needs, objectives, and any relevant details about the case."
+    "from": "Mass Tort Training · Day 1, slide 39",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Section divider: 'Mass Tort vs Personal Injury'."
    },
    {
     "n": 40,
-    "img": "/decks/bl-day1/40.webp",
-    "title": "Initial PNC Meeting and Onboarding (2)",
-    "section": "Pre-Intake, Scheduling and Onboarding",
+    "img": "/decks/mt-day1/40.webp",
+    "title": "Personal Injury",
+    "section": "Mass Tort vs Personal Injury",
     "text": [
-     "Initial PNC meeting and onboarding: 2. After the initial meeting, the attorney assesses the client's situation, reviews any relevant documents, and conducts legal research if necessary to analyze the legal issues involved."
+     "Personal Injury: Personal Injury Law encompasses individual claims made by a person who has been harmed due to someone else's negligence, intentional actions, or strict liability. Examples include car accidents, slip and fall incidents, and medical malpractice."
     ],
-    "from": "Business Law Training · Day 1, slide 40",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Pre-Intake, Scheduling and Onboarding: Initial PNC meeting and onboarding: 2. After the initial meeting, the attorney assesses the client's situation, reviews any relevant documents, and conducts legal research if necessary to analyze the legal issues involved."
+    "from": "Mass Tort Training · Day 1, slide 40",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Mass Tort vs Personal Injury: Personal Injury: Personal Injury Law encompasses individual claims made by a person who has been harmed due to someone else's negligence, intentional actions, or strict liability. Examples include car accidents, slip and fall incidents, and medical malpractice."
    },
    {
     "n": 41,
-    "img": "/decks/bl-day1/41.webp",
-    "title": "Initial PNC Meeting and Onboarding (3)",
-    "section": "Pre-Intake, Scheduling and Onboarding",
+    "img": "/decks/mt-day1/41.webp",
+    "title": "Mass Tort vs Personal Injury: Key Differences",
+    "section": "Mass Tort vs Personal Injury",
     "text": [
-     "Initial PNC meeting and onboarding: 3. Based on the assessment, the attorney prepares a proposal or engagement letter outlining the scope of work, the legal services to be provided, the fee structure (e.g., hourly rates, flat fees, retainer), and any other terms and conditions relevant to the representation. This document serves as a contract between the law firm and the client."
+     "Key Differences: Mass Tort and Personal Injury Law both involve seeking compensation for harm caused by the negligence or wrongdoing of others, but they differ in their structure, processes, and the nature of claims involved."
     ],
-    "from": "Business Law Training · Day 1, slide 41",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Pre-Intake, Scheduling and Onboarding: Initial PNC meeting and onboarding: 3. Based on the assessment, the attorney prepares a proposal or engagement letter outlining the scope of work, the legal services to be provided, the fee structure (e.g., hourly rates, flat fees, retainer), and any other terms and conditions relevant to the representation. This document serves as a contract between the law firm and the client."
+    "from": "Mass Tort Training · Day 1, slide 41",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Key Differences: Mass Tort and Personal Injury Law both involve seeking compensation for harm caused by the negligence or wrongdoing of others, but they differ in their structure, processes, and the nature of claims involved."
    },
    {
     "n": 42,
-    "img": "/decks/bl-day1/42.webp",
-    "title": "Initial PNC Meeting and Onboarding (4)",
-    "section": "Pre-Intake, Scheduling and Onboarding",
+    "img": "/decks/mt-day1/42.webp",
+    "title": "Mass Tort vs Personal Injury: Number of Plaintiffs",
+    "section": "Mass Tort vs Personal Injury",
     "text": [
-     "Initial PNC meeting and onboarding: 4. After the contract is executed, the law firm initiates the onboarding process, which may include collecting additional information and documents from the client, setting up billing arrangements, and establishing communication protocols."
+     "Number of Plaintiffs. Mass Tort: typically involves numerous plaintiffs (often hundreds or thousands) who share common issues related to a single event or product. Personal Injury: generally involves one plaintiff filing a claim against one or more defendants for individual harm, although multiple personal injury claims can arise from the same event."
     ],
-    "from": "Business Law Training · Day 1, slide 42",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Pre-Intake, Scheduling and Onboarding: Initial PNC meeting and onboarding: 4. After the contract is executed, the law firm initiates the onboarding process, which may include collecting additional information and documents from the client, setting up billing arrangements, and establishing communication protocols."
+    "from": "Mass Tort Training · Day 1, slide 42",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Number of Plaintiffs. Mass Tort: typically involves numerous plaintiffs (often hundreds or thousands) who share common issues related to a single event or product. Personal Injury: generally involves one plaintiff filing a claim against one or more defendants for individual harm, although multiple personal injury claims can arise from the same event."
    },
    {
     "n": 43,
-    "img": "/decks/bl-day1/43.webp",
-    "title": "Engagement Letter",
-    "section": "Pre-Intake, Scheduling and Onboarding",
+    "img": "/decks/mt-day1/43.webp",
+    "title": "Mass Tort vs Personal Injury: Case Management",
+    "section": "Mass Tort vs Personal Injury",
     "text": [
-     "Engagement letter: an engagement letter serves as a formal written agreement outlining the business relationship between a client and a company. Once the firm confirms representation, they provide the client with an engagement letter outlining the scope of representation, fees, billing terms, and other relevant details. The client reviews, signs, and returns the engagement letter to formally retain the law firm's services."
+     "Case Management. Mass Tort: cases are usually consolidated for efficiency under multidistrict litigation (MDL) or in a single jurisdiction to manage discovery, pre-trial motions, and trials more effectively. Personal Injury: each case is handled individually, with its own timeline, discovery process, and trial. There is no consolidation unless multiple claims arise from a similar incident."
     ],
-    "from": "Business Law Training · Day 1, slide 43",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Pre-Intake, Scheduling and Onboarding: Engagement letter: an engagement letter serves as a formal written agreement outlining the business relationship between a client and a company. Once the firm confirms representation, they provide the client with an engagement letter outlining the scope of representation, fees, billing terms, and other relevant details. The client reviews, signs, and returns the engagement letter to formally retain the law firm's services."
+    "from": "Mass Tort Training · Day 1, slide 43",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Case Management. Mass Tort: cases are usually consolidated for efficiency under multidistrict litigation (MDL) or in a single jurisdiction to manage discovery, pre-trial motions, and trials more effectively. Personal Injury: each case is handled individually, with its own timeline, discovery process, and trial. There is no consolidation unless multiple claims arise from a similar incident."
    },
    {
     "n": 44,
-    "img": "/decks/bl-day1/44.webp",
-    "title": "Engagement Letter: Contract Drafting Steps",
-    "section": "Pre-Intake, Scheduling and Onboarding",
+    "img": "/decks/mt-day1/44.webp",
+    "title": "Mass Tort vs Personal Injury: Complexity",
+    "section": "Mass Tort vs Personal Injury",
     "text": [
-     "Engagement letter - contract drafting steps shown as five icons: client emails the necessary information for the contract; create the first initial draft of contract; client meeting to review the drafted contract; create the final draft of contract; all parties sign the contract."
+     "Complexity. Mass Tort: often more complex due to the large number of claimants and the need for extensive evidence and expert testimony to establish causation and liability across numerous similar claims. Personal Injury: generally less complex, as cases often revolve around specific incidents, making it easier to establish liability and damages."
     ],
-    "from": "Business Law Training · Day 1, slide 44",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Pre-Intake, Scheduling and Onboarding: Engagement letter - contract drafting steps shown as five icons: client emails the necessary information for the contract; create the first initial draft of contract; client meeting to review the drafted contract; create the final draft of contract; all parties sign the contract."
+    "from": "Mass Tort Training · Day 1, slide 44",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Complexity. Mass Tort: often more complex due to the large number of claimants and the need for extensive evidence and expert testimony to establish causation and liability across numerous similar claims. Personal Injury: generally less complex, as cases often revolve around specific incidents, making it easier to establish liability and damages."
    },
    {
     "n": 45,
-    "img": "/decks/bl-day1/45.webp",
-    "title": "Overview of Business Formation",
-    "section": "Overview of Business Formation",
+    "img": "/decks/mt-day1/45.webp",
+    "title": "Mass Tort vs Personal Injury: Damages",
+    "section": "Mass Tort vs Personal Injury",
     "text": [
-     "Overview of business formation - step graphic: Determine the business structure (choose from sole proprietorship, partnership, LLC, corporation, etc.). Choose a business name (must be unique and compliant with state naming rules). Designate a registered agent (a person or company authorized to receive legal documents). Prepare and file formation documents (varies by entity: Articles of Organization (LLC), Articles of Incorporation (Corp), etc.). Draft governing documents (Operating Agreement (LLC), Bylaws (Corporation), Partnership Agreements). Obtain an EIN (Employer Identification Number) - required for tax filings, payroll, and bank accounts. Register for taxes and permits - includes state tax accounts, sales tax permits, and local licenses. Comply with ongoing requirements - annual reports, franchise tax filings, etc."
+     "Damages. Mass Tort: damages can vary widely among plaintiffs based on individual circumstances, but claims often seek compensation for similar types of harm, such as medical expenses, lost wages, and pain and suffering. Personal Injury: damages are specific to the individual plaintiff's experience, which may include medical bills, lost income, emotional distress, and other personal losses."
     ],
-    "from": "Business Law Training · Day 1, slide 45",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Overview of business formation - step graphic: Determine the business structure (choose from sole proprietorship, partnership, LLC, corporation, etc.). Choose a business name (must be unique and compliant with state naming rules). Designate a registered agent (a person or company authorized to receive legal documents). Prepare and file formation documents (varies by entity: Articles of Organization (LLC), Articles of Incorporation (Corp), etc.). Draft governing documents (Operating Agreement (LLC), Bylaws (Corporation), Partnership Agreements). Obtain an EIN (Employer Identification Number) - required for tax filings, payroll, and bank accounts. Register for taxes and permits - includes state tax accounts, sales tax permits, and local licenses. Comply with ongoing requirements - annual reports, franchise tax filings, etc."
+    "from": "Mass Tort Training · Day 1, slide 45",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Damages. Mass Tort: damages can vary widely among plaintiffs based on individual circumstances, but claims often seek compensation for similar types of harm, such as medical expenses, lost wages, and pain and suffering. Personal Injury: damages are specific to the individual plaintiff's experience, which may include medical bills, lost income, emotional distress, and other personal losses."
    },
    {
     "n": 46,
-    "img": "/decks/bl-day1/46.webp",
-    "title": "Overview of Business Formation: Summary",
-    "section": "Overview of Business Formation",
+    "img": "/decks/mt-day1/46.webp",
+    "title": "Mass Tort vs Personal Injury: Settlement vs. Trial",
+    "section": "Mass Tort vs Personal Injury",
     "text": [
-     "Overview of business formation: forming a business involves choosing a legal structure, registering it with the state, and ensuring compliance with tax and regulatory requirements. Legal assistants play a critical support role throughout this process. (Shown beside a photo of a team reviewing work at a laptop.)"
+     "Settlement vs. Trial. Mass Tort: Mass Tort cases may result in global settlements that provide compensation to multiple plaintiffs, but they can also go to trial, with verdicts affecting all claimants. Personal Injury: Personal Injury cases may settle individually or proceed to trial, with outcomes specific to each claimant."
     ],
-    "from": "Business Law Training · Day 1, slide 46",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Overview of business formation: forming a business involves choosing a legal structure, registering it with the state, and ensuring compliance with tax and regulatory requirements. Legal assistants play a critical support role throughout this process. (Shown beside a photo of a team reviewing work at a laptop.)"
+    "from": "Mass Tort Training · Day 1, slide 46",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Settlement vs. Trial. Mass Tort: Mass Tort cases may result in global settlements that provide compensation to multiple plaintiffs, but they can also go to trial, with verdicts affecting all claimants. Personal Injury: Personal Injury cases may settle individually or proceed to trial, with outcomes specific to each claimant."
    },
    {
     "n": 47,
-    "img": "/decks/bl-day1/47.webp",
-    "title": "Formation Process (1)",
-    "section": "Overview of Business Formation",
+    "img": "/decks/mt-day1/47.webp",
+    "title": "Mass Tort vs Personal Injury: Comparison Table",
+    "section": "Mass Tort vs Personal Injury",
     "text": [
-     "Formation process: Choose a business name - must be unique and meet state naming requirements. File formation documents - usually Articles of Incorporation (Corporation) or Articles of Organization (LLC) with the Secretary of State. Designate a registered agent - a point of contact for legal documents."
+     "Comparison table (Mass Tort / Personal Injury). Number of Plaintiffs: Numerous / 1. Case Management: Consolidated / Individually handled. Complexity: More intricate / Less intricate. Damages: Varies based on individual circumstances / Specific to client's experience. Settlement: Global / Individual."
     ],
-    "from": "Business Law Training · Day 1, slide 47",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Overview of Business Formation: Formation process: Choose a business name - must be unique and meet state naming requirements. File formation documents - usually Articles of Incorporation (Corporation) or Articles of Organization (LLC) with the Secretary of State. Designate a registered agent - a point of contact for legal documents."
+    "from": "Mass Tort Training · Day 1, slide 47",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Comparison table (Mass Tort / Personal Injury). Number of Plaintiffs: Numerous / 1. Case Management: Consolidated / Individually handled. Complexity: More intricate / Less intricate. Damages: Varies based on individual circumstances / Specific to client's experience. Settlement: Global / Individual."
    },
    {
     "n": 48,
-    "img": "/decks/bl-day1/48.webp",
-    "title": "Formation Process (2)",
-    "section": "Overview of Business Formation",
+    "img": "/decks/mt-day1/48.webp",
+    "title": "Mass Tort vs Personal Injury: Key Takeaway",
+    "section": "Mass Tort vs Personal Injury",
     "text": [
-     "Formation process: Obtain an EIN - Employer Identification Number from the IRS for tax and banking purposes. Create internal agreements - such as an Operating Agreement (LLC) or Bylaws (Corporation). Register for state taxes and licenses - depending on jurisdiction and business type."
+     "Key Takeaway: While both Mass Tort and Personal Injury law focus on compensating individuals for harm caused by others, their fundamental differences in structure, complexity, and case management require different approaches from legal professionals. Understanding these distinctions is crucial when determining the best strategies to advocate for the clients effectively."
     ],
-    "from": "Business Law Training · Day 1, slide 48",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Overview of Business Formation: Formation process: Obtain an EIN - Employer Identification Number from the IRS for tax and banking purposes. Create internal agreements - such as an Operating Agreement (LLC) or Bylaws (Corporation). Register for state taxes and licenses - depending on jurisdiction and business type."
+    "from": "Mass Tort Training · Day 1, slide 48",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Key Takeaway: While both Mass Tort and Personal Injury law focus on compensating individuals for harm caused by others, their fundamental differences in structure, complexity, and case management require different approaches from legal professionals. Understanding these distinctions is crucial when determining the best strategies to advocate for the clients effectively."
    },
    {
     "n": 49,
-    "img": "/decks/bl-day1/49.webp",
-    "title": "Legal Considerations",
-    "section": "Overview of Business Formation",
+    "img": "/decks/mt-day1/49.webp",
+    "title": "Section: Mass Tort vs Class Action Suit",
+    "section": "Mass Tort vs Class Action Suit",
     "text": [
-     "Legal considerations: Liability protection - some entities shield personal assets from business debts. Tax implications - entities differ in how profits are taxed; an accountant or CPA can assist in understanding, minimizing, and fulfilling tax obligations, ensuring compliance with relevant tax laws based on the chosen business entity. Compliance - ongoing obligations include annual reports, fees, and corporate formalities."
+     "Section divider: 'Mass Tort vs Class Action Suit'."
     ],
-    "from": "Business Law Training · Day 1, slide 49",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Overview of Business Formation: Legal considerations: Liability protection - some entities shield personal assets from business debts. Tax implications - entities differ in how profits are taxed; an accountant or CPA can assist in understanding, minimizing, and fulfilling tax obligations, ensuring compliance with relevant tax laws based on the chosen business entity. Compliance - ongoing obligations include annual reports, fees, and corporate formalities."
+    "from": "Mass Tort Training · Day 1, slide 49",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Section divider: 'Mass Tort vs Class Action Suit'."
    },
    {
     "n": 50,
-    "img": "/decks/bl-day1/50.webp",
-    "title": "Articles of Organization/Incorporation",
-    "section": "Filing Articles of Organization/Incorporation",
+    "img": "/decks/mt-day1/50.webp",
+    "title": "Mass Tort vs Class Action: Preview",
+    "section": "Mass Tort vs Class Action Suit",
     "text": [
-     "Articles of Organization/Incorporation: these are the official documents filed with the Secretary of State (or similar state agency) to legally create: LLC (Limited Liability Company) - Articles of Organization; Corporation (Inc., S-Corp, C-Corp) - Articles of Incorporation."
+     "Preview: Mass Torts and Class Action Lawsuits are both legal mechanisms used to address claims involving multiple plaintiffs, but they have distinct characteristics, processes, and implications."
     ],
-    "from": "Business Law Training · Day 1, slide 50",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Filing Articles of Organization/Incorporation: Articles of Organization/Incorporation: these are the official documents filed with the Secretary of State (or similar state agency) to legally create: LLC (Limited Liability Company) - Articles of Organization; Corporation (Inc., S-Corp, C-Corp) - Articles of Incorporation."
+    "from": "Mass Tort Training · Day 1, slide 50",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Mass Tort vs Class Action Suit: Preview: Mass Torts and Class Action Lawsuits are both legal mechanisms used to address claims involving multiple plaintiffs, but they have distinct characteristics, processes, and implications."
    },
    {
     "n": 51,
-    "img": "/decks/bl-day1/51.webp",
-    "title": "Articles of Organization/Incorporation: Comparative Table",
-    "section": "Filing Articles of Organization/Incorporation",
+    "img": "/decks/mt-day1/51.webp",
+    "title": "Class Action Suits",
+    "section": "Mass Tort vs Class Action Suit",
     "text": [
-     "Articles of Organization/Incorporation - comparative table (LLC Articles of Organization vs. Corporation Articles of Incorporation). Rows as shown: Entity Name - must include 'LLC' or equivalent. Registered Agent - required. Management Structure - member-managed or manager-managed. Business Purpose - optional in most states. Duration - optional. Stock Information - not required (LLC); required (number of shares, par value) (corporation)."
+     "Class Action Suits: A Class Action is a legal action where a representative plaintiff (or plaintiffs) files a lawsuit on behalf of a larger group (the class) of individuals who have been harmed by the same conduct of the defendant. The class members are treated as a single entity, and the outcome affects all class members."
     ],
-    "from": "Business Law Training · Day 1, slide 51",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Filing Articles of Organization/Incorporation: Articles of Organization/Incorporation - comparative table (LLC Articles of Organization vs. Corporation Articles of Incorporation). Rows as shown: Entity Name - must include 'LLC' or equivalent. Registered Agent - required. Management Structure - member-managed or manager-managed. Business Purpose - optional in most states. Duration - optional. Stock Information - not required (LLC); required (number of shares, par value) (corporation)."
+    "from": "Mass Tort Training · Day 1, slide 51",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Mass Tort vs Class Action Suit: Class Action Suits: A Class Action is a legal action where a representative plaintiff (or plaintiffs) files a lawsuit on behalf of a larger group (the class) of individuals who have been harmed by the same conduct of the defendant. The class members are treated as a single entity, and the outcome affects all class members."
    },
    {
     "n": 52,
-    "img": "/decks/bl-day1/52.webp",
-    "title": "Common Filing Requirements (Most States) (1)",
-    "section": "Filing Articles of Organization/Incorporation",
+    "img": "/decks/mt-day1/52.webp",
+    "title": "Mass Tort vs Class Action: Number of Plaintiffs",
+    "section": "Mass Tort vs Class Action Suit",
     "text": [
-     "Common filing requirements (most states): Entity Name - must be unique and compliant with state naming rules. Principal Business Address. Registered Agent and Office - person or business authorized to accept legal documents. Organizer/Incorporator's Information - the person preparing and submitting the form."
+     "Number of Plaintiffs. Mass Tort: involves numerous plaintiffs (often hundreds or thousands) who may have varying degrees of injury or different circumstances related to a common issue. Class Action Suit: typically involves a larger group of individuals with common claims against a defendant, often exceeding a thousand members, who are treated collectively as a single class."
     ],
-    "from": "Business Law Training · Day 1, slide 52",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Filing Articles of Organization/Incorporation: Common filing requirements (most states): Entity Name - must be unique and compliant with state naming rules. Principal Business Address. Registered Agent and Office - person or business authorized to accept legal documents. Organizer/Incorporator's Information - the person preparing and submitting the form."
+    "from": "Mass Tort Training · Day 1, slide 52",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Mass Tort vs Class Action Suit: Number of Plaintiffs. Mass Tort: involves numerous plaintiffs (often hundreds or thousands) who may have varying degrees of injury or different circumstances related to a common issue. Class Action Suit: typically involves a larger group of individuals with common claims against a defendant, often exceeding a thousand members, who are treated collectively as a single class."
    },
    {
     "n": 53,
-    "img": "/decks/bl-day1/53.webp",
-    "title": "Common Filing Requirements (Most States) (2)",
-    "section": "Filing Articles of Organization/Incorporation",
+    "img": "/decks/mt-day1/53.webp",
+    "title": "Mass Tort vs Class Action: Case Management",
+    "section": "Mass Tort vs Class Action Suit",
     "text": [
-     "Common filing requirements (most states), continued: Management Structure / Initial Directors. Business Purpose - some states require a general or specific statement. Effective Date - immediate or future date (optional). Filing Fee - varies by state (ranges from $50-$500+). Optional: Duration Clause - especially for LLCs."
+     "Case Management. Mass Tort: each plaintiff maintains their individual claims, which can differ based on personal circumstances, injuries, and damages. Each case may be tried separately. Class Action Suit: the claims of all class members are aggregated into one lawsuit, and the outcome (settlement or judgment) applies to all members of the class, unless they opt out."
     ],
-    "from": "Business Law Training · Day 1, slide 53",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Filing Articles of Organization/Incorporation: Common filing requirements (most states), continued: Management Structure / Initial Directors. Business Purpose - some states require a general or specific statement. Effective Date - immediate or future date (optional). Filing Fee - varies by state (ranges from $50-$500+). Optional: Duration Clause - especially for LLCs."
+    "from": "Mass Tort Training · Day 1, slide 53",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Mass Tort vs Class Action Suit: Case Management. Mass Tort: each plaintiff maintains their individual claims, which can differ based on personal circumstances, injuries, and damages. Each case may be tried separately. Class Action Suit: the claims of all class members are aggregated into one lawsuit, and the outcome (settlement or judgment) applies to all members of the class, unless they opt out."
    },
    {
     "n": 54,
-    "img": "/decks/bl-day1/54.webp",
-    "title": "Filing Methods",
-    "section": "Filing Articles of Organization/Incorporation",
+    "img": "/decks/mt-day1/54.webp",
+    "title": "Mass Tort vs Class Action: Legal Process",
+    "section": "Mass Tort vs Class Action Suit",
     "text": [
-     "Filing methods: Online - most efficient and preferred by states. Mail - slower; may require notarization. In-Person - for urgent filings (some states allow expedited processing)."
+     "Legal Process. Mass Tort: cases are usually consolidated in one jurisdiction for pre-trial proceedings (often through multidistrict litigation) but are ultimately decided on an individual basis, with separate trials for significant cases. Class Action Suit: the process involves certification of the class, followed by collective discovery, trial, and resolution, which applies to all members of the class. The class representative is responsible for proving the case for the entire group."
     ],
-    "from": "Business Law Training · Day 1, slide 54",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Filing Articles of Organization/Incorporation: Filing methods: Online - most efficient and preferred by states. Mail - slower; may require notarization. In-Person - for urgent filings (some states allow expedited processing)."
+    "from": "Mass Tort Training · Day 1, slide 54",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Mass Tort vs Class Action Suit: Legal Process. Mass Tort: cases are usually consolidated in one jurisdiction for pre-trial proceedings (often through multidistrict litigation) but are ultimately decided on an individual basis, with separate trials for significant cases. Class Action Suit: the process involves certification of the class, followed by collective discovery, trial, and resolution, which applies to all members of the class. The class representative is responsible for proving the case for the entire group."
    },
    {
     "n": 55,
-    "img": "/decks/bl-day1/55.webp",
-    "title": "What's Next?",
-    "section": "Filing Articles of Organization/Incorporation",
+    "img": "/decks/mt-day1/55.webp",
+    "title": "Mass Tort vs Class Action: Damage Awards",
+    "section": "Mass Tort vs Class Action Suit",
     "text": [
-     "What's next? 1. Receive Certificate of Formation (LLC) or Certificate of Incorporation (Corp.). 2. Create Operating Agreement (LLC) or Bylaws (Corporation). 3. Create Operating Agreement (LLC) or Bylaws (Corporation) [the slide repeats step 2]. 4. Apply for EIN (Employer Identification Number) from the IRS. 5. Open business bank account. 6. File Initial Report or Statement of Information (required in CA, FL, NY, etc.)."
+     "Damage Awards. Mass Tort: damages awarded can vary significantly among plaintiffs based on individual circumstances, leading to tailored compensation for each claimant. Class Action Suit: damages are usually calculated collectively, and the awarded amount is distributed among class members, often resulting in less individualized compensation."
     ],
-    "from": "Business Law Training · Day 1, slide 55",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Filing Articles of Organization/Incorporation: What's next? 1. Receive Certificate of Formation (LLC) or Certificate of Incorporation (Corp.). 2. Create Operating Agreement (LLC) or Bylaws (Corporation). 3. Create Operating Agreement (LLC) or Bylaws (Corporation) [the slide repeats step 2]. 4. Apply for EIN (Employer Identification Number) from the IRS. 5. Open business bank account. 6. File Initial Report or Statement of Information (required in CA, FL, NY, etc.)."
+    "from": "Mass Tort Training · Day 1, slide 55",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Mass Tort vs Class Action Suit: Damage Awards. Mass Tort: damages awarded can vary significantly among plaintiffs based on individual circumstances, leading to tailored compensation for each claimant. Class Action Suit: damages are usually calculated collectively, and the awarded amount is distributed among class members, often resulting in less individualized compensation."
    },
    {
     "n": 56,
-    "img": "/decks/bl-day1/56.webp",
-    "title": "Legal Assistant Tips",
-    "section": "Filing Articles of Organization/Incorporation",
+    "img": "/decks/mt-day1/56.webp",
+    "title": "Mass Tort vs Class Action: Opt-Out Rights",
+    "section": "Mass Tort vs Class Action Suit",
     "text": [
-     "Legal assistant tips: double-check entity name availability before filing; use the correct form for the state - each state has its own version; be aware of annual reporting requirements after formation; keep a filed, stamped copy of the Articles for your records; track filing deadlines and follow up if certificate isn't received."
+     "Opt-Out Rights. Mass Tort: plaintiffs in Mass Torts generally do not need to opt out; they can choose to pursue their claims individually. Class Action Suit: class members often have the right to opt out of the class action if they prefer to pursue their claims individually. This can affect their eligibility for any settlement reached in the class action."
     ],
-    "from": "Business Law Training · Day 1, slide 56",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Filing Articles of Organization/Incorporation: Legal assistant tips: double-check entity name availability before filing; use the correct form for the state - each state has its own version; be aware of annual reporting requirements after formation; keep a filed, stamped copy of the Articles for your records; track filing deadlines and follow up if certificate isn't received."
+    "from": "Mass Tort Training · Day 1, slide 56",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Mass Tort vs Class Action Suit: Opt-Out Rights. Mass Tort: plaintiffs in Mass Torts generally do not need to opt out; they can choose to pursue their claims individually. Class Action Suit: class members often have the right to opt out of the class action if they prefer to pursue their claims individually. This can affect their eligibility for any settlement reached in the class action."
    },
    {
     "n": 57,
-    "img": "/decks/bl-day1/57.webp",
-    "title": "EIN and Tax Registration Basics: What Is an EIN?",
-    "section": "EIN and Tax Registration Basics",
+    "img": "/decks/mt-day1/57.webp",
+    "title": "Mass Tort vs Class Action: Summary",
+    "section": "Mass Tort vs Class Action Suit",
     "text": [
-     "EIN and tax registration basics - What is an EIN? Employer Identification Number (EIN), also known as a Federal Tax Identification Number, is a unique 9-digit number assigned by the IRS to identify a business entity for tax purposes. Used for: opening business bank accounts; hiring employees; filing federal and state tax returns; applying for business licenses; applying for credit or loans."
+     "Summary: While both Mass Torts and Class Action lawsuits serve to address claims involving multiple plaintiffs, they differ significantly in structure, processes, and the treatment of individual claims. Understanding these distinctions is essential for legal professionals when advising clients and determining the most appropriate course of action for collective claims."
     ],
-    "from": "Business Law Training · Day 1, slide 57",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "EIN and tax registration basics - What is an EIN? Employer Identification Number (EIN), also known as a Federal Tax Identification Number, is a unique 9-digit number assigned by the IRS to identify a business entity for tax purposes. Used for: opening business bank accounts; hiring employees; filing federal and state tax returns; applying for business licenses; applying for credit or loans."
+    "from": "Mass Tort Training · Day 1, slide 57",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Mass Tort vs Class Action Suit: Summary: While both Mass Torts and Class Action lawsuits serve to address claims involving multiple plaintiffs, they differ significantly in structure, processes, and the treatment of individual claims. Understanding these distinctions is essential for legal professionals when advising clients and determining the most appropriate course of action for collective claims."
    },
    {
     "n": 58,
-    "img": "/decks/bl-day1/58.webp",
-    "title": "EIN and Tax Registration Basics: Who Needs an EIN?",
-    "section": "EIN and Tax Registration Basics",
+    "img": "/decks/mt-day1/58.webp",
+    "title": "Mass Tort vs Class Action: Summary (continued)",
+    "section": "Mass Tort vs Class Action Suit",
     "text": [
-     "EIN and tax registration basics - Who needs an EIN? You need an EIN if the business: has employees; operates as a corporation or partnership; files tax returns for employment, excise, or alcohol/firearms/tobacco; withholds taxes on income paid to a non-resident alien; has a Keogh plan (retirement plan for self-employed); is involved in certain trusts, estates, or non-profits."
+     "Summary: Mass torts involve legal cases where multiple plaintiffs are harmed by the same defendant or product, leading to individual lawsuits for compensation. Unlike class actions, where claims are pooled into one lawsuit, mass torts allow each plaintiff to pursue their case separately while maintaining similar legal issues and facts."
     ],
-    "from": "Business Law Training · Day 1, slide 58",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "EIN and tax registration basics - Who needs an EIN? You need an EIN if the business: has employees; operates as a corporation or partnership; files tax returns for employment, excise, or alcohol/firearms/tobacco; withholds taxes on income paid to a non-resident alien; has a Keogh plan (retirement plan for self-employed); is involved in certain trusts, estates, or non-profits."
+    "from": "Mass Tort Training · Day 1, slide 58",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Mass Tort vs Class Action Suit: Summary: Mass torts involve legal cases where multiple plaintiffs are harmed by the same defendant or product, leading to individual lawsuits for compensation. Unlike class actions, where claims are pooled into one lawsuit, mass torts allow each plaintiff to pursue their case separately while maintaining similar legal issues and facts."
    },
    {
     "n": 59,
-    "img": "/decks/bl-day1/59.webp",
-    "title": "EIN and Tax Registration Basics: How to Apply - Methods",
-    "section": "EIN and Tax Registration Basics",
+    "img": "/decks/mt-day1/59.webp",
+    "title": "Mass Tort vs Class Action: Comparison Table",
+    "section": "Mass Tort vs Class Action Suit",
     "text": [
-     "EIN and tax registration basics - How to apply for an EIN. Application methods: Online - fastest method via IRS website (for entities located in the U.S. or U.S. territories). Fax - submit IRS Form SS-4. Mail - send completed Form SS-4 to the IRS. Phone - for international applicants only."
+     "Comparison table (Mass Tort / Class Action). Number of Plaintiffs: Numerous / Large group of individuals. Case Management: Individual claims / Collective action. Legal Process: Consolidated but decided individually / Considered as one. Damage Awards: Varies based on individual circumstances / Distributed among class members. Opt Out: Not necessary / Individual prerogative."
     ],
-    "from": "Business Law Training · Day 1, slide 59",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "EIN and tax registration basics - How to apply for an EIN. Application methods: Online - fastest method via IRS website (for entities located in the U.S. or U.S. territories). Fax - submit IRS Form SS-4. Mail - send completed Form SS-4 to the IRS. Phone - for international applicants only."
+    "from": "Mass Tort Training · Day 1, slide 59",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Mass Tort vs Class Action Suit: Comparison table (Mass Tort / Class Action). Number of Plaintiffs: Numerous / Large group of individuals. Case Management: Individual claims / Collective action. Legal Process: Consolidated but decided individually / Considered as one. Damage Awards: Varies based on individual circumstances / Distributed among class members. Opt Out: Not necessary / Individual prerogative."
    },
    {
     "n": 60,
-    "img": "/decks/bl-day1/60.webp",
-    "title": "EIN and Tax Registration Basics: How to Apply - Required Info",
-    "section": "EIN and Tax Registration Basics",
+    "img": "/decks/mt-day1/60.webp",
+    "title": "Section: Funding Mass Tort Cases",
+    "section": "Funding Mass Tort Cases",
     "text": [
-     "EIN and tax registration basics - How to apply for an EIN. Required info: legal name and structure of the business; responsible party's SSN or ITIN; business address; reason for applying (e.g., new business, hiring employees)."
+     "Section divider: 'Funding Mass Tort Cases'."
     ],
-    "from": "Business Law Training · Day 1, slide 60",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "EIN and tax registration basics - How to apply for an EIN. Required info: legal name and structure of the business; responsible party's SSN or ITIN; business address; reason for applying (e.g., new business, hiring employees)."
+    "from": "Mass Tort Training · Day 1, slide 60",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Section divider: 'Funding Mass Tort Cases'."
    },
    {
     "n": 61,
-    "img": "/decks/bl-day1/61.webp",
-    "title": "EIN and Tax Registration Basics: State Tax Registration",
-    "section": "EIN and Tax Registration Basics",
+    "img": "/decks/mt-day1/61.webp",
+    "title": "Funding",
+    "section": "Funding Mass Tort Cases",
     "text": [
-     "EIN and tax registration basics - State tax registration: in addition to an EIN, most businesses need to register with their state's tax authority. Common state tax types: Sales Tax - for selling goods or services; Withholding Tax - for employee wages; Franchise Tax - for doing business in certain states; Unemployment Insurance (UI) - if you hire employees. Where to register: each state has its own Department of Revenue or Taxation portal; some states offer combined registration portals for multiple tax types."
+     "Funding: Funding mass tort cases can be complex due to the high costs involved in managing large numbers of plaintiffs, extensive discovery, and expert testimony."
     ],
-    "from": "Business Law Training · Day 1, slide 61",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "EIN and tax registration basics - State tax registration: in addition to an EIN, most businesses need to register with their state's tax authority. Common state tax types: Sales Tax - for selling goods or services; Withholding Tax - for employee wages; Franchise Tax - for doing business in certain states; Unemployment Insurance (UI) - if you hire employees. Where to register: each state has its own Department of Revenue or Taxation portal; some states offer combined registration portals for multiple tax types."
+    "from": "Mass Tort Training · Day 1, slide 61",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Funding Mass Tort Cases: Funding: Funding mass tort cases can be complex due to the high costs involved in managing large numbers of plaintiffs, extensive discovery, and expert testimony."
    },
    {
     "n": 62,
-    "img": "/decks/bl-day1/62.webp",
-    "title": "EIN and Tax Registration Basics: Tips for Assistants",
-    "section": "EIN and Tax Registration Basics",
+    "img": "/decks/mt-day1/62.webp",
+    "title": "Law Firm Financing",
+    "section": "Funding Mass Tort Cases",
     "text": [
-     "EIN and tax registration basics - Tips for assistants: always verify the business structure (LLC, Corp, Sole Proprietor) before EIN application; ensure the responsible party's name and SSN/ITIN match IRS records to avoid rejections; save the EIN confirmation letter (CP 575) securely - it's often needed later for loans, banking, and licenses; keep track of state-specific deadlines and renewal requirements for tax registrations."
+     "Law Firm Financing. Contingency Fee Arrangements: most mass tort cases are handled on a contingency fee basis, where law firms cover the upfront costs of litigation, and plaintiffs only pay if there is a successful recovery. The law firm recoups costs and receives a percentage of the settlement or judgment. Law Firm Capital: larger firms may have the resources to fund mass tort cases from their own reserves, but smaller firms often seek external financing."
     ],
-    "from": "Business Law Training · Day 1, slide 62",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "EIN and tax registration basics - Tips for assistants: always verify the business structure (LLC, Corp, Sole Proprietor) before EIN application; ensure the responsible party's name and SSN/ITIN match IRS records to avoid rejections; save the EIN confirmation letter (CP 575) securely - it's often needed later for loans, banking, and licenses; keep track of state-specific deadlines and renewal requirements for tax registrations."
+    "from": "Mass Tort Training · Day 1, slide 62",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Funding Mass Tort Cases: Law Firm Financing. Contingency Fee Arrangements: most mass tort cases are handled on a contingency fee basis, where law firms cover the upfront costs of litigation, and plaintiffs only pay if there is a successful recovery. The law firm recoups costs and receives a percentage of the settlement or judgment. Law Firm Capital: larger firms may have the resources to fund mass tort cases from their own reserves, but smaller firms often seek external financing."
    },
    {
     "n": 63,
-    "img": "/decks/bl-day1/63.webp",
-    "title": "Client Intake Workflow: Step 1 - Initial Contact",
-    "section": "Client Intake and Entity Selection Workflows",
+    "img": "/decks/mt-day1/63.webp",
+    "title": "Litigation Funding Companies",
+    "section": "Funding Mass Tort Cases",
     "text": [
-     "Client intake & entity selection workflows - Client Intake Workflow. Purpose: to gather the necessary information to assess client needs and begin business formation. Step 1: Initial contact. Method: email, call, intake form, or referral. Record basic details: client's full name and contact info; preferred communication channel; referral source (if any)."
+     "Litigation Funding Companies. Third-Party Financing: these companies provide capital to law firms or plaintiffs in exchange for a portion of the recovery if the case is successful. This allows firms to cover legal fees, discovery costs, and other expenses without bearing the full financial burden. Non-Recourse Loans: in some cases, the funding provided is a non-recourse loan, meaning that if the case is unsuccessful, the firm or plaintiff is not required to repay the loan."
     ],
-    "from": "Business Law Training · Day 1, slide 63",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Client Intake and Entity Selection Workflows: Client intake & entity selection workflows - Client Intake Workflow. Purpose: to gather the necessary information to assess client needs and begin business formation. Step 1: Initial contact. Method: email, call, intake form, or referral. Record basic details: client's full name and contact info; preferred communication channel; referral source (if any)."
+    "from": "Mass Tort Training · Day 1, slide 63",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Funding Mass Tort Cases: Litigation Funding Companies. Third-Party Financing: these companies provide capital to law firms or plaintiffs in exchange for a portion of the recovery if the case is successful. This allows firms to cover legal fees, discovery costs, and other expenses without bearing the full financial burden. Non-Recourse Loans: in some cases, the funding provided is a non-recourse loan, meaning that if the case is unsuccessful, the firm or plaintiff is not required to repay the loan."
    },
    {
     "n": 64,
-    "img": "/decks/bl-day1/64.webp",
-    "title": "Client Intake Workflow: Step 2 - Intake Form Completion",
-    "section": "Client Intake and Entity Selection Workflows",
+    "img": "/decks/mt-day1/64.webp",
+    "title": "Plaintiff Financing",
+    "section": "Funding Mass Tort Cases",
     "text": [
-     "Client intake & entity selection workflows - Client Intake Workflow. Purpose: to gather the necessary information to assess client needs and begin business formation. Step 2: Intake form completion. Collect detailed information: business idea / name; nature of business (industry, products/services); location of operations (state and county); business partners/investors involved; number of employees expected; funding sources; anticipated revenue."
+     "Plaintiff Financing. Pre-Settlement Funding for Plaintiffs: plaintiffs may also seek pre-settlement loans from funding companies to cover their living expenses while waiting for their cases to resolve. This is especially common in mass tort cases where litigation can take years. Settlement Advances: after a settlement is reached, plaintiffs can obtain advances on their expected payout, allowing them to access funds before the formal payout process is completed."
     ],
-    "from": "Business Law Training · Day 1, slide 64",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Client Intake and Entity Selection Workflows: Client intake & entity selection workflows - Client Intake Workflow. Purpose: to gather the necessary information to assess client needs and begin business formation. Step 2: Intake form completion. Collect detailed information: business idea / name; nature of business (industry, products/services); location of operations (state and county); business partners/investors involved; number of employees expected; funding sources; anticipated revenue."
+    "from": "Mass Tort Training · Day 1, slide 64",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Funding Mass Tort Cases: Plaintiff Financing. Pre-Settlement Funding for Plaintiffs: plaintiffs may also seek pre-settlement loans from funding companies to cover their living expenses while waiting for their cases to resolve. This is especially common in mass tort cases where litigation can take years. Settlement Advances: after a settlement is reached, plaintiffs can obtain advances on their expected payout, allowing them to access funds before the formal payout process is completed."
    },
    {
     "n": 65,
-    "img": "/decks/bl-day1/65.webp",
-    "title": "Client Intake Workflow: Steps 3-4 - Conflict Check and Scheduling",
-    "section": "Client Intake and Entity Selection Workflows",
+    "img": "/decks/mt-day1/65.webp",
+    "title": "Insurance Policies",
+    "section": "Funding Mass Tort Cases",
     "text": [
-     "Client intake & entity selection workflows - Client Intake Workflow. Purpose: to gather the necessary information to assess client needs and begin business formation. Step 3: Conflict check - run a conflict of interest check in firm's database. Step 4: Schedule consultation with attorney - ensure all relevant documents are ready for review: any previous business filings (if applicable); licenses, leases, or contracts; share intake summary with attorney in advance."
+     "Insurance Policies. Litigation Insurance: some firms may take out insurance policies that cover litigation costs in case the mass tort case is unsuccessful. This helps mitigate financial risk."
     ],
-    "from": "Business Law Training · Day 1, slide 65",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Client Intake and Entity Selection Workflows: Client intake & entity selection workflows - Client Intake Workflow. Purpose: to gather the necessary information to assess client needs and begin business formation. Step 3: Conflict check - run a conflict of interest check in firm's database. Step 4: Schedule consultation with attorney - ensure all relevant documents are ready for review: any previous business filings (if applicable); licenses, leases, or contracts; share intake summary with attorney in advance."
+    "from": "Mass Tort Training · Day 1, slide 65",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Funding Mass Tort Cases: Insurance Policies. Litigation Insurance: some firms may take out insurance policies that cover litigation costs in case the mass tort case is unsuccessful. This helps mitigate financial risk."
    },
    {
     "n": 66,
-    "img": "/decks/bl-day1/66.webp",
-    "title": "Entity Selection Workflow: Step 1 - Initial Legal Consultation",
-    "section": "Client Intake and Entity Selection Workflows",
+    "img": "/decks/mt-day1/66.webp",
+    "title": "Client Contributions",
+    "section": "Funding Mass Tort Cases",
     "text": [
-     "Client intake & entity selection workflows - Entity Selection Workflow. Purpose: to help the client select the most appropriate business structure based on goals, liability, and tax preferences. Step 1: Initial legal consultation, covering the options: sole proprietorship; partnership (GP, LP, LLP); Limited Liability Company (LLC); corporation (C-Corp or S-Corp); nonprofit organization."
+     "Client Contributions. Upfront Payments: in rare cases, clients may contribute funds to cover initial filing fees or expenses. However, this is less common in mass torts, where contingency fees are the norm."
     ],
-    "from": "Business Law Training · Day 1, slide 66",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Client Intake and Entity Selection Workflows: Client intake & entity selection workflows - Entity Selection Workflow. Purpose: to help the client select the most appropriate business structure based on goals, liability, and tax preferences. Step 1: Initial legal consultation, covering the options: sole proprietorship; partnership (GP, LP, LLP); Limited Liability Company (LLC); corporation (C-Corp or S-Corp); nonprofit organization."
+    "from": "Mass Tort Training · Day 1, slide 66",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Funding Mass Tort Cases: Client Contributions. Upfront Payments: in rare cases, clients may contribute funds to cover initial filing fees or expenses. However, this is less common in mass torts, where contingency fees are the norm."
    },
    {
     "n": 67,
-    "img": "/decks/bl-day1/67.webp",
-    "title": "Entity Selection Workflow: Step 2 - Entity Comparison",
-    "section": "Client Intake and Entity Selection Workflows",
+    "img": "/decks/mt-day1/67.webp",
+    "title": "Government Funding",
+    "section": "Funding Mass Tort Cases",
     "text": [
-     "Entity Selection Workflow. Purpose: to help the client select the most appropriate business structure based on goals, liability, and tax preferences. Step 2: Entity comparison based on key factors (Factor: LLC; S-Corp; C-Corp; Partnership). Liability protection: yes; yes; yes; limited. Tax flexibility: yes; pass-through; double; pass-through. Formalities: low; medium; high; low. Ownership restrictions: none; 100 or fewer U.S. shareholders; none; varies."
+     "Government Funding: Some mass torts may attract funding from public or non-profit institutions related to public health."
     ],
-    "from": "Business Law Training · Day 1, slide 67",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Client Intake and Entity Selection Workflows: Entity Selection Workflow. Purpose: to help the client select the most appropriate business structure based on goals, liability, and tax preferences. Step 2: Entity comparison based on key factors (Factor: LLC; S-Corp; C-Corp; Partnership). Liability protection: yes; yes; yes; limited. Tax flexibility: yes; pass-through; double; pass-through. Formalities: low; medium; high; low. Ownership restrictions: none; 100 or fewer U.S. shareholders; none; varies."
+    "from": "Mass Tort Training · Day 1, slide 67",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Funding Mass Tort Cases: Government Funding: Some mass torts may attract funding from public or non-profit institutions related to public health."
    },
    {
     "n": 68,
-    "img": "/decks/bl-day1/68.webp",
-    "title": "Entity Selection Workflow: Step 3 - Recommendation & Selection",
-    "section": "Client Intake and Entity Selection Workflows",
+    "img": "/decks/mt-day1/68.webp",
+    "title": "Considerations for Funding: High Costs of Discovery and Expert Witnesses",
+    "section": "Funding Mass Tort Cases",
     "text": [
-     "Entity Selection Workflow. Purpose: to help the client select the most appropriate business structure based on goals, liability, and tax preferences. Step 3: Recommendation & selection - attorney recommends the entity type; client confirms decision; document selection and rationale in the client file."
+     "Considerations for Funding. High Costs of Discovery and Expert Witnesses: mass tort cases involve extensive discovery, including medical records, depositions, and scientific studies, which can be very costly. Expert witness fees, especially in medical or scientific fields, can also drive up expenses."
     ],
-    "from": "Business Law Training · Day 1, slide 68",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Client Intake and Entity Selection Workflows: Entity Selection Workflow. Purpose: to help the client select the most appropriate business structure based on goals, liability, and tax preferences. Step 3: Recommendation & selection - attorney recommends the entity type; client confirms decision; document selection and rationale in the client file."
+    "from": "Mass Tort Training · Day 1, slide 68",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Funding Mass Tort Cases: Considerations for Funding. High Costs of Discovery and Expert Witnesses: mass tort cases involve extensive discovery, including medical records, depositions, and scientific studies, which can be very costly. Expert witness fees, especially in medical or scientific fields, can also drive up expenses."
    },
    {
     "n": 69,
-    "img": "/decks/bl-day1/69.webp",
-    "title": "Post-Selection Tasks: Step 1 - Name Availability Check",
-    "section": "Client Intake and Entity Selection Workflows",
+    "img": "/decks/mt-day1/69.webp",
+    "title": "Considerations for Funding: Length of Litigation",
+    "section": "Funding Mass Tort Cases",
     "text": [
-     "Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 1: Name availability check - use state SOS (Secretary of State) website; confirm domain name availability (optional)."
+     "Considerations for Funding. Length of Litigation: mass tort cases often take years to resolve, and firms need to sustain operations throughout the long litigation process. Access to consistent funding ensures that firms can cover ongoing costs and pay their staff."
     ],
-    "from": "Business Law Training · Day 1, slide 69",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Client Intake and Entity Selection Workflows: Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 1: Name availability check - use state SOS (Secretary of State) website; confirm domain name availability (optional)."
+    "from": "Mass Tort Training · Day 1, slide 69",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Funding Mass Tort Cases: Considerations for Funding. Length of Litigation: mass tort cases often take years to resolve, and firms need to sustain operations throughout the long litigation process. Access to consistent funding ensures that firms can cover ongoing costs and pay their staff."
    },
    {
     "n": 70,
-    "img": "/decks/bl-day1/70.webp",
-    "title": "Post-Selection Tasks: Step 2 - Draft and File Formation Document",
-    "section": "Client Intake and Entity Selection Workflows",
+    "img": "/decks/mt-day1/70.webp",
+    "title": "Considerations for Funding: Risk Assessment",
+    "section": "Funding Mass Tort Cases",
     "text": [
-     "Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 2: Draft and file formation document - LLC: Articles of Organization; Corp: Articles of Incorporation; Partnership: Partnership Agreement; submit to Secretary of State."
+     "Considerations for Funding. Risk Assessment: firms must carefully assess the risks involved in mass tort cases before committing resources. Not all cases result in favorable outcomes, so firms and third-party funders typically evaluate the strength of the claims before investing."
     ],
-    "from": "Business Law Training · Day 1, slide 70",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Client Intake and Entity Selection Workflows: Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 2: Draft and file formation document - LLC: Articles of Organization; Corp: Articles of Incorporation; Partnership: Partnership Agreement; submit to Secretary of State."
+    "from": "Mass Tort Training · Day 1, slide 70",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Funding Mass Tort Cases: Considerations for Funding. Risk Assessment: firms must carefully assess the risks involved in mass tort cases before committing resources. Not all cases result in favorable outcomes, so firms and third-party funders typically evaluate the strength of the claims before investing."
    },
    {
     "n": 71,
-    "img": "/decks/bl-day1/71.webp",
-    "title": "Post-Selection Tasks: Steps 3-4 - EIN and Internal Records",
-    "section": "Client Intake and Entity Selection Workflows",
+    "img": "/decks/mt-day1/71.webp",
+    "title": "Considerations for Funding: Return on Investment (ROI)",
+    "section": "Funding Mass Tort Cases",
     "text": [
-     "Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 3: Obtain EIN - file IRS Form SS-4 or apply online. Step 4: Create internal records - Operating Agreement / Bylaws; Partnership Agreements; meeting minutes (if applicable)."
+     "Considerations for Funding. Return on Investment (ROI): litigation funding companies and law firms analyze potential ROI before committing funds. A strong case with high potential damages or settlement value is more likely to attract funding."
     ],
-    "from": "Business Law Training · Day 1, slide 71",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Client Intake and Entity Selection Workflows: Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 3: Obtain EIN - file IRS Form SS-4 or apply online. Step 4: Create internal records - Operating Agreement / Bylaws; Partnership Agreements; meeting minutes (if applicable)."
-   },
-   {
-    "n": 72,
-    "img": "/decks/bl-day1/72.webp",
-    "title": "Post-Selection Tasks: Step 5 - Register for State Tax",
-    "section": "Client Intake and Entity Selection Workflows",
-    "text": [
-     "Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 5: Register for state tax - sales tax permit; withholding tax registration; unemployment registration (if hiring)."
-    ],
-    "from": "Business Law Training · Day 1, slide 72",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Client Intake and Entity Selection Workflows: Post-selection tasks: after the entity is chosen, assistants help move forward with formation steps. Step 5: Register for state tax - sales tax permit; withholding tax registration; unemployment registration (if hiring)."
-   },
-   {
-    "n": 73,
-    "img": "/decks/bl-day1/73.webp",
-    "title": "Ongoing Support",
-    "section": "Client Intake and Entity Selection Workflows",
-    "text": [
-     "Ongoing support: set reminders for annual filings; assist in applying for business licenses/permits; maintain corporate book or compliance binder."
-    ],
-    "from": "Business Law Training · Day 1, slide 73",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Client Intake and Entity Selection Workflows: Ongoing support: set reminders for annual filings; assist in applying for business licenses/permits; maintain corporate book or compliance binder."
-   },
-   {
-    "n": 74,
-    "img": "/decks/bl-day1/74.webp",
-    "title": "Public Records Search: What Are Public Records?",
-    "section": "Public Records Search",
-    "text": [
-     "Public records search - workflow & guidelines. What are public records? Public records are documents or pieces of information not considered confidential, made available by government agencies for public inspection."
-    ],
-    "from": "Business Law Training · Day 1, slide 74",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Public records search - workflow & guidelines. What are public records? Public records are documents or pieces of information not considered confidential, made available by government agencies for public inspection."
-   },
-   {
-    "n": 75,
-    "img": "/decks/bl-day1/75.webp",
-    "title": "Public Records Search: Types of Public Records Commonly Searched",
-    "section": "Public Records Search",
-    "text": [
-     "Types of public records commonly searched (Record Type: Used For; Where to Search). Business filings: entity status, ownership, registered agent; Secretary of State website. Court records: civil, criminal, or family case history; county or state court websites. Property records: ownership history, tax assessments; County Assessor or Recorder's Office. UCC filings: secured transactions (e.g., business loans); Secretary of State (UCC Division). Bankruptcy records: chapter filings, discharge status; PACER (Public Access to Court Electronic Records). Lien & judgment records: financial claims against individuals/businesses; county clerk or court records. Professional licenses: verifying certifications, status; state licensing boards. Criminal records: background checks; local police department or state DOJ. Voter registration: residency and eligibility (if publicly allowed); county election board. Marriage/divorce records: status, history; vital records office or county court."
-    ],
-    "from": "Business Law Training · Day 1, slide 75",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Types of public records commonly searched (Record Type: Used For; Where to Search). Business filings: entity status, ownership, registered agent; Secretary of State website. Court records: civil, criminal, or family case history; county or state court websites. Property records: ownership history, tax assessments; County Assessor or Recorder's Office. UCC filings: secured transactions (e.g., business loans); Secretary of State (UCC Division). Bankruptcy records: chapter filings, discharge status; PACER (Public Access to Court Electronic Records). Lien & judgment records: financial claims against individuals/businesses; county clerk or court records. Professional licenses: verifying certifications, status; state licensing boards. Criminal records: background checks; local police department or state DOJ. Voter registration: residency and eligibility (if publicly allowed); county election board. Marriage/divorce records: status, history; vital records office or county court."
-   },
-   {
-    "n": 76,
-    "img": "/decks/bl-day1/76.webp",
-    "title": "Public Records Search: Step 1 - Define Purpose",
-    "section": "Public Records Search",
-    "text": [
-     "General workflow for conducting a public records search. Step 1: Define purpose. What are you trying to confirm or uncover? Business due diligence? Legal background? Property research? Employment or license verification?"
-    ],
-    "from": "Business Law Training · Day 1, slide 76",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "General workflow for conducting a public records search. Step 1: Define purpose. What are you trying to confirm or uncover? Business due diligence? Legal background? Property research? Employment or license verification?"
-   },
-   {
-    "n": 77,
-    "img": "/decks/bl-day1/77.webp",
-    "title": "Public Records Search: Step 2 - Identify Jurisdiction",
-    "section": "Public Records Search",
-    "text": [
-     "General workflow for conducting a public records search. Step 2: Identify jurisdiction. Start at the local level (county/city) before checking state or federal sources. Jurisdictions may vary depending on: type of record (e.g., criminal = county, business = state); location of person/entity."
-    ],
-    "from": "Business Law Training · Day 1, slide 77",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "General workflow for conducting a public records search. Step 2: Identify jurisdiction. Start at the local level (county/city) before checking state or federal sources. Jurisdictions may vary depending on: type of record (e.g., criminal = county, business = state); location of person/entity."
-   },
-   {
-    "n": 78,
-    "img": "/decks/bl-day1/78.webp",
-    "title": "Public Records Search: Step 3 - Gather Known Information",
-    "section": "Public Records Search",
-    "text": [
-     "General workflow for conducting a public records search. Step 3: Gather known information: full name (with any aliases); business name or DBA (doing business as); state or county of registration/residence; dates (approximate if not exact); property address (for real estate searches)."
-    ],
-    "from": "Business Law Training · Day 1, slide 78",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "General workflow for conducting a public records search. Step 3: Gather known information: full name (with any aliases); business name or DBA (doing business as); state or county of registration/residence; dates (approximate if not exact); property address (for real estate searches)."
-   },
-   {
-    "n": 79,
-    "img": "/decks/bl-day1/79.webp",
-    "title": "Public Records Search: Step 4 - Search Using Official Government Portals",
-    "section": "Public Records Search",
-    "text": [
-     "General workflow for conducting a public records search. Step 4: Search using official government portals. Examples: business entities - Secretary of State websites; court cases - state judiciary portals or PACER.gov; real estate - local Assessor or Property Appraiser sites; licensing boards - state board websites (e.g., Bar Association, Medical Board)."
-    ],
-    "from": "Business Law Training · Day 1, slide 79",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "General workflow for conducting a public records search. Step 4: Search using official government portals. Examples: business entities - Secretary of State websites; court cases - state judiciary portals or PACER.gov; real estate - local Assessor or Property Appraiser sites; licensing boards - state board websites (e.g., Bar Association, Medical Board)."
-   },
-   {
-    "n": 80,
-    "img": "/decks/bl-day1/80.webp",
-    "title": "Public Records Search: Step 5 - Document & Save Findings",
-    "section": "Public Records Search",
-    "text": [
-     "General workflow for conducting a public records search. Step 5: Document & save findings - screenshot or download records. Note: source/website; date accessed; case/record number (if applicable)."
-    ],
-    "from": "Business Law Training · Day 1, slide 80",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "General workflow for conducting a public records search. Step 5: Document & save findings - screenshot or download records. Note: source/website; date accessed; case/record number (if applicable)."
-   },
-   {
-    "n": 81,
-    "img": "/decks/bl-day1/81.webp",
-    "title": "Public Records Search: Step 6 - Cross-Verify If Needed",
-    "section": "Public Records Search",
-    "text": [
-     "General workflow for conducting a public records search. Step 6: Cross-verify if needed. If results seem unclear, search by: alternate spellings; county-to-county variations; entity name vs. owner name."
-    ],
-    "from": "Business Law Training · Day 1, slide 81",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "General workflow for conducting a public records search. Step 6: Cross-verify if needed. If results seem unclear, search by: alternate spellings; county-to-county variations; entity name vs. owner name."
-   },
-   {
-    "n": 82,
-    "img": "/decks/bl-day1/82.webp",
-    "title": "Public Records Search: Best Practices & Legal Considerations",
-    "section": "Public Records Search",
-    "text": [
-     "Best practices & legal considerations: use official sources only - avoid unverified third-party websites; do not misuse or misrepresent information (e.g., for discrimination or without consent where required); be aware of FOIA (Freedom of Information Act) limits and exemptions; respect privacy laws, especially when handling sensitive data (e.g., SSN, DOB)."
-    ],
-    "from": "Business Law Training · Day 1, slide 82",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Best practices & legal considerations: use official sources only - avoid unverified third-party websites; do not misuse or misrepresent information (e.g., for discrimination or without consent where required); be aware of FOIA (Freedom of Information Act) limits and exemptions; respect privacy laws, especially when handling sensitive data (e.g., SSN, DOB)."
-   },
-   {
-    "n": 83,
-    "img": "/decks/bl-day1/83.webp",
-    "title": "Due Diligence",
-    "section": "Due Diligence Techniques",
-    "text": [
-     "Due diligence: in Business Law, due diligence refers to a systematic, investigative process aimed at uncovering all legal, financial, operational, and regulatory risks before consummating a transaction (e.g., acquisitions, investments, joint ventures)."
-    ],
-    "from": "Business Law Training · Day 1, slide 83",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Due Diligence Techniques: Due diligence: in Business Law, due diligence refers to a systematic, investigative process aimed at uncovering all legal, financial, operational, and regulatory risks before consummating a transaction (e.g., acquisitions, investments, joint ventures)."
-   },
-   {
-    "n": 84,
-    "img": "/decks/bl-day1/84.webp",
-    "title": "Due Diligence Primary Techniques: Legal Due Diligence (1)",
-    "section": "Due Diligence Techniques",
-    "text": [
-     "Due diligence primary techniques - Legal due diligence: Corporate structure & governing documents - review articles of incorporation, bylaws, shareholder agreements, board minutes, certificates of good standing. Contracts and agreements - scrutinize customer, supplier, lease, loan, employment, IP, partnership, franchise contracts, focusing on termination options, indemnities, liabilities, exclusivity, confidentiality."
-    ],
-    "from": "Business Law Training · Day 1, slide 84",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Due Diligence Techniques: Due diligence primary techniques - Legal due diligence: Corporate structure & governing documents - review articles of incorporation, bylaws, shareholder agreements, board minutes, certificates of good standing. Contracts and agreements - scrutinize customer, supplier, lease, loan, employment, IP, partnership, franchise contracts, focusing on termination options, indemnities, liabilities, exclusivity, confidentiality."
-   },
-   {
-    "n": 85,
-    "img": "/decks/bl-day1/85.webp",
-    "title": "Due Diligence Primary Techniques: Legal Due Diligence (2)",
-    "section": "Due Diligence Techniques",
-    "text": [
-     "Due diligence primary techniques - Legal due diligence, continued: Litigation and disputes - identify pending, past, or threatened litigation and assess their material impact. IP portfolio - confirm ownership of patents, trademarks, copyrights, trade secrets; verify proper licensing. Regulatory compliance - check permits, licenses, environmental adherence, industry-specific regulations (e.g., FCPA, data privacy)."
-    ],
-    "from": "Business Law Training · Day 1, slide 85",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Due Diligence Techniques: Due diligence primary techniques - Legal due diligence, continued: Litigation and disputes - identify pending, past, or threatened litigation and assess their material impact. IP portfolio - confirm ownership of patents, trademarks, copyrights, trade secrets; verify proper licensing. Regulatory compliance - check permits, licenses, environmental adherence, industry-specific regulations (e.g., FCPA, data privacy)."
-   },
-   {
-    "n": 86,
-    "img": "/decks/bl-day1/86.webp",
-    "title": "Due Diligence Primary Techniques: Financial & Operational",
-    "section": "Due Diligence Techniques",
-    "text": [
-     "Due diligence primary techniques - Financial & operational due diligence: while often separated, these threads are tightly interwoven. Financial review - analyze audited financials, tax filings, liabilities, cash flows, debt structure; spot debt obligations and contingent liabilities. Operational due diligence (ODD) - evaluate operational execution (supply chains, manufacturing, IT systems, scalability and efficiency); often done by external consultants. Commercial due diligence - investigate market position, competitive landscape, customer concentration, sales channels, recurring revenues."
-    ],
-    "from": "Business Law Training · Day 1, slide 86",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Due Diligence Techniques: Due diligence primary techniques - Financial & operational due diligence: while often separated, these threads are tightly interwoven. Financial review - analyze audited financials, tax filings, liabilities, cash flows, debt structure; spot debt obligations and contingent liabilities. Operational due diligence (ODD) - evaluate operational execution (supply chains, manufacturing, IT systems, scalability and efficiency); often done by external consultants. Commercial due diligence - investigate market position, competitive landscape, customer concentration, sales channels, recurring revenues."
-   },
-   {
-    "n": 87,
-    "img": "/decks/bl-day1/87.webp",
-    "title": "Due Diligence Primary Techniques: Human Capital & Management",
-    "section": "Due Diligence Techniques",
-    "text": [
-     "Due diligence primary techniques - Human capital & management due diligence: Employee and management assessment - review employment contracts, benefits, union issues, HR policies; examine senior management track record, incentives, and alignment with strategic goals. Cultural fit - especially crucial in M&A, as mismatches can derail integrations."
-    ],
-    "from": "Business Law Training · Day 1, slide 87",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Due Diligence Techniques: Due diligence primary techniques - Human capital & management due diligence: Employee and management assessment - review employment contracts, benefits, union issues, HR policies; examine senior management track record, incentives, and alignment with strategic goals. Cultural fit - especially crucial in M&A, as mismatches can derail integrations."
-   },
-   {
-    "n": 88,
-    "img": "/decks/bl-day1/88.webp",
-    "title": "Due Diligence Primary Techniques: Third-Party & KYB/KYC",
-    "section": "Due Diligence Techniques",
-    "text": [
-     "Due diligence primary techniques - Third-party & KYB/KYC due diligence: Vendor/customer underwriting - check financial viability, regulatory compliance, contractual performance of key vendors and clients. Know-Your-Business (KYB) and Know-Your-Customer (KYC) - verify identities, UBOs, screening for corruption, AML, sanctions risk."
-    ],
-    "from": "Business Law Training · Day 1, slide 88",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Due Diligence Techniques: Due diligence primary techniques - Third-party & KYB/KYC due diligence: Vendor/customer underwriting - check financial viability, regulatory compliance, contractual performance of key vendors and clients. Know-Your-Business (KYB) and Know-Your-Customer (KYC) - verify identities, UBOs, screening for corruption, AML, sanctions risk."
-   },
-   {
-    "n": 89,
-    "img": "/decks/bl-day1/89.webp",
-    "title": "Due Diligence Primary Techniques: Cybersecurity & Data Privacy",
-    "section": "Due Diligence Techniques",
-    "text": [
-     "Due diligence primary techniques - Cybersecurity & data privacy: review cybersecurity posture and historical breaches; negotiate cybersecurity representations and warranties in the deal contract to allocate risk."
-    ],
-    "from": "Business Law Training · Day 1, slide 89",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Due Diligence Techniques: Due diligence primary techniques - Cybersecurity & data privacy: review cybersecurity posture and historical breaches; negotiate cybersecurity representations and warranties in the deal contract to allocate risk."
-   },
-   {
-    "n": 90,
-    "img": "/decks/bl-day1/90.webp",
-    "title": "Due Diligence Primary Techniques: Technological Assistance in Document Review",
-    "section": "Due Diligence Techniques",
-    "text": [
-     "Due diligence primary techniques - Technological assistance in document review: use AI/NLP tools to automate and prioritize risks in massive contract or document sets - e.g., predictive modeling risk-scanners and AI-driven due diligence platforms such as Marveri."
-    ],
-    "from": "Business Law Training · Day 1, slide 90",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Due Diligence Techniques: Due diligence primary techniques - Technological assistance in document review: use AI/NLP tools to automate and prioritize risks in massive contract or document sets - e.g., predictive modeling risk-scanners and AI-driven due diligence platforms such as Marveri."
-   },
-   {
-    "n": 91,
-    "img": "/decks/bl-day1/91.webp",
-    "title": "Due Diligence Primary Techniques: Ongoing & Enhanced Due Diligence",
-    "section": "Due Diligence Techniques",
-    "text": [
-     "Due diligence primary techniques - Ongoing & enhanced due diligence: perform risk-based and continuous due diligence, especially for third parties under anti-bribery/anti-corruption frameworks (FCPA, UK Bribery Act); prioritize high-risk categories with dynamic monitoring and AI tools. For high-risk relationships, implement Enhanced Due Diligence (EDD) - such as source-of-funds checks, deeper compliance investigations."
-    ],
-    "from": "Business Law Training · Day 1, slide 91",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Due Diligence Techniques: Due diligence primary techniques - Ongoing & enhanced due diligence: perform risk-based and continuous due diligence, especially for third parties under anti-bribery/anti-corruption frameworks (FCPA, UK Bribery Act); prioritize high-risk categories with dynamic monitoring and AI tools. For high-risk relationships, implement Enhanced Due Diligence (EDD) - such as source-of-funds checks, deeper compliance investigations."
-   },
-   {
-    "n": 92,
-    "img": "/decks/bl-day1/92.webp",
-    "title": "Due Diligence Checklist (Summary Table)",
-    "section": "Due Diligence Techniques",
-    "text": [
-     "Due diligence checklist - summary table (Area: Key Focus). Corporate documents: incorporation papers, governance, structure. Contracts: material terms, liabilities, enforceability. Financials: statements, debt, taxes, contingent liabilities. Operations: supply chain, IT, production, business continuity. Market & commercial: competitors, customer terms, revenue streams. HR & management: contracts, benefits, cultural alignment. IP & data: asset ownership, software, privacy, breaches. Legal compliance: permits, licenses, regulations, litigation. Third parties: KYB/KYC, vendor/customer stability and compliance. Cybersecurity: systems, policies, breach history, covenants. Technology tools: AI scanning, workflow automation. Ongoing monitoring: risk-based updates, alerts, EDD for high-risk entities."
-    ],
-    "from": "Business Law Training · Day 1, slide 92",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Due Diligence Techniques: Due diligence checklist - summary table (Area: Key Focus). Corporate documents: incorporation papers, governance, structure. Contracts: material terms, liabilities, enforceability. Financials: statements, debt, taxes, contingent liabilities. Operations: supply chain, IT, production, business continuity. Market & commercial: competitors, customer terms, revenue streams. HR & management: contracts, benefits, cultural alignment. IP & data: asset ownership, software, privacy, breaches. Legal compliance: permits, licenses, regulations, litigation. Third parties: KYB/KYC, vendor/customer stability and compliance. Cybersecurity: systems, policies, breach history, covenants. Technology tools: AI scanning, workflow automation. Ongoing monitoring: risk-based updates, alerts, EDD for high-risk entities."
-   },
-   {
-    "n": 93,
-    "img": "/decks/bl-day1/93.webp",
-    "title": "Due Diligence: Key Takeaway",
-    "section": "Due Diligence Techniques",
-    "text": [
-     "Key takeaway: effective due diligence adopts a multi-disciplinary, risk-based, and continuous approach, combining manual legal/financial reviews with operational assessments, management evaluation, cybersecurity checks, and third-party monitoring. Technology like AI-driven due diligence platforms and ongoing surveillance tools are increasingly indispensable to manage scale and dynamic risk. Disclaimer: Due Diligence may also be subject to Financial Regulations. Click this link for additional reference."
-    ],
-    "from": "Business Law Training · Day 1, slide 93",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Due Diligence Techniques: Key takeaway: effective due diligence adopts a multi-disciplinary, risk-based, and continuous approach, combining manual legal/financial reviews with operational assessments, management evaluation, cybersecurity checks, and third-party monitoring. Technology like AI-driven due diligence platforms and ongoing surveillance tools are increasingly indispensable to manage scale and dynamic risk. Disclaimer: Due Diligence may also be subject to Financial Regulations. Click this link for additional reference."
-   },
-   {
-    "n": 94,
-    "img": "/decks/bl-day1/94.webp",
-    "title": "Thank You!",
-    "section": "Due Diligence Techniques",
-    "text": [
-     "Closing slide: 'Thank You!' with the Legal Support Help scales-of-justice icon, over a photo of a team stacking their hands together."
-    ],
-    "from": "Business Law Training · Day 1, slide 94",
-    "handout": "/handouts/bl-day1.pdf",
-    "notes": "Due Diligence Techniques: Closing slide: 'Thank You!' with the Legal Support Help scales-of-justice icon, over a photo of a team stacking their hands together."
+    "from": "Mass Tort Training · Day 1, slide 71",
+    "handout": "/handouts/mt-day1.pdf",
+    "notes": "Funding Mass Tort Cases: Considerations for Funding. Return on Investment (ROI): litigation funding companies and law firms analyze potential ROI before committing funds. A strong case with high potential damages or settlement value is more likely to attract funding."
    }
   ]
  },
- "bl-day2": {
-  "title": "Business Law Training · Day 2",
+ "mt-day2": {
+  "title": "Mass Tort Training · Day 2",
   "slides": [
    {
     "n": 1,
-    "img": "/decks/bl-day2/01.webp",
-    "title": "Business Law Training - Day 2",
+    "img": "/decks/mt-day2/01.webp",
+    "title": "Legal Support Help",
     "section": "Overview",
     "text": [
-     "Title slide: 'Business Law Training, Day 2' with the Legal Support Help logo beside a photo of two people shaking hands over a desk with scales of justice, a gavel and law books."
+     "Title slide: the Legal Support Help (LSH) logo over a faded overhead photo of a team working around a table with laptops."
     ],
-    "from": "Business Law Training · Day 2, slide 1",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Welcome to Day 2 of the Business Law training: Entity Formation, Governance & Intellectual Property. Business law foundations for legal support staff: LLC operating agreements and corporate bylaws, how to draft, store and update them, corporate record-keeping (minutes, resolutions and stock ledgers), the four types of intellectual property, trademark filing and name protection, notarization and apostilles, and a due diligence overview."
+    "from": "Mass Tort Training · Day 2, slide 1",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Welcome to Day 2 of the Mass Tort training: Mass Tort Characteristics, Documents That Matter, the Plaintiff Fact Sheet, Bellwether Trials and MDL. The key characteristics of mass tort cases, the documents that build a claim (medical, proof of product use, injury, financial, legal, insurance and regulatory), limited authorizations, the Plaintiff Fact Sheet and its purposes, bellwether trials, and how Multidistrict Litigation (MDL) works from JPML transfer to remand."
    },
    {
     "n": 2,
-    "img": "/decks/bl-day2/02.webp",
-    "title": "Objective",
+    "img": "/decks/mt-day2/02.webp",
+    "title": "Mass Tort Training - Day 2",
     "section": "Overview",
     "text": [
-     "Objective: To develop familiarity with drafting governance documents, maintaining corporate records, tracking compliance requirements, and assisting with intellectual property filings and notarization/apostille procedures for business clients. (Shown beside a statue of Lady Justice and a gavel.)"
+     "Title slide: 'Mass Tort, Training Day 2' with the Legal Support Help logo."
     ],
-    "from": "Business Law Training · Day 2, slide 2",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Overview: Objective: To develop familiarity with drafting governance documents, maintaining corporate records, tracking compliance requirements, and assisting with intellectual property filings and notarization/apostille procedures for business clients. (Shown beside a statue of Lady Justice and a gavel.)"
+    "from": "Mass Tort Training · Day 2, slide 2",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Overview: Title slide: 'Mass Tort, Training Day 2' with the Legal Support Help logo."
    },
    {
     "n": 3,
-    "img": "/decks/bl-day2/03.webp",
-    "title": "Table of Contents",
+    "img": "/decks/mt-day2/03.webp",
+    "title": "Course Outline",
     "section": "Overview",
     "text": [
-     "Table of Contents: Business Law Foundations and Legal Assistant Responsibilities. Entity Formation, Governance & Intellectual Property: Drafting and Organizing Operating Agreements and Bylaws; Corporate Record-Keeping: Minutes, Resolutions, Stock Ledgers; Annual Reports, Registered Agent Tracking, and Compliance Calendars; Introduction to Trademarks, Copyrights, Patents, and Trade Secrets; Trademark Filing Procedures and Name Protection Methods; Notarization and Apostille Procedures for Business Clients."
+     "Course Outline: Characteristics; Documents that Matter; Plaintiff Fact Sheet; Bellwether Trials; Multi District Litigation."
     ],
-    "from": "Business Law Training · Day 2, slide 3",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Overview: Table of Contents: Business Law Foundations and Legal Assistant Responsibilities. Entity Formation, Governance & Intellectual Property: Drafting and Organizing Operating Agreements and Bylaws; Corporate Record-Keeping: Minutes, Resolutions, Stock Ledgers; Annual Reports, Registered Agent Tracking, and Compliance Calendars; Introduction to Trademarks, Copyrights, Patents, and Trade Secrets; Trademark Filing Procedures and Name Protection Methods; Notarization and Apostille Procedures for Business Clients."
+    "from": "Mass Tort Training · Day 2, slide 3",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Overview: Course Outline: Characteristics; Documents that Matter; Plaintiff Fact Sheet; Bellwether Trials; Multi District Litigation."
    },
    {
     "n": 4,
-    "img": "/decks/bl-day2/04.webp",
-    "title": "Introduction: Operating Agreement (OA)",
-    "section": "Operating Agreements and Bylaws: Purpose and Legal Function",
+    "img": "/decks/mt-day2/04.webp",
+    "title": "Key Characteristics",
+    "section": "Key Characteristics",
     "text": [
-     "Introduction - Operating Agreement (OA). An Operating Agreement (OA) is the LLC's internal 'rulebook': a contract among its members outlining financial, managerial, and ownership arrangements. Although most U.S. states do not mandate an OA, having one clarifies each member's rights, helps preserve the LLC's limited-liability status, and avoids default state rules. Bylaws are the equivalent governance document for a corporation. Corporations are generally required by state law to adopt bylaws, which set forth how the company is managed, how directors/officers operate, and how shareholders vote."
+     "Section divider: 'Key Characteristics'."
     ],
-    "from": "Business Law Training · Day 2, slide 4",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Operating Agreements and Bylaws: Purpose and Legal Function: Introduction - Operating Agreement (OA). An Operating Agreement (OA) is the LLC's internal 'rulebook': a contract among its members outlining financial, managerial, and ownership arrangements. Although most U.S. states do not mandate an OA, having one clarifies each member's rights, helps preserve the LLC's limited-liability status, and avoids default state rules. Bylaws are the equivalent governance document for a corporation. Corporations are generally required by state law to adopt bylaws, which set forth how the company is managed, how directors/officers operate, and how shareholders vote."
+    "from": "Mass Tort Training · Day 2, slide 4",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Section divider: 'Key Characteristics'."
    },
    {
     "n": 5,
-    "img": "/decks/bl-day2/05.webp",
-    "title": "Purpose and Legal Function: The Operating Agreement",
-    "section": "Operating Agreements and Bylaws: Purpose and Legal Function",
+    "img": "/decks/mt-day2/05.webp",
+    "title": "Key Characteristics: Multiple Plaintiffs",
+    "section": "Key Characteristics",
     "text": [
-     "Operating Agreement (OA) & Bylaws - Purpose and Legal Function. An Operating Agreement governs the internal operations of an LLC. It defines how ownership interests are apportioned and how members will manage the business. It typically covers management structure (member-managed vs. manager-managed), voting rights, profit/loss allocations, and procedures for major actions."
+     "Multiple Plaintiffs. Mass tort cases typically involve a large group of plaintiffs (individuals) who have suffered similar harm from a common product, event, or action. However, each plaintiff's case is treated individually in terms of the specific damages they sustained."
     ],
-    "from": "Business Law Training · Day 2, slide 5",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Operating Agreements and Bylaws: Purpose and Legal Function: Operating Agreement (OA) & Bylaws - Purpose and Legal Function. An Operating Agreement governs the internal operations of an LLC. It defines how ownership interests are apportioned and how members will manage the business. It typically covers management structure (member-managed vs. manager-managed), voting rights, profit/loss allocations, and procedures for major actions."
+    "from": "Mass Tort Training · Day 2, slide 5",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Multiple Plaintiffs. Mass tort cases typically involve a large group of plaintiffs (individuals) who have suffered similar harm from a common product, event, or action. However, each plaintiff's case is treated individually in terms of the specific damages they sustained."
    },
    {
     "n": 6,
-    "img": "/decks/bl-day2/06.webp",
-    "title": "Purpose and Legal Function: The OA as a Contract",
-    "section": "Operating Agreements and Bylaws: Purpose and Legal Function",
+    "img": "/decks/mt-day2/06.webp",
+    "title": "Key Characteristics: Common Defendant(s)",
+    "section": "Key Characteristics",
     "text": [
-     "Legally, an OA is a contract among the members that supplements the state's default LLC laws, so a tailored agreement can override default rules. Importantly, a written OA reinforces the LLC's separate legal status: without it (or other formalities), courts may treat the LLC like a sole proprietorship or general partnership, exposing members to personal liability."
+     "Common Defendant(s). Each plaintiff retains their individual right to compensation, allowing for unique damages and claims to be presented."
     ],
-    "from": "Business Law Training · Day 2, slide 6",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Operating Agreements and Bylaws: Purpose and Legal Function: Legally, an OA is a contract among the members that supplements the state's default LLC laws, so a tailored agreement can override default rules. Importantly, a written OA reinforces the LLC's separate legal status: without it (or other formalities), courts may treat the LLC like a sole proprietorship or general partnership, exposing members to personal liability."
+    "from": "Mass Tort Training · Day 2, slide 6",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Common Defendant(s). Each plaintiff retains their individual right to compensation, allowing for unique damages and claims to be presented."
    },
    {
     "n": 7,
-    "img": "/decks/bl-day2/07.webp",
-    "title": "Purpose and Legal Function: Why Single-Member LLCs Need an OA",
-    "section": "Operating Agreements and Bylaws: Purpose and Legal Function",
+    "img": "/decks/mt-day2/07.webp",
+    "title": "Key Characteristics: Shared Legal Issues",
+    "section": "Key Characteristics",
     "text": [
-     "For example, one case involved a Florida single-member LLC owner who never signed an operating agreement. When sued, the court 'ruled that the LLC structure didn't apply' and let creditors pursue his personal assets. Thus, even single-member LLCs should always draft an OA to preserve liability protection."
+     "Shared Legal Issues. While each plaintiff's case is unique, mass torts share similar legal issues. These can include liability for defective products, corporate negligence, or failure to warn about known risks."
     ],
-    "from": "Business Law Training · Day 2, slide 7",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Operating Agreements and Bylaws: Purpose and Legal Function: For example, one case involved a Florida single-member LLC owner who never signed an operating agreement. When sued, the court 'ruled that the LLC structure didn't apply' and let creditors pursue his personal assets. Thus, even single-member LLCs should always draft an OA to preserve liability protection."
+    "from": "Mass Tort Training · Day 2, slide 7",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Shared Legal Issues. While each plaintiff's case is unique, mass torts share similar legal issues. These can include liability for defective products, corporate negligence, or failure to warn about known risks."
    },
    {
     "n": 8,
-    "img": "/decks/bl-day2/08.webp",
-    "title": "Purpose and Legal Function: Corporate Bylaws",
-    "section": "Operating Agreements and Bylaws: Purpose and Legal Function",
+    "img": "/decks/mt-day2/08.webp",
+    "title": "Key Characteristics: Individualized Damages",
+    "section": "Key Characteristics",
     "text": [
-     "Corporate Bylaws set the internal rules for a corporation's governance. Most states require or strongly recommend Bylaws to ensure transparent procedures for directors and shareholders."
+     "Individualized Damages. In contrast to class actions where plaintiffs share a single resolution, mass tort cases require individualized assessments of damages. Each plaintiff must demonstrate how they were personally affected (e.g., different injuries, treatments, financial losses)."
     ],
-    "from": "Business Law Training · Day 2, slide 8",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Operating Agreements and Bylaws: Purpose and Legal Function: Corporate Bylaws set the internal rules for a corporation's governance. Most states require or strongly recommend Bylaws to ensure transparent procedures for directors and shareholders."
+    "from": "Mass Tort Training · Day 2, slide 8",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Individualized Damages. In contrast to class actions where plaintiffs share a single resolution, mass tort cases require individualized assessments of damages. Each plaintiff must demonstrate how they were personally affected (e.g., different injuries, treatments, financial losses)."
    },
    {
     "n": 9,
-    "img": "/decks/bl-day2/09.webp",
-    "title": "Purpose and Legal Function: What Bylaws Do",
-    "section": "Operating Agreements and Bylaws: Purpose and Legal Function",
+    "img": "/decks/mt-day2/09.webp",
+    "title": "Key Characteristics: Focus on Causation and Liability",
+    "section": "Key Characteristics",
     "text": [
-     "Bylaws spell out how and when shareholder and board meetings occur, how directors are elected, what officers do, etc., which provides stability if officers or directors change. They also help maintain the corporate veil: by showing the corporation's operations are governed internally (not by owners' whims), bylaws make it clear the corporation is a separate legal entity."
+     "Focus on Causation and Liability. A major focus of mass torts is establishing that the defendant's product or action caused the harm. Plaintiffs must show a direct connection between their injuries and the defendant's negligence or product."
     ],
-    "from": "Business Law Training · Day 2, slide 9",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Operating Agreements and Bylaws: Purpose and Legal Function: Bylaws spell out how and when shareholder and board meetings occur, how directors are elected, what officers do, etc., which provides stability if officers or directors change. They also help maintain the corporate veil: by showing the corporation's operations are governed internally (not by owners' whims), bylaws make it clear the corporation is a separate legal entity."
+    "from": "Mass Tort Training · Day 2, slide 9",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Focus on Causation and Liability. A major focus of mass torts is establishing that the defendant's product or action caused the harm. Plaintiffs must show a direct connection between their injuries and the defendant's negligence or product."
    },
    {
     "n": 10,
-    "img": "/decks/bl-day2/10.webp",
-    "title": "Purpose and Legal Function: Bylaws Are Not Filed",
-    "section": "Operating Agreements and Bylaws: Purpose and Legal Function",
+    "img": "/decks/mt-day2/10.webp",
+    "title": "Key Characteristics: Significant Financial Stakes",
+    "section": "Key Characteristics",
     "text": [
-     "Unlike the Articles of Incorporation (which are filed with the state and make public basic info), Bylaws are not filed with the state. Instead, they are kept in the Corporation's records and provided to shareholders or third parties (banks, investors) upon request. (LLCs typically do not have bylaws; their OA serves a similar role.)"
+     "Significant Financial Stakes. Given the number of plaintiffs and the potential scope of damages, mass tort cases often involve substantial financial compensation, both for medical expenses, lost wages, and pain and suffering."
     ],
-    "from": "Business Law Training · Day 2, slide 10",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Operating Agreements and Bylaws: Purpose and Legal Function: Unlike the Articles of Incorporation (which are filed with the state and make public basic info), Bylaws are not filed with the state. Instead, they are kept in the Corporation's records and provided to shareholders or third parties (banks, investors) upon request. (LLCs typically do not have bylaws; their OA serves a similar role.)"
+    "from": "Mass Tort Training · Day 2, slide 10",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Significant Financial Stakes. Given the number of plaintiffs and the potential scope of damages, mass tort cases often involve substantial financial compensation, both for medical expenses, lost wages, and pain and suffering."
    },
    {
     "n": 11,
-    "img": "/decks/bl-day2/11.webp",
-    "title": "Required Components: Entity Information",
-    "section": "Required Components and Clauses of an LLC Operating Agreement",
+    "img": "/decks/mt-day2/11.webp",
+    "title": "Key Characteristics: Coordination Among Plaintiffs' Attorneys",
+    "section": "Key Characteristics",
     "text": [
-     "Required Components and Clauses. Key provisions in an LLC operating agreement generally include: Entity Information - the LLC's legal name, formation date, principal place of business, registered agent/address, and a statement that the LLC is organized under state law. (Shown beside a gavel and a hand signing a document.)"
+     "Coordination Among Plaintiffs' Attorneys. Mass torts require significant coordination among different law firms and attorneys representing plaintiffs across various jurisdictions. Strategies and evidence are often shared to build stronger cases against the defendant."
     ],
-    "from": "Business Law Training · Day 2, slide 11",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Required Components and Clauses of an LLC Operating Agreement: Required Components and Clauses. Key provisions in an LLC operating agreement generally include: Entity Information - the LLC's legal name, formation date, principal place of business, registered agent/address, and a statement that the LLC is organized under state law. (Shown beside a gavel and a hand signing a document.)"
+    "from": "Mass Tort Training · Day 2, slide 11",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Coordination Among Plaintiffs' Attorneys. Mass torts require significant coordination among different law firms and attorneys representing plaintiffs across various jurisdictions. Strategies and evidence are often shared to build stronger cases against the defendant."
    },
    {
     "n": 12,
-    "img": "/decks/bl-day2/12.webp",
-    "title": "Required Components: Statement of Intent and Purpose",
-    "section": "Required Components and Clauses of an LLC Operating Agreement",
+    "img": "/decks/mt-day2/12.webp",
+    "title": "Key Characteristics: Extensive Discovery Process",
+    "section": "Key Characteristics",
     "text": [
-     "Key provisions in an LLC operating agreement generally include: Statement of Intent and Purpose - a clause confirming the operating agreement is made under applicable law and that the LLC exists once formation filings are effective, often including a brief statement of business purpose."
+     "Extensive Discovery Process. Mass tort cases involve a lengthy and detailed discovery process, including gathering medical records, expert testimony, product research, and corporate documentation to prove liability and harm."
     ],
-    "from": "Business Law Training · Day 2, slide 12",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Required Components and Clauses of an LLC Operating Agreement: Key provisions in an LLC operating agreement generally include: Statement of Intent and Purpose - a clause confirming the operating agreement is made under applicable law and that the LLC exists once formation filings are effective, often including a brief statement of business purpose."
+    "from": "Mass Tort Training · Day 2, slide 12",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Extensive Discovery Process. Mass tort cases involve a lengthy and detailed discovery process, including gathering medical records, expert testimony, product research, and corporate documentation to prove liability and harm."
    },
    {
     "n": 13,
-    "img": "/decks/bl-day2/13.webp",
-    "title": "Required Components: Members and Ownership",
-    "section": "Required Components and Clauses of an LLC Operating Agreement",
+    "img": "/decks/mt-day2/13.webp",
+    "title": "Key Characteristics: Consolidated Litigation",
+    "section": "Key Characteristics",
     "text": [
-     "Key provisions in an LLC operating agreement generally include: Members and Ownership - a schedule of the initial members or managers and their capital contributions. Specify each member's ownership percentage or membership units and how additional contributions will be handled."
+     "Consolidated Litigation. Cases are often managed together to increase efficiency and reduce court burden while preserving the individuality of each claim."
     ],
-    "from": "Business Law Training · Day 2, slide 13",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Required Components and Clauses of an LLC Operating Agreement: Key provisions in an LLC operating agreement generally include: Members and Ownership - a schedule of the initial members or managers and their capital contributions. Specify each member's ownership percentage or membership units and how additional contributions will be handled."
+    "from": "Mass Tort Training · Day 2, slide 13",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Consolidated Litigation. Cases are often managed together to increase efficiency and reduce court burden while preserving the individuality of each claim."
    },
    {
     "n": 14,
-    "img": "/decks/bl-day2/14.webp",
-    "title": "Required Components: Profit/Loss Distribution",
-    "section": "Required Components and Clauses of an LLC Operating Agreement",
+    "img": "/decks/mt-day2/14.webp",
+    "title": "Key Characteristics: Litigation Can Span Years",
+    "section": "Key Characteristics",
     "text": [
-     "Key provisions in an LLC operating agreement generally include: Profit/Loss Distribution - how profits and losses are allocated among members (commonly in proportion to ownership or capital contributions). Spelling this out avoids confusion or conflict."
+     "Litigation Can Span Years. Mass tort cases can take several years to resolve due to their complexity, the number of plaintiffs, and the extensive discovery and pre-trial phases involved."
     ],
-    "from": "Business Law Training · Day 2, slide 14",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Required Components and Clauses of an LLC Operating Agreement: Key provisions in an LLC operating agreement generally include: Profit/Loss Distribution - how profits and losses are allocated among members (commonly in proportion to ownership or capital contributions). Spelling this out avoids confusion or conflict."
+    "from": "Mass Tort Training · Day 2, slide 14",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Litigation Can Span Years. Mass tort cases can take several years to resolve due to their complexity, the number of plaintiffs, and the extensive discovery and pre-trial phases involved."
    },
    {
     "n": 15,
-    "img": "/decks/bl-day2/15.webp",
-    "title": "Required Components: Capital Accounts and Distributions",
-    "section": "Required Components and Clauses of an LLC Operating Agreement",
+    "img": "/decks/mt-day2/15.webp",
+    "title": "Documents that Matter",
+    "section": "Documents That Matter",
     "text": [
-     "Key provisions in an LLC operating agreement generally include: Capital Accounts and Distributions - procedures for distributions of cash or assets to members and how to track each member's capital account."
+     "Section divider: 'Documents that Matter'."
     ],
-    "from": "Business Law Training · Day 2, slide 15",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Required Components and Clauses of an LLC Operating Agreement: Key provisions in an LLC operating agreement generally include: Capital Accounts and Distributions - procedures for distributions of cash or assets to members and how to track each member's capital account."
+    "from": "Mass Tort Training · Day 2, slide 15",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Section divider: 'Documents that Matter'."
    },
    {
     "n": 16,
-    "img": "/decks/bl-day2/16.webp",
-    "title": "Required Components: Meetings and Records",
-    "section": "Required Components and Clauses of an LLC Operating Agreement",
+    "img": "/decks/mt-day2/16.webp",
+    "title": "Docs that Matter: Why Documentation Is Essential",
+    "section": "Documents That Matter",
     "text": [
-     "Key provisions in an LLC operating agreement generally include: Meetings and Records - frequency and notice requirements for member meetings (annual or special), and recordkeeping obligations."
+     "Docs that Matter. When handling mass tort cases, gathering comprehensive documentation is essential to building a strong case and ensuring successful outcomes."
     ],
-    "from": "Business Law Training · Day 2, slide 16",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Required Components and Clauses of an LLC Operating Agreement: Key provisions in an LLC operating agreement generally include: Meetings and Records - frequency and notice requirements for member meetings (annual or special), and recordkeeping obligations."
+    "from": "Mass Tort Training · Day 2, slide 16",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Documents That Matter: Docs that Matter. When handling mass tort cases, gathering comprehensive documentation is essential to building a strong case and ensuring successful outcomes."
    },
    {
     "n": 17,
-    "img": "/decks/bl-day2/17.webp",
-    "title": "Required Components: Membership Changes",
-    "section": "Required Components and Clauses of an LLC Operating Agreement",
+    "img": "/decks/mt-day2/17.webp",
+    "title": "Medical Records: History, Diagnosis and Treatment",
+    "section": "Documents That Matter",
     "text": [
-     "Key provisions in an LLC operating agreement generally include: Membership Changes - procedures for adding new members or handling a member's departure (retirement, death, disability, or voluntary withdrawal). Often includes buyout or 'exit' provisions and valuation methods."
+     "Medical Records. Complete Medical History: records showing the plaintiff's health before, during, and after the exposure to the harmful product or event. Diagnosis Reports: documentation of any diagnosis related to the alleged injury or illness. Treatment Records: records of all treatments received, including medications, surgeries, and therapies."
     ],
-    "from": "Business Law Training · Day 2, slide 17",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Required Components and Clauses of an LLC Operating Agreement: Key provisions in an LLC operating agreement generally include: Membership Changes - procedures for adding new members or handling a member's departure (retirement, death, disability, or voluntary withdrawal). Often includes buyout or 'exit' provisions and valuation methods."
+    "from": "Mass Tort Training · Day 2, slide 17",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Documents That Matter: Medical Records. Complete Medical History: records showing the plaintiff's health before, during, and after the exposure to the harmful product or event. Diagnosis Reports: documentation of any diagnosis related to the alleged injury or illness. Treatment Records: records of all treatments received, including medications, surgeries, and therapies."
    },
    {
     "n": 18,
-    "img": "/decks/bl-day2/18.webp",
-    "title": "Required Components: Transfer Restrictions",
-    "section": "Required Components and Clauses of an LLC Operating Agreement",
+    "img": "/decks/mt-day2/18.webp",
+    "title": "Medical Records: Prescriptions, Visits and Specialists",
+    "section": "Documents That Matter",
     "text": [
-     "Key provisions in an LLC operating agreement generally include: Transfer Restrictions - any restrictions on transferring membership interests (right of first refusal, consent requirements, etc.)."
+     "Medical Records. Prescriptions: history of prescribed drugs and any side effects experienced. Hospital and Doctor Visits: dates, summaries, and details of medical consultations and hospital stays. Specialist Consultations: notes from any specialist physicians consulted regarding the injury or condition."
     ],
-    "from": "Business Law Training · Day 2, slide 18",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Required Components and Clauses of an LLC Operating Agreement: Key provisions in an LLC operating agreement generally include: Transfer Restrictions - any restrictions on transferring membership interests (right of first refusal, consent requirements, etc.)."
+    "from": "Mass Tort Training · Day 2, slide 18",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Documents That Matter: Medical Records. Prescriptions: history of prescribed drugs and any side effects experienced. Hospital and Doctor Visits: dates, summaries, and details of medical consultations and hospital stays. Specialist Consultations: notes from any specialist physicians consulted regarding the injury or condition."
    },
    {
     "n": 19,
-    "img": "/decks/bl-day2/19.webp",
-    "title": "Required Components: Dissolution and Winding Up",
-    "section": "Required Components and Clauses of an LLC Operating Agreement",
+    "img": "/decks/mt-day2/19.webp",
+    "title": "Proof of Product or Exposure: Receipts and Labels",
+    "section": "Documents That Matter",
     "text": [
-     "Key provisions in an LLC operating agreement generally include: Dissolution and Winding Up - events triggering dissolution (e.g. unanimous vote or specific date) and how winding up is to occur (liquidation procedure)."
+     "Proof of Product or Exposure. Receipts or Purchase Records: documentation showing the purchase or use of the product in question (e.g., drug prescription records, product receipts). Product Labels or Packaging: labels, packaging, or containers from the product that caused harm."
     ],
-    "from": "Business Law Training · Day 2, slide 19",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Required Components and Clauses of an LLC Operating Agreement: Key provisions in an LLC operating agreement generally include: Dissolution and Winding Up - events triggering dissolution (e.g. unanimous vote or specific date) and how winding up is to occur (liquidation procedure)."
+    "from": "Mass Tort Training · Day 2, slide 19",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Documents That Matter: Proof of Product or Exposure. Receipts or Purchase Records: documentation showing the purchase or use of the product in question (e.g., drug prescription records, product receipts). Product Labels or Packaging: labels, packaging, or containers from the product that caused harm."
    },
    {
     "n": 20,
-    "img": "/decks/bl-day2/20.webp",
-    "title": "Required Components: Miscellaneous",
-    "section": "Required Components and Clauses of an LLC Operating Agreement",
+    "img": "/decks/mt-day2/20.webp",
+    "title": "Proof of Product or Exposure: Usage and Employment Records",
+    "section": "Documents That Matter",
     "text": [
-     "Key provisions in an LLC operating agreement generally include: Miscellaneous - governing law, amendment procedures (how the OA itself can be changed), indemnification of managers, and confidentiality clauses."
+     "Proof of Product or Exposure. Usage Records: records showing frequency and duration of product use or exposure. Employment Records: if exposure occurred in a work environment, records proving employment during the period of exposure."
     ],
-    "from": "Business Law Training · Day 2, slide 20",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Required Components and Clauses of an LLC Operating Agreement: Key provisions in an LLC operating agreement generally include: Miscellaneous - governing law, amendment procedures (how the OA itself can be changed), indemnification of managers, and confidentiality clauses."
+    "from": "Mass Tort Training · Day 2, slide 20",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Documents That Matter: Proof of Product or Exposure. Usage Records: records showing frequency and duration of product use or exposure. Employment Records: if exposure occurred in a work environment, records proving employment during the period of exposure."
    },
    {
     "n": 21,
-    "img": "/decks/bl-day2/21.webp",
-    "title": "Bylaws (Corporations): Directors, Officers and Board Meetings",
-    "section": "Bylaws (Corporations)",
+    "img": "/decks/mt-day2/21.webp",
+    "title": "Personal Injury Documentation",
+    "section": "Documents That Matter",
     "text": [
-     "Bylaws (Corporations). Corporate bylaws typically address these core areas: Directors - number of directors and terms of office; election and removal procedures; board vacancy rules; list directors' powers and any limits (e.g. disallowed loans). Officers - titles and duties of each officer (president, vice-president, secretary, treasurer, etc.); how officers are appointed and removed; any qualification requirements; delegation of duties. Board Meetings - frequency and notice of regular/director meetings; procedures for calling special meetings; quorum requirements for board actions; permission for unanimous written consents in lieu of meetings."
+     "Personal Injury Documentation. Photographs of Injuries: visual evidence showing physical harm or injury. Symptom Journal: a personal record documenting symptoms, pain levels, and quality of life before and after exposure. Witness Statements: testimonies from people who can verify the plaintiff's condition or product use."
     ],
-    "from": "Business Law Training · Day 2, slide 21",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Bylaws (Corporations). Corporate bylaws typically address these core areas: Directors - number of directors and terms of office; election and removal procedures; board vacancy rules; list directors' powers and any limits (e.g. disallowed loans). Officers - titles and duties of each officer (president, vice-president, secretary, treasurer, etc.); how officers are appointed and removed; any qualification requirements; delegation of duties. Board Meetings - frequency and notice of regular/director meetings; procedures for calling special meetings; quorum requirements for board actions; permission for unanimous written consents in lieu of meetings."
+    "from": "Mass Tort Training · Day 2, slide 21",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Documents That Matter: Personal Injury Documentation. Photographs of Injuries: visual evidence showing physical harm or injury. Symptom Journal: a personal record documenting symptoms, pain levels, and quality of life before and after exposure. Witness Statements: testimonies from people who can verify the plaintiff's condition or product use."
    },
    {
     "n": 22,
-    "img": "/decks/bl-day2/22.webp",
-    "title": "Bylaws (Corporations): Directors, Officers and Board Meetings (continued)",
-    "section": "Bylaws (Corporations)",
+    "img": "/decks/mt-day2/22.webp",
+    "title": "Financial Documents",
+    "section": "Documents That Matter",
     "text": [
-     "Corporate bylaws typically address these core areas (repeated): Directors - number of directors and terms of office; election and removal procedures; board vacancy rules; directors' powers and any limits (e.g. disallowed loans). Officers - titles and duties of each officer (president, vice-president, secretary, treasurer, etc.); how officers are appointed and removed; any qualification requirements; delegation of duties. Board Meetings - frequency and notice of regular/director meetings; procedures for calling special meetings; quorum requirements for board actions; permission for unanimous written consents in lieu of meetings."
+     "Financial Documents. Medical Bills: statements from hospitals, clinics, and pharmacies to calculate medical expenses. Lost Wages: pay stubs or employer statements to demonstrate lost income due to injury or illness. Out-of-Pocket Expenses: receipts for any other expenses incurred as a result of the injury (e.g., transportation, equipment, home care)."
     ],
-    "from": "Business Law Training · Day 2, slide 22",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate bylaws typically address these core areas (repeated): Directors - number of directors and terms of office; election and removal procedures; board vacancy rules; directors' powers and any limits (e.g. disallowed loans). Officers - titles and duties of each officer (president, vice-president, secretary, treasurer, etc.); how officers are appointed and removed; any qualification requirements; delegation of duties. Board Meetings - frequency and notice of regular/director meetings; procedures for calling special meetings; quorum requirements for board actions; permission for unanimous written consents in lieu of meetings."
+    "from": "Mass Tort Training · Day 2, slide 22",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Documents That Matter: Financial Documents. Medical Bills: statements from hospitals, clinics, and pharmacies to calculate medical expenses. Lost Wages: pay stubs or employer statements to demonstrate lost income due to injury or illness. Out-of-Pocket Expenses: receipts for any other expenses incurred as a result of the injury (e.g., transportation, equipment, home care)."
    },
    {
     "n": 23,
-    "img": "/decks/bl-day2/23.webp",
-    "title": "Bylaws (Corporations): Shareholders, Shares and Dividends",
-    "section": "Bylaws (Corporations)",
+    "img": "/decks/mt-day2/23.webp",
+    "title": "Legal Documents",
+    "section": "Documents That Matter",
     "text": [
-     "Corporate bylaws typically address these core areas: Shareholders - annual meeting scheduling and notice provisions; rules for special shareholder meetings; quorum and voting requirements for shareholder actions; how votes are cast (in person or proxy); and how to fix the record date for determining voting shareholders. Shares and Stock - number of authorized shares (often in articles, but bylaws may reiterate) and classes; procedures for issuing stock, stock certificate form/content, and handling lost certificates; transfer restrictions (if any) and rights of first refusal. Dividends and Distributions - how dividends are declared and paid; special rules (e.g. S-corp single-class stock caution)."
+     "Legal Documents. Plaintiff Fact Sheet (PFS): a detailed document specific to mass tort cases, providing essential information about the plaintiff's exposure and medical history. Prior Claims or Lawsuits: any records of previous claims or lawsuits related to the same or similar injuries. Settlement Agreements: documents from any prior settlements, if applicable."
     ],
-    "from": "Business Law Training · Day 2, slide 23",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate bylaws typically address these core areas: Shareholders - annual meeting scheduling and notice provisions; rules for special shareholder meetings; quorum and voting requirements for shareholder actions; how votes are cast (in person or proxy); and how to fix the record date for determining voting shareholders. Shares and Stock - number of authorized shares (often in articles, but bylaws may reiterate) and classes; procedures for issuing stock, stock certificate form/content, and handling lost certificates; transfer restrictions (if any) and rights of first refusal. Dividends and Distributions - how dividends are declared and paid; special rules (e.g. S-corp single-class stock caution)."
+    "from": "Mass Tort Training · Day 2, slide 23",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Documents That Matter: Legal Documents. Plaintiff Fact Sheet (PFS): a detailed document specific to mass tort cases, providing essential information about the plaintiff's exposure and medical history. Prior Claims or Lawsuits: any records of previous claims or lawsuits related to the same or similar injuries. Settlement Agreements: documents from any prior settlements, if applicable."
    },
    {
     "n": 24,
-    "img": "/decks/bl-day2/24.webp",
-    "title": "Bylaws (Corporations): Records, Indemnification and Amendment",
-    "section": "Bylaws (Corporations)",
+    "img": "/decks/mt-day2/24.webp",
+    "title": "Insurance Information",
+    "section": "Documents That Matter",
     "text": [
-     "Corporate bylaws typically address these core areas: Meetings of Shareholders - as above: meeting scheduling, notice, waiver of notice, quorum, voting margin needed. Corporate Records - where corporate records and the minute book are kept, and inspection rights of shareholders. Indemnification and Liability - authority to indemnify directors/officers for actions taken in their roles, and any required insurance policies. Amendment Process - how bylaws can be amended (by board or shareholders, and what vote is needed). Miscellaneous - the fiscal year, corporate seal (if any), and applicable governing law; also executive authority clauses (who can sign checks/contracts)."
+     "Insurance Information. Health Insurance Policy: information about health coverage at the time of injury. Insurance Claims and Denials: documentation of any claims made and denials received for medical treatment. Disability or Workers' Compensation Claims: records if claims were filed due to inability to work or disability caused by exposure."
     ],
-    "from": "Business Law Training · Day 2, slide 24",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate bylaws typically address these core areas: Meetings of Shareholders - as above: meeting scheduling, notice, waiver of notice, quorum, voting margin needed. Corporate Records - where corporate records and the minute book are kept, and inspection rights of shareholders. Indemnification and Liability - authority to indemnify directors/officers for actions taken in their roles, and any required insurance policies. Amendment Process - how bylaws can be amended (by board or shareholders, and what vote is needed). Miscellaneous - the fiscal year, corporate seal (if any), and applicable governing law; also executive authority clauses (who can sign checks/contracts)."
+    "from": "Mass Tort Training · Day 2, slide 24",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Documents That Matter: Insurance Information. Health Insurance Policy: information about health coverage at the time of injury. Insurance Claims and Denials: documentation of any claims made and denials received for medical treatment. Disability or Workers' Compensation Claims: records if claims were filed due to inability to work or disability caused by exposure."
    },
    {
     "n": 25,
-    "img": "/decks/bl-day2/25.webp",
-    "title": "Drafting Considerations: Avoiding Ambiguity",
-    "section": "Drafting Considerations and Common Errors",
+    "img": "/decks/mt-day2/25.webp",
+    "title": "Regulatory or Product Information",
+    "section": "Documents That Matter",
     "text": [
-     "Drafting Considerations and Common Errors - Avoiding Ambiguity. A key drafting principle is to use clear, specific language in OAs and bylaws to avoid disputes and costly litigation. Vague terms can lead to confusion over quorum, voting rules, and duties within an LLC. To enhance clarity, define terms and processes precisely, such as specifying 'majority vote of membership interests' instead of just 'majority vote.' (Shown beside a photo of a team reviewing documents at a desk.)"
+     "Regulatory or Product Information. FDA Reports or Recalls: any reports or recall notices from regulatory agencies (e.g., FDA) regarding the product in question. Research or Scientific Studies: documentation of studies linking the product or exposure to the specific injury or illness."
     ],
-    "from": "Business Law Training · Day 2, slide 25",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Drafting Considerations and Common Errors: Drafting Considerations and Common Errors - Avoiding Ambiguity. A key drafting principle is to use clear, specific language in OAs and bylaws to avoid disputes and costly litigation. Vague terms can lead to confusion over quorum, voting rules, and duties within an LLC. To enhance clarity, define terms and processes precisely, such as specifying 'majority vote of membership interests' instead of just 'majority vote.' (Shown beside a photo of a team reviewing documents at a desk.)"
+    "from": "Mass Tort Training · Day 2, slide 25",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Documents That Matter: Regulatory or Product Information. FDA Reports or Recalls: any reports or recall notices from regulatory agencies (e.g., FDA) regarding the product in question. Research or Scientific Studies: documentation of studies linking the product or exposure to the specific injury or illness."
    },
    {
     "n": 26,
-    "img": "/decks/bl-day2/26.webp",
-    "title": "Drafting Considerations: Customize, Don't Just Copy a Template",
-    "section": "Drafting Considerations and Common Errors",
+    "img": "/decks/mt-day2/26.webp",
+    "title": "Conclusion: Funding Mass Tort Cases",
+    "section": "Documents That Matter",
     "text": [
-     "Customize, Don't Just Copy a Template. Using a generic template without customization is a common mistake. FormPros highlights that default clauses may misalign with owners' intentions. For instance, two LLC co-owners with 70% and 30% contributions mistakenly used a free template that stated a 50/50 profit split, leading to disputes. It's crucial to review and modify each section to accurately reflect ownership percentages, voting thresholds, and specific procedures, addressing the unique features of the business."
+     "Conclusion. Funding mass tort cases requires strategic financial planning due to the substantial costs and extended timelines involved. Whether through law firm financing, litigation funding companies, co-counsel arrangements, or plaintiff funding, securing adequate resources is crucial to ensuring the case is handled effectively and that plaintiffs receive the justice they deserve."
     ],
-    "from": "Business Law Training · Day 2, slide 26",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Drafting Considerations and Common Errors: Customize, Don't Just Copy a Template. Using a generic template without customization is a common mistake. FormPros highlights that default clauses may misalign with owners' intentions. For instance, two LLC co-owners with 70% and 30% contributions mistakenly used a free template that stated a 50/50 profit split, leading to disputes. It's crucial to review and modify each section to accurately reflect ownership percentages, voting thresholds, and specific procedures, addressing the unique features of the business."
+    "from": "Mass Tort Training · Day 2, slide 26",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Documents That Matter: Conclusion. Funding mass tort cases requires strategic financial planning due to the substantial costs and extended timelines involved. Whether through law firm financing, litigation funding companies, co-counsel arrangements, or plaintiff funding, securing adequate resources is crucial to ensuring the case is handled effectively and that plaintiffs receive the justice they deserve."
    },
    {
     "n": 27,
-    "img": "/decks/bl-day2/27.webp",
-    "title": "Drafting Considerations: State-Specific Requirements",
-    "section": "Drafting Considerations and Common Errors",
+    "img": "/decks/mt-day2/27.webp",
+    "title": "Limited Authorization",
+    "section": "Limited Authorization",
     "text": [
-     "State-Specific Requirements. LLC laws differ by state, with some mandating specific clauses in operating agreements. LegalGPS warns that overlooking state-specific requirements can invalidate assumed protections. It's essential to verify compliance with the LLC statute in the formation state, ensuring that operating agreements and bylaws meet required items, such as member approval thresholds and officer title specifications."
+     "Section divider: 'Limited Authorization'."
     ],
-    "from": "Business Law Training · Day 2, slide 27",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Drafting Considerations and Common Errors: State-Specific Requirements. LLC laws differ by state, with some mandating specific clauses in operating agreements. LegalGPS warns that overlooking state-specific requirements can invalidate assumed protections. It's essential to verify compliance with the LLC statute in the formation state, ensuring that operating agreements and bylaws meet required items, such as member approval thresholds and officer title specifications."
+    "from": "Mass Tort Training · Day 2, slide 27",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Section divider: 'Limited Authorization'."
    },
    {
     "n": 28,
-    "img": "/decks/bl-day2/28.webp",
-    "title": "Drafting Considerations: Regular Updates and Reviews",
-    "section": "Drafting Considerations and Common Errors",
+    "img": "/decks/mt-day2/28.webp",
+    "title": "Limited Authorization: Purpose",
+    "section": "Limited Authorization",
     "text": [
-     "Regular Updates and Reviews. Both bylaws and operating agreements should be regularly updated to avoid compliance issues. Hopkins Centrich emphasizes the importance of not letting these documents become outdated. For LLCs, revisions are necessary when there are changes in membership or ownership. It is advisable to include a provision for annual reviews, with legal assistants tracking significant changes to prompt updates."
+     "Limited Authorization. These documents are signed to initiate the assembly of the PFS."
     ],
-    "from": "Business Law Training · Day 2, slide 28",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Drafting Considerations and Common Errors: Regular Updates and Reviews. Both bylaws and operating agreements should be regularly updated to avoid compliance issues. Hopkins Centrich emphasizes the importance of not letting these documents become outdated. For LLCs, revisions are necessary when there are changes in membership or ownership. It is advisable to include a provision for annual reviews, with legal assistants tracking significant changes to prompt updates."
+    "from": "Mass Tort Training · Day 2, slide 28",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Limited Authorization. These documents are signed to initiate the assembly of the PFS."
    },
    {
     "n": 29,
-    "img": "/decks/bl-day2/29.webp",
-    "title": "Drafting Considerations: Complete Key Provisions",
-    "section": "Drafting Considerations and Common Errors",
+    "img": "/decks/mt-day2/29.webp",
+    "title": "Sample Forms: Disability Claims and Employment Records Authorizations",
+    "section": "Limited Authorization",
     "text": [
-     "Complete Key Provisions. Incompleteness poses risks for OAs, as neglecting crucial topics like profit distribution or transfer rights can lead to issues. Similarly, bylaws missing key elements such as an amendment process or officer duties can create problems. Tip: use a checklist to ensure all required sections are included and define ambiguous terms like 'reasonable time' or 'good faith' for clarity."
+     "Two sample forms (personal details redacted). Left: 'Limited Authorization for Release of Disability Claims Records', addressed to a named records holder, authorizing copies of any and all records of any disability claim(s) filed within the last ten (10) years (statements, applications, disclosures, correspondence, notes, settlements, agreements, contracts or other documents) concerning the named claimant, identified by date of birth and Social Security number, to be released to the defendants' representatives, who agree to pay reasonable copying charges; it ends with blanks for the name, capacity (attorney, records requestor, agent, etc.) and address of the representative. Right: 'Limited Authorization to Disclose Employment Records and Information (HIPAA compliant authorization form pursuant to 45 CFR 164.508)', addressed to the employer, with blanks for employee name, AKA, date of birth, Social Security number and address. It authorizes the limited disclosure of employment records, including medical information protected by HIPAA, for review and evaluation in connection with a legal claim, only for the seven (7) years before the date the authorization is signed: applications, resumes, positions held, job descriptions, wage and income or compensation records, wage increases and decreases, evaluations and performance summaries, W-2s, employee health files, and correspondence. It is continuing in nature, can be revoked in writing (not affecting actions already taken), and a facsimile or photocopy is valid. A 'SIGN HERE' flag points to the signature, date and printed-name lines for the employee or personal representative, with a line describing a representative's authority (attach documents showing authority)."
     ],
-    "from": "Business Law Training · Day 2, slide 29",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Drafting Considerations and Common Errors: Complete Key Provisions. Incompleteness poses risks for OAs, as neglecting crucial topics like profit distribution or transfer rights can lead to issues. Similarly, bylaws missing key elements such as an amendment process or officer duties can create problems. Tip: use a checklist to ensure all required sections are included and define ambiguous terms like 'reasonable time' or 'good faith' for clarity."
+    "from": "Mass Tort Training · Day 2, slide 29",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Limited Authorization: Two sample forms (personal details redacted). Left: 'Limited Authorization for Release of Disability Claims Records', addressed to a named records holder, authorizing copies of any and all records of any disability claim(s) filed within the last ten (10) years (statements, applications, disclosures, correspondence, notes, settlements, agreements, contracts or other documents) concerning the named claimant, identified by date of birth and Social Security number, to be released to the defendants' representatives, who agree to pay reasonable copying charges; it ends with blanks for the name, capacity (attorney, records requestor, agent, etc.) and address of the representative. Right: 'Limited Authorization to Disclose Employment Records and Information (HIPAA compliant authorization form pursuant to 45 CFR 164.508)', addressed to the employer, with blanks for employee name, AKA, date of birth, Social Security number and address. It authorizes the limited disclosure of employment records, including medical information protected by HIPAA, for review and evaluation in connection with a legal claim, only for the seven (7) years before the date the authorization is signed: applications, resumes, positions held, job descriptions, wage and income or compensation records, wage increases and decreases, evaluations and performance summaries, W-2s, employee health files, and correspondence. It is continuing in nature, can be revoked in writing (not affecting actions already taken), and a facsimile or photocopy is valid. A 'SIGN HERE' flag points to the signature, date and printed-name lines for the employee or personal representative, with a line describing a representative's authority (attach documents showing authority)."
    },
    {
     "n": 30,
-    "img": "/decks/bl-day2/30.webp",
-    "title": "Drafting Considerations: Consistent and Enforceable",
-    "section": "Drafting Considerations and Common Errors",
+    "img": "/decks/mt-day2/30.webp",
+    "title": "Sample Forms: Health Information and Mental Health Records Authorizations",
+    "section": "Limited Authorization",
     "text": [
-     "Consistent and Enforceable. Cross-check consistency. Avoid contradictions between the OA and other documents (e.g., an OA that says majority vote but an amendment says unanimous). Ensure conflict-of-interest and related-party rules are clear. Remember that courts can overturn clauses that violate public policy (e.g. ultra vires acts outside the company's purpose). Tip: have someone proofread or perform a clause-by-clause review against a standard outline to catch inadvertent omissions or clashes."
+     "Two more sample forms (names redacted). Left: 'Limited Authorization to Disclose Health Information pursuant to HIPAA (excluding psychiatric, psychological and mental health treatment notes/records)', addressed to the provider with patient name, DOB and SSN. The patient authorizes release to a list of defense law firms and their agents of records from the twelve (12) years before the date the authorization is signed: all medical records (inpatient, outpatient and emergency room treatment, clinical charts, reports, correspondence, test results, questionnaires, office and handwritten notes, records received from other physicians, including AIDS and HIV information); all autopsy, laboratory, histology, cytology, pathology, radiology and imaging records, films and reports; all pharmacy/prescription records including NDC numbers; and all billing records, itemized bills and insurance records. It does not authorize release of psychotherapy notes as defined at 45 CFR 164.501. The provider is not authorized to discuss the patient with defense attorneys (no ex parte communication) without a further authorization. The patient may revoke it in writing at any time (not affecting information already released); unless revoked it expires in one year; signing is voluntary and treatment cannot be conditioned on it; a notarized signature is not required and a copy may be used as an original. 'SIGN HERE' flags point to the print name (plaintiff/representative), signature and date lines. Right: 'Limited Authorization to Disclose Psychiatric, Psychological and/or Mental Health Treatment Notes/Records', with the same terms but covering the ten (10) years before signing and including psychotherapy notes as defined by HIPAA; the sample is signed and dated 8-6-2017."
     ],
-    "from": "Business Law Training · Day 2, slide 30",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Drafting Considerations and Common Errors: Consistent and Enforceable. Cross-check consistency. Avoid contradictions between the OA and other documents (e.g., an OA that says majority vote but an amendment says unanimous). Ensure conflict-of-interest and related-party rules are clear. Remember that courts can overturn clauses that violate public policy (e.g. ultra vires acts outside the company's purpose). Tip: have someone proofread or perform a clause-by-clause review against a standard outline to catch inadvertent omissions or clashes."
+    "from": "Mass Tort Training · Day 2, slide 30",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Limited Authorization: Two more sample forms (names redacted). Left: 'Limited Authorization to Disclose Health Information pursuant to HIPAA (excluding psychiatric, psychological and mental health treatment notes/records)', addressed to the provider with patient name, DOB and SSN. The patient authorizes release to a list of defense law firms and their agents of records from the twelve (12) years before the date the authorization is signed: all medical records (inpatient, outpatient and emergency room treatment, clinical charts, reports, correspondence, test results, questionnaires, office and handwritten notes, records received from other physicians, including AIDS and HIV information); all autopsy, laboratory, histology, cytology, pathology, radiology and imaging records, films and reports; all pharmacy/prescription records including NDC numbers; and all billing records, itemized bills and insurance records. It does not authorize release of psychotherapy notes as defined at 45 CFR 164.501. The provider is not authorized to discuss the patient with defense attorneys (no ex parte communication) without a further authorization. The patient may revoke it in writing at any time (not affecting information already released); unless revoked it expires in one year; signing is voluntary and treatment cannot be conditioned on it; a notarized signature is not required and a copy may be used as an original. 'SIGN HERE' flags point to the print name (plaintiff/representative), signature and date lines. Right: 'Limited Authorization to Disclose Psychiatric, Psychological and/or Mental Health Treatment Notes/Records', with the same terms but covering the ten (10) years before signing and including psychotherapy notes as defined by HIPAA; the sample is signed and dated 8-6-2017."
    },
    {
     "n": 31,
-    "img": "/decks/bl-day2/31.webp",
-    "title": "Best Practices for Organization and Storage",
-    "section": "Best Practices for Organization and Storage",
+    "img": "/decks/mt-day2/31.webp",
+    "title": "Plaintiff Fact Sheet",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Best Practices for Organization and Storage. Properly organizing and storing these documents is vital. Both operating agreements and bylaws should be part of the company's official records."
+     "Section divider: 'Plaintiff Fact Sheet'."
     ],
-    "from": "Business Law Training · Day 2, slide 31",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Best Practices for Organization and Storage. Properly organizing and storing these documents is vital. Both operating agreements and bylaws should be part of the company's official records."
+    "from": "Mass Tort Training · Day 2, slide 31",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Section divider: 'Plaintiff Fact Sheet'."
    },
    {
     "n": 32,
-    "img": "/decks/bl-day2/32.webp",
-    "title": "Organization and Storage: Corporate Minute Book",
-    "section": "Best Practices for Organization and Storage",
+    "img": "/decks/mt-day2/32.webp",
+    "title": "PFS: Definition",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Corporate Minute Book. For corporations, it's essential to keep bylaws and amendments in the official minute book with articles of incorporation and resolutions. CooleyGO advises organizing the book into sections for easy access, managed by a legal assistant. Signed copies of bylaws or amendments should be filed correctly, and an index should be included. Companies typically maintain both paper and scanned digital copies of these records."
+     "PFS. A Plaintiff Fact Sheet (PFS) is a document used in mass tort litigation to gather essential information from plaintiffs regarding their claims."
     ],
-    "from": "Business Law Training · Day 2, slide 32",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Best Practices for Organization and Storage: Corporate Minute Book. For corporations, it's essential to keep bylaws and amendments in the official minute book with articles of incorporation and resolutions. CooleyGO advises organizing the book into sections for easy access, managed by a legal assistant. Signed copies of bylaws or amendments should be filed correctly, and an index should be included. Companies typically maintain both paper and scanned digital copies of these records."
+    "from": "Mass Tort Training · Day 2, slide 32",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: PFS. A Plaintiff Fact Sheet (PFS) is a document used in mass tort litigation to gather essential information from plaintiffs regarding their claims."
    },
    {
     "n": 33,
-    "img": "/decks/bl-day2/33.webp",
-    "title": "Organization and Storage: LLC Records",
-    "section": "Best Practices for Organization and Storage",
+    "img": "/decks/mt-day2/33.webp",
+    "title": "PFS: Content Varies",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "LLC Records. While not mandatory in most states, it's wise for LLCs to keep their signed operating agreements and articles of organization with their records. Corporations must file bylaws, and many states expect LLCs to retain operating agreements. The SBA advises storing these documents confidentially with core business records. Keeping an LLC binder or digital folder for essential documents, including amendments and significant decision minutes, is recommended."
+     "PFS. The specific content of a Plaintiff Fact Sheet can vary depending on the nature of the mass tort, the jurisdiction, and the specific requirements of the law firm or legal entity handling the case. Always consult with legal counsel or relevant authorities to ensure compliance with legal standards and practices."
     ],
-    "from": "Business Law Training · Day 2, slide 33",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Best Practices for Organization and Storage: LLC Records. While not mandatory in most states, it's wise for LLCs to keep their signed operating agreements and articles of organization with their records. Corporations must file bylaws, and many states expect LLCs to retain operating agreements. The SBA advises storing these documents confidentially with core business records. Keeping an LLC binder or digital folder for essential documents, including amendments and significant decision minutes, is recommended."
+    "from": "Mass Tort Training · Day 2, slide 33",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: PFS. The specific content of a Plaintiff Fact Sheet can vary depending on the nature of the mass tort, the jurisdiction, and the specific requirements of the law firm or legal entity handling the case. Always consult with legal counsel or relevant authorities to ensure compliance with legal standards and practices."
    },
    {
     "n": 34,
-    "img": "/decks/bl-day2/34.webp",
-    "title": "Organization and Storage: Digital Storage and Backup",
-    "section": "Best Practices for Organization and Storage",
+    "img": "/decks/mt-day2/34.webp",
+    "title": "Conclusion: Why Documentation Matters",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Digital Storage and Backup. Using a secure cloud-based repository for corporate records is standard practice. CooleyGO recommends an organized electronic minute book accessible to counsel or key officers. Ensure encryption and access control for cloud storage, maintain reliable backups, and clearly label files with date-stamped amendments (e.g., '2024-Amended-Bylaws.pdf')."
+     "Conclusion. Collecting these documents helps establish proof of injury, causation, and liability, providing the necessary foundation for mass tort cases. Proper documentation supports the plaintiff's claim, strengthens legal arguments, and assists in maximizing potential settlements or verdicts."
     ],
-    "from": "Business Law Training · Day 2, slide 34",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Best Practices for Organization and Storage: Digital Storage and Backup. Using a secure cloud-based repository for corporate records is standard practice. CooleyGO recommends an organized electronic minute book accessible to counsel or key officers. Ensure encryption and access control for cloud storage, maintain reliable backups, and clearly label files with date-stamped amendments (e.g., '2024-Amended-Bylaws.pdf')."
+    "from": "Mass Tort Training · Day 2, slide 34",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Conclusion. Collecting these documents helps establish proof of injury, causation, and liability, providing the necessary foundation for mass tort cases. Proper documentation supports the plaintiff's claim, strengthens legal arguments, and assists in maximizing potential settlements or verdicts."
    },
    {
     "n": 35,
-    "img": "/decks/bl-day2/35.webp",
-    "title": "Organization and Storage: Access and Confidentiality",
-    "section": "Best Practices for Organization and Storage",
+    "img": "/decks/mt-day2/35.webp",
+    "title": "Sample PFS: Pages 1-2 (Instructions and Core Case Information)",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Access and Confidentiality. Bylaws and operating agreements are usually confidential, but shareholders can request bylaws, and LLC members can access the operating agreement. Legal assistants should oversee these requests, ensuring access is restricted to managers and relevant parties, while securely storing signed originals."
+     "Sample Plaintiff's Fact Sheet, pages 1-2: United States District Court, District of New Jersey, In re: Benicar (Olmesartan) Products Liability Litigation, MDL No. 2606, with blanks for the plaintiff and MDL case number. Instructions: the Fact Sheet must be completed by each plaintiff who has filed a lawsuit related to use of Benicar, Benicar HCT, Azor or Tribenzor; answer every question to the best of your knowledge; you are under oath and must provide information that is true and correct; if you cannot recall all details, provide as much information as you can; you must supplement your responses if you learn they are incomplete or incorrect in any material respect; attach additional sheets, clearly labeled, if the space is not enough. Definitions of 'health care provider', 'document' and 'Olmesartan Product'. Information provided will only be used for purposes related to this litigation; the Fact Sheet is completed pursuant to the Federal Rules of Civil Procedure governing discovery (or the state's rules for a state court case). Section I, Core Case Information: A. caption, court and docket number, plaintiff's attorney; B. name, address, Social Security number and date of birth of the individual on whose behalf the action was filed (and any representative or spouse plaintiff); C. product usage (Benicar, Benicar HCT, Azor, Tribenzor) with dosage, dates of use, reason for prescription, prescribing physician(s) and pharmacy(ies), in bold: 'You must attach copies of prescription and/or pharmacy records demonstrating product use'; D. 'Do you allege sprue-like enteropathy?' Yes/No."
     ],
-    "from": "Business Law Training · Day 2, slide 35",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Best Practices for Organization and Storage: Access and Confidentiality. Bylaws and operating agreements are usually confidential, but shareholders can request bylaws, and LLC members can access the operating agreement. Legal assistants should oversee these requests, ensuring access is restricted to managers and relevant parties, while securely storing signed originals."
+    "from": "Mass Tort Training · Day 2, slide 35",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Sample Plaintiff's Fact Sheet, pages 1-2: United States District Court, District of New Jersey, In re: Benicar (Olmesartan) Products Liability Litigation, MDL No. 2606, with blanks for the plaintiff and MDL case number. Instructions: the Fact Sheet must be completed by each plaintiff who has filed a lawsuit related to use of Benicar, Benicar HCT, Azor or Tribenzor; answer every question to the best of your knowledge; you are under oath and must provide information that is true and correct; if you cannot recall all details, provide as much information as you can; you must supplement your responses if you learn they are incomplete or incorrect in any material respect; attach additional sheets, clearly labeled, if the space is not enough. Definitions of 'health care provider', 'document' and 'Olmesartan Product'. Information provided will only be used for purposes related to this litigation; the Fact Sheet is completed pursuant to the Federal Rules of Civil Procedure governing discovery (or the state's rules for a state court case). Section I, Core Case Information: A. caption, court and docket number, plaintiff's attorney; B. name, address, Social Security number and date of birth of the individual on whose behalf the action was filed (and any representative or spouse plaintiff); C. product usage (Benicar, Benicar HCT, Azor, Tribenzor) with dosage, dates of use, reason for prescription, prescribing physician(s) and pharmacy(ies), in bold: 'You must attach copies of prescription and/or pharmacy records demonstrating product use'; D. 'Do you allege sprue-like enteropathy?' Yes/No."
    },
    {
     "n": 36,
-    "img": "/decks/bl-day2/36.webp",
-    "title": "Organization and Storage: Record Retention Policy",
-    "section": "Best Practices for Organization and Storage",
+    "img": "/decks/mt-day2/36.webp",
+    "title": "Sample PFS: Pages 3-4 (Injury, Representative Capacity, Personal Information)",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Record Retention Policy. Incorporate specific documents into the company's record retention policy. Wolters Kluwer advises that states typically require bylaws and operating agreements to be kept at the principal business location. Even if not legally required, it's advisable to retain them indefinitely, as bylaws do not expire. When changes occur, keep previous versions or document amendments to maintain a clear history."
+     "Sample PFS, pages 3-4. If 'yes', attach contemporaneous medical records showing the diagnosis of sprue-like enteropathy; if 'no', attach contemporaneous medical records showing the diagnosis of the injury claimed; in bold: 'You must attach medical records demonstrating alleged injury'. Specify date of diagnosis, diagnosing physician(s), whether hospitalized, dates of and reasons for hospitalization. E. If completing the questionnaire in a representative capacity (e.g., for the estate of a deceased person): name, address, capacity, court appointment (state, court and case number), relationship to the represented person, and date and place of death; the remaining questions are then answered for the person who used the product, as of the time immediately before death if deceased. Section II, Personal Information: A. Background Information: name; maiden or other names; Social Security number; Medicare Health Insurance Claim Number (if applicable); current address and date you began living there; every address in the last ten (10) years with dates (most recent first); date and place of birth; sex; driver's license. B. Family Information: 1. Have you ever been married? If yes, each spouse's name, date of marriage, date and nature of termination (death, divorce, etc.) and present address."
     ],
-    "from": "Business Law Training · Day 2, slide 36",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Best Practices for Organization and Storage: Record Retention Policy. Incorporate specific documents into the company's record retention policy. Wolters Kluwer advises that states typically require bylaws and operating agreements to be kept at the principal business location. Even if not legally required, it's advisable to retain them indefinitely, as bylaws do not expire. When changes occur, keep previous versions or document amendments to maintain a clear history."
+    "from": "Mass Tort Training · Day 2, slide 36",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Sample PFS, pages 3-4. If 'yes', attach contemporaneous medical records showing the diagnosis of sprue-like enteropathy; if 'no', attach contemporaneous medical records showing the diagnosis of the injury claimed; in bold: 'You must attach medical records demonstrating alleged injury'. Specify date of diagnosis, diagnosing physician(s), whether hospitalized, dates of and reasons for hospitalization. E. If completing the questionnaire in a representative capacity (e.g., for the estate of a deceased person): name, address, capacity, court appointment (state, court and case number), relationship to the represented person, and date and place of death; the remaining questions are then answered for the person who used the product, as of the time immediately before death if deceased. Section II, Personal Information: A. Background Information: name; maiden or other names; Social Security number; Medicare Health Insurance Claim Number (if applicable); current address and date you began living there; every address in the last ten (10) years with dates (most recent first); date and place of birth; sex; driver's license. B. Family Information: 1. Have you ever been married? If yes, each spouse's name, date of marriage, date and nature of termination (death, divorce, etc.) and present address."
    },
    {
     "n": 37,
-    "img": "/decks/bl-day2/37.webp",
-    "title": "Organization and Storage: Record Retention Policy (continued)",
-    "section": "Best Practices for Organization and Storage",
+    "img": "/decks/mt-day2/37.webp",
+    "title": "Sample PFS: Pages 3-4 (Repeated)",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Record Retention Policy. Incorporate specific documents into the company's record retention policy. States often require bylaws and operating agreements to be kept at the main business location. Even if not legally mandated, retain these documents indefinitely, as bylaws do not expire. Keep previous versions or amendments to document changes and maintain a clear history."
+     "Sample PFS, pages 3-4, shown again (same as the previous slide): the instruction to attach contemporaneous medical records demonstrating the alleged injury, with date of diagnosis, diagnosing physician(s) and hospitalization details; Section E for a representative completing the questionnaire on behalf of another person or an estate; and Section II, Personal Information: name, other names, Social Security number, Medicare number, current address, all addresses in the last ten (10) years, date and place of birth, sex, driver's license, and marriage history."
     ],
-    "from": "Business Law Training · Day 2, slide 37",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Best Practices for Organization and Storage: Record Retention Policy. Incorporate specific documents into the company's record retention policy. States often require bylaws and operating agreements to be kept at the main business location. Even if not legally mandated, retain these documents indefinitely, as bylaws do not expire. Keep previous versions or amendments to document changes and maintain a clear history."
+    "from": "Mass Tort Training · Day 2, slide 37",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Sample PFS, pages 3-4, shown again (same as the previous slide): the instruction to attach contemporaneous medical records demonstrating the alleged injury, with date of diagnosis, diagnosing physician(s) and hospitalization details; Section E for a representative completing the questionnaire on behalf of another person or an estate; and Section II, Personal Information: name, other names, Social Security number, Medicare number, current address, all addresses in the last ten (10) years, date and place of birth, sex, driver's license, and marriage history."
    },
    {
     "n": 38,
-    "img": "/decks/bl-day2/38.webp",
-    "title": "Key Tips for Legal Assistants",
-    "section": "Key Tips, Summary and Practical Example",
+    "img": "/decks/mt-day2/38.webp",
+    "title": "Sample PFS: Pages 5-6 (Family, Education, Employment, Military)",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Key Tips for Legal Assistants. Keep an annual checklist of corporate documents and file amendments in the minute book upon attorney notification. Regularly verify that filed versions match official signed copies. Generally, the legal assistant oversees corporate housekeeping, schedules annual meeting updates, and maintains the minute book."
+     "Sample PFS, pages 5-6. Spouse table (name, date of marriage, date marriage ended, nature of termination, present address); 2. Has your spouse filed a loss of consortium or other claim in this lawsuit?; 3. children's names, addresses and dates of birth. C. Educational History: each high school, vocational school, college, university or other post-secondary institution attended, its address, dates of attendance and diplomas or degrees. D. Employment History (answer whether or not you are making a lost wage claim): 1. Are you currently employed? Current employer, address, telephone and position; have you ever left this job for a medical reason? 2. Each employer over the past ten (10) years, most recent first, with address, type of business and position, dates of employment and pay rate (pay rate only if making a lost wage claim; include self-employment). 3. Have you been out of work for more than thirty (30) days for reasons related to your health in the past ten (10) years? If yes, dates, employer and health condition. E. Military Service: branch and dates of service; were you discharged for any reason relating to your health? If yes, the condition."
     ],
-    "from": "Business Law Training · Day 2, slide 38",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Key Tips, Summary and Practical Example: Key Tips for Legal Assistants. Keep an annual checklist of corporate documents and file amendments in the minute book upon attorney notification. Regularly verify that filed versions match official signed copies. Generally, the legal assistant oversees corporate housekeeping, schedules annual meeting updates, and maintains the minute book."
+    "from": "Mass Tort Training · Day 2, slide 38",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Sample PFS, pages 5-6. Spouse table (name, date of marriage, date marriage ended, nature of termination, present address); 2. Has your spouse filed a loss of consortium or other claim in this lawsuit?; 3. children's names, addresses and dates of birth. C. Educational History: each high school, vocational school, college, university or other post-secondary institution attended, its address, dates of attendance and diplomas or degrees. D. Employment History (answer whether or not you are making a lost wage claim): 1. Are you currently employed? Current employer, address, telephone and position; have you ever left this job for a medical reason? 2. Each employer over the past ten (10) years, most recent first, with address, type of business and position, dates of employment and pay rate (pay rate only if making a lost wage claim; include self-employment). 3. Have you been out of work for more than thirty (30) days for reasons related to your health in the past ten (10) years? If yes, dates, employer and health condition. E. Military Service: branch and dates of service; were you discharged for any reason relating to your health? If yes, the condition."
    },
    {
     "n": 39,
-    "img": "/decks/bl-day2/39.webp",
-    "title": "Summary: Operating Agreements (LLCs)",
-    "section": "Key Tips, Summary and Practical Example",
+    "img": "/decks/mt-day2/39.webp",
+    "title": "Sample PFS: Pages 7-8 (Claims, Lawsuits, Convictions, Computer Use, Bankruptcy)",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Summary - Operating Agreements (LLCs). Operating Agreements (OAs) are vital for LLCs, outlining membership and management terms without being filed with the state. Key elements include member ownership, voting, management structure, profit allocation, and buy-sell terms. Common issues involve lacking an OA, omitting state-required provisions, and using unmodified templates."
+     "Sample PFS, pages 7-8. 2. Have you ever been rejected from military service for a health reason? F. Worker's Compensation and Disability Claims: have you ever filed for worker's compensation, Social Security and/or state or federal disability benefits related to any gastrointestinal issues or your ingestion of any Olmesartan products? If yes, for each application: year filed, where filed, claim/docket number, agency or company, nature of claimed injury, period of disability, amount awarded, whether denied. G. Life Insurance: within the last ten (10) years, have you been denied life insurance based on health reasons? H. Other Lawsuits: have you ever filed a lawsuit or made a legal claim of any type, other than the present suit? If yes: nature of the case, state and county, caption, docket number, attorney, current status. I. Convictions: have you ever been convicted of, or pled guilty (or no contest) to, a felony and/or a crime involving fraud or dishonesty? J. Computer Use: access to a computer in the past five (5) years; did you visit any website about the products, ARBs, hypertension, intestinal disease, sprue-like enteropathy and/or colitis; did you communicate in the past ten (10) years via email, chat rooms, or public posts (including social networks such as Twitter, Facebook, MySpace, LinkedIn or blogs) about your health or the products? If yes, where, when and the substance. K. Bankruptcy: have you or your spouse ever filed for bankruptcy? If yes, when, which court, docket number and orders of discharge."
     ],
-    "from": "Business Law Training · Day 2, slide 39",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Key Tips, Summary and Practical Example: Summary - Operating Agreements (LLCs). Operating Agreements (OAs) are vital for LLCs, outlining membership and management terms without being filed with the state. Key elements include member ownership, voting, management structure, profit allocation, and buy-sell terms. Common issues involve lacking an OA, omitting state-required provisions, and using unmodified templates."
+    "from": "Mass Tort Training · Day 2, slide 39",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Sample PFS, pages 7-8. 2. Have you ever been rejected from military service for a health reason? F. Worker's Compensation and Disability Claims: have you ever filed for worker's compensation, Social Security and/or state or federal disability benefits related to any gastrointestinal issues or your ingestion of any Olmesartan products? If yes, for each application: year filed, where filed, claim/docket number, agency or company, nature of claimed injury, period of disability, amount awarded, whether denied. G. Life Insurance: within the last ten (10) years, have you been denied life insurance based on health reasons? H. Other Lawsuits: have you ever filed a lawsuit or made a legal claim of any type, other than the present suit? If yes: nature of the case, state and county, caption, docket number, attorney, current status. I. Convictions: have you ever been convicted of, or pled guilty (or no contest) to, a felony and/or a crime involving fraud or dishonesty? J. Computer Use: access to a computer in the past five (5) years; did you visit any website about the products, ARBs, hypertension, intestinal disease, sprue-like enteropathy and/or colitis; did you communicate in the past ten (10) years via email, chat rooms, or public posts (including social networks such as Twitter, Facebook, MySpace, LinkedIn or blogs) about your health or the products? If yes, where, when and the substance. K. Bankruptcy: have you or your spouse ever filed for bankruptcy? If yes, when, which court, docket number and orders of discharge."
    },
    {
     "n": 40,
-    "img": "/decks/bl-day2/40.webp",
-    "title": "Summary: Bylaws (Corporations)",
-    "section": "Key Tips, Summary and Practical Example",
+    "img": "/decks/mt-day2/40.webp",
+    "title": "Sample PFS: Pages 9-10 (Claim Information: Hypertension and Olmesartan Use)",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Summary - Bylaws (Corporations). Bylaws set the rules for a corporation's directors, officers, and shareholders, addressing board size, elections, meetings, officer duties, stock issuance, and amendments. Though not filed, they are kept in corporate records for compliance checks. Common errors include vague language, neglecting updates, and using generic templates."
+     "Sample PFS, pages 9-10. Section III, Claim Information. A. Hypertension, Relevant History: a. when were you first diagnosed with hypertension? b. before taking the products, how did you manage or treat hypertension? d. all healthcare providers who treated you for hypertension (name and address). B. Olmesartan: 1. all medical conditions for which you took the products, dates, and all prescribers; 2. are you currently taking the products?; 3. name and address of the pharmacy(ies), other store(s), mail order entity or location(s) from which you obtained the products; 4. have you ever received samples (who gave them, when, how many)?; 5. were you ever given written instructions (prescriptions, packaging, package inserts, literature, medication guides or dosing instructions)? If you have the documents, produce them or make them available for inspection; 6. were you given any oral instructions about your use of the products?"
     ],
-    "from": "Business Law Training · Day 2, slide 40",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Key Tips, Summary and Practical Example: Summary - Bylaws (Corporations). Bylaws set the rules for a corporation's directors, officers, and shareholders, addressing board size, elections, meetings, officer duties, stock issuance, and amendments. Though not filed, they are kept in corporate records for compliance checks. Common errors include vague language, neglecting updates, and using generic templates."
+    "from": "Mass Tort Training · Day 2, slide 40",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Sample PFS, pages 9-10. Section III, Claim Information. A. Hypertension, Relevant History: a. when were you first diagnosed with hypertension? b. before taking the products, how did you manage or treat hypertension? d. all healthcare providers who treated you for hypertension (name and address). B. Olmesartan: 1. all medical conditions for which you took the products, dates, and all prescribers; 2. are you currently taking the products?; 3. name and address of the pharmacy(ies), other store(s), mail order entity or location(s) from which you obtained the products; 4. have you ever received samples (who gave them, when, how many)?; 5. were you ever given written instructions (prescriptions, packaging, package inserts, literature, medication guides or dosing instructions)? If you have the documents, produce them or make them available for inspection; 6. were you given any oral instructions about your use of the products?"
    },
    {
     "n": 41,
-    "img": "/decks/bl-day2/41.webp",
-    "title": "Summary: Organization & Storage",
-    "section": "Key Tips, Summary and Practical Example",
+    "img": "/decks/mt-day2/41.webp",
+    "title": "Sample PFS: Pages 11-12 (Packaging, Advertising, Defendant Contact, Injury and Treatment)",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Summary - Organization & Storage. Keep both documents with the company's official records. For corporations, include bylaws in the minute book with articles and minutes. For LLCs, file the operating agreement with formation documents. Maintain originals and safe digital copies, and index them for easy retrieval."
+     "Sample PFS, pages 11-12. If yes, identify each person who gave oral instructions and what they said. 7. Do you or your attorney have the packaging from the products you allege you used? If yes, who has custody of it? 8. Have you seen any advertisements (magazines or television commercials) for the products? If yes, identify them and approximately when. 9. Other than through your attorneys, have you had any communication with any of the Defendants or their representatives? If yes, date, method, name of representative and substance. C. For each injury claimed: 1. describe the nature of your injury, illness or disability; when did it occur; have you been hospitalized as a result (dates of admission and discharge, hospital names and addresses)? 2. Procedures and/or Treatments: a. primary treating physician(s), medications prescribed, any treatment other than medication; b. treatments or procedures in the last 10 years (endoscopy, colonoscopy, gastrointestinal surgery, colectomy, total parenteral nutrition, gluten-free diet, PICC line) with yes/no/don't know and dates; c. the health care provider(s) and addresses for each 'yes'."
     ],
-    "from": "Business Law Training · Day 2, slide 41",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Key Tips, Summary and Practical Example: Summary - Organization & Storage. Keep both documents with the company's official records. For corporations, include bylaws in the minute book with articles and minutes. For LLCs, file the operating agreement with formation documents. Maintain originals and safe digital copies, and index them for easy retrieval."
+    "from": "Mass Tort Training · Day 2, slide 41",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Sample PFS, pages 11-12. If yes, identify each person who gave oral instructions and what they said. 7. Do you or your attorney have the packaging from the products you allege you used? If yes, who has custody of it? 8. Have you seen any advertisements (magazines or television commercials) for the products? If yes, identify them and approximately when. 9. Other than through your attorneys, have you had any communication with any of the Defendants or their representatives? If yes, date, method, name of representative and substance. C. For each injury claimed: 1. describe the nature of your injury, illness or disability; when did it occur; have you been hospitalized as a result (dates of admission and discharge, hospital names and addresses)? 2. Procedures and/or Treatments: a. primary treating physician(s), medications prescribed, any treatment other than medication; b. treatments or procedures in the last 10 years (endoscopy, colonoscopy, gastrointestinal surgery, colectomy, total parenteral nutrition, gluten-free diet, PICC line) with yes/no/don't know and dates; c. the health care provider(s) and addresses for each 'yes'."
    },
    {
     "n": 42,
-    "img": "/decks/bl-day2/42.webp",
-    "title": "Practical Example",
-    "section": "Key Tips, Summary and Practical Example",
+    "img": "/decks/mt-day2/42.webp",
+    "title": "PFS: Typical Scope",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Practical Example. When onboarding a new client, a legal assistant should verify the existence of a current operating agreement or bylaws. If these documents are missing or outdated, they should inform the supervising Attorney as a priority. Regular reviews, such as before annual report filings, help identify necessary updates early."
+     "PFS. PFS typically span several pages and encompass a comprehensive overview of medical backgrounds, a list of healthcare providers, family medical history, and other relevant information."
     ],
-    "from": "Business Law Training · Day 2, slide 42",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Key Tips, Summary and Practical Example: Practical Example. When onboarding a new client, a legal assistant should verify the existence of a current operating agreement or bylaws. If these documents are missing or outdated, they should inform the supervising Attorney as a priority. Regular reviews, such as before annual report filings, help identify necessary updates early."
+    "from": "Mass Tort Training · Day 2, slide 42",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: PFS. PFS typically span several pages and encompass a comprehensive overview of medical backgrounds, a list of healthcare providers, family medical history, and other relevant information."
    },
    {
     "n": 43,
-    "img": "/decks/bl-day2/43.webp",
-    "title": "Final Reminder",
-    "section": "Key Tips, Summary and Practical Example",
+    "img": "/decks/mt-day2/43.webp",
+    "title": "PFS Purpose: Streamlines Information Gathering",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Final Reminder. The Operating Agreement and Bylaws are essential for entity governance. A knowledgeable legal assistant ensures these documents are accurately drafted, updated, and organized for easy access. Regularly reviewing key points helps reinforce retention and prevent costly oversights."
+     "Purpose. Streamlines Information Gathering: the PFS collects essential data from plaintiffs in a structured manner, making it easier for attorneys to organize and review claims efficiently."
     ],
-    "from": "Business Law Training · Day 2, slide 43",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Key Tips, Summary and Practical Example: Final Reminder. The Operating Agreement and Bylaws are essential for entity governance. A knowledgeable legal assistant ensures these documents are accurately drafted, updated, and organized for easy access. Regularly reviewing key points helps reinforce retention and prevent costly oversights."
+    "from": "Mass Tort Training · Day 2, slide 43",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Purpose. Streamlines Information Gathering: the PFS collects essential data from plaintiffs in a structured manner, making it easier for attorneys to organize and review claims efficiently."
    },
    {
     "n": 44,
-    "img": "/decks/bl-day2/44.webp",
-    "title": "Corporate Record-Keeping: Minutes, Resolutions, and Stock Ledgers",
-    "section": "Corporate Record-Keeping: Minutes and Resolutions",
+    "img": "/decks/mt-day2/44.webp",
+    "title": "PFS Purpose: Facilitates Case Evaluation",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Corporate Record-Keeping - Minutes, Resolutions, and Stock Ledgers. Proper corporate record-keeping is vital for a company's legal standing, protecting limited liability, and ensuring transparency for shareholders and regulators. Legal assistants are essential in preparing, organizing, and maintaining these important documents. (Shown beside a photo of people applauding in a meeting.)"
+     "Purpose. Facilitates Case Evaluation: by providing a comprehensive overview of each plaintiff's situation, the PFS allows legal teams to assess the strengths and weaknesses of individual cases, which is vital for effective case management and strategy development."
     ],
-    "from": "Business Law Training · Day 2, slide 44",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate Record-Keeping: Minutes and Resolutions: Corporate Record-Keeping - Minutes, Resolutions, and Stock Ledgers. Proper corporate record-keeping is vital for a company's legal standing, protecting limited liability, and ensuring transparency for shareholders and regulators. Legal assistants are essential in preparing, organizing, and maintaining these important documents. (Shown beside a photo of people applauding in a meeting.)"
+    "from": "Mass Tort Training · Day 2, slide 44",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Purpose. Facilitates Case Evaluation: by providing a comprehensive overview of each plaintiff's situation, the PFS allows legal teams to assess the strengths and weaknesses of individual cases, which is vital for effective case management and strategy development."
    },
    {
     "n": 45,
-    "img": "/decks/bl-day2/45.webp",
-    "title": "Meeting Minutes and Types of Meetings",
-    "section": "Corporate Record-Keeping: Minutes and Resolutions",
+    "img": "/decks/mt-day2/45.webp",
+    "title": "PFS Purpose: Enhances Discovery Process",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Meeting Minutes: a written record of what was discussed and decided at corporate meetings (board of directors and shareholder meetings). Types of meetings: Annual Meetings (required for most corporations); Special Meetings."
+     "Purpose. Enhances Discovery Process: the PFS can help expedite the discovery phase by identifying relevant medical history, exposure details, and other pertinent information, which can streamline the process of gathering evidence."
     ],
-    "from": "Business Law Training · Day 2, slide 45",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate Record-Keeping: Minutes and Resolutions: Meeting Minutes: a written record of what was discussed and decided at corporate meetings (board of directors and shareholder meetings). Types of meetings: Annual Meetings (required for most corporations); Special Meetings."
+    "from": "Mass Tort Training · Day 2, slide 45",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Purpose. Enhances Discovery Process: the PFS can help expedite the discovery phase by identifying relevant medical history, exposure details, and other pertinent information, which can streamline the process of gathering evidence."
    },
    {
     "n": 46,
-    "img": "/decks/bl-day2/46.webp",
-    "title": "What Minutes Should Include",
-    "section": "Corporate Record-Keeping: Minutes and Resolutions",
+    "img": "/decks/mt-day2/46.webp",
+    "title": "PFS Purpose: Promotes Transparency and Communication",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "What minutes should include: date, time, and location of meeting; attendees and quorum confirmation; summary of discussions; decisions made (votes taken); resolutions adopted; adjournment details."
+     "Purpose. Promotes Transparency and Communication: having a standardized document encourages clear communication between plaintiffs and their legal representation, ensuring that all parties are aware of the necessary information required for the case."
     ],
-    "from": "Business Law Training · Day 2, slide 46",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate Record-Keeping: Minutes and Resolutions: What minutes should include: date, time, and location of meeting; attendees and quorum confirmation; summary of discussions; decisions made (votes taken); resolutions adopted; adjournment details."
+    "from": "Mass Tort Training · Day 2, slide 46",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Purpose. Promotes Transparency and Communication: having a standardized document encourages clear communication between plaintiffs and their legal representation, ensuring that all parties are aware of the necessary information required for the case."
    },
    {
     "n": 47,
-    "img": "/decks/bl-day2/47.webp",
-    "title": "Minutes: Legal Assistant Tasks",
-    "section": "Corporate Record-Keeping: Minutes and Resolutions",
+    "img": "/decks/mt-day2/47.webp",
+    "title": "PFS Purpose: Identifies Patterns and Trends",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Legal assistant tasks: drafting accurate minutes using meeting notes or recordings; formatting according to internal style or state requirements; submitting for attorney or officer review and signature; filing signed copies in the corporate minute book."
+     "Purpose. Identifies Patterns and Trends: aggregating data from multiple PFSs can help attorneys identify commonalities among plaintiffs, which can be crucial for building a stronger case against defendants and for negotiations."
     ],
-    "from": "Business Law Training · Day 2, slide 47",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate Record-Keeping: Minutes and Resolutions: Legal assistant tasks: drafting accurate minutes using meeting notes or recordings; formatting according to internal style or state requirements; submitting for attorney or officer review and signature; filing signed copies in the corporate minute book."
+    "from": "Mass Tort Training · Day 2, slide 47",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Purpose. Identifies Patterns and Trends: aggregating data from multiple PFSs can help attorneys identify commonalities among plaintiffs, which can be crucial for building a stronger case against defendants and for negotiations."
    },
    {
     "n": 48,
-    "img": "/decks/bl-day2/48.webp",
-    "title": "Resolutions",
-    "section": "Corporate Record-Keeping: Minutes and Resolutions",
+    "img": "/decks/mt-day2/48.webp",
+    "title": "PFS Purpose: Supports Settlement Negotiations",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Resolutions. Definition: formal written actions or decisions approved by the board or shareholders. Common corporate resolutions: electing officers or directors; issuing stock; opening or changing a bank account; approving contracts or mergers."
+     "Purpose. Supports Settlement Negotiations: a well-prepared PFS can provide valuable insights during settlement discussions, helping to quantify damages and justify the compensation sought on behalf of plaintiffs."
     ],
-    "from": "Business Law Training · Day 2, slide 48",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate Record-Keeping: Minutes and Resolutions: Resolutions. Definition: formal written actions or decisions approved by the board or shareholders. Common corporate resolutions: electing officers or directors; issuing stock; opening or changing a bank account; approving contracts or mergers."
+    "from": "Mass Tort Training · Day 2, slide 48",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Purpose. Supports Settlement Negotiations: a well-prepared PFS can provide valuable insights during settlement discussions, helping to quantify damages and justify the compensation sought on behalf of plaintiffs."
    },
    {
     "n": 49,
-    "img": "/decks/bl-day2/49.webp",
-    "title": "Resolutions: Format",
-    "section": "Corporate Record-Keeping: Minutes and Resolutions",
+    "img": "/decks/mt-day2/49.webp",
+    "title": "PFS Purpose: Legal Compliance",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Resolutions - Format: title (e.g., 'Resolution to Appoint Treasurer'); 'Whereas' clauses (optional background); 'Resolved' clause stating the decision; signature block for secretary or authorized officer."
+     "Purpose. Legal Compliance: many courts require the submission of a PFS as part of the litigation process, ensuring that all plaintiffs provide necessary information in a timely manner."
     ],
-    "from": "Business Law Training · Day 2, slide 49",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate Record-Keeping: Minutes and Resolutions: Resolutions - Format: title (e.g., 'Resolution to Appoint Treasurer'); 'Whereas' clauses (optional background); 'Resolved' clause stating the decision; signature block for secretary or authorized officer."
+    "from": "Mass Tort Training · Day 2, slide 49",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Purpose. Legal Compliance: many courts require the submission of a PFS as part of the litigation process, ensuring that all plaintiffs provide necessary information in a timely manner."
    },
    {
     "n": 50,
-    "img": "/decks/bl-day2/50.webp",
-    "title": "Resolutions: Legal Assistant Tasks",
-    "section": "Corporate Record-Keeping: Minutes and Resolutions",
+    "img": "/decks/mt-day2/50.webp",
+    "title": "PFS Purpose: Facilitates Communication with Experts",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Resolutions - Legal assistant tasks: preparing templates for standard resolutions; filling in client-specific details; logging resolutions chronologically; ensuring resolutions are approved and stored properly."
+     "Purpose. Facilitates Communication with Experts: the information gathered can be used to inform expert witnesses about the specifics of each case, aiding in the preparation of expert testimonies and reports."
     ],
-    "from": "Business Law Training · Day 2, slide 50",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate Record-Keeping: Minutes and Resolutions: Resolutions - Legal assistant tasks: preparing templates for standard resolutions; filling in client-specific details; logging resolutions chronologically; ensuring resolutions are approved and stored properly."
+    "from": "Mass Tort Training · Day 2, slide 50",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Purpose. Facilitates Communication with Experts: the information gathered can be used to inform expert witnesses about the specifics of each case, aiding in the preparation of expert testimonies and reports."
    },
    {
     "n": 51,
-    "img": "/decks/bl-day2/51.webp",
-    "title": "Stock Ledgers",
-    "section": "Corporate Record-Keeping: Stock Ledgers and Best Practices",
+    "img": "/decks/mt-day2/51.webp",
+    "title": "PFS Purpose: Improves Client Management",
+    "section": "Plaintiff Fact Sheet",
     "text": [
-     "Stock Ledgers. Definition: the official record of issued shares and shareholders for a corporation. Contents of a stock ledger: shareholder names and contact info; number and class of shares issued; certificate numbers (if used); date of issuance or transfer; cancelled certificates or transfers."
+     "Purpose. Improves Client Management: a PFS helps lawyers manage client relationships more effectively by keeping track of individual circumstances and needs, leading to better representation and client satisfaction."
     ],
-    "from": "Business Law Training · Day 2, slide 51",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate Record-Keeping: Stock Ledgers and Best Practices: Stock Ledgers. Definition: the official record of issued shares and shareholders for a corporation. Contents of a stock ledger: shareholder names and contact info; number and class of shares issued; certificate numbers (if used); date of issuance or transfer; cancelled certificates or transfers."
+    "from": "Mass Tort Training · Day 2, slide 51",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Plaintiff Fact Sheet: Purpose. Improves Client Management: a PFS helps lawyers manage client relationships more effectively by keeping track of individual circumstances and needs, leading to better representation and client satisfaction."
    },
    {
     "n": 52,
-    "img": "/decks/bl-day2/52.webp",
-    "title": "Stock Ledgers: Importance",
-    "section": "Corporate Record-Keeping: Stock Ledgers and Best Practices",
+    "img": "/decks/mt-day2/52.webp",
+    "title": "Bellwether Trials",
+    "section": "Bellwether Trials",
     "text": [
-     "Stock ledgers - Importance: used to confirm shareholder rights; required during audits, transactions, or litigation."
+     "Section divider: 'Bellwether Trials'."
     ],
-    "from": "Business Law Training · Day 2, slide 52",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate Record-Keeping: Stock Ledgers and Best Practices: Stock ledgers - Importance: used to confirm shareholder rights; required during audits, transactions, or litigation."
+    "from": "Mass Tort Training · Day 2, slide 52",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Section divider: 'Bellwether Trials'."
    },
    {
     "n": 53,
-    "img": "/decks/bl-day2/53.webp",
-    "title": "Stock Ledgers: Legal Assistant Tasks",
-    "section": "Corporate Record-Keeping: Stock Ledgers and Best Practices",
+    "img": "/decks/mt-day2/53.webp",
+    "title": "Bellwether Trials: Definition",
+    "section": "Bellwether Trials",
     "text": [
-     "Stock ledgers - Legal assistant tasks: updating the ledger when stock is issued or transferred; keeping a digital and/or physical version of the ledger; coordinating with attorneys to ensure stock certificates are accurate; cross-referencing with bylaws or cap tables."
+     "Bellwether Trials. Bellwether trials are a strategic legal mechanism used in mass tort or class action litigation to gauge how a larger group of similar cases might be resolved."
     ],
-    "from": "Business Law Training · Day 2, slide 53",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate Record-Keeping: Stock Ledgers and Best Practices: Stock ledgers - Legal assistant tasks: updating the ledger when stock is issued or transferred; keeping a digital and/or physical version of the ledger; coordinating with attorneys to ensure stock certificates are accurate; cross-referencing with bylaws or cap tables."
+    "from": "Mass Tort Training · Day 2, slide 53",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Bellwether Trials. Bellwether trials are a strategic legal mechanism used in mass tort or class action litigation to gauge how a larger group of similar cases might be resolved."
    },
    {
     "n": 54,
-    "img": "/decks/bl-day2/54.webp",
-    "title": "Record-Keeping Best Practices: Minute Book Tabs",
-    "section": "Corporate Record-Keeping: Stock Ledgers and Best Practices",
+    "img": "/decks/mt-day2/54.webp",
+    "title": "Bellwether Trials: How Cases Are Chosen",
+    "section": "Bellwether Trials",
     "text": [
-     "Best Practices. Maintain a corporate minute book with clear tabs: Articles of Incorporation; Bylaws; Meeting Minutes (Board and Shareholders); Resolutions; Stock Ledger & Certificates."
+     "Bellwether Trials. Bellwether cases are typically chosen based on various factors, including: the strength of evidence and legal claims; representation of a range of plaintiff demographics; relevance to the overarching issues of the mass tort or class action."
     ],
-    "from": "Business Law Training · Day 2, slide 54",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate Record-Keeping: Stock Ledgers and Best Practices: Best Practices. Maintain a corporate minute book with clear tabs: Articles of Incorporation; Bylaws; Meeting Minutes (Board and Shareholders); Resolutions; Stock Ledger & Certificates."
+    "from": "Mass Tort Training · Day 2, slide 54",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Bellwether Trials. Bellwether cases are typically chosen based on various factors, including: the strength of evidence and legal claims; representation of a range of plaintiff demographics; relevance to the overarching issues of the mass tort or class action."
    },
    {
     "n": 55,
-    "img": "/decks/bl-day2/55.webp",
-    "title": "Record-Keeping Best Practices: Naming, Signatures and Backups",
-    "section": "Corporate Record-Keeping: Stock Ledgers and Best Practices",
+    "img": "/decks/mt-day2/55.webp",
+    "title": "Bellwether Trials: Trial Process",
+    "section": "Bellwether Trials",
     "text": [
-     "Importance: use consistent naming conventions and date-stamps; ensure signatures and approvals are collected promptly; back up digital copies in a secure, access-controlled system."
+     "Bellwether Trials. Trial Process: these trials follow the same procedures as standard court cases, involving jury selection, presentation of evidence, and closing arguments. The outcome, whether a verdict for the plaintiffs or the defense, can influence the trajectory of related claims."
     ],
-    "from": "Business Law Training · Day 2, slide 55",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate Record-Keeping: Stock Ledgers and Best Practices: Importance: use consistent naming conventions and date-stamps; ensure signatures and approvals are collected promptly; back up digital copies in a secure, access-controlled system."
+    "from": "Mass Tort Training · Day 2, slide 55",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Bellwether Trials. Trial Process: these trials follow the same procedures as standard court cases, involving jury selection, presentation of evidence, and closing arguments. The outcome, whether a verdict for the plaintiffs or the defense, can influence the trajectory of related claims."
    },
    {
     "n": 56,
-    "img": "/decks/bl-day2/56.webp",
-    "title": "Record-Keeping: Red Flags to Avoid",
-    "section": "Corporate Record-Keeping: Stock Ledgers and Best Practices",
+    "img": "/decks/mt-day2/56.webp",
+    "title": "Bellwether Trials: Impact on Litigation",
+    "section": "Bellwether Trials",
     "text": [
-     "Red flags to avoid: missing or unsigned meeting minutes; duplicate or conflicting resolutions; stock issued without board approval or without being recorded; using outdated templates not compliant with current state law."
+     "Bellwether Trials. Impact on Litigation: Encourages Settlements: a favorable outcome for plaintiffs may encourage defendants to settle similar cases to avoid further litigation, while a defense victory might prompt plaintiffs to reconsider their strategies. Efficiency in Resolution: bellwether trials can streamline the litigation process by providing early resolutions, potentially reducing the backlog of cases."
     ],
-    "from": "Business Law Training · Day 2, slide 56",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate Record-Keeping: Stock Ledgers and Best Practices: Red flags to avoid: missing or unsigned meeting minutes; duplicate or conflicting resolutions; stock issued without board approval or without being recorded; using outdated templates not compliant with current state law."
+    "from": "Mass Tort Training · Day 2, slide 56",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Bellwether Trials. Impact on Litigation: Encourages Settlements: a favorable outcome for plaintiffs may encourage defendants to settle similar cases to avoid further litigation, while a defense victory might prompt plaintiffs to reconsider their strategies. Efficiency in Resolution: bellwether trials can streamline the litigation process by providing early resolutions, potentially reducing the backlog of cases."
    },
    {
     "n": 57,
-    "img": "/decks/bl-day2/57.webp",
-    "title": "Quick Checklist for Legal Assistants",
-    "section": "Corporate Record-Keeping: Stock Ledgers and Best Practices",
+    "img": "/decks/mt-day2/57.webp",
+    "title": "Bellwether Trials: Challenges",
+    "section": "Bellwether Trials",
     "text": [
-     "Quick checklist for legal assistants: draft and finalize minutes within 3-5 days of the meeting; log each new resolution in a resolutions register; update the stock ledger immediately after issuance/transfer; file documents in both physical and digital formats; review records annually for completeness."
+     "Bellwether Trials. Challenges: there is no guarantee that the results of a bellwether trial will accurately predict outcomes in other cases, as each lawsuit may involve unique circumstances. Variability in jury decisions can lead to inconsistent results, complicating settlement negotiations."
     ],
-    "from": "Business Law Training · Day 2, slide 57",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Corporate Record-Keeping: Stock Ledgers and Best Practices: Quick checklist for legal assistants: draft and finalize minutes within 3-5 days of the meeting; log each new resolution in a resolutions register; update the stock ledger immediately after issuance/transfer; file documents in both physical and digital formats; review records annually for completeness."
+    "from": "Mass Tort Training · Day 2, slide 57",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Bellwether Trials. Challenges: there is no guarantee that the results of a bellwether trial will accurately predict outcomes in other cases, as each lawsuit may involve unique circumstances. Variability in jury decisions can lead to inconsistent results, complicating settlement negotiations."
    },
    {
     "n": 58,
-    "img": "/decks/bl-day2/58.webp",
-    "title": "Stock Ledgers: The Official Record",
-    "section": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars)",
+    "img": "/decks/mt-day2/58.webp",
+    "title": "Bellwether Purpose: Guide Settlement Discussions",
+    "section": "Bellwether Trials",
     "text": [
-     "Annual Reports, Registered Agent Tracking, and Compliance Calendars - Stock Ledgers. A Stock Ledger is the official record of a corporation's issued shares, shareholders, and ownership changes. Maintaining an accurate ledger is crucial for legal compliance, supporting corporate actions like dividends and elections, and protecting the corporate veil. (Shown beside a photo of a team reviewing documents.)"
+     "Purpose. Guide Settlement Discussions: the outcomes of bellwether trials can help parties understand the potential value of cases and inform settlement negotiations for the broader group of plaintiffs."
     ],
-    "from": "Business Law Training · Day 2, slide 58",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars): Annual Reports, Registered Agent Tracking, and Compliance Calendars - Stock Ledgers. A Stock Ledger is the official record of a corporation's issued shares, shareholders, and ownership changes. Maintaining an accurate ledger is crucial for legal compliance, supporting corporate actions like dividends and elections, and protecting the corporate veil. (Shown beside a photo of a team reviewing documents.)"
+    "from": "Mass Tort Training · Day 2, slide 58",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Bellwether Trials: Purpose. Guide Settlement Discussions: the outcomes of bellwether trials can help parties understand the potential value of cases and inform settlement negotiations for the broader group of plaintiffs."
    },
    {
     "n": 59,
-    "img": "/decks/bl-day2/59.webp",
-    "title": "A Stock Ledger (Shareholder Register)",
-    "section": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars)",
+    "img": "/decks/mt-day2/59.webp",
+    "title": "Bellwether Purpose: Test Legal Theories",
+    "section": "Bellwether Trials",
     "text": [
-     "A stock ledger (also called a shareholder register) is: a chronological record of who owns what stock, how much, and when it was issued or transferred; maintained internally and not filed with the State. Often reviewed during: 1. audits; 2. mergers/acquisitions; 3. investor due diligence; 4. lawsuits involving ownership disputes."
+     "Purpose. Test Legal Theories: these trials allow both plaintiffs and defendants to test their legal arguments and strategies in front of a jury, which can influence the direction of the remaining cases."
     ],
-    "from": "Business Law Training · Day 2, slide 59",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars): A stock ledger (also called a shareholder register) is: a chronological record of who owns what stock, how much, and when it was issued or transferred; maintained internally and not filed with the State. Often reviewed during: 1. audits; 2. mergers/acquisitions; 3. investor due diligence; 4. lawsuits involving ownership disputes."
+    "from": "Mass Tort Training · Day 2, slide 59",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Bellwether Trials: Purpose. Test Legal Theories: these trials allow both plaintiffs and defendants to test their legal arguments and strategies in front of a jury, which can influence the direction of the remaining cases."
    },
    {
     "n": 60,
-    "img": "/decks/bl-day2/60.webp",
-    "title": "Legal Assistant Responsibilities: Recording New Issuances",
-    "section": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars)",
+    "img": "/decks/mt-day2/60.webp",
+    "title": "Bellwether Purpose: Establish Precedent",
+    "section": "Bellwether Trials",
     "text": [
-     "Legal Assistant Responsibilities - Recording New Issuances: after board approval, log the issuance in the ledger; generate and assign stock certificate numbers (if used); ensure shareholder info matches legal documentation."
+     "Purpose. Establish Precedent: while not binding, the results of bellwether trials can set a tone for future settlements or court rulings in related cases."
     ],
-    "from": "Business Law Training · Day 2, slide 60",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars): Legal Assistant Responsibilities - Recording New Issuances: after board approval, log the issuance in the ledger; generate and assign stock certificate numbers (if used); ensure shareholder info matches legal documentation."
+    "from": "Mass Tort Training · Day 2, slide 60",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Bellwether Trials: Purpose. Establish Precedent: while not binding, the results of bellwether trials can set a tone for future settlements or court rulings in related cases."
    },
    {
     "n": 61,
-    "img": "/decks/bl-day2/61.webp",
-    "title": "Legal Assistant Responsibilities: Tracking Transfers",
-    "section": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars)",
+    "img": "/decks/mt-day2/61.webp",
+    "title": "Conclusion: Bellwether Trials",
+    "section": "Bellwether Trials",
     "text": [
-     "Legal Assistant Responsibilities - Tracking Transfers: record transfer details and supporting documents (e.g., stock purchase agreements); cancel previous certificates (if applicable) and issue new ones."
+     "Conclusion. Bellwether trials play a vital role in mass tort litigation by providing a practical framework for understanding how larger groups of cases may unfold in court. They serve as critical tools for both plaintiffs and defendants, influencing legal strategies, settlement discussions, and the overall direction of mass tort proceedings."
     ],
-    "from": "Business Law Training · Day 2, slide 61",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars): Legal Assistant Responsibilities - Tracking Transfers: record transfer details and supporting documents (e.g., stock purchase agreements); cancel previous certificates (if applicable) and issue new ones."
+    "from": "Mass Tort Training · Day 2, slide 61",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Conclusion. Bellwether trials play a vital role in mass tort litigation by providing a practical framework for understanding how larger groups of cases may unfold in court. They serve as critical tools for both plaintiffs and defendants, influencing legal strategies, settlement discussions, and the overall direction of mass tort proceedings."
    },
    {
     "n": 62,
-    "img": "/decks/bl-day2/62.webp",
-    "title": "Legal Assistant Responsibilities: Reconciling Records",
-    "section": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars)",
+    "img": "/decks/mt-day2/62.webp",
+    "title": "Multi District Litigation",
+    "section": "Multi District Litigation",
     "text": [
-     "Legal Assistant Responsibilities - Reconciling Records: compare the ledger with other records: resolutions, cap tables, or investor documents; ensure that total issued shares do not exceed authorized shares."
+     "Section divider: 'Multi District Litigation'."
     ],
-    "from": "Business Law Training · Day 2, slide 62",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars): Legal Assistant Responsibilities - Reconciling Records: compare the ledger with other records: resolutions, cap tables, or investor documents; ensure that total issued shares do not exceed authorized shares."
+    "from": "Mass Tort Training · Day 2, slide 62",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Section divider: 'Multi District Litigation'."
    },
    {
     "n": 63,
-    "img": "/decks/bl-day2/63.webp",
-    "title": "Legal Assistant Responsibilities: Storing and Organizing",
-    "section": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars)",
+    "img": "/decks/mt-day2/63.webp",
+    "title": "MDL: Definition",
+    "section": "Multi District Litigation",
     "text": [
-     "Legal Assistant Responsibilities - Storing and Organizing: maintain both paper and digital versions; file within the minute book or a dedicated 'Shareholder' section."
+     "MDL. Multi-District Litigation (MDL) is a legal procedure in the United States that consolidates multiple related civil cases filed in different federal districts into one jurisdiction for pretrial proceedings."
     ],
-    "from": "Business Law Training · Day 2, slide 63",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars): Legal Assistant Responsibilities - Storing and Organizing: maintain both paper and digital versions; file within the minute book or a dedicated 'Shareholder' section."
+    "from": "Mass Tort Training · Day 2, slide 63",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Multi District Litigation: MDL. Multi-District Litigation (MDL) is a legal procedure in the United States that consolidates multiple related civil cases filed in different federal districts into one jurisdiction for pretrial proceedings."
    },
    {
     "n": 64,
-    "img": "/decks/bl-day2/64.webp",
-    "title": "Stock Ledgers: Best Practices",
-    "section": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars)",
+    "img": "/decks/mt-day2/64.webp",
+    "title": "MDL: Why It Exists",
+    "section": "Multi District Litigation",
     "text": [
-     "Best Practices: use spreadsheet or secure ledger software for ease of updates; keep an audit trail of changes with dates and initials; require attorney sign-off before making final entries; review quarterly or annually for completeness and accuracy."
+     "MDL. MDL is a process established to efficiently handle complex litigation involving numerous cases that share common questions of fact. It allows for the centralization of cases for pretrial activities, such as discovery and motion practice, to reduce duplication and streamline the judicial process."
     ],
-    "from": "Business Law Training · Day 2, slide 64",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars): Best Practices: use spreadsheet or secure ledger software for ease of updates; keep an audit trail of changes with dates and initials; require attorney sign-off before making final entries; review quarterly or annually for completeness and accuracy."
+    "from": "Mass Tort Training · Day 2, slide 64",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Multi District Litigation: MDL. MDL is a process established to efficiently handle complex litigation involving numerous cases that share common questions of fact. It allows for the centralization of cases for pretrial activities, such as discovery and motion practice, to reduce duplication and streamline the judicial process."
    },
    {
     "n": 65,
-    "img": "/decks/bl-day2/65.webp",
-    "title": "Stock Ledgers: Common Mistakes to Avoid",
-    "section": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars)",
+    "img": "/decks/mt-day2/65.webp",
+    "title": "MDL Purpose: Efficiency",
+    "section": "Multi District Litigation",
     "text": [
-     "Common Mistakes to Avoid: issuing stock without a corresponding board resolution; recording inconsistent or missing certificate numbers; failing to update the ledger after share transfers; exceeding authorized shares listed in the Articles of Incorporation."
+     "Purpose. Efficiency: MDL aims to simplify and expedite the handling of cases that would otherwise be litigated separately, saving time and resources for both the courts and the parties involved."
     ],
-    "from": "Business Law Training · Day 2, slide 65",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars): Common Mistakes to Avoid: issuing stock without a corresponding board resolution; recording inconsistent or missing certificate numbers; failing to update the ledger after share transfers; exceeding authorized shares listed in the Articles of Incorporation."
+    "from": "Mass Tort Training · Day 2, slide 65",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Multi District Litigation: Purpose. Efficiency: MDL aims to simplify and expedite the handling of cases that would otherwise be litigated separately, saving time and resources for both the courts and the parties involved."
    },
    {
     "n": 66,
-    "img": "/decks/bl-day2/66.webp",
-    "title": "Sample Stock Ledger Entry",
-    "section": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars)",
+    "img": "/decks/mt-day2/66.webp",
+    "title": "MDL Purpose: Consistency",
+    "section": "Multi District Litigation",
     "text": [
-     "Sample Stock Ledger Entry (table with columns Cert. No., Shareholder Name, Shares, Class, Issue Date, Transfer Date, Status, Notes). Cert. 1 - Jane Smith - 1,000 - Common - issued Jan 15 - Active - Founding shareholder. Cert. 2 - ABC Investments LLC - 500 - Preferred - issued Mar 1 - Active - Seed round investor. Cert. 1 - Jane Smith - (200) - Common - transfer date Jun 10 - Transferred - Transferred to John Doe. Cert. 3 - John Doe - 200 - Common - issued Jun 10 - Active - Transfer from Smith."
+     "Purpose. Consistency: centralizing cases helps ensure consistent rulings on pretrial issues, which can lead to fairer outcomes across similar cases."
     ],
-    "from": "Business Law Training · Day 2, slide 66",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Stock Ledgers in Depth (Annual Reports, Registered Agent Tracking, and Compliance Calendars): Sample Stock Ledger Entry (table with columns Cert. No., Shareholder Name, Shares, Class, Issue Date, Transfer Date, Status, Notes). Cert. 1 - Jane Smith - 1,000 - Common - issued Jan 15 - Active - Founding shareholder. Cert. 2 - ABC Investments LLC - 500 - Preferred - issued Mar 1 - Active - Seed round investor. Cert. 1 - Jane Smith - (200) - Common - transfer date Jun 10 - Transferred - Transferred to John Doe. Cert. 3 - John Doe - 200 - Common - issued Jun 10 - Active - Transfer from Smith."
+    "from": "Mass Tort Training · Day 2, slide 66",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Multi District Litigation: Purpose. Consistency: centralizing cases helps ensure consistent rulings on pretrial issues, which can lead to fairer outcomes across similar cases."
    },
    {
     "n": 67,
-    "img": "/decks/bl-day2/67.webp",
-    "title": "Introduction to IP: Overview",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
+    "img": "/decks/mt-day2/67.webp",
+    "title": "MDL Purpose: Resource Management",
+    "section": "Multi District Litigation",
     "text": [
-     "Introduction to Trademarks, Copyrights, Patents, and Trade Secrets - Overview. Intellectual Property (IP) is a critical asset in business. Legal assistants supporting business clients should understand the four main types of IP protections in the U.S. - trademarks, copyrights, patents, and trade secrets - including their purpose, scope, and how to assist with basic filings and documentation. (Shown beside an overhead photo of two professionals reviewing books and papers.)"
+     "Purpose. Resource Management: it allows courts to allocate resources more effectively, especially in cases that involve significant evidence, expert testimony, and legal research."
     ],
-    "from": "Business Law Training · Day 2, slide 67",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Introduction to Trademarks, Copyrights, Patents, and Trade Secrets - Overview. Intellectual Property (IP) is a critical asset in business. Legal assistants supporting business clients should understand the four main types of IP protections in the U.S. - trademarks, copyrights, patents, and trade secrets - including their purpose, scope, and how to assist with basic filings and documentation. (Shown beside an overhead photo of two professionals reviewing books and papers.)"
+    "from": "Mass Tort Training · Day 2, slide 67",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Multi District Litigation: Purpose. Resource Management: it allows courts to allocate resources more effectively, especially in cases that involve significant evidence, expert testimony, and legal research."
    },
    {
     "n": 68,
-    "img": "/decks/bl-day2/68.webp",
-    "title": "Trademarks: What They Protect",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
+    "img": "/decks/mt-day2/68.webp",
+    "title": "MDL Process: Filing for MDL",
+    "section": "Multi District Litigation",
     "text": [
-     "Trademarks - What it protects: names, logos, slogans, colors, and symbols that identify and distinguish the source of goods or services."
+     "Process. Filing for MDL: cases are typically transferred to an MDL by the Judicial Panel on Multidistrict Litigation (JPML) upon a motion filed by one of the parties. The JPML assesses whether the cases share common issues and are suitable for consolidation."
     ],
-    "from": "Business Law Training · Day 2, slide 68",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Trademarks - What it protects: names, logos, slogans, colors, and symbols that identify and distinguish the source of goods or services."
+    "from": "Mass Tort Training · Day 2, slide 68",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Multi District Litigation: Process. Filing for MDL: cases are typically transferred to an MDL by the Judicial Panel on Multidistrict Litigation (JPML) upon a motion filed by one of the parties. The JPML assesses whether the cases share common issues and are suitable for consolidation."
    },
    {
     "n": 69,
-    "img": "/decks/bl-day2/69.webp",
-    "title": "Trademarks: Example, Lifespan and Legal Basis",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
+    "img": "/decks/mt-day2/69.webp",
+    "title": "MDL Process: Transfer of Cases",
+    "section": "Multi District Litigation",
     "text": [
-     "Trademarks - Example: the Nike 'swoosh' and 'Just Do It' slogan. Lifespan: indefinite, as long as the mark is used in commerce and renewed. Legal basis: federal protection under the Lanham Act; may also be registered at the state level."
+     "Process. Transfer of Cases: once approved, the JPML transfers the cases to a designated district court, where a single judge oversees pretrial proceedings."
     ],
-    "from": "Business Law Training · Day 2, slide 69",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Trademarks - Example: the Nike 'swoosh' and 'Just Do It' slogan. Lifespan: indefinite, as long as the mark is used in commerce and renewed. Legal basis: federal protection under the Lanham Act; may also be registered at the state level."
+    "from": "Mass Tort Training · Day 2, slide 69",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Multi District Litigation: Process. Transfer of Cases: once approved, the JPML transfers the cases to a designated district court, where a single judge oversees pretrial proceedings."
    },
    {
     "n": 70,
-    "img": "/decks/bl-day2/70.webp",
-    "title": "Trademarks: Legal Assistant's Role",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
+    "img": "/decks/mt-day2/70.webp",
+    "title": "MDL Process: Discovery and Pretrial Proceedings",
+    "section": "Multi District Litigation",
     "text": [
-     "Trademarks - Legal assistant's role: conduct basic trademark searches (e.g., USPTO database); assist in completing and submitting a USPTO trademark application; track renewal deadlines and file declarations of use."
+     "Process. Discovery and Pretrial Proceedings: the consolidated cases undergo coordinated discovery, including depositions and document requests. This phase also includes motions related to case management and other pretrial issues."
     ],
-    "from": "Business Law Training · Day 2, slide 70",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Trademarks - Legal assistant's role: conduct basic trademark searches (e.g., USPTO database); assist in completing and submitting a USPTO trademark application; track renewal deadlines and file declarations of use."
+    "from": "Mass Tort Training · Day 2, slide 70",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Multi District Litigation: Process. Discovery and Pretrial Proceedings: the consolidated cases undergo coordinated discovery, including depositions and document requests. This phase also includes motions related to case management and other pretrial issues."
    },
    {
     "n": 71,
-    "img": "/decks/bl-day2/71.webp",
-    "title": "Copyrights: What They Protect",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
+    "img": "/decks/mt-day2/71.webp",
+    "title": "MDL Process: Bellwether Trials",
+    "section": "Multi District Litigation",
     "text": [
-     "Copyrights - What it protects: original creative works, including books, music, software code, videos, graphics, blog content, etc."
+     "Process. Bellwether Trials: after the pretrial proceedings, some MDL cases may go to trial as bellwether cases, which serve as test cases to gauge potential outcomes for the remaining cases."
     ],
-    "from": "Business Law Training · Day 2, slide 71",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Copyrights - What it protects: original creative works, including books, music, software code, videos, graphics, blog content, etc."
+    "from": "Mass Tort Training · Day 2, slide 71",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Multi District Litigation: Process. Bellwether Trials: after the pretrial proceedings, some MDL cases may go to trial as bellwether cases, which serve as test cases to gauge potential outcomes for the remaining cases."
    },
    {
     "n": 72,
-    "img": "/decks/bl-day2/72.webp",
-    "title": "Copyrights: Example, Lifespan and Legal Basis",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
+    "img": "/decks/mt-day2/72.webp",
+    "title": "MDL Process: Remand",
+    "section": "Multi District Litigation",
     "text": [
-     "Copyrights - Example: a training manual written by a consultant, or a firm's website content. Lifespan: life of the author + 70 years (for individual works). Legal basis: Title 17 of the U.S. Code; automatic upon creation, but federal registration enhances protection."
+     "Process. Remand: after the conclusion of pretrial activities, cases that have not settled are remanded back to their original jurisdictions for trial."
     ],
-    "from": "Business Law Training · Day 2, slide 72",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Copyrights - Example: a training manual written by a consultant, or a firm's website content. Lifespan: life of the author + 70 years (for individual works). Legal basis: Title 17 of the U.S. Code; automatic upon creation, but federal registration enhances protection."
+    "from": "Mass Tort Training · Day 2, slide 72",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Multi District Litigation: Process. Remand: after the conclusion of pretrial activities, cases that have not settled are remanded back to their original jurisdictions for trial."
    },
    {
     "n": 73,
-    "img": "/decks/bl-day2/73.webp",
-    "title": "Copyrights: Legal Assistant's Role",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
+    "img": "/decks/mt-day2/73.webp",
+    "title": "MDL Process: Benefits of MDL",
+    "section": "Multi District Litigation",
     "text": [
-     "Copyrights - Legal assistant's role: assist with applications via the U.S. Copyright Office (copyright.gov); help document date of creation and authorship; maintain internal copyright registration records."
+     "Process. Benefits of MDL: reduces the burden on courts by preventing duplicate trials; decreases litigation costs for both plaintiffs and defendants; promotes faster resolutions to complex cases."
     ],
-    "from": "Business Law Training · Day 2, slide 73",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Copyrights - Legal assistant's role: assist with applications via the U.S. Copyright Office (copyright.gov); help document date of creation and authorship; maintain internal copyright registration records."
+    "from": "Mass Tort Training · Day 2, slide 73",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Multi District Litigation: Process. Benefits of MDL: reduces the burden on courts by preventing duplicate trials; decreases litigation costs for both plaintiffs and defendants; promotes faster resolutions to complex cases."
    },
    {
     "n": 74,
-    "img": "/decks/bl-day2/74.webp",
-    "title": "Patents: What They Protect",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
+    "img": "/decks/mt-day2/74.webp",
+    "title": "MDL Process: Challenges",
+    "section": "Multi District Litigation",
     "text": [
-     "Patents - What it protects: inventions and processes that are novel, useful, and non-obvious."
+     "Process. Challenges: individual case differences may not be fully addressed, potentially leading to inequities among plaintiffs; decisions made in MDL can significantly influence related cases, leading to concerns about fairness; the complexity of managing large volumes of information and coordinating multiple cases can be challenging for judges and legal teams."
     ],
-    "from": "Business Law Training · Day 2, slide 74",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Patents - What it protects: inventions and processes that are novel, useful, and non-obvious."
+    "from": "Mass Tort Training · Day 2, slide 74",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Multi District Litigation: Process. Challenges: individual case differences may not be fully addressed, potentially leading to inequities among plaintiffs; decisions made in MDL can significantly influence related cases, leading to concerns about fairness; the complexity of managing large volumes of information and coordinating multiple cases can be challenging for judges and legal teams."
    },
    {
     "n": 75,
-    "img": "/decks/bl-day2/75.webp",
-    "title": "Patents: Example and Types",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
+    "img": "/decks/mt-day2/75.webp",
+    "title": "Conclusion: Multi-District Litigation",
+    "section": "Multi District Litigation",
     "text": [
-     "Patents - Example: a new type of phone screen or a pharmaceutical formula. Types: Utility patents - for inventions or processes (20-year term); Design patents - for ornamental designs (15-year term); Plant patents - for new plant varieties. Legal basis: Title 35 of the U.S. Code, administered by the USPTO."
+     "Conclusion. Multi-District Litigation is an essential tool in the U.S. legal system for managing complex cases involving multiple plaintiffs and defendants. By centralizing similar cases, MDL aims to enhance efficiency, consistency, and resource management while navigating the intricacies of complex litigation. It serves as a vital mechanism for resolving mass torts and class actions in a streamlined manner."
     ],
-    "from": "Business Law Training · Day 2, slide 75",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Patents - Example: a new type of phone screen or a pharmaceutical formula. Types: Utility patents - for inventions or processes (20-year term); Design patents - for ornamental designs (15-year term); Plant patents - for new plant varieties. Legal basis: Title 35 of the U.S. Code, administered by the USPTO."
-   },
-   {
-    "n": 76,
-    "img": "/decks/bl-day2/76.webp",
-    "title": "Patents: Legal Assistant's Role",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
-    "text": [
-     "Patents - Legal assistant's role (under attorney supervision): track filing deadlines and maintenance fees; coordinate inventor declarations and technical documents; assist in compiling application support documents. Note: only registered patent attorneys/agents can prepare and prosecute patent applications; legal assistants provide administrative support only."
-    ],
-    "from": "Business Law Training · Day 2, slide 76",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Patents - Legal assistant's role (under attorney supervision): track filing deadlines and maintenance fees; coordinate inventor declarations and technical documents; assist in compiling application support documents. Note: only registered patent attorneys/agents can prepare and prosecute patent applications; legal assistants provide administrative support only."
-   },
-   {
-    "n": 77,
-    "img": "/decks/bl-day2/77.webp",
-    "title": "Trade Secrets: What They Protect",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
-    "text": [
-     "Trade Secrets - What it protects: confidential business information that gives a competitive advantage."
-    ],
-    "from": "Business Law Training · Day 2, slide 77",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Trade Secrets - What it protects: confidential business information that gives a competitive advantage."
-   },
-   {
-    "n": 78,
-    "img": "/decks/bl-day2/78.webp",
-    "title": "Trade Secrets: Example and Legal Basis",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
-    "text": [
-     "Trade Secrets - Example: Coca-Cola's formula, client lists, pricing models, source code, etc. Legal basis: state laws (e.g., Uniform Trade Secrets Act - UTSA) and the federal Defend Trade Secrets Act (DTSA). No registration required: protection depends on how well the secret is kept."
-    ],
-    "from": "Business Law Training · Day 2, slide 78",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Trade Secrets - Example: Coca-Cola's formula, client lists, pricing models, source code, etc. Legal basis: state laws (e.g., Uniform Trade Secrets Act - UTSA) and the federal Defend Trade Secrets Act (DTSA). No registration required: protection depends on how well the secret is kept."
-   },
-   {
-    "n": 79,
-    "img": "/decks/bl-day2/79.webp",
-    "title": "Trade Secrets: Legal Assistant's Role",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
-    "text": [
-     "Trade Secrets - Legal assistant's role: ensure confidentiality agreements (NDAs) are properly executed and stored; label and track restricted documents (e.g., 'CONFIDENTIAL'); support document security policies and employee exit checklists."
-    ],
-    "from": "Business Law Training · Day 2, slide 79",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Trade Secrets - Legal assistant's role: ensure confidentiality agreements (NDAs) are properly executed and stored; label and track restricted documents (e.g., 'CONFIDENTIAL'); support document security policies and employee exit checklists."
-   },
-   {
-    "n": 80,
-    "img": "/decks/bl-day2/80.webp",
-    "title": "IP Comparison Table",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
-    "text": [
-     "Comparison table (IP Type; Protects; Requires Registration?; Lifespan; Federal Agency). Trademark: brand identifiers (logos, names, etc.); no, but recommended; indefinite (with renewal); USPTO. Copyright: creative works; no, but recommended; life of author + 70 years; U.S. Copyright Office. Patent: inventions, processes; yes (mandatory); 15-20 years; USPTO. Trade Secret: confidential business information; no; as long as kept secret; none (protected by law)."
-    ],
-    "from": "Business Law Training · Day 2, slide 80",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Comparison table (IP Type; Protects; Requires Registration?; Lifespan; Federal Agency). Trademark: brand identifiers (logos, names, etc.); no, but recommended; indefinite (with renewal); USPTO. Copyright: creative works; no, but recommended; life of author + 70 years; U.S. Copyright Office. Patent: inventions, processes; yes (mandatory); 15-20 years; USPTO. Trade Secret: confidential business information; no; as long as kept secret; none (protected by law)."
-   },
-   {
-    "n": 81,
-    "img": "/decks/bl-day2/81.webp",
-    "title": "IP: Best Practices for Legal Assistants",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
-    "text": [
-     "Best Practices for Legal Assistants: use standardized IP intake forms to document client assets; track filing and renewal deadlines on a compliance calendar; file all registration documents (and correspondence) in a secure IP folder; label and monitor confidential files and NDAs; alert supervising attorneys to possible infringement risks or missed filings."
-    ],
-    "from": "Business Law Training · Day 2, slide 81",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Best Practices for Legal Assistants: use standardized IP intake forms to document client assets; track filing and renewal deadlines on a compliance calendar; file all registration documents (and correspondence) in a secure IP folder; label and monitor confidential files and NDAs; alert supervising attorneys to possible infringement risks or missed filings."
-   },
-   {
-    "n": 82,
-    "img": "/decks/bl-day2/82.webp",
-    "title": "IP: Quick Checklist",
-    "section": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets",
-    "text": [
-     "Quick Checklist: can identify the 4 main types of IP and their key features; knows where and how to initiate trademark/copyright applications; understands what cannot be patented or protected (e.g., generic terms); tracks trade secret safeguards in place at the client's business; uses a centralized IP log or portfolio tracking system."
-    ],
-    "from": "Business Law Training · Day 2, slide 82",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Introduction to Trademarks, Copyrights, Patents and Trade Secrets: Quick Checklist: can identify the 4 main types of IP and their key features; knows where and how to initiate trademark/copyright applications; understands what cannot be patented or protected (e.g., generic terms); tracks trade secret safeguards in place at the client's business; uses a centralized IP log or portfolio tracking system."
-   },
-   {
-    "n": 83,
-    "img": "/decks/bl-day2/83.webp",
-    "title": "Trademark Filing Procedures and Name Protection Methods",
-    "section": "Trademark Filing Procedures and Name Protection Methods",
-    "text": [
-     "Trademark Filing Procedures and Name Protection Methods. A trademark protects a business's brand identity, including names, logos, slogans, and other marks that distinguish goods or services in the marketplace. Legal assistants are often involved in the initial stages of trademark clearance and filing, as well as monitoring protection strategies for business names at the state and federal levels. (Shown beside an image of a red 'TM' symbol bound in chains.)"
-    ],
-    "from": "Business Law Training · Day 2, slide 83",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods. A trademark protects a business's brand identity, including names, logos, slogans, and other marks that distinguish goods or services in the marketplace. Legal assistants are often involved in the initial stages of trademark clearance and filing, as well as monitoring protection strategies for business names at the state and federal levels. (Shown beside an image of a red 'TM' symbol bound in chains.)"
-   },
-   {
-    "n": 84,
-    "img": "/decks/bl-day2/84.webp",
-    "title": "What Is a Trademark?",
-    "section": "Trademark Filing Procedures and Name Protection Methods",
-    "text": [
-     "A Trademark is a word, phrase, symbol, or design that identifies and distinguishes the source of goods or services. Service marks are the same as trademarks but apply to services rather than products. Legal protection helps prevent confusion in the marketplace and unauthorized use by others."
-    ],
-    "from": "Business Law Training · Day 2, slide 84",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: A Trademark is a word, phrase, symbol, or design that identifies and distinguishes the source of goods or services. Service marks are the same as trademarks but apply to services rather than products. Legal protection helps prevent confusion in the marketplace and unauthorized use by others."
-   },
-   {
-    "n": 85,
-    "img": "/decks/bl-day2/85.webp",
-    "title": "Name Protection: State-Level Name Reservation & Registration",
-    "section": "Trademark Filing Procedures and Name Protection Methods",
-    "text": [
-     "Name Protection Methods (Before Trademark Filing) - State-Level Name Reservation & Registration. During entity formation, a business name is typically checked against the state's corporate records. Legal assistants should: search the Secretary of State database for name availability; file Name Reservation Requests if allowed (some states offer 60-120 days of hold); ensure no conflicts with other business names or assumed/fictitious names (DBAs)."
-    ],
-    "from": "Business Law Training · Day 2, slide 85",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: Name Protection Methods (Before Trademark Filing) - State-Level Name Reservation & Registration. During entity formation, a business name is typically checked against the state's corporate records. Legal assistants should: search the Secretary of State database for name availability; file Name Reservation Requests if allowed (some states offer 60-120 days of hold); ensure no conflicts with other business names or assumed/fictitious names (DBAs)."
-   },
-   {
-    "n": 86,
-    "img": "/decks/bl-day2/86.webp",
-    "title": "Name Protection: Preliminary Trademark Search",
-    "section": "Trademark Filing Procedures and Name Protection Methods",
-    "text": [
-     "Preliminary Trademark Search. Before filing a federal application: use the USPTO's TESS (Trademark Electronic Search System) to look for existing registered marks; check common law use via domain name searches, social media, and online presence; use state trademark databases (if applicable)."
-    ],
-    "from": "Business Law Training · Day 2, slide 86",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: Preliminary Trademark Search. Before filing a federal application: use the USPTO's TESS (Trademark Electronic Search System) to look for existing registered marks; check common law use via domain name searches, social media, and online presence; use state trademark databases (if applicable)."
-   },
-   {
-    "n": 87,
-    "img": "/decks/bl-day2/87.webp",
-    "title": "Name Protection: Filing State Trademarks (Optional)",
-    "section": "Trademark Filing Procedures and Name Protection Methods",
-    "text": [
-     "Filing State Trademarks (Optional). Some businesses file trademarks at the state level for protection within their state of operation. Usually filed with the Secretary of State or State Department of Commerce. Legal assistants may: prepare and file application forms; submit specimens showing actual use; track expiration (state trademarks typically last 5-10 years)."
-    ],
-    "from": "Business Law Training · Day 2, slide 87",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: Filing State Trademarks (Optional). Some businesses file trademarks at the state level for protection within their state of operation. Usually filed with the Secretary of State or State Department of Commerce. Legal assistants may: prepare and file application forms; submit specimens showing actual use; track expiration (state trademarks typically last 5-10 years)."
-   },
-   {
-    "n": 88,
-    "img": "/decks/bl-day2/88.webp",
-    "title": "Federal Trademark Filing Procedures (USPTO)",
-    "section": "Trademark Filing Procedures and Name Protection Methods",
-    "text": [
-     "Federal Trademark Filing Procedures (USPTO) - table of steps. 1. Clearance Search: conduct a USPTO TESS search to ensure the mark isn't already registered. 2. Identify Basis: choose either Use in Commerce (1(a)) or Intent to Use (1(b)). 3. Select the Mark Format: word mark, stylized/design, or sound mark. 4. Classify Goods/Services: identify the correct Nice Class (e.g., Class 25 for clothing, Class 35 for business consulting). 5. Prepare Application: include owner info, mark details, class of goods/services, specimens (if 1(a)). 6. Submit via TEAS: file online through TEAS Standard or TEAS Plus on www.uspto.gov. 7. Pay Filing Fee: $250-$350 per class, depending on form used. 8. Monitor Application: watch for Office Actions, publication in the Official Gazette, and final registration. 9. Statement of Use (if 1(b)): file once the mark is used in commerce."
-    ],
-    "from": "Business Law Training · Day 2, slide 88",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: Federal Trademark Filing Procedures (USPTO) - table of steps. 1. Clearance Search: conduct a USPTO TESS search to ensure the mark isn't already registered. 2. Identify Basis: choose either Use in Commerce (1(a)) or Intent to Use (1(b)). 3. Select the Mark Format: word mark, stylized/design, or sound mark. 4. Classify Goods/Services: identify the correct Nice Class (e.g., Class 25 for clothing, Class 35 for business consulting). 5. Prepare Application: include owner info, mark details, class of goods/services, specimens (if 1(a)). 6. Submit via TEAS: file online through TEAS Standard or TEAS Plus on www.uspto.gov. 7. Pay Filing Fee: $250-$350 per class, depending on form used. 8. Monitor Application: watch for Office Actions, publication in the Official Gazette, and final registration. 9. Statement of Use (if 1(b)): file once the mark is used in commerce."
-   },
-   {
-    "n": 89,
-    "img": "/decks/bl-day2/89.webp",
-    "title": "Maintaining and Enforcing Trademark Rights",
-    "section": "Trademark Filing Procedures and Name Protection Methods",
-    "text": [
-     "Maintaining and Enforcing Trademark Rights - Ongoing maintenance requirements: Section 8 Declaration (between years 5-6); Section 9 Renewal (every 10 years); Section 15 Declaration (optional, to claim incontestability)."
-    ],
-    "from": "Business Law Training · Day 2, slide 89",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: Maintaining and Enforcing Trademark Rights - Ongoing maintenance requirements: Section 8 Declaration (between years 5-6); Section 9 Renewal (every 10 years); Section 15 Declaration (optional, to claim incontestability)."
-   },
-   {
-    "n": 90,
-    "img": "/decks/bl-day2/90.webp",
-    "title": "Trademark Maintenance: Legal Assistants Should",
-    "section": "Trademark Filing Procedures and Name Protection Methods",
-    "text": [
-     "Legal assistants should: track filing and renewal deadlines in a compliance calendar; ensure that continued use of the mark is documented; maintain the client's trademark portfolio in an organized digital folder."
-    ],
-    "from": "Business Law Training · Day 2, slide 90",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: Legal assistants should: track filing and renewal deadlines in a compliance calendar; ensure that continued use of the mark is documented; maintain the client's trademark portfolio in an organized digital folder."
-   },
-   {
-    "n": 91,
-    "img": "/decks/bl-day2/91.webp",
-    "title": "Monitoring for Infringement",
-    "section": "Trademark Filing Procedures and Name Protection Methods",
-    "text": [
-     "Monitoring for Infringement. Legal assistants may assist by: setting Google Alerts for competing brand names; monitoring new USPTO filings for similar marks; flagging client misuse (e.g., inconsistent use or missing TM/(R) symbols)."
-    ],
-    "from": "Business Law Training · Day 2, slide 91",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: Monitoring for Infringement. Legal assistants may assist by: setting Google Alerts for competing brand names; monitoring new USPTO filings for similar marks; flagging client misuse (e.g., inconsistent use or missing TM/(R) symbols)."
-   },
-   {
-    "n": 92,
-    "img": "/decks/bl-day2/92.webp",
-    "title": "Trademark Symbols",
-    "section": "Trademark Filing Procedures and Name Protection Methods",
-    "text": [
-     "Trademark Symbols: TM - for unregistered trademarks; SM - for unregistered service marks; (R) - only after federal registration is granted by the USPTO."
-    ],
-    "from": "Business Law Training · Day 2, slide 92",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: Trademark Symbols: TM - for unregistered trademarks; SM - for unregistered service marks; (R) - only after federal registration is granted by the USPTO."
-   },
-   {
-    "n": 93,
-    "img": "/decks/bl-day2/93.webp",
-    "title": "Legal Assistant Checklist: Trademark Filing Support",
-    "section": "Trademark Filing Procedures and Name Protection Methods",
-    "text": [
-     "Legal Assistant Checklist - Trademark Filing Support: conduct TESS search; confirm proper class of goods/services; gather required specimens (if filing under use); draft TEAS application for attorney review; submit application and track USPTO status updates; calendar post-filing maintenance deadlines (Sections 8/9/15); monitor for potential infringement or brand misuse."
-    ],
-    "from": "Business Law Training · Day 2, slide 93",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: Legal Assistant Checklist - Trademark Filing Support: conduct TESS search; confirm proper class of goods/services; gather required specimens (if filing under use); draft TEAS application for attorney review; submit application and track USPTO status updates; calendar post-filing maintenance deadlines (Sections 8/9/15); monitor for potential infringement or brand misuse."
-   },
-   {
-    "n": 94,
-    "img": "/decks/bl-day2/94.webp",
-    "title": "Example Scenario: GlowPure",
-    "section": "Trademark Filing Procedures and Name Protection Methods",
-    "text": [
-     "Example Scenario: a client launches a new skincare brand, 'GlowPure.' Legal assistant's role: search TESS for 'GlowPure' conflicts; prepare intent-to-use TEAS application; collect label images as specimens; track for Office Action response; log Section 8 deadline after registration."
-    ],
-    "from": "Business Law Training · Day 2, slide 94",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Trademark Filing Procedures and Name Protection Methods: Example Scenario: a client launches a new skincare brand, 'GlowPure.' Legal assistant's role: search TESS for 'GlowPure' conflicts; prepare intent-to-use TEAS application; collect label images as specimens; track for Office Action response; log Section 8 deadline after registration."
-   },
-   {
-    "n": 95,
-    "img": "/decks/bl-day2/95.webp",
-    "title": "Notarization and Apostille Procedures: Overview",
-    "section": "Notarization and Apostille Procedures for Business Clients",
-    "text": [
-     "Notarization and Apostille Procedures for Business Clients - Overview. Notarization and apostilles are crucial for validating documents used in both domestic and international business transactions. Legal assistants often coordinate these processes, ensuring that documents like powers of attorney, board resolutions, and certifications meet legal requirements for acceptance by third parties or foreign governments. (Shown beside a photo of a smiling business team.)"
-    ],
-    "from": "Business Law Training · Day 2, slide 95",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Notarization and Apostille Procedures for Business Clients: Notarization and Apostille Procedures for Business Clients - Overview. Notarization and apostilles are crucial for validating documents used in both domestic and international business transactions. Legal assistants often coordinate these processes, ensuring that documents like powers of attorney, board resolutions, and certifications meet legal requirements for acceptance by third parties or foreign governments. (Shown beside a photo of a smiling business team.)"
-   },
-   {
-    "n": 96,
-    "img": "/decks/bl-day2/96.webp",
-    "title": "Notarization: Purpose and Role",
-    "section": "Notarization and Apostille Procedures for Business Clients",
-    "text": [
-     "Notarization - Purpose and Role. What is notarization? Notarization is the official fraud-deterrent process performed by a state-commissioned Notary Public to certify the identity of the signer, willingness, and awareness of document contents."
-    ],
-    "from": "Business Law Training · Day 2, slide 96",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Notarization and Apostille Procedures for Business Clients: Notarization - Purpose and Role. What is notarization? Notarization is the official fraud-deterrent process performed by a state-commissioned Notary Public to certify the identity of the signer, willingness, and awareness of document contents."
-   },
-   {
-    "n": 97,
-    "img": "/decks/bl-day2/97.webp",
-    "title": "Common Business Documents Requiring Notarization",
-    "section": "Notarization and Apostille Procedures for Business Clients",
-    "text": [
-     "Common business documents requiring notarization: Articles of Incorporation/Organization (if required by banks or foreign jurisdictions); Operating Agreements; Board Resolutions; Powers of Attorney; Affidavits or sworn statements; Corporate authorization forms; Commercial lease or real estate documents."
-    ],
-    "from": "Business Law Training · Day 2, slide 97",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Notarization and Apostille Procedures for Business Clients: Common business documents requiring notarization: Articles of Incorporation/Organization (if required by banks or foreign jurisdictions); Operating Agreements; Board Resolutions; Powers of Attorney; Affidavits or sworn statements; Corporate authorization forms; Commercial lease or real estate documents."
-   },
-   {
-    "n": 98,
-    "img": "/decks/bl-day2/98.webp",
-    "title": "Notarization: Legal Assistant Tasks",
-    "section": "Notarization and Apostille Procedures for Business Clients",
-    "text": [
-     "Legal assistant tasks: schedule and prepare documents for in-office or remote notarization; verify that documents are complete before notary review (no blanks!); ensure the signer presents valid ID; log notarized documents in the firm's document register; scan and save notarized copies in the client's file."
-    ],
-    "from": "Business Law Training · Day 2, slide 98",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Notarization and Apostille Procedures for Business Clients: Legal assistant tasks: schedule and prepare documents for in-office or remote notarization; verify that documents are complete before notary review (no blanks!); ensure the signer presents valid ID; log notarized documents in the firm's document register; scan and save notarized copies in the client's file."
-   },
-   {
-    "n": 99,
-    "img": "/decks/bl-day2/99.webp",
-    "title": "Apostille: What, When, and Why",
-    "section": "Notarization and Apostille Procedures for Business Clients",
-    "text": [
-     "Apostille - What, When, and Why (slide header reads 'Public Records Search - Workflow & Guidelines'). An Apostille is a form of authentication issued by the Secretary of State for documents to be recognized in countries that are part of the Hague Apostille Convention (1961). It certifies that the notary's commission or public official's signature is valid."
-    ],
-    "from": "Business Law Training · Day 2, slide 99",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Notarization and Apostille Procedures for Business Clients: Apostille - What, When, and Why (slide header reads 'Public Records Search - Workflow & Guidelines'). An Apostille is a form of authentication issued by the Secretary of State for documents to be recognized in countries that are part of the Hague Apostille Convention (1961). It certifies that the notary's commission or public official's signature is valid."
-   },
-   {
-    "n": 100,
-    "img": "/decks/bl-day2/100.webp",
-    "title": "When Business Clients Need Apostilles",
-    "section": "Notarization and Apostille Procedures for Business Clients",
-    "text": [
-     "When business clients need apostilles: opening bank accounts abroad; setting up foreign branches/subsidiaries; appointing representatives internationally; executing cross-border agreements; assigning IP rights internationally."
-    ],
-    "from": "Business Law Training · Day 2, slide 100",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Notarization and Apostille Procedures for Business Clients: When business clients need apostilles: opening bank accounts abroad; setting up foreign branches/subsidiaries; appointing representatives internationally; executing cross-border agreements; assigning IP rights internationally."
-   },
-   {
-    "n": 101,
-    "img": "/decks/bl-day2/101.webp",
-    "title": "Apostille vs. Legalization",
-    "section": "Notarization and Apostille Procedures for Business Clients",
-    "text": [
-     "Apostille vs. Legalization (table). Used in: apostille - Hague Convention countries; legalization - non-Hague countries (e.g., UAE, China). Issued by: apostille - U.S. Secretary of State or local state authority; legalization - multi-step: Secretary of State, then U.S. Dept. of State, then foreign embassy. Timeframe: apostille - usually 1-3 business days; legalization - may take 2-4 weeks or longer. Example: apostille of a Delaware Certificate of Good Standing for use in France; legalization of a POA for use in Saudi Arabia."
-    ],
-    "from": "Business Law Training · Day 2, slide 101",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Notarization and Apostille Procedures for Business Clients: Apostille vs. Legalization (table). Used in: apostille - Hague Convention countries; legalization - non-Hague countries (e.g., UAE, China). Issued by: apostille - U.S. Secretary of State or local state authority; legalization - multi-step: Secretary of State, then U.S. Dept. of State, then foreign embassy. Timeframe: apostille - usually 1-3 business days; legalization - may take 2-4 weeks or longer. Example: apostille of a Delaware Certificate of Good Standing for use in France; legalization of a POA for use in Saudi Arabia."
-   },
-   {
-    "n": 102,
-    "img": "/decks/bl-day2/102.webp",
-    "title": "Legal Assistant Quick Checklist: Apostille",
-    "section": "Notarization and Apostille Procedures for Business Clients",
-    "text": [
-     "Legal Assistant Quick Checklist (task / check box): confirm notarization requirements and ID validity for signer; schedule appointment with in-house or external notary; complete Apostille Request Form for the correct state; verify document is eligible for apostille/legalization; submit documents and track return status; file final authenticated document in client's folder."
-    ],
-    "from": "Business Law Training · Day 2, slide 102",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Notarization and Apostille Procedures for Business Clients: Legal Assistant Quick Checklist (task / check box): confirm notarization requirements and ID validity for signer; schedule appointment with in-house or external notary; complete Apostille Request Form for the correct state; verify document is eligible for apostille/legalization; submit documents and track return status; file final authenticated document in client's folder."
-   },
-   {
-    "n": 103,
-    "img": "/decks/bl-day2/103.webp",
-    "title": "Notarized or Apostilled Documents for Business Entities",
-    "section": "Notarization and Apostille Procedures for Business Clients",
-    "text": [
-     "Notarization and Apostille Procedures for Business Clients. Business entities require notarized or apostilled documents for transactions, agent authorization, and international compliance. Legal assistants coordinate these processes, ensuring documents are valid, properly executed, and accepted both domestically and internationally."
-    ],
-    "from": "Business Law Training · Day 2, slide 103",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Notarization and Apostille Procedures for Business Clients: Notarization and Apostille Procedures for Business Clients. Business entities require notarized or apostilled documents for transactions, agent authorization, and international compliance. Legal assistants coordinate these processes, ensuring documents are valid, properly executed, and accepted both domestically and internationally."
-   },
-   {
-    "n": 104,
-    "img": "/decks/bl-day2/104.webp",
-    "title": "Notarization: Purpose and Process",
-    "section": "Notarization and Apostille Procedures for Business Clients",
-    "text": [
-     "Notarization: Purpose and Process. Notarization is the official act of a commissioned Notary Public who: verifies the identity of a signer; confirms the signer's willingness and awareness; applies a notarial certificate, stamp, and signature."
-    ],
-    "from": "Business Law Training · Day 2, slide 104",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Notarization and Apostille Procedures for Business Clients: Notarization: Purpose and Process. Notarization is the official act of a commissioned Notary Public who: verifies the identity of a signer; confirms the signer's willingness and awareness; applies a notarial certificate, stamp, and signature."
-   },
-   {
-    "n": 105,
-    "img": "/decks/bl-day2/105.webp",
-    "title": "Notarization: Common Business Documents",
-    "section": "Notarization and Apostille Procedures for Business Clients",
-    "text": [
-     "Notarization: Purpose and Process - common business documents requiring notarization: Operating Agreements; Articles of Incorporation (for foreign filings); Corporate Resolutions or Consents; Powers of Attorney (especially for real estate or international deals); Affidavits and certifications; Bank authorization letters."
-    ],
-    "from": "Business Law Training · Day 2, slide 105",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Notarization and Apostille Procedures for Business Clients: Notarization: Purpose and Process - common business documents requiring notarization: Operating Agreements; Articles of Incorporation (for foreign filings); Corporate Resolutions or Consents; Powers of Attorney (especially for real estate or international deals); Affidavits and certifications; Bank authorization letters."
-   },
-   {
-    "n": 106,
-    "img": "/decks/bl-day2/106.webp",
-    "title": "Due Diligence Checklist (Summary Table)",
-    "section": "Due Diligence and Close",
-    "text": [
-     "Due Diligence - Primary Techniques. Due diligence checklist (summary table: Area / Key Focus). Corporate Documents: incorporation papers, governance, structure. Contracts: material terms, liabilities, enforceability. Financials: statements, debt, taxes, contingent liabilities. Operations: supply chain, IT, production, business continuity. Market & Commercial: competitors, customer terms, revenue streams. HR & Management: contracts, benefits, cultural alignment. IP & Data: asset ownership, software, privacy, breaches. Legal Compliance: permits, licenses, regulations, litigation. Third Parties: KYB/KYC, vendor/customer stability and compliance. Cybersecurity: systems, policies, breach history, covenants. Technology Tools: AI scanning, workflow automation. Ongoing Monitoring: risk-based updates, alerts, EDD (enhanced due diligence) for high-risk entities."
-    ],
-    "from": "Business Law Training · Day 2, slide 106",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Due Diligence and Close: Due Diligence - Primary Techniques. Due diligence checklist (summary table: Area / Key Focus). Corporate Documents: incorporation papers, governance, structure. Contracts: material terms, liabilities, enforceability. Financials: statements, debt, taxes, contingent liabilities. Operations: supply chain, IT, production, business continuity. Market & Commercial: competitors, customer terms, revenue streams. HR & Management: contracts, benefits, cultural alignment. IP & Data: asset ownership, software, privacy, breaches. Legal Compliance: permits, licenses, regulations, litigation. Third Parties: KYB/KYC, vendor/customer stability and compliance. Cybersecurity: systems, policies, breach history, covenants. Technology Tools: AI scanning, workflow automation. Ongoing Monitoring: risk-based updates, alerts, EDD (enhanced due diligence) for high-risk entities."
-   },
-   {
-    "n": 107,
-    "img": "/decks/bl-day2/107.webp",
-    "title": "Due Diligence: Takeaway",
-    "section": "Due Diligence and Close",
-    "text": [
-     "Due Diligence - Primary Techniques. Takeaway: effective due diligence adopts a multi-disciplinary, risk-based, and continuous approach, combining manual legal/financial reviews with operational assessments, management evaluation, cybersecurity checks, and third-party monitoring. Technology like AI-driven due diligence platforms and ongoing surveillance tools are increasingly indispensable to manage scale and dynamic risk."
-    ],
-    "from": "Business Law Training · Day 2, slide 107",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Due Diligence and Close: Due Diligence - Primary Techniques. Takeaway: effective due diligence adopts a multi-disciplinary, risk-based, and continuous approach, combining manual legal/financial reviews with operational assessments, management evaluation, cybersecurity checks, and third-party monitoring. Technology like AI-driven due diligence platforms and ongoing surveillance tools are increasingly indispensable to manage scale and dynamic risk."
-   },
-   {
-    "n": 108,
-    "img": "/decks/bl-day2/108.webp",
-    "title": "Thank You!",
-    "section": "Due Diligence and Close",
-    "text": [
-     "Closing slide: 'Thank You!' with a scales-of-justice icon over a photo of a team stacking their hands together."
-    ],
-    "from": "Business Law Training · Day 2, slide 108",
-    "handout": "/handouts/bl-day2.pdf",
-    "notes": "Due Diligence and Close: Closing slide: 'Thank You!' with a scales-of-justice icon over a photo of a team stacking their hands together."
+    "from": "Mass Tort Training · Day 2, slide 75",
+    "handout": "/handouts/mt-day2.pdf",
+    "notes": "Multi District Litigation: Conclusion. Multi-District Litigation is an essential tool in the U.S. legal system for managing complex cases involving multiple plaintiffs and defendants. By centralizing similar cases, MDL aims to enhance efficiency, consistency, and resource management while navigating the intricacies of complex litigation. It serves as a vital mechanism for resolving mass torts and class actions in a streamlined manner."
    }
   ]
  },
- "bl-day3": {
-  "title": "Business Law Training · Day 3",
+ "mt-day3": {
+  "title": "Mass Tort Training · Day 3",
   "slides": [
    {
     "n": 1,
-    "img": "/decks/bl-day3/01.webp",
-    "title": "Business Law Training - Day 3",
+    "img": "/decks/mt-day3/01.webp",
+    "title": "Legal Support Help",
     "section": "Overview",
     "text": [
-     "Title slide: 'Business Law Training, Day 3' with the Legal Support Help logo, beside a photo of two businesspeople shaking hands across a desk with the scales of justice, a gavel and stacked law books."
+     "Opening slide: the Legal Support Help (LSH) logo over a faded photo of a team working around a table with laptops and tablets."
     ],
-    "from": "Business Law Training · Day 3, slide 1",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Welcome to Day 3 of the Business Law training: Contracts, Transactions & Bankruptcy. Contract and bankruptcy support for business law legal assistants: redlining and summarizing commercial contracts, execution procedures and e-signature platforms and law (E-SIGN and UETA), business bankruptcy under Chapters 7, 11 (including Subchapter V) and 13, supporting 341 meetings and managing creditor communications, reviewing and tracking NDAs, service agreements and vendor contracts, and drafting business demand letters."
+    "from": "Mass Tort Training · Day 3, slide 1",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Welcome to Day 3 of the Mass Tort training: Mass Tort Case Structure, Progression and Court Proceedings. How a mass tort moves from start to finish: the statute of limitations, the discovery rule, tolling and repose; the seven stages from intake, evaluation and filing through discovery, bellwether trials, settlement and distribution; how cases progress and how long they take; and the court proceedings, from filing, venue and MDL consolidation to pleadings, pretrial motions, trials, appeals and final resolution."
    },
    {
     "n": 2,
-    "img": "/decks/bl-day3/02.webp",
-    "title": "Objective",
+    "img": "/decks/mt-day3/02.webp",
+    "title": "Mass Tort Training - Day 3",
     "section": "Overview",
     "text": [
-     "Objective: To develop familiarity with drafting governance documents, maintaining corporate records, tracking compliance requirements, and assisting with intellectual property filings and notarization/apostille procedures for business clients. (Shown beside a Lady Justice statue, a gavel and a laptop.)"
+     "Title slide: 'Mass Tort, Training Day 3' under the Legal Support Help logo, over the same photo of a team working at a shared table."
     ],
-    "from": "Business Law Training · Day 3, slide 2",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Overview: Objective: To develop familiarity with drafting governance documents, maintaining corporate records, tracking compliance requirements, and assisting with intellectual property filings and notarization/apostille procedures for business clients. (Shown beside a Lady Justice statue, a gavel and a laptop.)"
+    "from": "Mass Tort Training · Day 3, slide 2",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Overview: Title slide: 'Mass Tort, Training Day 3' under the Legal Support Help logo, over the same photo of a team working at a shared table."
    },
    {
     "n": 3,
-    "img": "/decks/bl-day3/03.webp",
-    "title": "Table of Contents",
+    "img": "/decks/mt-day3/03.webp",
+    "title": "Course Outline",
     "section": "Overview",
     "text": [
-     "Table of Contents. Contracts, Transactions & Bankruptcy; Review and Management of NDAs, Service Agreements, Vendor Contracts. Topics: Redlining and Summarizing Commercial Contracts; Execution Procedures and E-signature platform overview; Bankruptcy, Overview of Chapter 7, 11, and 13 Bankruptcy as applied to Business Clients; Supporting 341 meetings and Managing communications with Creditors; Review and Management of NDAs, Service Agreements, Vendor Contracts; Drafting Business Demand Letters."
+     "Course Outline: Case Structure; Progression; Court Proceedings."
     ],
-    "from": "Business Law Training · Day 3, slide 3",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Overview: Table of Contents. Contracts, Transactions & Bankruptcy; Review and Management of NDAs, Service Agreements, Vendor Contracts. Topics: Redlining and Summarizing Commercial Contracts; Execution Procedures and E-signature platform overview; Bankruptcy, Overview of Chapter 7, 11, and 13 Bankruptcy as applied to Business Clients; Supporting 341 meetings and Managing communications with Creditors; Review and Management of NDAs, Service Agreements, Vendor Contracts; Drafting Business Demand Letters."
+    "from": "Mass Tort Training · Day 3, slide 3",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Overview: Course Outline: Case Structure; Progression; Court Proceedings."
    },
    {
     "n": 4,
-    "img": "/decks/bl-day3/04.webp",
-    "title": "Redlining and Summarizing Commercial Contracts: What Is Redlining?",
-    "section": "Redlining and Summarizing Commercial Contracts",
+    "img": "/decks/mt-day3/04.webp",
+    "title": "Section Divider: The Process",
+    "section": "The Process: Mass Torts and the Statute of Limitations",
     "text": [
-     "Redlining and Summarizing Commercial Contracts. (Banner label: 'Key provisions in an LLC operating agreement generally include:'.) What is redlining? Redlining is the process of marking up a contract to show additions, deletions, or changes. This helps parties track revisions during negotiations."
+     "Section divider: 'The Process' (shown with a fist breaking through a wall)."
     ],
-    "from": "Business Law Training · Day 3, slide 4",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Redlining and Summarizing Commercial Contracts. (Banner label: 'Key provisions in an LLC operating agreement generally include:'.) What is redlining? Redlining is the process of marking up a contract to show additions, deletions, or changes. This helps parties track revisions during negotiations."
+    "from": "Mass Tort Training · Day 3, slide 4",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "The Process: Mass Torts and the Statute of Limitations: Section divider: 'The Process' (shown with a fist breaking through a wall)."
    },
    {
     "n": 5,
-    "img": "/decks/bl-day3/05.webp",
-    "title": "Redlining and Summarizing Commercial Contracts: Common Tools",
-    "section": "Redlining and Summarizing Commercial Contracts",
+    "img": "/decks/mt-day3/05.webp",
+    "title": "Mass Tort: What These Cases Are",
+    "section": "The Process: Mass Torts and the Statute of Limitations",
     "text": [
-     "Common tools: Microsoft Word's 'Track Changes,' Adobe Acrobat (for PDFs), or Contract Management Platforms like DocuSign CLM, Ironclad, or ContractSafe."
+     "Mass Tort: Mass tort cases arise from issues affecting large groups, like defective drugs or harmful products, often involving major corporations as defendants. These cases can gain significant media attention."
     ],
-    "from": "Business Law Training · Day 3, slide 5",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Common tools: Microsoft Word's 'Track Changes,' Adobe Acrobat (for PDFs), or Contract Management Platforms like DocuSign CLM, Ironclad, or ContractSafe."
+    "from": "Mass Tort Training · Day 3, slide 5",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "The Process: Mass Torts and the Statute of Limitations: Mass Tort: Mass tort cases arise from issues affecting large groups, like defective drugs or harmful products, often involving major corporations as defendants. These cases can gain significant media attention."
    },
    {
     "n": 6,
-    "img": "/decks/bl-day3/06.webp",
-    "title": "Redlining and Summarizing Commercial Contracts: Standard Redline Indicators",
-    "section": "Redlining and Summarizing Commercial Contracts",
+    "img": "/decks/mt-day3/06.webp",
+    "title": "Mass Tort: Why These Cases Matter",
+    "section": "The Process: Mass Torts and the Statute of Limitations",
     "text": [
-     "Standard redline indicators: Enable Track Changes BEFORE you edit. Be precise and professional with comments (e.g., 'Suggest changing governing law to NY as client is based there.'). Maintain formatting and clause numbering. Keep redlines clean and easy to follow; avoid unnecessary edits like formatting unless requested. Always save a clean version and a redlined version separately. Use version control: label files clearly (e.g., Agreement_Name_Client_Redline_v2_070725.docx)."
+     "Mass Tort: Since these kinds of claims impact numerous individuals, they hold the potential to raise awareness, influence policies, enhance safety, and deter large corporations from persisting in careless practices. Nevertheless, most mass tort cases receive little to no media coverage. Despite their lack of attention, these cases are connected to legal matters that cause significant suffering for those involved."
     ],
-    "from": "Business Law Training · Day 3, slide 6",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Standard redline indicators: Enable Track Changes BEFORE you edit. Be precise and professional with comments (e.g., 'Suggest changing governing law to NY as client is based there.'). Maintain formatting and clause numbering. Keep redlines clean and easy to follow; avoid unnecessary edits like formatting unless requested. Always save a clean version and a redlined version separately. Use version control: label files clearly (e.g., Agreement_Name_Client_Redline_v2_070725.docx)."
+    "from": "Mass Tort Training · Day 3, slide 6",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "The Process: Mass Torts and the Statute of Limitations: Mass Tort: Since these kinds of claims impact numerous individuals, they hold the potential to raise awareness, influence policies, enhance safety, and deter large corporations from persisting in careless practices. Nevertheless, most mass tort cases receive little to no media coverage. Despite their lack of attention, these cases are connected to legal matters that cause significant suffering for those involved."
    },
    {
     "n": 7,
-    "img": "/decks/bl-day3/07.webp",
-    "title": "Redlining and Summarizing Commercial Contracts: What to Focus On When Reviewing/Redlining",
-    "section": "Redlining and Summarizing Commercial Contracts",
+    "img": "/decks/mt-day3/07.webp",
+    "title": "Statute of Limitations: Timely Filing",
+    "section": "The Process: Mass Torts and the Statute of Limitations",
     "text": [
-     "What to focus on when reviewing/redlining: Parties and Definitions: are they correct and consistent? Term and Termination: clear start date, renewal, and termination provisions? Payment Terms: correct amounts, due dates, and late fees? Confidentiality: scope and duration? Limitation of Liability: capped or uncapped liability? Indemnification: who is protecting whom from what? Dispute Resolution: mediation, arbitration, jurisdiction? Force Majeure: broad enough to cover client's risks? Governing Law: does it match the client's location or interest?"
+     "Statute of Limitations - Timely Filing: Mass tort plaintiffs must be aware of the statute of limitations in their jurisdiction, which limits the time frame for filing a lawsuit after they've been injured or discovered the injury. Missing this deadline could result in the case being dismissed, regardless of its merit."
     ],
-    "from": "Business Law Training · Day 3, slide 7",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "What to focus on when reviewing/redlining: Parties and Definitions: are they correct and consistent? Term and Termination: clear start date, renewal, and termination provisions? Payment Terms: correct amounts, due dates, and late fees? Confidentiality: scope and duration? Limitation of Liability: capped or uncapped liability? Indemnification: who is protecting whom from what? Dispute Resolution: mediation, arbitration, jurisdiction? Force Majeure: broad enough to cover client's risks? Governing Law: does it match the client's location or interest?"
+    "from": "Mass Tort Training · Day 3, slide 7",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "The Process: Mass Torts and the Statute of Limitations: Statute of Limitations - Timely Filing: Mass tort plaintiffs must be aware of the statute of limitations in their jurisdiction, which limits the time frame for filing a lawsuit after they've been injured or discovered the injury. Missing this deadline could result in the case being dismissed, regardless of its merit."
    },
    {
     "n": 8,
-    "img": "/decks/bl-day3/08.webp",
-    "title": "Redlining and Summarizing Commercial Contracts: Sample Redline Language",
-    "section": "Redlining and Summarizing Commercial Contracts",
+    "img": "/decks/mt-day3/08.webp",
+    "title": "Statute of Limitations: Tolling Agreements",
+    "section": "The Process: Mass Torts and the Statute of Limitations",
     "text": [
-     "Sample redline language (clause-level example). Original clause: 'This Agreement shall be governed by the laws of California.' Redlined suggestion: 'This Agreement shall be governed by the laws of [Delaware] California.' (Delaware inserted, California struck.) Comment: Client prefers Delaware due to Corporate Registration."
+     "Statute of Limitations - Tolling Agreements: In some cases, the parties may agree to toll (or pause) the statute of limitations to allow time for settlement negotiations without the risk of the deadline expiring."
     ],
-    "from": "Business Law Training · Day 3, slide 8",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Sample redline language (clause-level example). Original clause: 'This Agreement shall be governed by the laws of California.' Redlined suggestion: 'This Agreement shall be governed by the laws of [Delaware] California.' (Delaware inserted, California struck.) Comment: Client prefers Delaware due to Corporate Registration."
+    "from": "Mass Tort Training · Day 3, slide 8",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "The Process: Mass Torts and the Statute of Limitations: Statute of Limitations - Tolling Agreements: In some cases, the parties may agree to toll (or pause) the statute of limitations to allow time for settlement negotiations without the risk of the deadline expiring."
    },
    {
     "n": 9,
-    "img": "/decks/bl-day3/09.webp",
-    "title": "Redlining and Summarizing Commercial Contracts: Why Summarize?",
-    "section": "Redlining and Summarizing Commercial Contracts",
+    "img": "/decks/mt-day3/09.webp",
+    "title": "Statute of Limitations: Why It Is Crucial in Mass Torts",
+    "section": "The Process: Mass Torts and the Statute of Limitations",
     "text": [
-     "Summarizing commercial contracts. Why summarize? Contract summaries allow attorneys or clients to quickly understand key terms and flag important obligations or risks."
+     "Statute of Limitations: In mass tort cases, the statute of limitations is crucial for determining a plaintiff's ability to take legal action. Understanding these deadlines, along with exceptions like the discovery rule and tolling, is crucial due to the complexities of injury discovery and multiple plaintiffs. Filing within these limits is essential to maintain legal rights and seek compensation."
     ],
-    "from": "Business Law Training · Day 3, slide 9",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Summarizing commercial contracts. Why summarize? Contract summaries allow attorneys or clients to quickly understand key terms and flag important obligations or risks."
+    "from": "Mass Tort Training · Day 3, slide 9",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "The Process: Mass Torts and the Statute of Limitations: Statute of Limitations: In mass tort cases, the statute of limitations is crucial for determining a plaintiff's ability to take legal action. Understanding these deadlines, along with exceptions like the discovery rule and tolling, is crucial due to the complexities of injury discovery and multiple plaintiffs. Filing within these limits is essential to maintain legal rights and seek compensation."
    },
    {
     "n": 10,
-    "img": "/decks/bl-day3/10.webp",
-    "title": "Redlining and Summarizing Commercial Contracts: How to Summarize a Contract",
-    "section": "Redlining and Summarizing Commercial Contracts",
+    "img": "/decks/mt-day3/10.webp",
+    "title": "Statute of Limitations: Examples by Type of Mass Tort",
+    "section": "The Process: Mass Torts and the Statute of Limitations",
     "text": [
-     "How to summarize a contract: Use a Contract Summary Template with key headings. Summarize using clear, objective language (no legal advice)."
+     "Examples of Statute of Limitations by Type of Mass Tort: Pharmaceutical Drug Cases: plaintiffs may not discover harm from a defective drug until long after they began using it, invoking the discovery rule. Toxic Exposure (e.g., asbestos, lead, or chemicals): often, symptoms from exposure take years to develop, making the discovery rule critical in these cases. Defective Medical Devices: the statute may begin when the plaintiff experiences complications or is notified that the device was defective. Consumer Product Defects: for defective consumer products, the statute typically begins at the time of injury, but it may vary based on when the plaintiff realized the defect caused the harm."
     ],
-    "from": "Business Law Training · Day 3, slide 10",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "How to summarize a contract: Use a Contract Summary Template with key headings. Summarize using clear, objective language (no legal advice)."
+    "from": "Mass Tort Training · Day 3, slide 10",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "The Process: Mass Torts and the Statute of Limitations: Examples of Statute of Limitations by Type of Mass Tort: Pharmaceutical Drug Cases: plaintiffs may not discover harm from a defective drug until long after they began using it, invoking the discovery rule. Toxic Exposure (e.g., asbestos, lead, or chemicals): often, symptoms from exposure take years to develop, making the discovery rule critical in these cases. Defective Medical Devices: the statute may begin when the plaintiff experiences complications or is notified that the device was defective. Consumer Product Defects: for defective consumer products, the statute typically begins at the time of injury, but it may vary based on when the plaintiff realized the defect caused the harm."
    },
    {
     "n": 11,
-    "img": "/decks/bl-day3/11.webp",
-    "title": "Redlining and Summarizing Commercial Contracts: Common Summary Headings",
-    "section": "Redlining and Summarizing Commercial Contracts",
+    "img": "/decks/mt-day3/11.webp",
+    "title": "Statute of Limitations: Time Limits and the Discovery Rule",
+    "section": "The Process: Mass Torts and the Statute of Limitations",
     "text": [
-     "Common summary headings (Section: What to include). Parties: legal names, roles (e.g., 'Client' vs. 'Vendor'). Effective Date & Term: start date, duration, renewal conditions. Scope of Services: what is being provided or promised. Payment Terms: fees, milestones, late fees, currency. Confidentiality: obligations and duration. Termination Clause: how and when either party can terminate. Liability/Indemnification: caps, exclusions, indemnification scope. Governing Law & Venue: state/country law and dispute forum. Special Clauses: exclusivity, non-compete, change of control, etc."
+     "Statute of Limitations: The statute of limitations in mass tort cases sets the time limit for plaintiffs to file their lawsuits. It varies by state and the type of case, typically ranging from 1 to 6 years. The clock often starts from the date of injury but may begin when the harm is discovered, especially in cases involving latent injuries, like defective drugs or toxic exposure (known as the discovery rule)."
     ],
-    "from": "Business Law Training · Day 3, slide 11",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Common summary headings (Section: What to include). Parties: legal names, roles (e.g., 'Client' vs. 'Vendor'). Effective Date & Term: start date, duration, renewal conditions. Scope of Services: what is being provided or promised. Payment Terms: fees, milestones, late fees, currency. Confidentiality: obligations and duration. Termination Clause: how and when either party can terminate. Liability/Indemnification: caps, exclusions, indemnification scope. Governing Law & Venue: state/country law and dispute forum. Special Clauses: exclusivity, non-compete, change of control, etc."
+    "from": "Mass Tort Training · Day 3, slide 11",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "The Process: Mass Torts and the Statute of Limitations: Statute of Limitations: The statute of limitations in mass tort cases sets the time limit for plaintiffs to file their lawsuits. It varies by state and the type of case, typically ranging from 1 to 6 years. The clock often starts from the date of injury but may begin when the harm is discovered, especially in cases involving latent injuries, like defective drugs or toxic exposure (known as the discovery rule)."
    },
    {
     "n": 12,
-    "img": "/decks/bl-day3/12.webp",
-    "title": "Redlining and Summarizing Commercial Contracts: Example Summary",
-    "section": "Redlining and Summarizing Commercial Contracts",
+    "img": "/decks/mt-day3/12.webp",
+    "title": "Statute of Limitations: Tolling, Repose and Dismissal",
+    "section": "The Process: Mass Torts and the Statute of Limitations",
     "text": [
-     "Example summary. Parties: ABC Corp. (Client) and XYZ Inc. (Vendor). Effective Date: July 1, 2025 - June 30, 2026 (1-year term, auto-renew). Scope: monthly software support services + quarterly updates. Payment: $10,000/month, due 15th of each month. Termination: either party with 60 days' notice. Indemnification: Vendor indemnifies Client for third-party IP claims. Governing Law: State of New York."
+     "Statute of Limitations: In some cases, the statute of limitations can be tolled (paused), such as for minors or if fraud is involved. A separate statute of repose may apply, limiting claims based on the product's sale or manufacturing date. Missing the deadline usually results in dismissal of the case. It's critical for plaintiffs to file promptly to preserve their legal rights."
     ],
-    "from": "Business Law Training · Day 3, slide 12",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Example summary. Parties: ABC Corp. (Client) and XYZ Inc. (Vendor). Effective Date: July 1, 2025 - June 30, 2026 (1-year term, auto-renew). Scope: monthly software support services + quarterly updates. Payment: $10,000/month, due 15th of each month. Termination: either party with 60 days' notice. Indemnification: Vendor indemnifies Client for third-party IP claims. Governing Law: State of New York."
+    "from": "Mass Tort Training · Day 3, slide 12",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "The Process: Mass Torts and the Statute of Limitations: Statute of Limitations: In some cases, the statute of limitations can be tolled (paused), such as for minors or if fraud is involved. A separate statute of repose may apply, limiting claims based on the product's sale or manufacturing date. Missing the deadline usually results in dismissal of the case. It's critical for plaintiffs to file promptly to preserve their legal rights."
    },
    {
     "n": 13,
-    "img": "/decks/bl-day3/13.webp",
-    "title": "Redlining and Summarizing Commercial Contracts: Tools & Templates",
-    "section": "Redlining and Summarizing Commercial Contracts",
+    "img": "/decks/mt-day3/13.webp",
+    "title": "Statute of Limitations: Time Frame for Filing",
+    "section": "The Process: Mass Torts and the Statute of Limitations",
     "text": [
-     "Tools & templates: Track Changes Guides: Microsoft Word Help. Contract Summary Template: Excel/Word table format. Clause Library: maintain frequently used or preferred clause language for faster redlines."
+     "Statute of Limitations - Time Frame for Filing: Varies by Jurisdiction: each state has its own statute of limitations for different types of legal claims, such as personal injury, product liability, or wrongful death. These time limits typically range from 1 to 6 years, but the specifics depend on the state."
     ],
-    "from": "Business Law Training · Day 3, slide 13",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Tools & templates: Track Changes Guides: Microsoft Word Help. Contract Summary Template: Excel/Word table format. Clause Library: maintain frequently used or preferred clause language for faster redlines."
+    "from": "Mass Tort Training · Day 3, slide 13",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "The Process: Mass Torts and the Statute of Limitations: Statute of Limitations - Time Frame for Filing: Varies by Jurisdiction: each state has its own statute of limitations for different types of legal claims, such as personal injury, product liability, or wrongful death. These time limits typically range from 1 to 6 years, but the specifics depend on the state."
    },
    {
     "n": 14,
-    "img": "/decks/bl-day3/14.webp",
-    "title": "Contract Execution Procedures & E-Signature Platform Overview: What Is Contract Execution?",
-    "section": "Contract Execution Procedures",
+    "img": "/decks/mt-day3/14.webp",
+    "title": "Statute of Limitations: Typical Ranges",
+    "section": "The Process: Mass Torts and the Statute of Limitations",
     "text": [
-     "What is contract execution? Contract execution is the process of signing an agreement to make it legally binding. Proper execution ensures the contract is enforceable and accepted by all parties. (Shown beside a photo of a team reviewing documents at a laptop.)"
+     "Statute of Limitations - Typical Ranges: Personal Injury: often 2-4 years from the date of injury. Product Liability: typically 2-3 years. Medical Malpractice: often 2-3 years from the date of injury or discovery."
     ],
-    "from": "Business Law Training · Day 3, slide 14",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "What is contract execution? Contract execution is the process of signing an agreement to make it legally binding. Proper execution ensures the contract is enforceable and accepted by all parties. (Shown beside a photo of a team reviewing documents at a laptop.)"
+    "from": "Mass Tort Training · Day 3, slide 14",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "The Process: Mass Torts and the Statute of Limitations: Statute of Limitations - Typical Ranges: Personal Injury: often 2-4 years from the date of injury. Product Liability: typically 2-3 years. Medical Malpractice: often 2-3 years from the date of injury or discovery."
    },
    {
     "n": 15,
-    "img": "/decks/bl-day3/15.webp",
-    "title": "Contract Execution Procedures & E-Signature Platform Overview: Standard Execution Procedures",
-    "section": "Contract Execution Procedures",
+    "img": "/decks/mt-day3/15.webp",
+    "title": "Section Divider: Case Structure",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "Standard execution procedures (Step: Details). Final Review: attorney confirms terms, parties, and exhibits are correct. Determine Signatories: identify authorized signers (e.g., CEO, managing member). Signature Blocks: include name, title, date, and company name. Witness or Notary?: required for some documents (e.g., wills, powers of attorney). Dual Execution (Optional): some agreements require each party to sign separately (counterparts). Delivery: distribute final signed copies (PDF or original). Retention: save in firm's DMS (document management system) or cloud storage."
+     "Section divider: 'Case Structure'."
     ],
-    "from": "Business Law Training · Day 3, slide 15",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Standard execution procedures (Step: Details). Final Review: attorney confirms terms, parties, and exhibits are correct. Determine Signatories: identify authorized signers (e.g., CEO, managing member). Signature Blocks: include name, title, date, and company name. Witness or Notary?: required for some documents (e.g., wills, powers of attorney). Dual Execution (Optional): some agreements require each party to sign separately (counterparts). Delivery: distribute final signed copies (PDF or original). Retention: save in firm's DMS (document management system) or cloud storage."
+    "from": "Mass Tort Training · Day 3, slide 15",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Section divider: 'Case Structure'."
    },
    {
     "n": 16,
-    "img": "/decks/bl-day3/16.webp",
-    "title": "Contract Execution Procedures & E-Signature Platform Overview: Tips for Legal Assistants",
-    "section": "Contract Execution Procedures",
+    "img": "/decks/mt-day3/16.webp",
+    "title": "Mass Tort: The Seven Stages",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "Tips for legal assistants: Check jurisdictional rules for notary or witness requirements (esp. in estate planning). Ensure date fields are not pre-filled unless required. Confirm corporate capacity: that the signer is legally allowed to bind the company. Watch for execution in counterparts and electronic signatures clauses."
+     "Mass Tort process diagram: 1 Case Intake; 2 Case Evaluation; 3 Filing the Claim; 4 Discovery Phase; 5 Bellwether Trials; 6 Settlement Negotiations; 7 Distribution and Disbursement; followed by the Post-Settlement Process."
     ],
-    "from": "Business Law Training · Day 3, slide 16",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Tips for legal assistants: Check jurisdictional rules for notary or witness requirements (esp. in estate planning). Ensure date fields are not pre-filled unless required. Confirm corporate capacity: that the signer is legally allowed to bind the company. Watch for execution in counterparts and electronic signatures clauses."
+    "from": "Mass Tort Training · Day 3, slide 16",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Mass Tort process diagram: 1 Case Intake; 2 Case Evaluation; 3 Filing the Claim; 4 Discovery Phase; 5 Bellwether Trials; 6 Settlement Negotiations; 7 Distribution and Disbursement; followed by the Post-Settlement Process."
    },
    {
     "n": 17,
-    "img": "/decks/bl-day3/17.webp",
-    "title": "E-Signature Platform Overview: Operating Common E-Signature Platforms",
-    "section": "E-Signature Platforms and Legal Compliance",
+    "img": "/decks/mt-day3/17.webp",
+    "title": "Case Intake: Advertising and Lead Generation",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "Operating common e-signature platforms (Platform: Key features). DocuSign: industry leader; audit trails, templates, secure & compliant globally. Adobe Sign: deep Adobe integration; customizable workflows. HelloSign (Dropbox Sign): simple UI, legally binding in U.S. and EU. PandaDoc: includes proposal/quote builder + CRM integration. SignNow: cost-effective, HIPAA compliant options available."
+     "Case Intake - Advertising and Lead Generation: Law firms attract potential plaintiffs through targeted marketing campaigns."
     ],
-    "from": "Business Law Training · Day 3, slide 17",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "E-Signature Platforms and Legal Compliance: Operating common e-signature platforms (Platform: Key features). DocuSign: industry leader; audit trails, templates, secure & compliant globally. Adobe Sign: deep Adobe integration; customizable workflows. HelloSign (Dropbox Sign): simple UI, legally binding in U.S. and EU. PandaDoc: includes proposal/quote builder + CRM integration. SignNow: cost-effective, HIPAA compliant options available."
+    "from": "Mass Tort Training · Day 3, slide 17",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Case Intake - Advertising and Lead Generation: Law firms attract potential plaintiffs through targeted marketing campaigns."
    },
    {
     "n": 18,
-    "img": "/decks/bl-day3/18.webp",
-    "title": "E-Signature Platform Overview: E-Signature Legal Compliance",
-    "section": "E-Signature Platforms and Legal Compliance",
+    "img": "/decks/mt-day3/18.webp",
+    "title": "Case Intake: Initial Contact and Screening",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "E-signature legal compliance. U.S.: governed by the E-SIGN Act and UETA. The E-SIGN Act (Electronic Signatures in Global and National Commerce Act) and the UETA (Uniform Electronic Transactions Act) are two key laws in the United States that give legal recognition to electronic signatures and records. Electronic signatures are valid if: 1. the signer intends to sign; 2. parties consent to e-sign; 3. the signature is attributable and stored securely; 4. the record is retained and reproducible. International: varies by country; the eIDAS regulation applies in the EU."
+     "Case Intake - Initial Contact and Screening: Gather basic information from potential clients, including details about the injury, product use, and timelines."
     ],
-    "from": "Business Law Training · Day 3, slide 18",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "E-Signature Platforms and Legal Compliance: E-signature legal compliance. U.S.: governed by the E-SIGN Act and UETA. The E-SIGN Act (Electronic Signatures in Global and National Commerce Act) and the UETA (Uniform Electronic Transactions Act) are two key laws in the United States that give legal recognition to electronic signatures and records. Electronic signatures are valid if: 1. the signer intends to sign; 2. parties consent to e-sign; 3. the signature is attributable and stored securely; 4. the record is retained and reproducible. International: varies by country; the eIDAS regulation applies in the EU."
+    "from": "Mass Tort Training · Day 3, slide 18",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Case Intake - Initial Contact and Screening: Gather basic information from potential clients, including details about the injury, product use, and timelines."
    },
    {
     "n": 19,
-    "img": "/decks/bl-day3/19.webp",
-    "title": "E-Signature Platform Overview: E-SIGN Act (Federal Law)",
-    "section": "E-Signature Platforms and Legal Compliance",
+    "img": "/decks/mt-day3/19.webp",
+    "title": "Case Intake: Eligibility Assessment",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "E-SIGN Act (federal law). Full name: Electronic Signatures in Global and National Commerce Act. Enacted: 2000. Applies to: all U.S. states (including those that haven't adopted UETA), federal transactions, and interstate commerce."
+     "Case Intake - Eligibility Assessment: Determine whether the plaintiff meets the criteria for the mass tort (product use, injury timeline, etc.)."
     ],
-    "from": "Business Law Training · Day 3, slide 19",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "E-Signature Platforms and Legal Compliance: E-SIGN Act (federal law). Full name: Electronic Signatures in Global and National Commerce Act. Enacted: 2000. Applies to: all U.S. states (including those that haven't adopted UETA), federal transactions, and interstate commerce."
+    "from": "Mass Tort Training · Day 3, slide 19",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Case Intake - Eligibility Assessment: Determine whether the plaintiff meets the criteria for the mass tort (product use, injury timeline, etc.)."
    },
    {
     "n": 20,
-    "img": "/decks/bl-day3/20.webp",
-    "title": "E-Signature Platform Overview: E-SIGN Act Key Provisions",
-    "section": "E-Signature Platforms and Legal Compliance",
+    "img": "/decks/mt-day3/20.webp",
+    "title": "Case Intake: Retention Agreement",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "E-SIGN Act (federal law), key provisions: Electronic signatures have the same legal effect as handwritten signatures. Parties must consent to use electronic records and signatures. Consumers must be provided disclosure and retainable access to the electronic records. The law preempts state laws, unless the state adopted UETA in a form consistent with the federal act."
+     "Case Intake - Retention Agreement: Sign a retainer agreement with the plaintiff, ensuring all legal documentation and consent forms are complete."
     ],
-    "from": "Business Law Training · Day 3, slide 20",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "E-Signature Platforms and Legal Compliance: E-SIGN Act (federal law), key provisions: Electronic signatures have the same legal effect as handwritten signatures. Parties must consent to use electronic records and signatures. Consumers must be provided disclosure and retainable access to the electronic records. The law preempts state laws, unless the state adopted UETA in a form consistent with the federal act."
+    "from": "Mass Tort Training · Day 3, slide 20",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Case Intake - Retention Agreement: Sign a retainer agreement with the plaintiff, ensuring all legal documentation and consent forms are complete."
    },
    {
     "n": 21,
-    "img": "/decks/bl-day3/21.webp",
-    "title": "E-Signature Platform Overview: E-SIGN Act Key Provisions (continued)",
-    "section": "E-Signature Platforms and Legal Compliance",
+    "img": "/decks/mt-day3/21.webp",
+    "title": "Case Evaluation: Medical Records Collection",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "E-SIGN Act (federal law), key provisions (repeated): Electronic signatures have the same legal effect as handwritten signatures. Parties must consent to use electronic records and signatures. Consumers must be provided disclosure and retainable access to the electronic records. The law preempts state laws, unless the state adopted UETA in a form consistent with the federal act."
+     "Case Evaluation - Medical Records Collection: Request and review the plaintiff's medical history and records to establish a link between the injury and the defective product or drug."
     ],
-    "from": "Business Law Training · Day 3, slide 21",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "E-Signature Platforms and Legal Compliance: E-SIGN Act (federal law), key provisions (repeated): Electronic signatures have the same legal effect as handwritten signatures. Parties must consent to use electronic records and signatures. Consumers must be provided disclosure and retainable access to the electronic records. The law preempts state laws, unless the state adopted UETA in a form consistent with the federal act."
+    "from": "Mass Tort Training · Day 3, slide 21",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Case Evaluation - Medical Records Collection: Request and review the plaintiff's medical history and records to establish a link between the injury and the defective product or drug."
    },
    {
     "n": 22,
-    "img": "/decks/bl-day3/22.webp",
-    "title": "E-Signature Platform Overview: UETA (State Law)",
-    "section": "E-Signature Platforms and Legal Compliance",
+    "img": "/decks/mt-day3/22.webp",
+    "title": "Case Evaluation: Injury Assessment",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "UETA (state law). Full name: Uniform Electronic Transactions Act. Promulgated by: Uniform Law Commission (1999). Adopted by: 49 U.S. states (except New York), D.C., Puerto Rico, and the U.S. Virgin Islands."
+     "Case Evaluation - Injury Assessment: Analyze the severity and type of injury to determine potential compensation."
     ],
-    "from": "Business Law Training · Day 3, slide 22",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "E-Signature Platforms and Legal Compliance: UETA (state law). Full name: Uniform Electronic Transactions Act. Promulgated by: Uniform Law Commission (1999). Adopted by: 49 U.S. states (except New York), D.C., Puerto Rico, and the U.S. Virgin Islands."
+    "from": "Mass Tort Training · Day 3, slide 22",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Case Evaluation - Injury Assessment: Analyze the severity and type of injury to determine potential compensation."
    },
    {
     "n": 23,
-    "img": "/decks/bl-day3/23.webp",
-    "title": "E-Signature Platform Overview: UETA Key Provisions",
-    "section": "E-Signature Platforms and Legal Compliance",
+    "img": "/decks/mt-day3/23.webp",
+    "title": "Case Evaluation: Product/Drug Verification",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "UETA (state law), key provisions: Full name: Uniform Electronic Transactions Act. Promulgated by: Uniform Law Commission (1999). Adopted by: 49 U.S. states (except New York), D.C., Puerto Rico, and the U.S. Virgin Islands."
+     "Case Evaluation - Product/Drug Verification: Confirm that the plaintiff used the product or drug in question within the relevant timeframe."
     ],
-    "from": "Business Law Training · Day 3, slide 23",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "E-Signature Platforms and Legal Compliance: UETA (state law), key provisions: Full name: Uniform Electronic Transactions Act. Promulgated by: Uniform Law Commission (1999). Adopted by: 49 U.S. states (except New York), D.C., Puerto Rico, and the U.S. Virgin Islands."
+    "from": "Mass Tort Training · Day 3, slide 23",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Case Evaluation - Product/Drug Verification: Confirm that the plaintiff used the product or drug in question within the relevant timeframe."
    },
    {
     "n": 24,
-    "img": "/decks/bl-day3/24.webp",
-    "title": "E-Signature Platform Overview: How E-SIGN Act and UETA Work Together",
-    "section": "E-Signature Platforms and Legal Compliance",
+    "img": "/decks/mt-day3/24.webp",
+    "title": "Claim Filing: Case Filing",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "How the E-SIGN Act and UETA work together (Aspect: UETA (state level) / E-SIGN (federal level)). Scope: intra-state transactions / interstate & global commerce. Application: if state adopts UETA / default if UETA not adopted or inconsistent. Preemption: not applicable / preempts inconsistent state laws. Opt-in: requires mutual agreement / requires consumer consent & disclosures."
+     "Claim Filing - Case Filing: Each plaintiff's case is filed individually, often in federal court, but can be consolidated into a Multi-District Litigation (MDL)."
     ],
-    "from": "Business Law Training · Day 3, slide 24",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "E-Signature Platforms and Legal Compliance: How the E-SIGN Act and UETA work together (Aspect: UETA (state level) / E-SIGN (federal level)). Scope: intra-state transactions / interstate & global commerce. Application: if state adopts UETA / default if UETA not adopted or inconsistent. Preemption: not applicable / preempts inconsistent state laws. Opt-in: requires mutual agreement / requires consumer consent & disclosures."
+    "from": "Mass Tort Training · Day 3, slide 24",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Claim Filing - Case Filing: Each plaintiff's case is filed individually, often in federal court, but can be consolidated into a Multi-District Litigation (MDL)."
    },
    {
     "n": 25,
-    "img": "/decks/bl-day3/25.webp",
-    "title": "E-Signature Platform Overview: Exclusions",
-    "section": "E-Signature Platforms and Legal Compliance",
+    "img": "/decks/mt-day3/25.webp",
+    "title": "Claim Filing: Consolidation",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "Exclusions (what E-SIGN and UETA typically don't cover): wills, codicils, and testamentary trusts; divorce, adoption, and family law matters; certain court documents and official court filings; notices of utility termination, foreclosure, and eviction; health and life insurance cancellation notices."
+     "Claim Filing - Consolidation: Although cases are individual, they may be grouped together for the discovery phase under the MDL process to streamline proceedings."
     ],
-    "from": "Business Law Training · Day 3, slide 25",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "E-Signature Platforms and Legal Compliance: Exclusions (what E-SIGN and UETA typically don't cover): wills, codicils, and testamentary trusts; divorce, adoption, and family law matters; certain court documents and official court filings; notices of utility termination, foreclosure, and eviction; health and life insurance cancellation notices."
+    "from": "Mass Tort Training · Day 3, slide 25",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Claim Filing - Consolidation: Although cases are individual, they may be grouped together for the discovery phase under the MDL process to streamline proceedings."
    },
    {
     "n": 26,
-    "img": "/decks/bl-day3/26.webp",
-    "title": "E-Signature Platform Overview: Exclusions (continued)",
-    "section": "E-Signature Platforms and Legal Compliance",
+    "img": "/decks/mt-day3/26.webp",
+    "title": "Discovery Phase: Fact Discovery",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "Exclusions (what E-SIGN and UETA typically don't cover), repeated: wills, codicils, and testamentary trusts; divorce, adoption, and family law matters; certain court documents and official court filings; notices of utility termination, foreclosure, and eviction; health and life insurance cancellation notices."
+     "Discovery Phase - Fact Discovery: Gather evidence through depositions, medical expert reports, corporate documents, and testimonies related to the product's design, manufacturing, and marketing."
     ],
-    "from": "Business Law Training · Day 3, slide 26",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "E-Signature Platforms and Legal Compliance: Exclusions (what E-SIGN and UETA typically don't cover), repeated: wills, codicils, and testamentary trusts; divorce, adoption, and family law matters; certain court documents and official court filings; notices of utility termination, foreclosure, and eviction; health and life insurance cancellation notices."
+    "from": "Mass Tort Training · Day 3, slide 26",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Discovery Phase - Fact Discovery: Gather evidence through depositions, medical expert reports, corporate documents, and testimonies related to the product's design, manufacturing, and marketing."
    },
    {
     "n": 27,
-    "img": "/decks/bl-day3/27.webp",
-    "title": "E-Signature Platform Overview: E-Signature Security Features",
-    "section": "E-Signature Platforms and Legal Compliance",
+    "img": "/decks/mt-day3/27.webp",
+    "title": "Discovery Phase: Expert Discovery",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "E-signature security features: multi-factor authentication (MFA); IP address tracking; time-stamped audit trails; tamper-proof PDF downloads; custom signing order and reminders."
+     "Discovery Phase - Expert Discovery: Both sides will typically hire medical experts to support or refute claims regarding causation and injury severity."
     ],
-    "from": "Business Law Training · Day 3, slide 27",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "E-Signature Platforms and Legal Compliance: E-signature security features: multi-factor authentication (MFA); IP address tracking; time-stamped audit trails; tamper-proof PDF downloads; custom signing order and reminders."
+    "from": "Mass Tort Training · Day 3, slide 27",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Discovery Phase - Expert Discovery: Both sides will typically hire medical experts to support or refute claims regarding causation and injury severity."
    },
    {
     "n": 28,
-    "img": "/decks/bl-day3/28.webp",
-    "title": "E-Signature Platform Overview: Signature Block Sample (Corporation)",
-    "section": "E-Signature Platforms and Legal Compliance",
+    "img": "/decks/mt-day3/28.webp",
+    "title": "Bellwether Trials: Selection of Test Cases",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "Signature block sample (corporation): 'IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above. ABC CORPORATION. By: ________ Name: Jane Doe. Title: Chief Executive Officer. Date: ________.' Pro tips: Add a 'Date Signed' line only if the date matters independently of the effective date. Always retain executed copies, ideally in both PDF and source format (Word). Make sure signature pages match the final version of the agreement."
+     "Bellwether Trials - Selection of Test Cases: A few representative cases, known as bellwether trials, are selected to go to trial first. These cases help gauge how juries might respond to the broader litigation."
     ],
-    "from": "Business Law Training · Day 3, slide 28",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "E-Signature Platforms and Legal Compliance: Signature block sample (corporation): 'IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above. ABC CORPORATION. By: ________ Name: Jane Doe. Title: Chief Executive Officer. Date: ________.' Pro tips: Add a 'Date Signed' line only if the date matters independently of the effective date. Always retain executed copies, ideally in both PDF and source format (Word). Make sure signature pages match the final version of the agreement."
+    "from": "Mass Tort Training · Day 3, slide 28",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Bellwether Trials - Selection of Test Cases: A few representative cases, known as bellwether trials, are selected to go to trial first. These cases help gauge how juries might respond to the broader litigation."
    },
    {
     "n": 29,
-    "img": "/decks/bl-day3/29.webp",
-    "title": "Bankruptcy Overview for Business Clients: What Is Bankruptcy?",
-    "section": "Bankruptcy Overview for Business Clients",
+    "img": "/decks/mt-day3/29.webp",
+    "title": "Bellwether Trials: Trial Outcomes",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "Bankruptcy is a legal process that allows individuals or businesses to eliminate or restructure debt under federal court protection. It is governed by the U.S. Bankruptcy Code and handled in federal bankruptcy courts."
+     "Bellwether Trials - Trial Outcomes: The outcomes of these trials often influence settlement negotiations for the remaining cases."
     ],
-    "from": "Business Law Training · Day 3, slide 29",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Bankruptcy is a legal process that allows individuals or businesses to eliminate or restructure debt under federal court protection. It is governed by the U.S. Bankruptcy Code and handled in federal bankruptcy courts."
+    "from": "Mass Tort Training · Day 3, slide 29",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Bellwether Trials - Trial Outcomes: The outcomes of these trials often influence settlement negotiations for the remaining cases."
    },
    {
     "n": 30,
-    "img": "/decks/bl-day3/30.webp",
-    "title": "Bankruptcy Overview for Business Clients: Purpose and Courts",
-    "section": "Bankruptcy Overview for Business Clients",
+    "img": "/decks/mt-day3/30.webp",
+    "title": "Settlement Negotiations: Global Settlement Discussions",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "It is designed to: provide relief to debtors through discharge or reorganization; ensure fair distribution to creditors; offer a fresh start for individuals and a structured solution for businesses. Bankruptcy cases are filed in U.S. Bankruptcy Courts, which are units of federal district courts."
+     "Settlement Negotiations - Global Settlement Discussions: After bellwether trials, defendants may opt for settlement rather than risk ongoing trials. Settlement values are often determined by injury severity, medical expenses, and other damages."
     ],
-    "from": "Business Law Training · Day 3, slide 30",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "It is designed to: provide relief to debtors through discharge or reorganization; ensure fair distribution to creditors; offer a fresh start for individuals and a structured solution for businesses. Bankruptcy cases are filed in U.S. Bankruptcy Courts, which are units of federal district courts."
+    "from": "Mass Tort Training · Day 3, slide 30",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Settlement Negotiations - Global Settlement Discussions: After bellwether trials, defendants may opt for settlement rather than risk ongoing trials. Settlement values are often determined by injury severity, medical expenses, and other damages."
    },
    {
     "n": 31,
-    "img": "/decks/bl-day3/31.webp",
-    "title": "Bankruptcy Overview for Business Clients: Who May File for Bankruptcy?",
-    "section": "Bankruptcy Overview for Business Clients",
+    "img": "/decks/mt-day3/31.webp",
+    "title": "Settlement Negotiations: Settlement Offers",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "Who may file for bankruptcy? (Entity type: eligible? / notes). Individuals: yes; Chapters 7, 11, or 13. Sole proprietors: yes; treated as individuals (business + personal assets combined). Partnerships: yes (Ch. 7 or 11); partners may also be personally liable for debts. Corporations & LLCs: yes (Ch. 7 or 11); entity files separately from shareholders. Nonprofits: yes; may file under Chapter 11 to reorganize."
+     "Settlement Negotiations - Settlement Offers: Plaintiffs are offered compensation based on specific criteria, such as the extent of the injury and the strength of their case."
     ],
-    "from": "Business Law Training · Day 3, slide 31",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Who may file for bankruptcy? (Entity type: eligible? / notes). Individuals: yes; Chapters 7, 11, or 13. Sole proprietors: yes; treated as individuals (business + personal assets combined). Partnerships: yes (Ch. 7 or 11); partners may also be personally liable for debts. Corporations & LLCs: yes (Ch. 7 or 11); entity files separately from shareholders. Nonprofits: yes; may file under Chapter 11 to reorganize."
+    "from": "Mass Tort Training · Day 3, slide 31",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Settlement Negotiations - Settlement Offers: Plaintiffs are offered compensation based on specific criteria, such as the extent of the injury and the strength of their case."
    },
    {
     "n": 32,
-    "img": "/decks/bl-day3/32.webp",
-    "title": "Bankruptcy Overview for Business Clients: Automatic Stay (11 U.S.C. 362)",
-    "section": "Bankruptcy Overview for Business Clients",
+    "img": "/decks/mt-day3/32.webp",
+    "title": "Settlement Negotiations: Negotiation and Approval",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "Core bankruptcy concepts. Automatic stay (11 U.S.C. 362): once a bankruptcy is filed, an automatic stay goes into effect, immediately halting most creditor actions, including lawsuits, foreclosures, repossessions, and wage garnishments."
+     "Settlement Negotiations - Negotiation and Approval: Each plaintiff can accept or reject the settlement offer. Negotiators may advocate for better terms if necessary."
     ],
-    "from": "Business Law Training · Day 3, slide 32",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Core bankruptcy concepts. Automatic stay (11 U.S.C. 362): once a bankruptcy is filed, an automatic stay goes into effect, immediately halting most creditor actions, including lawsuits, foreclosures, repossessions, and wage garnishments."
+    "from": "Mass Tort Training · Day 3, slide 32",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Settlement Negotiations - Negotiation and Approval: Each plaintiff can accept or reject the settlement offer. Negotiators may advocate for better terms if necessary."
    },
    {
     "n": 33,
-    "img": "/decks/bl-day3/33.webp",
-    "title": "Bankruptcy Overview for Business Clients: Discharge of Debts",
-    "section": "Bankruptcy Overview for Business Clients",
+    "img": "/decks/mt-day3/33.webp",
+    "title": "Distribution of Settlement Funds: Lien Resolution",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "Core bankruptcy concepts. Discharge of debts: in most cases, bankruptcy provides a discharge, meaning the debtor is no longer legally obligated to pay certain debts. Not all debts are dischargeable: taxes (in many cases); child support/alimony; student loans (unless undue hardship is proven); fraud-related debts."
+     "Distribution of Settlement Funds - Lien Resolution: Before funds are disbursed, any liens (e.g., medical or insurance claims) must be resolved. This ensures all outstanding debts related to the injury are settled."
     ],
-    "from": "Business Law Training · Day 3, slide 33",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Core bankruptcy concepts. Discharge of debts: in most cases, bankruptcy provides a discharge, meaning the debtor is no longer legally obligated to pay certain debts. Not all debts are dischargeable: taxes (in many cases); child support/alimony; student loans (unless undue hardship is proven); fraud-related debts."
+    "from": "Mass Tort Training · Day 3, slide 33",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Distribution of Settlement Funds - Lien Resolution: Before funds are disbursed, any liens (e.g., medical or insurance claims) must be resolved. This ensures all outstanding debts related to the injury are settled."
    },
    {
     "n": 34,
-    "img": "/decks/bl-day3/34.webp",
-    "title": "Types of Bankruptcy: Chapter 7 - Liquidation",
-    "section": "Bankruptcy Overview for Business Clients",
+    "img": "/decks/mt-day3/34.webp",
+    "title": "Distribution of Settlement Funds: Payment Distribution",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "Core bankruptcy concepts. Chapter 7 - Liquidation: a bankruptcy process where a debtor's non-exempt assets are sold to pay creditors, with remaining eligible debts typically discharged."
+     "Distribution of Settlement Funds - Payment Distribution: Once liens are cleared, the settlement funds are distributed to the plaintiffs, minus attorney fees and other case-related costs."
     ],
-    "from": "Business Law Training · Day 3, slide 34",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Bankruptcy Overview for Business Clients: Core bankruptcy concepts. Chapter 7 - Liquidation: a bankruptcy process where a debtor's non-exempt assets are sold to pay creditors, with remaining eligible debts typically discharged."
+    "from": "Mass Tort Training · Day 3, slide 34",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Distribution of Settlement Funds - Payment Distribution: Once liens are cleared, the settlement funds are distributed to the plaintiffs, minus attorney fees and other case-related costs."
    },
    {
     "n": 35,
-    "img": "/decks/bl-day3/35.webp",
-    "title": "Bankruptcy Overview for Business Clients: Automatic Stay (repeated)",
-    "section": "Bankruptcy Overview for Business Clients",
+    "img": "/decks/mt-day3/35.webp",
+    "title": "Post-Settlement Process: Case Closure",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "Core bankruptcy concepts. Automatic stay (11 U.S.C. 362): once a bankruptcy is filed, an automatic stay goes into effect, immediately halting most creditor actions, including lawsuits, foreclosures, repossessions, and wage garnishments."
+     "Post-Settlement Process - Case Closure: Ensure all necessary documents are signed, and the case is formally closed."
     ],
-    "from": "Business Law Training · Day 3, slide 35",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Core bankruptcy concepts. Automatic stay (11 U.S.C. 362): once a bankruptcy is filed, an automatic stay goes into effect, immediately halting most creditor actions, including lawsuits, foreclosures, repossessions, and wage garnishments."
+    "from": "Mass Tort Training · Day 3, slide 35",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Post-Settlement Process - Case Closure: Ensure all necessary documents are signed, and the case is formally closed."
    },
    {
     "n": 36,
-    "img": "/decks/bl-day3/36.webp",
-    "title": "Bankruptcy Overview for Business Clients: Discharge of Debts (repeated)",
-    "section": "Bankruptcy Overview for Business Clients",
+    "img": "/decks/mt-day3/36.webp",
+    "title": "Post-Settlement Process: Client Follow-Up",
+    "section": "Case Structure: The Seven Stages of a Mass Tort",
     "text": [
-     "Core bankruptcy concepts. Discharge of debts: in most cases, bankruptcy provides a discharge, meaning the debtor is no longer legally obligated to pay certain debts. Not all debts are dischargeable: taxes (in many cases); child support/alimony; student loans (unless undue hardship is proven); fraud-related debts."
+     "Post-Settlement Process - Client Follow-Up: Maintain communication with clients, providing updates on the disbursement and ensuring they receive their settlement."
     ],
-    "from": "Business Law Training · Day 3, slide 36",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Core bankruptcy concepts. Discharge of debts: in most cases, bankruptcy provides a discharge, meaning the debtor is no longer legally obligated to pay certain debts. Not all debts are dischargeable: taxes (in many cases); child support/alimony; student loans (unless undue hardship is proven); fraud-related debts."
+    "from": "Mass Tort Training · Day 3, slide 36",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Case Structure: The Seven Stages of a Mass Tort: Post-Settlement Process - Client Follow-Up: Maintain communication with clients, providing updates on the disbursement and ensuring they receive their settlement."
    },
    {
     "n": 37,
-    "img": "/decks/bl-day3/37.webp",
-    "title": "Bankruptcy Overview for Business Clients: Chapter Comparison Snapshot",
-    "section": "Bankruptcy Overview for Business Clients",
+    "img": "/decks/mt-day3/37.webp",
+    "title": "Section Divider: Progression",
+    "section": "Progression",
     "text": [
-     "Chapter comparison snapshot (Feature: Chapter 7 / Chapter 11 / Chapter 13). Type: liquidation / reorganization / wage earner's plan. Who can file: individuals & businesses / businesses (mostly corporations) / individuals only (sole proprietors). Goal: discharge debts via liquidation / restructure debt and stay open / repay debts through a court plan. Business closure: yes, business ends / no, business continues operating / N/A for incorporated businesses. Trustee involvement: yes, takes control of assets / usually debtor stays in control / yes, administers repayment plan. Duration: 4-6 months / months to years / 3-5 years."
+     "Section divider: 'Progression'."
     ],
-    "from": "Business Law Training · Day 3, slide 37",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Chapter comparison snapshot (Feature: Chapter 7 / Chapter 11 / Chapter 13). Type: liquidation / reorganization / wage earner's plan. Who can file: individuals & businesses / businesses (mostly corporations) / individuals only (sole proprietors). Goal: discharge debts via liquidation / restructure debt and stay open / repay debts through a court plan. Business closure: yes, business ends / no, business continues operating / N/A for incorporated businesses. Trustee involvement: yes, takes control of assets / usually debtor stays in control / yes, administers repayment plan. Duration: 4-6 months / months to years / 3-5 years."
+    "from": "Mass Tort Training · Day 3, slide 37",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Section divider: 'Progression'."
    },
    {
     "n": 38,
-    "img": "/decks/bl-day3/38.webp",
-    "title": "Chapter 7 Bankruptcy: Liquidation",
-    "section": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13",
+    "img": "/decks/mt-day3/38.webp",
+    "title": "Reviewing Records",
+    "section": "Progression",
     "text": [
-     "Types of bankruptcy: Chapter 7 (liquidation). Best for: small businesses that are shutting down and have little to no viable future; sole proprietors who want a fast discharge. Key features: a court-appointed trustee sells the business's non-exempt assets. Proceeds are used to pay creditors in priority order. Unsecured debts (credit cards, vendor bills) may be discharged. Corporations and LLCs cannot receive a discharge, but assets are liquidated. Owners may remain personally liable if they personally guaranteed debts."
+     "Reviewing Records: To assess whether you have a viable case, your lawyer will need to examine a substantial number of documents, including statements from the plaintiffs and claims regarding the injuries you've sustained. This review will encompass not only your circumstances but also those of all the other plaintiffs involved."
     ],
-    "from": "Business Law Training · Day 3, slide 38",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13: Types of bankruptcy: Chapter 7 (liquidation). Best for: small businesses that are shutting down and have little to no viable future; sole proprietors who want a fast discharge. Key features: a court-appointed trustee sells the business's non-exempt assets. Proceeds are used to pay creditors in priority order. Unsecured debts (credit cards, vendor bills) may be discharged. Corporations and LLCs cannot receive a discharge, but assets are liquidated. Owners may remain personally liable if they personally guaranteed debts."
+    "from": "Mass Tort Training · Day 3, slide 38",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Progression: Reviewing Records: To assess whether you have a viable case, your lawyer will need to examine a substantial number of documents, including statements from the plaintiffs and claims regarding the injuries you've sustained. This review will encompass not only your circumstances but also those of all the other plaintiffs involved."
    },
    {
     "n": 39,
-    "img": "/decks/bl-day3/39.webp",
-    "title": "Chapter 11 Bankruptcy: Reorganization",
-    "section": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13",
+    "img": "/decks/mt-day3/39.webp",
+    "title": "Distinguishing Uniformity",
+    "section": "Progression",
     "text": [
-     "Types of bankruptcy: Chapter 11 (reorganization). Best for: midsize to large companies seeking to stay in business; businesses that need time to restructure debts and operations; also available to individuals with large debts exceeding Chapter 13 limits. Key features: debtor remains 'debtor-in-possession' (keeps control of operations). Files a reorganization plan to repay some debts and cancel or reduce others. Must get plan approved by creditors and court. Can renegotiate leases, contracts, and shed liabilities. Example: a small LLC with no ongoing revenue and only equipment/assets can file Chapter 7 to liquidate and wind down formally."
+     "Distinguishing Uniformity: Mass tort lawyers must identify consistencies among clients for a case to qualify as a 'Mass Tort.' When plaintiffs claim a medical device caused their injuries, the lawyer looks for similarities among claimants to establish causation, as all plaintiffs typically have identical or nearly identical injuries."
     ],
-    "from": "Business Law Training · Day 3, slide 39",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13: Types of bankruptcy: Chapter 11 (reorganization). Best for: midsize to large companies seeking to stay in business; businesses that need time to restructure debts and operations; also available to individuals with large debts exceeding Chapter 13 limits. Key features: debtor remains 'debtor-in-possession' (keeps control of operations). Files a reorganization plan to repay some debts and cancel or reduce others. Must get plan approved by creditors and court. Can renegotiate leases, contracts, and shed liabilities. Example: a small LLC with no ongoing revenue and only equipment/assets can file Chapter 7 to liquidate and wind down formally."
+    "from": "Mass Tort Training · Day 3, slide 39",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Progression: Distinguishing Uniformity: Mass tort lawyers must identify consistencies among clients for a case to qualify as a 'Mass Tort.' When plaintiffs claim a medical device caused their injuries, the lawyer looks for similarities among claimants to establish causation, as all plaintiffs typically have identical or nearly identical injuries."
    },
    {
     "n": 40,
-    "img": "/decks/bl-day3/40.webp",
-    "title": "Subchapter V: Small Business Debtor Reorganization",
-    "section": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13",
+    "img": "/decks/mt-day3/40.webp",
+    "title": "Filing Federal Lawsuits",
+    "section": "Progression",
     "text": [
-     "Types of bankruptcy: Subchapter V (small business debtor reorganization). Streamlined Chapter 11 option for businesses with less than $7.5M in debt. Less creditor involvement, faster confirmation process. Example: a restaurant chain hit by economic downturn files Chapter 11 to restructure leases and debt while keeping key locations open."
+     "Filing Federal Lawsuits: Lawyers consolidate mass tort claims by filing them together, thus making it faster and more convenient for everyone involved. The courts prefer the consolidation because it streamlines the process. Mass tort cases are filed and tried in federal court, not civil court. Regardless of where plaintiffs live in the country, they're filed together."
     ],
-    "from": "Business Law Training · Day 3, slide 40",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13: Types of bankruptcy: Subchapter V (small business debtor reorganization). Streamlined Chapter 11 option for businesses with less than $7.5M in debt. Less creditor involvement, faster confirmation process. Example: a restaurant chain hit by economic downturn files Chapter 11 to restructure leases and debt while keeping key locations open."
+    "from": "Mass Tort Training · Day 3, slide 40",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Progression: Filing Federal Lawsuits: Lawyers consolidate mass tort claims by filing them together, thus making it faster and more convenient for everyone involved. The courts prefer the consolidation because it streamlines the process. Mass tort cases are filed and tried in federal court, not civil court. Regardless of where plaintiffs live in the country, they're filed together."
    },
    {
     "n": 41,
-    "img": "/decks/bl-day3/41.webp",
-    "title": "Chapter 13 Bankruptcy: Repayment Plan",
-    "section": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13",
+    "img": "/decks/mt-day3/41.webp",
+    "title": "Bellwether Trials: Sample Jury Trials",
+    "section": "Progression",
     "text": [
-     "Types of bankruptcy: Chapter 13 (repayment plan). Best for: sole proprietors with regular income who want to reorganize personal and business debts; individuals who want to retain assets and avoid foreclosure. Key features: only available to individuals (including sole proprietors). Debtor proposes a 3-5 year repayment plan. Must meet debt limits (as of 2025, approx. $2.75M combined secured/unsecured). May allow catching up on mortgage, tax, or equipment loan arrears. Example: a self-employed consultant uses Chapter 13 to catch up on taxes and business equipment loans while protecting her home."
+     "Bellwether Trials: Before full hearings, courts conduct 'bellwether trials' as sample jury trials. Lawyers select the most serious and similar cases, sometimes involving individuals facing death. These trials help judges and juries gauge potential outcomes for other cases, and their results are crucial: if a bellwether case favors the defense, the remaining cases may not proceed to trial."
     ],
-    "from": "Business Law Training · Day 3, slide 41",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13: Types of bankruptcy: Chapter 13 (repayment plan). Best for: sole proprietors with regular income who want to reorganize personal and business debts; individuals who want to retain assets and avoid foreclosure. Key features: only available to individuals (including sole proprietors). Debtor proposes a 3-5 year repayment plan. Must meet debt limits (as of 2025, approx. $2.75M combined secured/unsecured). May allow catching up on mortgage, tax, or equipment loan arrears. Example: a self-employed consultant uses Chapter 13 to catch up on taxes and business equipment loans while protecting her home."
+    "from": "Mass Tort Training · Day 3, slide 41",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Progression: Bellwether Trials: Before full hearings, courts conduct 'bellwether trials' as sample jury trials. Lawyers select the most serious and similar cases, sometimes involving individuals facing death. These trials help judges and juries gauge potential outcomes for other cases, and their results are crucial: if a bellwether case favors the defense, the remaining cases may not proceed to trial."
    },
    {
     "n": 42,
-    "img": "/decks/bl-day3/42.webp",
-    "title": "Chapter Comparison Snapshot",
-    "section": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13",
+    "img": "/decks/mt-day3/42.webp",
+    "title": "Resolution",
+    "section": "Progression",
     "text": [
-     "Types of bankruptcy: chapter comparison snapshot (repeats the table on slide 37). Type: Chapter 7 liquidation; Chapter 11 reorganization; Chapter 13 wage earner's plan. Who can file: individuals & businesses; businesses (mostly corporations); individuals only (sole proprietors). Goal: discharge debts via liquidation; restructure debt and stay open; repay debts through a court plan. Business closure: yes, business ends; no, business continues operating; N/A for incorporated businesses. Trustee involvement: yes, takes control of assets; usually debtor stays in control; yes, administers repayment plan. Duration: 4-6 months; months to years; 3-5 years."
+     "Resolution: The final phase of a mass tort is settlement, which can take months or years due to case complexity. Settling is often preferable to lengthy and costly trials, which can lead to appeals regardless of the outcome. Once settled, the court allocates compensation based on each plaintiff's specific damages."
     ],
-    "from": "Business Law Training · Day 3, slide 42",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Types of Bankruptcy: Chapters 7, 11, Subchapter V and 13: Types of bankruptcy: chapter comparison snapshot (repeats the table on slide 37). Type: Chapter 7 liquidation; Chapter 11 reorganization; Chapter 13 wage earner's plan. Who can file: individuals & businesses; businesses (mostly corporations); individuals only (sole proprietors). Goal: discharge debts via liquidation; restructure debt and stay open; repay debts through a court plan. Business closure: yes, business ends; no, business continues operating; N/A for incorporated businesses. Trustee involvement: yes, takes control of assets; usually debtor stays in control; yes, administers repayment plan. Duration: 4-6 months; months to years; 3-5 years."
+    "from": "Mass Tort Training · Day 3, slide 42",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Progression: Resolution: The final phase of a mass tort is settlement, which can take months or years due to case complexity. Settling is often preferable to lengthy and costly trials, which can lead to appeals regardless of the outcome. Once settled, the court allocates compensation based on each plaintiff's specific damages."
    },
    {
     "n": 43,
-    "img": "/decks/bl-day3/43.webp",
-    "title": "Bankruptcy: Legal Assistant Notes & Reminders",
-    "section": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives",
+    "img": "/decks/mt-day3/43.webp",
+    "title": "Case Resolution or Trial Continuation?",
+    "section": "Progression",
     "text": [
-     "Legal assistant notes & reminders: Collect key documents: tax returns, balance sheets, debts list, asset inventory. Check entity type: is the client a sole proprietor, LLC, or corporation? Identify personally guaranteed debts. Use the bankruptcy court's CM/ECF system (Case Management/Electronic Case Files). Assist with preparing Schedules A-J, Statement of Financial Affairs, and Means Test (for Chapter 7)."
+     "Case Resolution or Trial Continuation? Resolution: if a majority of cases are settled, the mass tort concludes, and remaining plaintiffs are paid out. Ongoing Litigation: if no settlement is reached, remaining cases proceed to trial individually. Some cases may go back to court if settlements aren't satisfactory or if they fall outside of the bellwether case outcomes."
     ],
-    "from": "Business Law Training · Day 3, slide 43",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives: Legal assistant notes & reminders: Collect key documents: tax returns, balance sheets, debts list, asset inventory. Check entity type: is the client a sole proprietor, LLC, or corporation? Identify personally guaranteed debts. Use the bankruptcy court's CM/ECF system (Case Management/Electronic Case Files). Assist with preparing Schedules A-J, Statement of Financial Affairs, and Means Test (for Chapter 7)."
+    "from": "Mass Tort Training · Day 3, slide 43",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Progression: Case Resolution or Trial Continuation? Resolution: if a majority of cases are settled, the mass tort concludes, and remaining plaintiffs are paid out. Ongoing Litigation: if no settlement is reached, remaining cases proceed to trial individually. Some cases may go back to court if settlements aren't satisfactory or if they fall outside of the bellwether case outcomes."
    },
    {
     "n": 44,
-    "img": "/decks/bl-day3/44.webp",
-    "title": "Bankruptcy: Available Tools and Resources",
-    "section": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives",
+    "img": "/decks/mt-day3/44.webp",
+    "title": "Key Factors Affecting Mass Tort Case Progression",
+    "section": "Progression",
     "text": [
-     "Available tools and resources for legal assistants: PACER: court records and dockets. CM/ECF: electronic case filing system for federal courts. UST (U.S. Trustee Program): monitors bankruptcy compliance. Bankruptcy petition software: tools like Best Case or CINcompass. Templates: schedules, client questionnaires, checklists."
+     "Key Factors Affecting Mass Tort Case Progression: Size and Complexity: larger cases take longer due to numerous plaintiffs and extensive discovery. MDL Centralization: streamlines cases, but pace varies with the number of lawsuits. Defendant's Strategy: delays may occur if defendants favor bellwether trials. Negotiations & Settlements: favorable bellwether trials can accelerate settlement discussions."
     ],
-    "from": "Business Law Training · Day 3, slide 44",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives: Available tools and resources for legal assistants: PACER: court records and dockets. CM/ECF: electronic case filing system for federal courts. UST (U.S. Trustee Program): monitors bankruptcy compliance. Bankruptcy petition software: tools like Best Case or CINcompass. Templates: schedules, client questionnaires, checklists."
+    "from": "Mass Tort Training · Day 3, slide 44",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Key Factors Affecting Mass Tort Case Progression: Size and Complexity: larger cases take longer due to numerous plaintiffs and extensive discovery. MDL Centralization: streamlines cases, but pace varies with the number of lawsuits. Defendant's Strategy: delays may occur if defendants favor bellwether trials. Negotiations & Settlements: favorable bellwether trials can accelerate settlement discussions."
    },
    {
     "n": 45,
-    "img": "/decks/bl-day3/45.webp",
-    "title": "Bankruptcy: Summary",
-    "section": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives",
+    "img": "/decks/mt-day3/45.webp",
+    "title": "Typical Timeline",
+    "section": "Progression",
     "text": [
-     "Summary: Bankruptcy filings are public record. Be mindful of fraudulent transfer lookback periods (2-4 years depending on state). Legal assistants cannot provide legal advice; clarify your role when helping clients. Always confirm local rules, especially for court-specific forms and deadlines."
+     "Typical Timeline: 1-3 years for initial investigation, client recruitment, and discovery; 4-5 years for bellwether trials and settlements; 5+ years for unresolved cases that go to trial."
     ],
-    "from": "Business Law Training · Day 3, slide 45",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives: Summary: Bankruptcy filings are public record. Be mindful of fraudulent transfer lookback periods (2-4 years depending on state). Legal assistants cannot provide legal advice; clarify your role when helping clients. Always confirm local rules, especially for court-specific forms and deadlines."
+    "from": "Mass Tort Training · Day 3, slide 45",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Progression: Typical Timeline: 1-3 years for initial investigation, client recruitment, and discovery; 4-5 years for bellwether trials and settlements; 5+ years for unresolved cases that go to trial."
    },
    {
     "n": 46,
-    "img": "/decks/bl-day3/46.webp",
-    "title": "Bankruptcy: Summary (continued)",
-    "section": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives",
+    "img": "/decks/mt-day3/46.webp",
+    "title": "Section Divider: Court Proceedings",
+    "section": "Court Proceedings",
     "text": [
-     "Summary: Bankruptcy is a major decision often reflecting systemic financial distress. While it can be devastating, it also offers a structured way to deal with unmanageable debt and potentially re-emerge stronger. Professional legal and financial advice is essential to navigate this complex process effectively."
+     "Section divider: 'Court Proceedings'."
     ],
-    "from": "Business Law Training · Day 3, slide 46",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives: Summary: Bankruptcy is a major decision often reflecting systemic financial distress. While it can be devastating, it also offers a structured way to deal with unmanageable debt and potentially re-emerge stronger. Professional legal and financial advice is essential to navigate this complex process effectively."
+    "from": "Mass Tort Training · Day 3, slide 46",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Section divider: 'Court Proceedings'."
    },
    {
     "n": 47,
-    "img": "/decks/bl-day3/47.webp",
-    "title": "Bankruptcy: Alternatives to Bankruptcy",
-    "section": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives",
+    "img": "/decks/mt-day3/47.webp",
+    "title": "Case Investigation & Client Recruitment: The Court Stages",
+    "section": "Court Proceedings",
     "text": [
-     "Alternatives to bankruptcy. Before filing, small business owners might consider: debt restructuring/negotiation with creditors; selling the business or assets to cover debts; seeking investors or loans (difficult if in financial distress); merging with another business to pool resources."
+     "Case Investigation & Client Recruitment, followed by: Filing Claims; Discovery Phase; Bellwether Trials; Settlement Negotiations; Disbursement; Case Resolution/Trial Continuation."
     ],
-    "from": "Business Law Training · Day 3, slide 47",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives: Alternatives to bankruptcy. Before filing, small business owners might consider: debt restructuring/negotiation with creditors; selling the business or assets to cover debts; seeking investors or loans (difficult if in financial distress); merging with another business to pool resources."
+    "from": "Mass Tort Training · Day 3, slide 47",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Case Investigation & Client Recruitment, followed by: Filing Claims; Discovery Phase; Bellwether Trials; Settlement Negotiations; Disbursement; Case Resolution/Trial Continuation."
    },
    {
     "n": 48,
-    "img": "/decks/bl-day3/48.webp",
-    "title": "Bankruptcy: Possible Benefits of Bankruptcy",
-    "section": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives",
+    "img": "/decks/mt-day3/48.webp",
+    "title": "Case Filing: Individual Case Filing",
+    "section": "Court Proceedings",
     "text": [
-     "Possible benefits of bankruptcy: Debt relief: discharges or reorganizes overwhelming debt burdens. Fresh start: can allow entrepreneurs to start anew or save the business under more manageable terms. Protection from creditors: the automatic stay halts collection actions during proceedings."
+     "Case Filing - Individual Case Filing: Although part of a mass tort, each plaintiff files a separate lawsuit. Plaintiffs sue the defendant (the company responsible for the product, drug, or device that caused harm) individually but are grouped due to common issues."
     ],
-    "from": "Business Law Training · Day 3, slide 48",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Bankruptcy: Legal Assistant Notes, Summary and Alternatives: Possible benefits of bankruptcy: Debt relief: discharges or reorganizes overwhelming debt burdens. Fresh start: can allow entrepreneurs to start anew or save the business under more manageable terms. Protection from creditors: the automatic stay halts collection actions during proceedings."
+    "from": "Mass Tort Training · Day 3, slide 48",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Case Filing - Individual Case Filing: Although part of a mass tort, each plaintiff files a separate lawsuit. Plaintiffs sue the defendant (the company responsible for the product, drug, or device that caused harm) individually but are grouped due to common issues."
    },
    {
     "n": 49,
-    "img": "/decks/bl-day3/49.webp",
-    "title": "Supporting 341 Meetings: What Is a 341 Meeting?",
-    "section": "Supporting 341 Meetings",
+    "img": "/decks/mt-day3/49.webp",
+    "title": "Case Filing: Venue Selection",
+    "section": "Court Proceedings",
     "text": [
-     "What is a 341 meeting? A 341 meeting is a mandatory meeting where the debtor is questioned under oath by the bankruptcy trustee and creditors about the financial affairs and bankruptcy filing. It is named after Section 341 of the Bankruptcy Code."
+     "Case Filing - Venue Selection: Cases can be filed in state or federal courts, depending on the jurisdiction and nature of the case. Many mass torts end up in Multi-District Litigation (MDL) at the federal level."
     ],
-    "from": "Business Law Training · Day 3, slide 49",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "What is a 341 meeting? A 341 meeting is a mandatory meeting where the debtor is questioned under oath by the bankruptcy trustee and creditors about the financial affairs and bankruptcy filing. It is named after Section 341 of the Bankruptcy Code."
+    "from": "Mass Tort Training · Day 3, slide 49",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Case Filing - Venue Selection: Cases can be filed in state or federal courts, depending on the jurisdiction and nature of the case. Many mass torts end up in Multi-District Litigation (MDL) at the federal level."
    },
    {
     "n": 50,
-    "img": "/decks/bl-day3/50.webp",
-    "title": "Supporting 341 Meetings: Before the Meeting - Calendar and Remind",
-    "section": "Supporting 341 Meetings",
+    "img": "/decks/mt-day3/50.webp",
+    "title": "Pre-Trial Proceedings: MDL Consolidation (Who Is Consolidated)",
+    "section": "Court Proceedings",
     "text": [
-     "Legal assistant's role, before the meeting: Calendar the meeting date (usually 20-40 days after filing). Send reminders to the debtor (client) and attorney."
+     "Pre-Trial Proceedings - MDL Consolidation (if applicable): Cases that involve a large number of plaintiffs from different jurisdictions are often consolidated into an MDL."
     ],
-    "from": "Business Law Training · Day 3, slide 50",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Legal assistant's role, before the meeting: Calendar the meeting date (usually 20-40 days after filing). Send reminders to the debtor (client) and attorney."
+    "from": "Mass Tort Training · Day 3, slide 50",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Pre-Trial Proceedings - MDL Consolidation (if applicable): Cases that involve a large number of plaintiffs from different jurisdictions are often consolidated into an MDL."
    },
    {
     "n": 51,
-    "img": "/decks/bl-day3/51.webp",
-    "title": "Supporting 341 Meetings: Before the Meeting - Required Documents",
-    "section": "Supporting 341 Meetings",
+    "img": "/decks/mt-day3/51.webp",
+    "title": "Pre-Trial Proceedings: MDL Consolidation (Choosing the Court)",
+    "section": "Court Proceedings",
     "text": [
-     "Legal assistant's role, before the meeting: Ensure all required documents are filed and served, such as: Schedules (A-J); Statement of Financial Affairs; tax returns (most recent year); proof of identification and Social Security (e.g., driver's license + SSN card)."
+     "Pre-Trial Proceedings - MDL Consolidation (if applicable): A panel of federal judges selects a single district court to centralize pre-trial activities, like discovery and motion hearings, for efficiency and consistency."
     ],
-    "from": "Business Law Training · Day 3, slide 51",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Legal assistant's role, before the meeting: Ensure all required documents are filed and served, such as: Schedules (A-J); Statement of Financial Affairs; tax returns (most recent year); proof of identification and Social Security (e.g., driver's license + SSN card)."
+    "from": "Mass Tort Training · Day 3, slide 51",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Pre-Trial Proceedings - MDL Consolidation (if applicable): A panel of federal judges selects a single district court to centralize pre-trial activities, like discovery and motion hearings, for efficiency and consistency."
    },
    {
     "n": 52,
-    "img": "/decks/bl-day3/52.webp",
-    "title": "Supporting 341 Meetings: Before the Meeting - Organize and Prepare",
-    "section": "Supporting 341 Meetings",
+    "img": "/decks/mt-day3/52.webp",
+    "title": "Pre-Trial Proceedings: MDL Consolidation (The MDL Judge)",
+    "section": "Court Proceedings",
     "text": [
-     "Legal assistant's role, before the meeting: Organize and summarize financial documents for easy reference (bank statements, leases, contracts, etc.). Coordinate interpreter services, if needed. Prepare the client (with the attorney) for typical questions asked by the trustee (e.g., asset ownership, transfers, income sources)."
+     "Pre-Trial Proceedings - MDL Consolidation (if applicable): A single judge, known as the MDL judge, oversees the proceedings to avoid conflicting rulings in similar cases."
     ],
-    "from": "Business Law Training · Day 3, slide 52",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Legal assistant's role, before the meeting: Organize and summarize financial documents for easy reference (bank statements, leases, contracts, etc.). Coordinate interpreter services, if needed. Prepare the client (with the attorney) for typical questions asked by the trustee (e.g., asset ownership, transfers, income sources)."
+    "from": "Mass Tort Training · Day 3, slide 52",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Pre-Trial Proceedings - MDL Consolidation (if applicable): A single judge, known as the MDL judge, oversees the proceedings to avoid conflicting rulings in similar cases."
    },
    {
     "n": 53,
-    "img": "/decks/bl-day3/53.webp",
-    "title": "Supporting 341 Meetings: During the Meeting",
-    "section": "Supporting 341 Meetings",
+    "img": "/decks/mt-day3/53.webp",
+    "title": "Pre-Trial Proceedings: Pleadings",
+    "section": "Court Proceedings",
     "text": [
-     "Legal assistant's role, during the meeting: Attend virtually or in person, if permitted by the attorney. Take notes of questions asked, objections raised, or additional documentation requested by the trustee or creditors. Monitor attendance of any creditors."
+     "Pre-Trial Proceedings - Pleadings: Pleadings consist of plaintiffs filing complaints regarding allegations and harm from a product or drug. Defendants reply with answers and may file motions to dismiss or for summary judgment if claims are deemed unmeritorious. Additional motions may address jurisdiction, claim sufficiency, or standing."
     ],
-    "from": "Business Law Training · Day 3, slide 53",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Legal assistant's role, during the meeting: Attend virtually or in person, if permitted by the attorney. Take notes of questions asked, objections raised, or additional documentation requested by the trustee or creditors. Monitor attendance of any creditors."
+    "from": "Mass Tort Training · Day 3, slide 53",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Pre-Trial Proceedings - Pleadings: Pleadings consist of plaintiffs filing complaints regarding allegations and harm from a product or drug. Defendants reply with answers and may file motions to dismiss or for summary judgment if claims are deemed unmeritorious. Additional motions may address jurisdiction, claim sufficiency, or standing."
    },
    {
     "n": 54,
-    "img": "/decks/bl-day3/54.webp",
-    "title": "Supporting 341 Meetings: After the Meeting",
-    "section": "Supporting 341 Meetings",
+    "img": "/decks/mt-day3/54.webp",
+    "title": "Pre-Trial Proceedings: Discovery",
+    "section": "Court Proceedings",
     "text": [
-     "Legal assistant's role, after the meeting: Follow up on any documents requested by the trustee or creditors. Update the case file with a meeting summary and status notes. Ensure compliance with deadlines (e.g., filing amendments, responding to objections). Track continuances or adjourned meetings."
+     "Pre-Trial Proceedings - Discovery: Both sides engage in discovery, where they exchange evidence, including medical records, documents about the product's development, marketing strategies, and corporate practices. Depositions of witnesses, experts, and corporate executives are conducted to gather sworn testimony."
     ],
-    "from": "Business Law Training · Day 3, slide 54",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Legal assistant's role, after the meeting: Follow up on any documents requested by the trustee or creditors. Update the case file with a meeting summary and status notes. Ensure compliance with deadlines (e.g., filing amendments, responding to objections). Track continuances or adjourned meetings."
+    "from": "Mass Tort Training · Day 3, slide 54",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Pre-Trial Proceedings - Discovery: Both sides engage in discovery, where they exchange evidence, including medical records, documents about the product's development, marketing strategies, and corporate practices. Depositions of witnesses, experts, and corporate executives are conducted to gather sworn testimony."
    },
    {
     "n": 55,
-    "img": "/decks/bl-day3/55.webp",
-    "title": "Managing Communications with Creditors: Initial Notification",
-    "section": "Managing Communications with Creditors",
+    "img": "/decks/mt-day3/55.webp",
+    "title": "Pre-Trial Proceedings: Pretrial Motions",
+    "section": "Court Proceedings",
     "text": [
-     "Legal assistant's tasks in creditor communications. Initial notification: Bankruptcy courts notify creditors automatically via the Notice of Bankruptcy Filing. You may need to confirm proper service or resend to missing or new creditors."
+     "Pre-Trial Proceedings - Pretrial Motions: Defendants often file motions to dismiss or motions for summary judgment, claiming that there's not enough evidence to proceed to trial. Plaintiffs may file motions to consolidate their cases or motions to exclude certain evidence under the Daubert Standard (which determines the admissibility of expert testimony)."
     ],
-    "from": "Business Law Training · Day 3, slide 55",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Legal assistant's tasks in creditor communications. Initial notification: Bankruptcy courts notify creditors automatically via the Notice of Bankruptcy Filing. You may need to confirm proper service or resend to missing or new creditors."
+    "from": "Mass Tort Training · Day 3, slide 55",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Pre-Trial Proceedings - Pretrial Motions: Defendants often file motions to dismiss or motions for summary judgment, claiming that there's not enough evidence to proceed to trial. Plaintiffs may file motions to consolidate their cases or motions to exclude certain evidence under the Daubert Standard (which determines the admissibility of expert testimony)."
    },
    {
     "n": 56,
-    "img": "/decks/bl-day3/56.webp",
-    "title": "Managing Communications with Creditors: Ongoing Communications",
-    "section": "Managing Communications with Creditors",
+    "img": "/decks/mt-day3/56.webp",
+    "title": "Bellwether Trials: Selection of Cases",
+    "section": "Court Proceedings",
     "text": [
-     "Legal assistant's tasks in creditor communications. Ongoing communications: field and organize inquiries from creditors regarding filing status, claim process, meeting attendance, and payments/distributions. Keep records of all correspondence (email, fax, mail)."
+     "Bellwether Trials - Selection of Cases: The court and both parties select representative cases that reflect the broader issues present in most of the lawsuits. These cases may be chosen based on the types of injuries, geographic regions, or other factors."
     ],
-    "from": "Business Law Training · Day 3, slide 56",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Legal assistant's tasks in creditor communications. Ongoing communications: field and organize inquiries from creditors regarding filing status, claim process, meeting attendance, and payments/distributions. Keep records of all correspondence (email, fax, mail)."
+    "from": "Mass Tort Training · Day 3, slide 56",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Bellwether Trials - Selection of Cases: The court and both parties select representative cases that reflect the broader issues present in most of the lawsuits. These cases may be chosen based on the types of injuries, geographic regions, or other factors."
    },
    {
     "n": 57,
-    "img": "/decks/bl-day3/57.webp",
-    "title": "Managing Communications with Creditors: Proof of Claim Coordination",
-    "section": "Managing Communications with Creditors",
+    "img": "/decks/mt-day3/57.webp",
+    "title": "Bellwether Trials: Trial Process",
+    "section": "Court Proceedings",
     "text": [
-     "Legal assistant's tasks in creditor communications. Proof of claim coordination: Assist with tracking filed Proofs of Claim using court dockets (PACER or CM/ECF). Notify the attorney if a creditor files a claim that appears fraudulent or duplicative. Help organize objections to claims, if applicable."
+     "Bellwether Trials - Trial Process: Jury Selection; Opening Statements; Presentation of Evidence; Cross-Examinations; Closing Arguments; Jury Deliberation and Verdict."
     ],
-    "from": "Business Law Training · Day 3, slide 57",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Legal assistant's tasks in creditor communications. Proof of claim coordination: Assist with tracking filed Proofs of Claim using court dockets (PACER or CM/ECF). Notify the attorney if a creditor files a claim that appears fraudulent or duplicative. Help organize objections to claims, if applicable."
+    "from": "Mass Tort Training · Day 3, slide 57",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Bellwether Trials - Trial Process: Jury Selection; Opening Statements; Presentation of Evidence; Cross-Examinations; Closing Arguments; Jury Deliberation and Verdict."
    },
    {
     "n": 58,
-    "img": "/decks/bl-day3/58.webp",
-    "title": "Managing Communications with Creditors: Collection Attempts and Plan Communication",
-    "section": "Managing Communications with Creditors",
+    "img": "/decks/mt-day3/58.webp",
+    "title": "Settlement Negotiations: Settlement Conferences",
+    "section": "Court Proceedings",
     "text": [
-     "Legal assistant's tasks in creditor communications. Responding to collection attempts: if a creditor continues collection efforts after the automatic stay, draft or send a cease and desist letter (with attorney approval). Plan communication (Chapter 11/13): help coordinate service of reorganization plans and notices of plan confirmation. Monitor objections or ballots from creditors regarding the plan."
+     "Settlement Negotiations - Settlement Conferences: Often, following bellwether trials, the court may hold settlement conferences where both parties discuss potential resolutions for the remaining cases."
     ],
-    "from": "Business Law Training · Day 3, slide 58",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Legal assistant's tasks in creditor communications. Responding to collection attempts: if a creditor continues collection efforts after the automatic stay, draft or send a cease and desist letter (with attorney approval). Plan communication (Chapter 11/13): help coordinate service of reorganization plans and notices of plan confirmation. Monitor objections or ballots from creditors regarding the plan."
+    "from": "Mass Tort Training · Day 3, slide 58",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Settlement Negotiations - Settlement Conferences: Often, following bellwether trials, the court may hold settlement conferences where both parties discuss potential resolutions for the remaining cases."
    },
    {
     "n": 59,
-    "img": "/decks/bl-day3/59.webp",
-    "title": "Best Practices for Legal Assistants",
-    "section": "Managing Communications with Creditors",
+    "img": "/decks/mt-day3/59.webp",
+    "title": "Settlement Negotiations: Mass Settlement Offers",
+    "section": "Court Proceedings",
     "text": [
-     "Best practices for legal assistants: Stay organized with a communication log and timeline of events. Keep the client informed of creditor activity and trustee demands. Coordinate closely with the bankruptcy attorney before sharing information or making statements. Maintain confidentiality and accuracy in all communications. Use templates for creditor responses, meeting reminders, and document request letters."
+     "Settlement Negotiations - Mass Settlement Offers: Defendants may propose a global settlement for the remaining plaintiffs, offering compensation based on the severity of injuries, medical expenses, lost wages, and other factors."
     ],
-    "from": "Business Law Training · Day 3, slide 59",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Managing Communications with Creditors: Best practices for legal assistants: Stay organized with a communication log and timeline of events. Keep the client informed of creditor activity and trustee demands. Coordinate closely with the bankruptcy attorney before sharing information or making statements. Maintain confidentiality and accuracy in all communications. Use templates for creditor responses, meeting reminders, and document request letters."
+    "from": "Mass Tort Training · Day 3, slide 59",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Settlement Negotiations - Mass Settlement Offers: Defendants may propose a global settlement for the remaining plaintiffs, offering compensation based on the severity of injuries, medical expenses, lost wages, and other factors."
    },
    {
     "n": 60,
-    "img": "/decks/bl-day3/60.webp",
-    "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Legal Assistant Responsibilities",
-    "section": "Review and Management of NDAs, Service Agreements and Vendor Contracts",
+    "img": "/decks/mt-day3/60.webp",
+    "title": "Settlement Negotiations: Individual Case Settlements",
+    "section": "Court Proceedings",
     "text": [
-     "Legal assistant responsibilities: Reviewing and managing NDAs, service agreements, and vendor contracts is a crucial responsibility for legal assistants and paralegals supporting business law attorneys."
+     "Settlement Negotiations - Individual Case Settlements: Even though plaintiffs are part of a mass tort, each plaintiff must decide whether to accept or reject a settlement offer. Legal teams work with each client to assess the fairness of the offer based on their unique situation."
     ],
-    "from": "Business Law Training · Day 3, slide 60",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Review and Management of NDAs, Service Agreements and Vendor Contracts: Legal assistant responsibilities: Reviewing and managing NDAs, service agreements, and vendor contracts is a crucial responsibility for legal assistants and paralegals supporting business law attorneys."
+    "from": "Mass Tort Training · Day 3, slide 60",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Settlement Negotiations - Individual Case Settlements: Even though plaintiffs are part of a mass tort, each plaintiff must decide whether to accept or reject a settlement offer. Legal teams work with each client to assess the fairness of the offer based on their unique situation."
    },
    {
     "n": 61,
-    "img": "/decks/bl-day3/61.webp",
-    "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Legal Assistant Tasks (NDAs)",
-    "section": "Review and Management of NDAs, Service Agreements and Vendor Contracts",
+    "img": "/decks/mt-day3/61.webp",
+    "title": "Trial for Unsettled Cases: Cases That Don't Settle",
+    "section": "Court Proceedings",
     "text": [
-     "Legal assistant tasks: Maintain NDA logs by client, date, and type. Track expiration dates and renewal terms. Flag any non-mutual (one-way) NDAs for attorney review if sensitive info is shared both ways."
+     "Trial for Unsettled Cases - Cases that don't settle: If some cases remain unsettled after bellwether trials, they will be returned to their original courts and proceed to trial individually, either in state or federal court."
     ],
-    "from": "Business Law Training · Day 3, slide 61",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Review and Management of NDAs, Service Agreements and Vendor Contracts: Legal assistant tasks: Maintain NDA logs by client, date, and type. Track expiration dates and renewal terms. Flag any non-mutual (one-way) NDAs for attorney review if sensitive info is shared both ways."
+    "from": "Mass Tort Training · Day 3, slide 61",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Trial for Unsettled Cases - Cases that don't settle: If some cases remain unsettled after bellwether trials, they will be returned to their original courts and proceed to trial individually, either in state or federal court."
    },
    {
     "n": 62,
-    "img": "/decks/bl-day3/62.webp",
-    "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Non-Disclosure Agreements (NDAs)",
-    "section": "Review and Management of NDAs, Service Agreements and Vendor Contracts",
+    "img": "/decks/mt-day3/62.webp",
+    "title": "Trial for Unsettled Cases: Trial Process",
+    "section": "Court Proceedings",
     "text": [
-     "Non-Disclosure Agreements (NDAs). Purpose: NDAs protect confidential information shared between businesses, vendors, contractors, or employees."
+     "Trial for Unsettled Cases - Trial Process: These trials follow a typical civil trial format, similar to the bellwether trials but on an individual basis. Plaintiffs who do not accept settlement offers must proceed with trial preparation, including finalizing witness lists, gathering evidence, and arguing their case before a jury."
     ],
-    "from": "Business Law Training · Day 3, slide 62",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Review and Management of NDAs, Service Agreements and Vendor Contracts: Non-Disclosure Agreements (NDAs). Purpose: NDAs protect confidential information shared between businesses, vendors, contractors, or employees."
+    "from": "Mass Tort Training · Day 3, slide 62",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Trial for Unsettled Cases - Trial Process: These trials follow a typical civil trial format, similar to the bellwether trials but on an individual basis. Plaintiffs who do not accept settlement offers must proceed with trial preparation, including finalizing witness lists, gathering evidence, and arguing their case before a jury."
    },
    {
     "n": 63,
-    "img": "/decks/bl-day3/63.webp",
-    "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: NDA Key Clauses to Review",
-    "section": "Review and Management of NDAs, Service Agreements and Vendor Contracts",
+    "img": "/decks/mt-day3/63.webp",
+    "title": "Appeals: Appeal Process",
+    "section": "Court Proceedings",
     "text": [
-     "Key clauses to review: Parties Bound: ensure all entities sharing/receiving information are correctly named. Definition of Confidential Information: broad enough to cover sensitive data, yet specific. Obligations of the Receiving Party: what actions are prohibited (e.g., sharing, copying)?"
+     "Appeals - Appeal Process: After a trial, either party can appeal the court's decision if they believe there were errors in the legal process, including issues with jury instructions, evidence admissibility, or procedural issues."
     ],
-    "from": "Business Law Training · Day 3, slide 63",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Review and Management of NDAs, Service Agreements and Vendor Contracts: Key clauses to review: Parties Bound: ensure all entities sharing/receiving information are correctly named. Definition of Confidential Information: broad enough to cover sensitive data, yet specific. Obligations of the Receiving Party: what actions are prohibited (e.g., sharing, copying)?"
+    "from": "Mass Tort Training · Day 3, slide 63",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Appeals - Appeal Process: After a trial, either party can appeal the court's decision if they believe there were errors in the legal process, including issues with jury instructions, evidence admissibility, or procedural issues."
    },
    {
     "n": 64,
-    "img": "/decks/bl-day3/64.webp",
-    "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: NDA Key Clauses to Review (continued)",
-    "section": "Review and Management of NDAs, Service Agreements and Vendor Contracts",
+    "img": "/decks/mt-day3/64.webp",
+    "title": "Appeals: Appellate Review",
+    "section": "Court Proceedings",
     "text": [
-     "Key clauses to review: Exclusions: commonly excludes public info or prior known info. Term/Duration: watch for perpetual obligations vs. reasonable time limits (e.g., 2-5 years). Remedies for Breach: injunctions, damages, or attorney's fees."
+     "Appeals - Appellate Review: Appeals are reviewed by a higher court, which examines whether the original trial court correctly applied the law. The appellate court may affirm the decision, reverse it, or send the case back to the trial court for further proceedings."
     ],
-    "from": "Business Law Training · Day 3, slide 64",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Review and Management of NDAs, Service Agreements and Vendor Contracts: Key clauses to review: Exclusions: commonly excludes public info or prior known info. Term/Duration: watch for perpetual obligations vs. reasonable time limits (e.g., 2-5 years). Remedies for Breach: injunctions, damages, or attorney's fees."
+    "from": "Mass Tort Training · Day 3, slide 64",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Appeals - Appellate Review: Appeals are reviewed by a higher court, which examines whether the original trial court correctly applied the law. The appellate court may affirm the decision, reverse it, or send the case back to the trial court for further proceedings."
    },
    {
     "n": 65,
-    "img": "/decks/bl-day3/65.webp",
-    "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Service Agreements",
-    "section": "Review and Management of NDAs, Service Agreements and Vendor Contracts",
+    "img": "/decks/mt-day3/65.webp",
+    "title": "Final Resolution: Case Resolution",
+    "section": "Court Proceedings",
     "text": [
-     "Service agreements (independent contractor / client contracts). Purpose: outlines the scope of services, payment terms, timelines, and rights of both parties in a business relationship."
+     "Final Resolution - Case Resolution: After settlements are finalized, and any appeals are resolved, the case is formally closed. Plaintiffs who accepted settlements will receive their compensation, and cases that went to trial are either upheld or reversed based on the appeals."
     ],
-    "from": "Business Law Training · Day 3, slide 65",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Review and Management of NDAs, Service Agreements and Vendor Contracts: Service agreements (independent contractor / client contracts). Purpose: outlines the scope of services, payment terms, timelines, and rights of both parties in a business relationship."
+    "from": "Mass Tort Training · Day 3, slide 65",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Final Resolution - Case Resolution: After settlements are finalized, and any appeals are resolved, the case is formally closed. Plaintiffs who accepted settlements will receive their compensation, and cases that went to trial are either upheld or reversed based on the appeals."
    },
    {
     "n": 66,
-    "img": "/decks/bl-day3/66.webp",
-    "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Service Agreement Key Clauses",
-    "section": "Review and Management of NDAs, Service Agreements and Vendor Contracts",
+    "img": "/decks/mt-day3/66.webp",
+    "title": "Final Resolution: Distribution of Settlement Funds",
+    "section": "Court Proceedings",
     "text": [
-     "Key clauses to review: Scope of Work (SOW): is it clearly defined? Compensation & Invoicing Terms: flat fee, hourly, retainer? Net-30? Term and Termination: notice requirements and early termination rights."
+     "Final Resolution - Distribution of Settlement Funds: Once all necessary legal steps are completed (including lien resolution), plaintiffs receive their settlement or judgment amounts."
     ],
-    "from": "Business Law Training · Day 3, slide 66",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Review and Management of NDAs, Service Agreements and Vendor Contracts: Key clauses to review: Scope of Work (SOW): is it clearly defined? Compensation & Invoicing Terms: flat fee, hourly, retainer? Net-30? Term and Termination: notice requirements and early termination rights."
+    "from": "Mass Tort Training · Day 3, slide 66",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Court Proceedings: Final Resolution - Distribution of Settlement Funds: Once all necessary legal steps are completed (including lien resolution), plaintiffs receive their settlement or judgment amounts."
    },
    {
     "n": 67,
-    "img": "/decks/bl-day3/67.webp",
-    "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Service Agreement Key Clauses (continued)",
-    "section": "Review and Management of NDAs, Service Agreements and Vendor Contracts",
+    "img": "/decks/mt-day3/67.webp",
+    "title": "Key Points in Court Proceedings",
+    "section": "Court Proceedings",
     "text": [
-     "Key clauses to review: IP Ownership: does the client or provider own created work? Liability & Indemnity: limitations and responsibilities. Dispute Resolution: venue, arbitration, mediation?"
+     "Key Points in Court Proceedings: MDL Centralization: key to efficiency in handling many cases at once. Bellwether Trials: serve as a guide for potential outcomes and settlements. Individual Focus: despite the collective nature of the case, each plaintiff's case is treated individually in terms of evidence, injury, and compensation."
     ],
-    "from": "Business Law Training · Day 3, slide 67",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Review and Management of NDAs, Service Agreements and Vendor Contracts: Key clauses to review: IP Ownership: does the client or provider own created work? Liability & Indemnity: limitations and responsibilities. Dispute Resolution: venue, arbitration, mediation?"
+    "from": "Mass Tort Training · Day 3, slide 67",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Key Points in Court Proceedings: MDL Centralization: key to efficiency in handling many cases at once. Bellwether Trials: serve as a guide for potential outcomes and settlements. Individual Focus: despite the collective nature of the case, each plaintiff's case is treated individually in terms of evidence, injury, and compensation."
    },
    {
     "n": 68,
-    "img": "/decks/bl-day3/68.webp",
-    "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Service Agreement Legal Assistant Tasks",
-    "section": "Review and Management of NDAs, Service Agreements and Vendor Contracts",
+    "img": "/decks/mt-day3/68.webp",
+    "title": "Section Divider: Things to Consider",
+    "section": "Things to Consider and Closing",
     "text": [
-     "Legal assistant tasks: Confirm signatures and dates are present. Enter contracts into a contract management system or spreadsheet (party, term, renewal, etc.). Use a review checklist for intake and flag missing or vague clauses for attorney attention. Prepare summary sheets for internal team reference."
+     "Section divider: 'Things to Consider'."
     ],
-    "from": "Business Law Training · Day 3, slide 68",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Review and Management of NDAs, Service Agreements and Vendor Contracts: Legal assistant tasks: Confirm signatures and dates are present. Enter contracts into a contract management system or spreadsheet (party, term, renewal, etc.). Use a review checklist for intake and flag missing or vague clauses for attorney attention. Prepare summary sheets for internal team reference."
+    "from": "Mass Tort Training · Day 3, slide 68",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Things to Consider and Closing: Section divider: 'Things to Consider'."
    },
    {
     "n": 69,
-    "img": "/decks/bl-day3/69.webp",
-    "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Vendor Agreements",
-    "section": "Review and Management of NDAs, Service Agreements and Vendor Contracts",
+    "img": "/decks/mt-day3/69.webp",
+    "title": "Things to Consider: Distribution of Settlement Funds",
+    "section": "Things to Consider and Closing",
     "text": [
-     "Vendor agreements (procurement/business services). Purpose: formal agreement with third-party suppliers for goods or services."
+     "Distribution of Settlement Funds: Once all necessary legal steps are completed (including lien resolution), plaintiffs receive their settlement or judgment amounts."
     ],
-    "from": "Business Law Training · Day 3, slide 69",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Review and Management of NDAs, Service Agreements and Vendor Contracts: Vendor agreements (procurement/business services). Purpose: formal agreement with third-party suppliers for goods or services."
+    "from": "Mass Tort Training · Day 3, slide 69",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Things to Consider and Closing: Distribution of Settlement Funds: Once all necessary legal steps are completed (including lien resolution), plaintiffs receive their settlement or judgment amounts."
    },
    {
     "n": 70,
-    "img": "/decks/bl-day3/70.webp",
-    "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Vendor Agreement Key Clauses",
-    "section": "Review and Management of NDAs, Service Agreements and Vendor Contracts",
+    "img": "/decks/mt-day3/70.webp",
+    "title": "Things to Consider: Closing Thought",
+    "section": "Things to Consider and Closing",
     "text": [
-     "Key clauses to review: Deliverables and Performance Standards: are quality or quantity guarantees outlined? Service Level Agreements (SLAs): required for tech, logistics, or managed services. Payment Terms: early payment discounts, penalties for late delivery."
+     "Mass tort court proceedings are designed to fairly handle a multitude of cases while ensuring judicial efficiency. This allows plaintiffs to pursue justice for their individual injuries through a streamlined process."
     ],
-    "from": "Business Law Training · Day 3, slide 70",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Review and Management of NDAs, Service Agreements and Vendor Contracts: Key clauses to review: Deliverables and Performance Standards: are quality or quantity guarantees outlined? Service Level Agreements (SLAs): required for tech, logistics, or managed services. Payment Terms: early payment discounts, penalties for late delivery."
-   },
-   {
-    "n": 71,
-    "img": "/decks/bl-day3/71.webp",
-    "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Vendor Agreement Key Clauses (continued)",
-    "section": "Review and Management of NDAs, Service Agreements and Vendor Contracts",
-    "text": [
-     "Key clauses to review: Warranties: what does the vendor guarantee, and for how long? Termination for Cause/Convenience: what happens if the vendor underperforms? Compliance Requirements: particularly for data handling or international vendors."
-    ],
-    "from": "Business Law Training · Day 3, slide 71",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Review and Management of NDAs, Service Agreements and Vendor Contracts: Key clauses to review: Warranties: what does the vendor guarantee, and for how long? Termination for Cause/Convenience: what happens if the vendor underperforms? Compliance Requirements: particularly for data handling or international vendors."
-   },
-   {
-    "n": 72,
-    "img": "/decks/bl-day3/72.webp",
-    "title": "Review and Management of NDAs, Service Agreements, Vendor Contracts: Vendor Agreement Legal Assistant Tasks",
-    "section": "Review and Management of NDAs, Service Agreements and Vendor Contracts",
-    "text": [
-     "Legal assistant tasks: Track renewal and auto-renew dates to prevent unintentional extensions. Flag vendor insurance requirements or liability caps. Maintain a vendor contract matrix with contact info, contract value, renewal terms, and key obligations."
-    ],
-    "from": "Business Law Training · Day 3, slide 72",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Review and Management of NDAs, Service Agreements and Vendor Contracts: Legal assistant tasks: Track renewal and auto-renew dates to prevent unintentional extensions. Flag vendor insurance requirements or liability caps. Maintain a vendor contract matrix with contact info, contract value, renewal terms, and key obligations."
-   },
-   {
-    "n": 73,
-    "img": "/decks/bl-day3/73.webp",
-    "title": "Best Practices for Managing All Business Contracts",
-    "section": "Best Practices, Checklist and Contract Tracker",
-    "text": [
-     "Best practices for managing all business contracts. Legal assistant tasks: Contract Calendar: maintain reminders for renewal, review, and expiration dates. Version Control: use clearly named files (e.g., 'ABC_Service_Agreement_Executed_2025-03-01'). Redline Management: save tracked changes and final versions separately."
-    ],
-    "from": "Business Law Training · Day 3, slide 73",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Best Practices, Checklist and Contract Tracker: Best practices for managing all business contracts. Legal assistant tasks: Contract Calendar: maintain reminders for renewal, review, and expiration dates. Version Control: use clearly named files (e.g., 'ABC_Service_Agreement_Executed_2025-03-01'). Redline Management: save tracked changes and final versions separately."
-   },
-   {
-    "n": 74,
-    "img": "/decks/bl-day3/74.webp",
-    "title": "Contract Review Checklist",
-    "section": "Best Practices, Checklist and Contract Tracker",
-    "text": [
-     "Contract Review Checklist - NDAs, Service Agreements, Vendor Contracts (Contract Review Checklist for Legal Assistants). I. NDA: correct identification of parties; definition of 'Confidential Information' is clear; mutual vs. one-way NDA confirmed; term/duration of confidentiality obligation defined; exclusions from confidentiality (e.g., public knowledge); obligations upon termination (return or destroy data); jurisdiction and remedies for breach. II. Service Agreement: Scope of Work (SOW) is clearly defined; fee/payment structure is detailed; milestones or deadlines are included; termination rights and notice period specified; ownership of deliverables/IP addressed; dispute resolution clause (arbitration/venue); indemnity and limitation of liability clauses. III. Vendor Contract: vendor name and services/products are accurate; SLAs or quality/performance standards specified; payment schedule and late penalties detailed; termination for cause/convenience defined; warranty/defect remedy clause included; insurance and compliance clauses (if applicable); renewal or auto-renewal clause flagged. IV. General Review: signatures & dates present; contract version/file name standardized; clauses use plain, understandable language; key obligations logged in contract tracker; deadlines entered into calendar."
-    ],
-    "from": "Business Law Training · Day 3, slide 74",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Best Practices, Checklist and Contract Tracker: Contract Review Checklist - NDAs, Service Agreements, Vendor Contracts (Contract Review Checklist for Legal Assistants). I. NDA: correct identification of parties; definition of 'Confidential Information' is clear; mutual vs. one-way NDA confirmed; term/duration of confidentiality obligation defined; exclusions from confidentiality (e.g., public knowledge); obligations upon termination (return or destroy data); jurisdiction and remedies for breach. II. Service Agreement: Scope of Work (SOW) is clearly defined; fee/payment structure is detailed; milestones or deadlines are included; termination rights and notice period specified; ownership of deliverables/IP addressed; dispute resolution clause (arbitration/venue); indemnity and limitation of liability clauses. III. Vendor Contract: vendor name and services/products are accurate; SLAs or quality/performance standards specified; payment schedule and late penalties detailed; termination for cause/convenience defined; warranty/defect remedy clause included; insurance and compliance clauses (if applicable); renewal or auto-renewal clause flagged. IV. General Review: signatures & dates present; contract version/file name standardized; clauses use plain, understandable language; key obligations logged in contract tracker; deadlines entered into calendar."
-   },
-   {
-    "n": 75,
-    "img": "/decks/bl-day3/75.webp",
-    "title": "Contract Tracker Format",
-    "section": "Best Practices, Checklist and Contract Tracker",
-    "text": [
-     "Contract tracker format (columns: Contract Type, Party Name, Effective Date, Expiration Date, Auto-Renewal, Termination Notice Period, Assigned Reviewer, Status, Notes). NDA: ABC Tech Inc.; Jan 10, 2025; Jan 10, 2026; No; 30 days; Jane Smith; Active; Mutual NDA. Service Agreement: John Doe Consulting; Feb 15, 2025; Feb 15, 2026; Yes; 15 days; Tom Lee; Pending Renewal; Hourly consulting. Vendor Agreement: Global Supplies LLC; Mar 1, 2025; Mar 1, 2026; Yes; 60 days; Nina Chen; Active; Includes supply SLA."
-    ],
-    "from": "Business Law Training · Day 3, slide 75",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Best Practices, Checklist and Contract Tracker: Contract tracker format (columns: Contract Type, Party Name, Effective Date, Expiration Date, Auto-Renewal, Termination Notice Period, Assigned Reviewer, Status, Notes). NDA: ABC Tech Inc.; Jan 10, 2025; Jan 10, 2026; No; 30 days; Jane Smith; Active; Mutual NDA. Service Agreement: John Doe Consulting; Feb 15, 2025; Feb 15, 2026; Yes; 15 days; Tom Lee; Pending Renewal; Hourly consulting. Vendor Agreement: Global Supplies LLC; Mar 1, 2025; Mar 1, 2026; Yes; 60 days; Nina Chen; Active; Includes supply SLA."
-   },
-   {
-    "n": 76,
-    "img": "/decks/bl-day3/76.webp",
-    "title": "Drafting Business Demand Letters: Purpose of a Business Demand Letter",
-    "section": "Drafting Business Demand Letters",
-    "text": [
-     "Purpose of a business demand letter: A business demand letter is a formal notice sent to an individual or entity to: request payment of a debt; resolve a breach of contract; address an intellectual property violation; demand performance or action; set the stage for potential litigation if the issue is not resolved."
-    ],
-    "from": "Business Law Training · Day 3, slide 76",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Purpose of a business demand letter: A business demand letter is a formal notice sent to an individual or entity to: request payment of a debt; resolve a breach of contract; address an intellectual property violation; demand performance or action; set the stage for potential litigation if the issue is not resolved."
-   },
-   {
-    "n": 77,
-    "img": "/decks/bl-day3/77.webp",
-    "title": "Drafting Business Demand Letters: Standard Structure - Letterhead and Recipient",
-    "section": "Drafting Business Demand Letters",
-    "text": [
-     "Standard structure: 1. Letterhead: firm name and contact info; date. 2. Recipient information: name of the recipient; title/position (if applicable); business address."
-    ],
-    "from": "Business Law Training · Day 3, slide 77",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Standard structure: 1. Letterhead: firm name and contact info; date. 2. Recipient information: name of the recipient; title/position (if applicable); business address."
-   },
-   {
-    "n": 78,
-    "img": "/decks/bl-day3/78.webp",
-    "title": "Drafting Business Demand Letters: Standard Structure - Subject Line",
-    "section": "Drafting Business Demand Letters",
-    "text": [
-     "Standard structure: 3. Subject line (optional but useful). Example: 'RE: Demand for Payment - Invoice #4562 - Past Due'."
-    ],
-    "from": "Business Law Training · Day 3, slide 78",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Standard structure: 3. Subject line (optional but useful). Example: 'RE: Demand for Payment - Invoice #4562 - Past Due'."
-   },
-   {
-    "n": 79,
-    "img": "/decks/bl-day3/79.webp",
-    "title": "Drafting Business Demand Letters: Standard Structure - Introduction",
-    "section": "Drafting Business Demand Letters",
-    "text": [
-     "Standard structure: 4. Introduction: identify the sender and their role (e.g., legal representative of XYZ Corp.); briefly state the purpose of the letter. Example: 'We represent ABC Technologies, Inc., and are writing to formally demand payment in the amount of $14,750 for services rendered on May 15, 2025, under contract #2025-317.'"
-    ],
-    "from": "Business Law Training · Day 3, slide 79",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Standard structure: 4. Introduction: identify the sender and their role (e.g., legal representative of XYZ Corp.); briefly state the purpose of the letter. Example: 'We represent ABC Technologies, Inc., and are writing to formally demand payment in the amount of $14,750 for services rendered on May 15, 2025, under contract #2025-317.'"
-   },
-   {
-    "n": 80,
-    "img": "/decks/bl-day3/80.webp",
-    "title": "Drafting Business Demand Letters: Standard Structure - Factual Background",
-    "section": "Drafting Business Demand Letters",
-    "text": [
-     "Standard structure: 5. Factual background: describe the situation clearly and chronologically; reference contracts, communications, or invoices involved; include key dates, amounts owed, or terms violated."
-    ],
-    "from": "Business Law Training · Day 3, slide 80",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Standard structure: 5. Factual background: describe the situation clearly and chronologically; reference contracts, communications, or invoices involved; include key dates, amounts owed, or terms violated."
-   },
-   {
-    "n": 81,
-    "img": "/decks/bl-day3/81.webp",
-    "title": "Drafting Business Demand Letters: Standard Structure - Legal Basis and Demand",
-    "section": "Drafting Business Demand Letters",
-    "text": [
-     "Standard structure: 6. Legal basis (if applicable): cite any breached contract terms or applicable laws/statutes. 7. Demand for relief: state exactly what you're demanding (e.g., payment amount, return of property, compliance with contract); include a specific deadline (usually 7-14 business days)."
-    ],
-    "from": "Business Law Training · Day 3, slide 81",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Standard structure: 6. Legal basis (if applicable): cite any breached contract terms or applicable laws/statutes. 7. Demand for relief: state exactly what you're demanding (e.g., payment amount, return of property, compliance with contract); include a specific deadline (usually 7-14 business days)."
-   },
-   {
-    "n": 82,
-    "img": "/decks/bl-day3/82.webp",
-    "title": "Drafting Business Demand Letters: Standard Structure - Consequences of Non-Compliance",
-    "section": "Drafting Business Demand Letters",
-    "text": [
-     "Standard structure: 8. Consequences of non-compliance: state potential actions (e.g., litigation, interest accrual, filing of complaint, lien, etc.). Use professional, non-threatening language."
-    ],
-    "from": "Business Law Training · Day 3, slide 82",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Standard structure: 8. Consequences of non-compliance: state potential actions (e.g., litigation, interest accrual, filing of complaint, lien, etc.). Use professional, non-threatening language."
-   },
-   {
-    "n": 83,
-    "img": "/decks/bl-day3/83.webp",
-    "title": "Drafting Business Demand Letters: Standard Structure - Closing and Signature",
-    "section": "Drafting Business Demand Letters",
-    "text": [
-     "Standard structure: 9. Closing: invite resolution; provide contact information for follow-up. 10. Signature block: attorney or authorized representative (include title)."
-    ],
-    "from": "Business Law Training · Day 3, slide 83",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Standard structure: 9. Closing: invite resolution; provide contact information for follow-up. 10. Signature block: attorney or authorized representative (include title)."
-   },
-   {
-    "n": 84,
-    "img": "/decks/bl-day3/84.webp",
-    "title": "Sample Demand Letters: Unpaid Invoices",
-    "section": "Drafting Business Demand Letters",
-    "text": [
-     "Sample demand letter, unpaid invoices: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; [Recipient's Name], [Recipient's Business Name], [Address], [Email Address]. Re: Demand for Payment - Invoice #[Invoice Number]. Dear [Recipient's Name]: We represent [Your Client's Name / Business Name]. This letter serves as a formal demand for payment of the outstanding balance of $[Amount Due] related to Invoice #[Invoice Number], issued on [Invoice Date], for [Brief Description of Goods/Services]. Despite previous attempts to collect payment, the balance remains unpaid beyond the agreed-upon terms of [Net 30, etc.]. This constitutes a breach of the contract entered on [Date of Agreement]. We hereby demand payment of the full amount owed by [Final Due Date, e.g., 'July 20, 2025']. Failure to comply may result in legal action to recover the debt, interest, and any attorney's fees as permitted under the agreement. Please contact our office if you wish to discuss this matter further. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]."
-    ],
-    "from": "Business Law Training · Day 3, slide 84",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Drafting Business Demand Letters: Sample demand letter, unpaid invoices: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; [Recipient's Name], [Recipient's Business Name], [Address], [Email Address]. Re: Demand for Payment - Invoice #[Invoice Number]. Dear [Recipient's Name]: We represent [Your Client's Name / Business Name]. This letter serves as a formal demand for payment of the outstanding balance of $[Amount Due] related to Invoice #[Invoice Number], issued on [Invoice Date], for [Brief Description of Goods/Services]. Despite previous attempts to collect payment, the balance remains unpaid beyond the agreed-upon terms of [Net 30, etc.]. This constitutes a breach of the contract entered on [Date of Agreement]. We hereby demand payment of the full amount owed by [Final Due Date, e.g., 'July 20, 2025']. Failure to comply may result in legal action to recover the debt, interest, and any attorney's fees as permitted under the agreement. Please contact our office if you wish to discuss this matter further. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]."
-   },
-   {
-    "n": 85,
-    "img": "/decks/bl-day3/85.webp",
-    "title": "Sample Demand Letters: Breach of Contract",
-    "section": "Drafting Business Demand Letters",
-    "text": [
-     "Sample demand letter, breach of contract: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; recipient name, business, address and email. Re: Demand for Compliance with Contractual Obligations - [Project or Agreement Name]. Dear [Recipient's Name]: We are writing regarding your failure to perform under the agreement dated [Contract Date] between [Your Business Name] and [Recipient's Business Name]. Specifically, you have failed to [briefly describe the issue, e.g., 'deliver materials,' 'complete services,' 'meet production deadlines'], despite multiple requests and sufficient time to cure the default. You are hereby given [X days, e.g., 10 business days] from the date of this letter to fully comply with the contract. If this matter is not resolved by [Final Deadline Date], we will pursue all available legal remedies, including but not limited to cancellation of the contract, claim for damages, and attorney's fees. We encourage you to resolve this amicably to avoid unnecessary escalation. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]."
-    ],
-    "from": "Business Law Training · Day 3, slide 85",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Drafting Business Demand Letters: Sample demand letter, breach of contract: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; recipient name, business, address and email. Re: Demand for Compliance with Contractual Obligations - [Project or Agreement Name]. Dear [Recipient's Name]: We are writing regarding your failure to perform under the agreement dated [Contract Date] between [Your Business Name] and [Recipient's Business Name]. Specifically, you have failed to [briefly describe the issue, e.g., 'deliver materials,' 'complete services,' 'meet production deadlines'], despite multiple requests and sufficient time to cure the default. You are hereby given [X days, e.g., 10 business days] from the date of this letter to fully comply with the contract. If this matter is not resolved by [Final Deadline Date], we will pursue all available legal remedies, including but not limited to cancellation of the contract, claim for damages, and attorney's fees. We encourage you to resolve this amicably to avoid unnecessary escalation. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]."
-   },
-   {
-    "n": 86,
-    "img": "/decks/bl-day3/86.webp",
-    "title": "Sample Demand Letters: Return of Property",
-    "section": "Drafting Business Demand Letters",
-    "text": [
-     "Sample demand letter, return of property: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; recipient name, business, address and email. Re: Immediate Return of Company Property - [Item Description]. Dear [Recipient's Name]: We are contacting you regarding the company property currently in your possession: [Detailed Description of Property, e.g., 'MacBook Pro serial #XXXX']. Per the terms of your [employment agreement / lease / service contract] and upon [termination / expiration / breach], you are required to return the property to [Your Business Name] no later than [Return Deadline Date]. Failure to return the equipment may be considered conversion of property, which is subject to civil and criminal penalties. We will pursue recovery, including the fair market value of the items and associated costs. Please arrange for the return of the items to our office at [Return Address] or contact us for alternate arrangements. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]."
-    ],
-    "from": "Business Law Training · Day 3, slide 86",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Drafting Business Demand Letters: Sample demand letter, return of property: [Your Business or Law Firm Letterhead]; July 08, 2025; Via [Certified Mail / Email / Both]; recipient name, business, address and email. Re: Immediate Return of Company Property - [Item Description]. Dear [Recipient's Name]: We are contacting you regarding the company property currently in your possession: [Detailed Description of Property, e.g., 'MacBook Pro serial #XXXX']. Per the terms of your [employment agreement / lease / service contract] and upon [termination / expiration / breach], you are required to return the property to [Your Business Name] no later than [Return Deadline Date]. Failure to return the equipment may be considered conversion of property, which is subject to civil and criminal penalties. We will pursue recovery, including the fair market value of the items and associated costs. Please arrange for the return of the items to our office at [Return Address] or contact us for alternate arrangements. Sincerely, [Your Name / Attorney's Name], [Title / Position], [Email Address], [Phone Number]."
-   },
-   {
-    "n": 87,
-    "img": "/decks/bl-day3/87.webp",
-    "title": "Corporate Record-Keeping: Resolutions",
-    "section": "Corporate Record-Keeping: Resolutions",
-    "text": [
-     "Corporate record-keeping - minutes, resolutions, and stock ledgers. Resolutions. Definition: formal written actions or decisions approved by the board or shareholders. Common corporate resolutions: electing officers or directors; issuing stock; opening or changing a bank account; approving contracts or mergers."
-    ],
-    "from": "Business Law Training · Day 3, slide 87",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Corporate record-keeping - minutes, resolutions, and stock ledgers. Resolutions. Definition: formal written actions or decisions approved by the board or shareholders. Common corporate resolutions: electing officers or directors; issuing stock; opening or changing a bank account; approving contracts or mergers."
-   },
-   {
-    "n": 88,
-    "img": "/decks/bl-day3/88.webp",
-    "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Initial Client Intake & Document Gathering",
-    "section": "Other Legal Assistant Tasks in Bankruptcy Cases",
-    "text": [
-     "Initial client intake & document gathering: Gather financial documents (tax returns, bank statements, pay stubs, loan agreements). Prepare and review bankruptcy intake questionnaires. Conduct background checks (PACER, court records, credit reports)."
-    ],
-    "from": "Business Law Training · Day 3, slide 88",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Initial client intake & document gathering: Gather financial documents (tax returns, bank statements, pay stubs, loan agreements). Prepare and review bankruptcy intake questionnaires. Conduct background checks (PACER, court records, credit reports)."
-   },
-   {
-    "n": 89,
-    "img": "/decks/bl-day3/89.webp",
-    "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Petition & Schedules Preparation",
-    "section": "Other Legal Assistant Tasks in Bankruptcy Cases",
-    "text": [
-     "Petition & schedules preparation: Draft bankruptcy petitions and schedules (A-J) using software (e.g., Best Case, CINcompass, NextChapter). Input data related to: assets and liabilities; income and expenses; Statement of Financial Affairs (SOFA); Means Test (Ch. 7 eligibility or Ch. 13 payment calculation). Verify accuracy and completeness of entries."
-    ],
-    "from": "Business Law Training · Day 3, slide 89",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Petition & schedules preparation: Draft bankruptcy petitions and schedules (A-J) using software (e.g., Best Case, CINcompass, NextChapter). Input data related to: assets and liabilities; income and expenses; Statement of Financial Affairs (SOFA); Means Test (Ch. 7 eligibility or Ch. 13 payment calculation). Verify accuracy and completeness of entries."
-   },
-   {
-    "n": 90,
-    "img": "/decks/bl-day3/90.webp",
-    "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Creditor Matrix & Notice Preparation",
-    "section": "Other Legal Assistant Tasks in Bankruptcy Cases",
-    "text": [
-     "Creditor matrix & notice preparation: Compile a creditor mailing matrix. Ensure accuracy of creditor names, addresses, and account numbers. Prepare notice forms (e.g., Notice of Bankruptcy Filing) for service."
-    ],
-    "from": "Business Law Training · Day 3, slide 90",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Creditor matrix & notice preparation: Compile a creditor mailing matrix. Ensure accuracy of creditor names, addresses, and account numbers. Prepare notice forms (e.g., Notice of Bankruptcy Filing) for service."
-   },
-   {
-    "n": 91,
-    "img": "/decks/bl-day3/91.webp",
-    "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Court Filing & Deadline Tracking",
-    "section": "Other Legal Assistant Tasks in Bankruptcy Cases",
-    "text": [
-     "Court filing & deadline tracking: File petitions, motions, and schedules through CM/ECF (Electronic Court Filing). Calendar important dates: 341 meeting; objection to discharge deadlines; deadlines to assume/reject leases; plan confirmation hearings (Chapter 13/11)."
-    ],
-    "from": "Business Law Training · Day 3, slide 91",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Court filing & deadline tracking: File petitions, motions, and schedules through CM/ECF (Electronic Court Filing). Calendar important dates: 341 meeting; objection to discharge deadlines; deadlines to assume/reject leases; plan confirmation hearings (Chapter 13/11)."
-   },
-   {
-    "n": 92,
-    "img": "/decks/bl-day3/92.webp",
-    "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Client Communication & Education",
-    "section": "Other Legal Assistant Tasks in Bankruptcy Cases",
-    "text": [
-     "Client communication & education: Explain the bankruptcy process in layman's terms. Provide status updates. Request missing information or clarifications. Assist with post-filing requirements (e.g., financial management course certificates)."
-    ],
-    "from": "Business Law Training · Day 3, slide 92",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Client communication & education: Explain the bankruptcy process in layman's terms. Provide status updates. Request missing information or clarifications. Assist with post-filing requirements (e.g., financial management course certificates)."
-   },
-   {
-    "n": 93,
-    "img": "/decks/bl-day3/93.webp",
-    "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Drafting Bankruptcy Motions & Notices (Under Supervision)",
-    "section": "Other Legal Assistant Tasks in Bankruptcy Cases",
-    "text": [
-     "Drafting bankruptcy motions & notices (under supervision): Motion to Extend/Impose Automatic Stay; Motion to Avoid Judicial Lien; Motion to Convert/Dismiss Case; Objection to Claims; Notice of Intent to Abandon Property."
-    ],
-    "from": "Business Law Training · Day 3, slide 93",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Drafting bankruptcy motions & notices (under supervision): Motion to Extend/Impose Automatic Stay; Motion to Avoid Judicial Lien; Motion to Convert/Dismiss Case; Objection to Claims; Notice of Intent to Abandon Property."
-   },
-   {
-    "n": 94,
-    "img": "/decks/bl-day3/94.webp",
-    "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Claims and Creditor Disputes",
-    "section": "Other Legal Assistant Tasks in Bankruptcy Cases",
-    "text": [
-     "Claims and creditor disputes: Review and track Proofs of Claim. Assist with preparing objections to improper or duplicate claims. Track the bar date (deadline for creditors to file claims)."
-    ],
-    "from": "Business Law Training · Day 3, slide 94",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Claims and creditor disputes: Review and track Proofs of Claim. Assist with preparing objections to improper or duplicate claims. Track the bar date (deadline for creditors to file claims)."
-   },
-   {
-    "n": 95,
-    "img": "/decks/bl-day3/95.webp",
-    "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Chapter 13 Plan Support",
-    "section": "Other Legal Assistant Tasks in Bankruptcy Cases",
-    "text": [
-     "Chapter 13 plan support: Assist in drafting Chapter 13 plans. Calculate proposed payment plans and monthly disposable income. Track plan payments and trustee correspondence."
-    ],
-    "from": "Business Law Training · Day 3, slide 95",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Chapter 13 plan support: Assist in drafting Chapter 13 plans. Calculate proposed payment plans and monthly disposable income. Track plan payments and trustee correspondence."
-   },
-   {
-    "n": 96,
-    "img": "/decks/bl-day3/96.webp",
-    "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Asset & Exemption Review",
-    "section": "Other Legal Assistant Tasks in Bankruptcy Cases",
-    "text": [
-     "Asset & exemption review: Assist in identifying exempt vs. non-exempt assets. Research state-specific exemptions (e.g., California vs. federal exemptions). Maintain asset valuation documentation."
-    ],
-    "from": "Business Law Training · Day 3, slide 96",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Asset & exemption review: Assist in identifying exempt vs. non-exempt assets. Research state-specific exemptions (e.g., California vs. federal exemptions). Maintain asset valuation documentation."
-   },
-   {
-    "n": 97,
-    "img": "/decks/bl-day3/97.webp",
-    "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Conversions, Amendments & Case Closures",
-    "section": "Other Legal Assistant Tasks in Bankruptcy Cases",
-    "text": [
-     "Conversions, amendments & case closures: Draft and file amendments to schedules. Support Chapter 7 to Chapter 13 conversions (and back). Prepare final report or motion for case closure/discharge."
-    ],
-    "from": "Business Law Training · Day 3, slide 97",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Conversions, amendments & case closures: Draft and file amendments to schedules. Support Chapter 7 to Chapter 13 conversions (and back). Prepare final report or motion for case closure/discharge."
-   },
-   {
-    "n": 98,
-    "img": "/decks/bl-day3/98.webp",
-    "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Post-Filing Client Support",
-    "section": "Other Legal Assistant Tasks in Bankruptcy Cases",
-    "text": [
-     "Post-filing client support: Help clients monitor credit post-discharge. Assist in removing discharged debts from credit reports. Prepare motions to reopen case (e.g., to add creditor)."
-    ],
-    "from": "Business Law Training · Day 3, slide 98",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Post-filing client support: Help clients monitor credit post-discharge. Assist in removing discharged debts from credit reports. Prepare motions to reopen case (e.g., to add creditor)."
-   },
-   {
-    "n": 99,
-    "img": "/decks/bl-day3/99.webp",
-    "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Compliance and Ethics Reminders",
-    "section": "Other Legal Assistant Tasks in Bankruptcy Cases",
-    "text": [
-     "Compliance and ethics reminders: Do not give legal advice; always defer to the attorney. Ensure confidentiality of financial and sensitive information. Follow court-specific local rules and filing procedures."
-    ],
-    "from": "Business Law Training · Day 3, slide 99",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Compliance and ethics reminders: Do not give legal advice; always defer to the attorney. Ensure confidentiality of financial and sensitive information. Follow court-specific local rules and filing procedures."
-   },
-   {
-    "n": 100,
-    "img": "/decks/bl-day3/100.webp",
-    "title": "Other Legal Assistant Tasks in Bankruptcy Cases: Common Bankruptcy Case Filings & Motions",
-    "section": "Other Legal Assistant Tasks in Bankruptcy Cases",
-    "text": [
-     "Common bankruptcy case filings & motions: Petition and Schedules A-J; Statement of Financial Affairs (SOFA); Means Test (Forms 122A or 122C); Plan of Reorganization (Chapter 13/11); Certificate of Credit Counseling; Motion to Extend Time to File Schedules; Motion to Approve Mortgage Modification; Motion to Compel Turnover of Property; Motion for Relief from Stay; Motion to Approve Settlement or Compromise."
-    ],
-    "from": "Business Law Training · Day 3, slide 100",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Common bankruptcy case filings & motions: Petition and Schedules A-J; Statement of Financial Affairs (SOFA); Means Test (Forms 122A or 122C); Plan of Reorganization (Chapter 13/11); Certificate of Credit Counseling; Motion to Extend Time to File Schedules; Motion to Approve Mortgage Modification; Motion to Compel Turnover of Property; Motion for Relief from Stay; Motion to Approve Settlement or Compromise."
-   },
-   {
-    "n": 101,
-    "img": "/decks/bl-day3/101.webp",
-    "title": "Trustee and Court Procedures: Trustee's Objection to Exemptions",
-    "section": "Trustee and Court Procedures",
-    "text": [
-     "Trustee's objection to exemptions: A common filing when the bankruptcy trustee believes a debtor is improperly claiming an exemption under 11 U.S.C. 522. This can occur in either Chapter 7 or Chapter 13 cases and typically relates to overstated exemption amounts, non-exempt property, or misclassification."
-    ],
-    "from": "Business Law Training · Day 3, slide 101",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Trustee's objection to exemptions: A common filing when the bankruptcy trustee believes a debtor is improperly claiming an exemption under 11 U.S.C. 522. This can occur in either Chapter 7 or Chapter 13 cases and typically relates to overstated exemption amounts, non-exempt property, or misclassification."
-   },
-   {
-    "n": 102,
-    "img": "/decks/bl-day3/102.webp",
-    "title": "Trustee and Court Procedures: Objection Template - Jurisdiction and Background",
-    "section": "Trustee and Court Procedures",
-    "text": [
-     "Trustee's objection to debtor's claimed exemptions. 1. Jurisdiction and background: Debtor filed a voluntary petition for relief under Chapter [7/13] of the Bankruptcy Code on [Date]. The 341(a) Meeting of Creditors was held on [Date]."
-    ],
-    "from": "Business Law Training · Day 3, slide 102",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Trustee's objection to debtor's claimed exemptions. 1. Jurisdiction and background: Debtor filed a voluntary petition for relief under Chapter [7/13] of the Bankruptcy Code on [Date]. The 341(a) Meeting of Creditors was held on [Date]."
-   },
-   {
-    "n": 103,
-    "img": "/decks/bl-day3/103.webp",
-    "title": "Trustee and Court Procedures: Objection Template - Debtor's Claimed Exemptions",
-    "section": "Trustee and Court Procedures",
-    "text": [
-     "Trustee's objection to debtor's claimed exemptions. 2. Debtor's claimed exemptions: Debtor has elected to exempt property pursuant to [State Exemption Law OR 11 U.S.C. 522(d) (Federal Exemptions)]."
-    ],
-    "from": "Business Law Training · Day 3, slide 103",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Trustee's objection to debtor's claimed exemptions. 2. Debtor's claimed exemptions: Debtor has elected to exempt property pursuant to [State Exemption Law OR 11 U.S.C. 522(d) (Federal Exemptions)]."
-   },
-   {
-    "n": 104,
-    "img": "/decks/bl-day3/104.webp",
-    "title": "Trustee and Court Procedures: Objection Template - Basis for Objection",
-    "section": "Trustee and Court Procedures",
-    "text": [
-     "Trustee's objection to debtor's claimed exemptions. 3. Basis for objection: The Trustee objects to the exemption claimed in the [Property] because: the exemption exceeds the allowable statutory limit under [cite statute]; the property does not qualify under the selected exemption statute; the Debtor has mischaracterized the asset to improperly claim exemption; the value of the property exceeds the exemption and results in non-exempt equity for creditors; the Debtor is not entitled to claim [Federal/State] exemptions under 11 U.S.C. 522(b)."
-    ],
-    "from": "Business Law Training · Day 3, slide 104",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Trustee's objection to debtor's claimed exemptions. 3. Basis for objection: The Trustee objects to the exemption claimed in the [Property] because: the exemption exceeds the allowable statutory limit under [cite statute]; the property does not qualify under the selected exemption statute; the Debtor has mischaracterized the asset to improperly claim exemption; the value of the property exceeds the exemption and results in non-exempt equity for creditors; the Debtor is not entitled to claim [Federal/State] exemptions under 11 U.S.C. 522(b)."
-   },
-   {
-    "n": 105,
-    "img": "/decks/bl-day3/105.webp",
-    "title": "Sample Templates: Motion to Avoid Lien",
-    "section": "Sample Templates",
-    "text": [
-     "Sample template, Motion to Avoid Lien: image of a stipulation filed in the U.S. Bankruptcy Court, Central District of California, Santa Ana Division (Chapter 13), titled 'Stipulation on Debtor's Motion to Avoid Junior Lien on Principal Residence [11 U.S.C. 506(d)]', with a caption, hearing details and recitals describing the debtors' note, the junior deed of trust and the confirmed Chapter 13 plan."
-    ],
-    "from": "Business Law Training · Day 3, slide 105",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Sample template, Motion to Avoid Lien: image of a stipulation filed in the U.S. Bankruptcy Court, Central District of California, Santa Ana Division (Chapter 13), titled 'Stipulation on Debtor's Motion to Avoid Junior Lien on Principal Residence [11 U.S.C. 506(d)]', with a caption, hearing details and recitals describing the debtors' note, the junior deed of trust and the confirmed Chapter 13 plan."
-   },
-   {
-    "n": 106,
-    "img": "/decks/bl-day3/106.webp",
-    "title": "Sample Templates: Motion to Avoid Lien (continued)",
-    "section": "Sample Templates",
-    "text": [
-     "Sample template, Motion to Avoid Lien (continued): image of the stipulation's remaining terms, providing that the creditor retains its lien until the debtors complete their Chapter 13 plan and receive a discharge, that the lien survives if the case is dismissed or converted, that each party bears its own fees, and signature lines for the debtors, their law office and the creditor."
-    ],
-    "from": "Business Law Training · Day 3, slide 106",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Sample template, Motion to Avoid Lien (continued): image of the stipulation's remaining terms, providing that the creditor retains its lien until the debtors complete their Chapter 13 plan and receive a discharge, that the lien survives if the case is dismissed or converted, that each party bears its own fees, and signature lines for the debtors, their law office and the creditor."
-   },
-   {
-    "n": 107,
-    "img": "/decks/bl-day3/107.webp",
-    "title": "Sample Templates: Order Granting Motion to Avoid Judicial Lien",
-    "section": "Sample Templates",
-    "text": [
-     "Sample template, Order Granting Motion to Avoid Judicial Lien: image of an order from the U.S. Bankruptcy Court, Middle District of Florida, Tampa Division, finding that a final judgment in favor of ABC Finance Corporation is a judicial lien that impairs the debtor's homestead exemption, and ordering that under 11 U.S.C. 522(f) the judicial lien is avoided and deemed void upon entry of the debtor's discharge."
-    ],
-    "from": "Business Law Training · Day 3, slide 107",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Sample template, Order Granting Motion to Avoid Judicial Lien: image of an order from the U.S. Bankruptcy Court, Middle District of Florida, Tampa Division, finding that a final judgment in favor of ABC Finance Corporation is a judicial lien that impairs the debtor's homestead exemption, and ordering that under 11 U.S.C. 522(f) the judicial lien is avoided and deemed void upon entry of the debtor's discharge."
-   },
-   {
-    "n": 108,
-    "img": "/decks/bl-day3/108.webp",
-    "title": "Sample Templates: Notice of Bankruptcy",
-    "section": "Sample Templates",
-    "text": [
-     "Sample template, Notice of Bankruptcy: image of a 'Notice of Bankruptcy Filing and Imposition of Automatic Stay Pursuant to Section 362(a) of the Bankruptcy Code' filed in a Florida state circuit court case, stating that the defendants filed Chapter 11 cases in the District of Delaware, that the filing operates as a stay of actions against the debtors, that actions taken in violation of the stay may be void and lead to contempt, and listing debtors' counsel."
-    ],
-    "from": "Business Law Training · Day 3, slide 108",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Sample template, Notice of Bankruptcy: image of a 'Notice of Bankruptcy Filing and Imposition of Automatic Stay Pursuant to Section 362(a) of the Bankruptcy Code' filed in a Florida state circuit court case, stating that the defendants filed Chapter 11 cases in the District of Delaware, that the filing operates as a stay of actions against the debtors, that actions taken in violation of the stay may be void and lead to contempt, and listing debtors' counsel."
-   },
-   {
-    "n": 109,
-    "img": "/decks/bl-day3/109.webp",
-    "title": "Sample Templates: Notice of Bankruptcy (Voluntary Petition)",
-    "section": "Sample Templates",
-    "text": [
-     "Sample template, Notice of Bankruptcy: images of the first pages of Official Form 201, 'Voluntary Petition for Non-Individuals Filing for Bankruptcy', showing the debtor's name, EIN, address, type of debtor, nature of business, the chapter being filed under (Chapter 11), prior and pending cases, and estimated numbers of creditors, assets and liabilities."
-    ],
-    "from": "Business Law Training · Day 3, slide 109",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Sample template, Notice of Bankruptcy: images of the first pages of Official Form 201, 'Voluntary Petition for Non-Individuals Filing for Bankruptcy', showing the debtor's name, EIN, address, type of debtor, nature of business, the chapter being filed under (Chapter 11), prior and pending cases, and estimated numbers of creditors, assets and liabilities."
-   },
-   {
-    "n": 110,
-    "img": "/decks/bl-day3/110.webp",
-    "title": "Sample Templates: Lease Abandonment Notice",
-    "section": "Sample Templates",
-    "text": [
-     "Sample template, Lease Abandonment Notice: image of a 'Notice of Abandonment of Leased Premises' form citing Sec. 441.065 RSMo (Missouri). It states that rent has been due and unpaid for at least 30 consecutive days and the landlord believes the tenant has abandoned the premises; that the landlord may declare the premises abandoned and remove the tenant's possessions unless, within 10 days after posting and mailing, the tenant pays the rent or states in writing that the premises have not been abandoned; with lines for date, premises, tenant, landlord and the landlord's signature."
-    ],
-    "from": "Business Law Training · Day 3, slide 110",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Sample template, Lease Abandonment Notice: image of a 'Notice of Abandonment of Leased Premises' form citing Sec. 441.065 RSMo (Missouri). It states that rent has been due and unpaid for at least 30 consecutive days and the landlord believes the tenant has abandoned the premises; that the landlord may declare the premises abandoned and remove the tenant's possessions unless, within 10 days after posting and mailing, the tenant pays the rent or states in writing that the premises have not been abandoned; with lines for date, premises, tenant, landlord and the landlord's signature."
-   },
-   {
-    "n": 111,
-    "img": "/decks/bl-day3/111.webp",
-    "title": "Thank You!",
-    "section": "Wrap-up",
-    "text": [
-     "Closing slide: 'Thank You!' with the scales-of-justice icon over a photo of a team stacking their hands together."
-    ],
-    "from": "Business Law Training · Day 3, slide 111",
-    "handout": "/handouts/bl-day3.pdf",
-    "notes": "Wrap-up: Closing slide: 'Thank You!' with the scales-of-justice icon over a photo of a team stacking their hands together."
+    "from": "Mass Tort Training · Day 3, slide 70",
+    "handout": "/handouts/mt-day3.pdf",
+    "notes": "Things to Consider and Closing: Mass tort court proceedings are designed to fairly handle a multitude of cases while ensuring judicial efficiency. This allows plaintiffs to pursue justice for their individual injuries through a streamlined process."
    }
   ]
  },
- "bl-day4": {
-  "title": "Business Law Training · Day 4",
+ "mt-day4": {
+  "title": "Mass Tort Training · Day 4",
   "slides": [
    {
     "n": 1,
-    "img": "/decks/bl-day4/01.webp",
-    "title": "Business Law Training - Day 4",
+    "img": "/decks/mt-day4/01.webp",
+    "title": "Legal Support Help Title Slide",
     "section": "Overview",
     "text": [
-     "Title slide: 'Business Law Training, Day 4' with the Legal Support Help logo beside a photo of two businesspeople shaking hands over a desk with brass scales of justice and a stack of law books."
+     "Title slide: the Legal Support Help logo over a faded photo of a team working around a table with laptops and tablets."
     ],
-    "from": "Business Law Training · Day 4, slide 1",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Welcome to Day 4 of the Business Law training: Business Litigation, Compliance & Mergers. Litigation, compliance and deal support for legal support staff: demand letters, complaints, discovery and litigation calendaring; employment law basics, data privacy and industry-specific rules; M&A due diligence, letters of intent and confidentiality; updating corporate records and drafting post-merger resolutions; UCC lien searches, UCC-1s and terminations; and investor cap table spreadsheets."
+    "from": "Mass Tort Training · Day 4, slide 1",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Welcome to Day 4 of the Mass Tort training: Resolution, CMO40, Finance and Costing. How mass torts end and what it means for the client: negotiated and global settlements, plaintiff decisions and participation thresholds, lien resolution, distribution of settlement funds and dismissal with prejudice, trials and appeals for cases that do not settle, regulatory action, trust funds and court supervision, Case Management Order 40 and its packet (cover letter, Expert Medical Declaration, Willingness to Participate Certificate, court order and opt-in form), and the finances of resolved and lost cases."
    },
    {
     "n": 2,
-    "img": "/decks/bl-day4/02.webp",
-    "title": "Objective",
+    "img": "/decks/mt-day4/02.webp",
+    "title": "Mass Tort Training - Day 4",
     "section": "Overview",
     "text": [
-     "Objective: To be familiar with litigation support tasks such as drafting demand letters and complaints, managing discovery and calendaring; understand compliance in employment law and data privacy; learn the M&A process including due diligence, LOIs, and closings; update corporate records, draft post-merger resolutions, handle UCC filings, and manage investor data using cap table spreadsheets."
+     "Title slide: 'Mass Tort Training Day 4' beneath the Legal Support Help logo, over a photo of a team working at a shared table."
     ],
-    "from": "Business Law Training · Day 4, slide 2",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Overview: Objective: To be familiar with litigation support tasks such as drafting demand letters and complaints, managing discovery and calendaring; understand compliance in employment law and data privacy; learn the M&A process including due diligence, LOIs, and closings; update corporate records, draft post-merger resolutions, handle UCC filings, and manage investor data using cap table spreadsheets."
+    "from": "Mass Tort Training · Day 4, slide 2",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Overview: Title slide: 'Mass Tort Training Day 4' beneath the Legal Support Help logo, over a photo of a team working at a shared table."
    },
    {
     "n": 3,
-    "img": "/decks/bl-day4/03.webp",
-    "title": "Table of Contents",
+    "img": "/decks/mt-day4/03.webp",
+    "title": "Course Outline",
     "section": "Overview",
     "text": [
-     "Table of Contents: Business Litigation, Compliance & Mergers. Litigation Support Essentials | Demand Letters, Complaints, Discovery, Calendaring. Regulatory Compliance: Employment Law Basics, Data Privacy, Industry-specific Rules. Mergers & Acquisitions: Due Diligence, LOIs, Closing Checklists. Updating Records post-M&A and Drafting Board Resolutions. UCC Filings: Lien Search, UCC-1 Forms, and Terminations. Managing Investor and Cap table spreadsheets."
+     "Course Outline: Resolution; CMO40; Finance and Costing; Court Proceedings."
     ],
-    "from": "Business Law Training · Day 4, slide 3",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Overview: Table of Contents: Business Litigation, Compliance & Mergers. Litigation Support Essentials | Demand Letters, Complaints, Discovery, Calendaring. Regulatory Compliance: Employment Law Basics, Data Privacy, Industry-specific Rules. Mergers & Acquisitions: Due Diligence, LOIs, Closing Checklists. Updating Records post-M&A and Drafting Board Resolutions. UCC Filings: Lien Search, UCC-1 Forms, and Terminations. Managing Investor and Cap table spreadsheets."
+    "from": "Mass Tort Training · Day 4, slide 3",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Overview: Course Outline: Resolution; CMO40; Finance and Costing; Court Proceedings."
    },
    {
     "n": 4,
-    "img": "/decks/bl-day4/04.webp",
-    "title": "Litigation Support Essentials: Demand Letters",
-    "section": "Litigation Support: Demand Letters",
+    "img": "/decks/mt-day4/04.webp",
+    "title": "Section Divider: Resolution",
+    "section": "Resolution: Settlement and Lien Resolution",
     "text": [
-     "Litigation Support Essentials - Demand Letters. Demand letters are a foundational legal tool used to formally notify a party of a legal grievance and request resolution prior to filing a lawsuit. Legal assistants play a key role in preparing these documents to help initiate settlement or negotiation processes and to preserve records for litigation. (Image: a gavel resting on a chalkboard with the words 'Business Law'.)"
+     "Section divider: 'Resolution' (shown with a fist punching through a wall)."
     ],
-    "from": "Business Law Training · Day 4, slide 4",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Demand Letters: Litigation Support Essentials - Demand Letters. Demand letters are a foundational legal tool used to formally notify a party of a legal grievance and request resolution prior to filing a lawsuit. Legal assistants play a key role in preparing these documents to help initiate settlement or negotiation processes and to preserve records for litigation. (Image: a gavel resting on a chalkboard with the words 'Business Law'.)"
+    "from": "Mass Tort Training · Day 4, slide 4",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Resolution: Settlement and Lien Resolution: Section divider: 'Resolution' (shown with a fist punching through a wall)."
    },
    {
     "n": 5,
-    "img": "/decks/bl-day4/05.webp",
-    "title": "Purpose of a Demand Letter",
-    "section": "Litigation Support: Demand Letters",
+    "img": "/decks/mt-day4/05.webp",
+    "title": "Resolution: Overview",
+    "section": "Resolution: Settlement and Lien Resolution",
     "text": [
-     "Purpose of a demand letter: Formally notify a party of a legal issue or breach. Establish a clear demand for relief (e.g., payment, action). Provide a timeline for resolution before legal action is pursued. Serve as evidence in later court proceedings if no response is received."
+     "Overview: Resolution in mass tort cases occurs when the majority of cases have been settled or resolved through trial or other legal means. The resolution phase is the culmination of the litigation process, where plaintiffs are compensated for their injuries, and the defendant can move forward without the burden of ongoing lawsuits."
     ],
-    "from": "Business Law Training · Day 4, slide 5",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Demand Letters: Purpose of a demand letter: Formally notify a party of a legal issue or breach. Establish a clear demand for relief (e.g., payment, action). Provide a timeline for resolution before legal action is pursued. Serve as evidence in later court proceedings if no response is received."
+    "from": "Mass Tort Training · Day 4, slide 5",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Resolution: Settlement and Lien Resolution: Overview: Resolution in mass tort cases occurs when the majority of cases have been settled or resolved through trial or other legal means. The resolution phase is the culmination of the litigation process, where plaintiffs are compensated for their injuries, and the defendant can move forward without the burden of ongoing lawsuits."
    },
    {
     "n": 6,
-    "img": "/decks/bl-day4/06.webp",
-    "title": "Demand Letter: Standard Components (1)",
-    "section": "Litigation Support: Demand Letters",
+    "img": "/decks/mt-day4/06.webp",
+    "title": "Settlement: Negotiated Settlements",
+    "section": "Resolution: Settlement and Lien Resolution",
     "text": [
-     "Standard components: Header - firm letterhead, date, and recipient contact. Opening paragraph - introduce representation and basis for writing. Factual summary - chronological narrative of events with supporting facts."
+     "Settlement - Negotiated Settlements: Following bellwether trials or throughout the litigation process, the defendant (typically a company) and the plaintiffs' attorneys engage in negotiations to settle the remaining cases."
     ],
-    "from": "Business Law Training · Day 4, slide 6",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Demand Letters: Standard components: Header - firm letterhead, date, and recipient contact. Opening paragraph - introduce representation and basis for writing. Factual summary - chronological narrative of events with supporting facts."
+    "from": "Mass Tort Training · Day 4, slide 6",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Resolution: Settlement and Lien Resolution: Settlement - Negotiated Settlements: Following bellwether trials or throughout the litigation process, the defendant (typically a company) and the plaintiffs' attorneys engage in negotiations to settle the remaining cases."
    },
    {
     "n": 7,
-    "img": "/decks/bl-day4/07.webp",
-    "title": "Demand Letter: Standard Components (2)",
-    "section": "Litigation Support: Demand Letters",
+    "img": "/decks/mt-day4/07.webp",
+    "title": "Settlement: Global Settlements",
+    "section": "Resolution: Settlement and Lien Resolution",
     "text": [
-     "Standard components (continued): Legal basis - state the legal grounds (e.g., breach of contract, negligence). Demand - clear statement of what is sought (e.g., $5,000 within 10 business days). Closing & signature - professional closing, attorney signature, and instructions for response."
+     "Settlement - Global Settlements: A global settlement can occur when a defendant agrees to resolve a significant number of cases simultaneously. Typically, this entails a lump-sum payment that is allocated to plaintiffs, taking into account factors like the severity of injuries, medical costs, lost income, and future care requirements."
     ],
-    "from": "Business Law Training · Day 4, slide 7",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Demand Letters: Standard components (continued): Legal basis - state the legal grounds (e.g., breach of contract, negligence). Demand - clear statement of what is sought (e.g., $5,000 within 10 business days). Closing & signature - professional closing, attorney signature, and instructions for response."
+    "from": "Mass Tort Training · Day 4, slide 7",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Resolution: Settlement and Lien Resolution: Settlement - Global Settlements: A global settlement can occur when a defendant agrees to resolve a significant number of cases simultaneously. Typically, this entails a lump-sum payment that is allocated to plaintiffs, taking into account factors like the severity of injuries, medical costs, lost income, and future care requirements."
    },
    {
     "n": 8,
-    "img": "/decks/bl-day4/08.webp",
-    "title": "Demand Letters - Collect Supporting Documentation",
-    "section": "Litigation Support: Demand Letters",
+    "img": "/decks/mt-day4/08.webp",
+    "title": "Settlement: Settlement Offers to Individual Plaintiffs",
+    "section": "Resolution: Settlement and Lien Resolution",
     "text": [
-     "Demand Letters - Legal Assistant Tasks: Collect Supporting Documentation. Invoices, contracts, emails, medical records, photos - anything proving the claim. Interview the client (if authorized) or review intake memos to gather details."
+     "Settlement - Settlement Offers to Individual Plaintiffs: Each plaintiff may receive a different settlement offer depending on their specific case details (e.g., how severely they were affected, what kind of medical treatment they required, etc.)."
     ],
-    "from": "Business Law Training · Day 4, slide 8",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Demand Letters: Demand Letters - Legal Assistant Tasks: Collect Supporting Documentation. Invoices, contracts, emails, medical records, photos - anything proving the claim. Interview the client (if authorized) or review intake memos to gather details."
+    "from": "Mass Tort Training · Day 4, slide 8",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Resolution: Settlement and Lien Resolution: Settlement - Settlement Offers to Individual Plaintiffs: Each plaintiff may receive a different settlement offer depending on their specific case details (e.g., how severely they were affected, what kind of medical treatment they required, etc.)."
    },
    {
     "n": 9,
-    "img": "/decks/bl-day4/09.webp",
-    "title": "Demand Letters - Draft Initial Letter Using Template",
-    "section": "Litigation Support: Demand Letters",
+    "img": "/decks/mt-day4/09.webp",
+    "title": "Settlement: Plaintiff Decision",
+    "section": "Resolution: Settlement and Lien Resolution",
     "text": [
-     "Demand Letters - Legal Assistant Tasks: Draft Initial Letter Using Template. Populate placeholders in a firm-approved demand letter shell. Match tone to the situation (e.g., firm, persuasive, or conciliatory). Include deadline for response (typically 7-14 days)."
+     "Settlement - Plaintiff Decision: Individual plaintiffs must decide whether to accept the settlement. In some cases, mass settlements require a certain percentage of plaintiffs to agree to the terms for the settlement to take effect."
     ],
-    "from": "Business Law Training · Day 4, slide 9",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Demand Letters: Demand Letters - Legal Assistant Tasks: Draft Initial Letter Using Template. Populate placeholders in a firm-approved demand letter shell. Match tone to the situation (e.g., firm, persuasive, or conciliatory). Include deadline for response (typically 7-14 days)."
+    "from": "Mass Tort Training · Day 4, slide 9",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Resolution: Settlement and Lien Resolution: Settlement - Plaintiff Decision: Individual plaintiffs must decide whether to accept the settlement. In some cases, mass settlements require a certain percentage of plaintiffs to agree to the terms for the settlement to take effect."
    },
    {
     "n": 10,
-    "img": "/decks/bl-day4/10.webp",
-    "title": "Demand Letters - Review and Route",
-    "section": "Litigation Support: Demand Letters",
+    "img": "/decks/mt-day4/10.webp",
+    "title": "Lien Resolution: Resolution of Medical Liens",
+    "section": "Resolution: Settlement and Lien Resolution",
     "text": [
-     "Demand Letters - Legal Assistant Tasks: Review and Route. Check all factual references and dollar amounts for accuracy. Submit the draft to the supervising attorney for review and edits. Finalize and prepare for signature."
+     "Lien Resolution - Resolution of Medical Liens: Before plaintiffs can receive their settlement funds, any outstanding liens (medical bills, health insurance claims, Medicare/Medicaid claims) must be addressed."
     ],
-    "from": "Business Law Training · Day 4, slide 10",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Demand Letters: Demand Letters - Legal Assistant Tasks: Review and Route. Check all factual references and dollar amounts for accuracy. Submit the draft to the supervising attorney for review and edits. Finalize and prepare for signature."
+    "from": "Mass Tort Training · Day 4, slide 10",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Resolution: Settlement and Lien Resolution: Lien Resolution - Resolution of Medical Liens: Before plaintiffs can receive their settlement funds, any outstanding liens (medical bills, health insurance claims, Medicare/Medicaid claims) must be addressed."
    },
    {
     "n": 11,
-    "img": "/decks/bl-day4/11.webp",
-    "title": "Demand Letters - Send and Log",
-    "section": "Litigation Support: Demand Letters",
+    "img": "/decks/mt-day4/11.webp",
+    "title": "Lien Resolution: Negotiation of Liens",
+    "section": "Resolution: Settlement and Lien Resolution",
     "text": [
-     "Demand Letters - Legal Assistant Tasks: Send and Log. Send via certified mail or email (as instructed). Attach proof of delivery or read receipts. Log in the case file and docket the response deadline."
+     "Lien Resolution - Negotiation of Liens: Plaintiffs' attorneys may negotiate with lienholders to reduce the amounts owed, maximizing the compensation their clients receive."
     ],
-    "from": "Business Law Training · Day 4, slide 11",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Demand Letters: Demand Letters - Legal Assistant Tasks: Send and Log. Send via certified mail or email (as instructed). Attach proof of delivery or read receipts. Log in the case file and docket the response deadline."
+    "from": "Mass Tort Training · Day 4, slide 11",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Resolution: Settlement and Lien Resolution: Lien Resolution - Negotiation of Liens: Plaintiffs' attorneys may negotiate with lienholders to reduce the amounts owed, maximizing the compensation their clients receive."
    },
    {
     "n": 12,
-    "img": "/decks/bl-day4/12.webp",
-    "title": "Demand Letters - Follow-Up",
-    "section": "Litigation Support: Demand Letters",
+    "img": "/decks/mt-day4/12.webp",
+    "title": "Lien Resolution: Payment of Liens",
+    "section": "Resolution: Settlement and Lien Resolution",
     "text": [
-     "Demand Letters - Legal Assistant Tasks: Follow-Up. Monitor calendar for deadline. Inform attorney when deadline approaches or response is received."
+     "Lien Resolution - Payment of Liens: After negotiation, lienholders are paid out of the settlement amount before the remaining funds are distributed to plaintiffs."
     ],
-    "from": "Business Law Training · Day 4, slide 12",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Demand Letters: Demand Letters - Legal Assistant Tasks: Follow-Up. Monitor calendar for deadline. Inform attorney when deadline approaches or response is received."
+    "from": "Mass Tort Training · Day 4, slide 12",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Resolution: Settlement and Lien Resolution: Lien Resolution - Payment of Liens: After negotiation, lienholders are paid out of the settlement amount before the remaining funds are distributed to plaintiffs."
    },
    {
     "n": 13,
-    "img": "/decks/bl-day4/13.webp",
-    "title": "Complaints: Overview",
-    "section": "Litigation Support: Complaints",
+    "img": "/decks/mt-day4/13.webp",
+    "title": "Distribution of Settlement Funds: Attorney Fees and Costs",
+    "section": "Distribution of Settlement Funds and Case Dismissal",
     "text": [
-     "Litigation Support Essentials - Complaints. A complaint is the formal legal document that initiates a civil lawsuit. It sets out the plaintiff's allegations, legal claims, and requested relief. Legal assistants support attorneys by helping draft, review, file, and serve the complaint - ensuring compliance with court rules and procedures."
+     "Distribution of Settlement Funds - Attorney Fees and Costs: Legal fees and case costs (such as expert witness fees, court costs, etc.) are deducted from the settlement amount. Typically, mass tort attorneys work on a contingency fee basis, meaning they take a percentage of the settlement as their fee."
     ],
-    "from": "Business Law Training · Day 4, slide 13",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Complaints: Litigation Support Essentials - Complaints. A complaint is the formal legal document that initiates a civil lawsuit. It sets out the plaintiff's allegations, legal claims, and requested relief. Legal assistants support attorneys by helping draft, review, file, and serve the complaint - ensuring compliance with court rules and procedures."
+    "from": "Mass Tort Training · Day 4, slide 13",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Distribution of Settlement Funds and Case Dismissal: Distribution of Settlement Funds - Attorney Fees and Costs: Legal fees and case costs (such as expert witness fees, court costs, etc.) are deducted from the settlement amount. Typically, mass tort attorneys work on a contingency fee basis, meaning they take a percentage of the settlement as their fee."
    },
    {
     "n": 14,
-    "img": "/decks/bl-day4/14.webp",
-    "title": "Purpose of the Complaint",
-    "section": "Litigation Support: Complaints",
+    "img": "/decks/mt-day4/14.webp",
+    "title": "Distribution of Settlement Funds: Plaintiff Payouts",
+    "section": "Distribution of Settlement Funds and Case Dismissal",
     "text": [
-     "Purpose of the complaint: Initiates the litigation process. Lays out jurisdiction, facts, legal claims, and prayer for relief. Triggers service of process and the defendant's response timeline. (The slide's side label reads 'Demand Letters'.)"
+     "Distribution of Settlement Funds - Plaintiff Payouts: After deducting legal fees, costs, and liens, the remaining settlement funds are distributed to individual plaintiffs based on their specific injury and claim."
     ],
-    "from": "Business Law Training · Day 4, slide 14",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Complaints: Purpose of the complaint: Initiates the litigation process. Lays out jurisdiction, facts, legal claims, and prayer for relief. Triggers service of process and the defendant's response timeline. (The slide's side label reads 'Demand Letters'.)"
+    "from": "Mass Tort Training · Day 4, slide 14",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Distribution of Settlement Funds and Case Dismissal: Distribution of Settlement Funds - Plaintiff Payouts: After deducting legal fees, costs, and liens, the remaining settlement funds are distributed to individual plaintiffs based on their specific injury and claim."
    },
    {
     "n": 15,
-    "img": "/decks/bl-day4/15.webp",
-    "title": "Structure of a Civil Complaint",
-    "section": "Litigation Support: Complaints",
+    "img": "/decks/mt-day4/15.webp",
+    "title": "Distribution of Settlement Funds: Types of Compensation",
+    "section": "Distribution of Settlement Funds and Case Dismissal",
     "text": [
-     "Structure of a civil complaint: Caption - names of parties, court name, case number (assigned at filing). Jurisdiction and venue - basis for the court's authority to hear the case. Parties - description of plaintiff(s) and defendant(s). Statement of facts - chronological narrative of the events giving rise to the claim. Causes of action - legal grounds (e.g., breach of contract, fraud). Prayer for relief - what the plaintiff is asking for (e.g., damages, injunction). Signature block & verification - attorney's signature; sometimes client verification is required."
+     "Distribution of Settlement Funds: In mass tort cases, plaintiffs may receive compensation for: medical bills (past and future); lost wages or income; pain and suffering; loss of earning capacity; other related damages."
     ],
-    "from": "Business Law Training · Day 4, slide 15",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Complaints: Structure of a civil complaint: Caption - names of parties, court name, case number (assigned at filing). Jurisdiction and venue - basis for the court's authority to hear the case. Parties - description of plaintiff(s) and defendant(s). Statement of facts - chronological narrative of the events giving rise to the claim. Causes of action - legal grounds (e.g., breach of contract, fraud). Prayer for relief - what the plaintiff is asking for (e.g., damages, injunction). Signature block & verification - attorney's signature; sometimes client verification is required."
+    "from": "Mass Tort Training · Day 4, slide 15",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Distribution of Settlement Funds and Case Dismissal: Distribution of Settlement Funds: In mass tort cases, plaintiffs may receive compensation for: medical bills (past and future); lost wages or income; pain and suffering; loss of earning capacity; other related damages."
    },
    {
     "n": 16,
-    "img": "/decks/bl-day4/16.webp",
-    "title": "Complaints - Prepare Draft Documents",
-    "section": "Litigation Support: Complaints",
+    "img": "/decks/mt-day4/16.webp",
+    "title": "Case Dismissal: Finalizing Settlements",
+    "section": "Distribution of Settlement Funds and Case Dismissal",
     "text": [
-     "Complaints - Legal Assistant Tasks: Prepare Draft Documents. Use prior case examples and firm-approved complaint templates. Draft captions and headings based on the client intake memo. Research registered business names (e.g., via Secretary of State websites) to ensure correct party names."
+     "Case Dismissal - Finalizing Settlements: Once settlements are agreed upon and payouts are distributed, the individual lawsuits are dismissed with prejudice, meaning plaintiffs cannot file the same claim again in the future."
     ],
-    "from": "Business Law Training · Day 4, slide 16",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Complaints: Complaints - Legal Assistant Tasks: Prepare Draft Documents. Use prior case examples and firm-approved complaint templates. Draft captions and headings based on the client intake memo. Research registered business names (e.g., via Secretary of State websites) to ensure correct party names."
+    "from": "Mass Tort Training · Day 4, slide 16",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Distribution of Settlement Funds and Case Dismissal: Case Dismissal - Finalizing Settlements: Once settlements are agreed upon and payouts are distributed, the individual lawsuits are dismissed with prejudice, meaning plaintiffs cannot file the same claim again in the future."
    },
    {
     "n": 17,
-    "img": "/decks/bl-day4/17.webp",
-    "title": "Complaints - Attach Supporting Forms",
-    "section": "Litigation Support: Complaints",
+    "img": "/decks/mt-day4/17.webp",
+    "title": "Case Dismissal: Court Dismissal of Remaining Cases",
+    "section": "Distribution of Settlement Funds and Case Dismissal",
     "text": [
-     "Complaints - Legal Assistant Tasks: Attach Supporting Forms. Civil Case Cover Sheet (state courts). Summons form. Fee waiver (if applicable)."
+     "Case Dismissal - Court Dismissal of Remaining Cases: For any plaintiffs who reject settlement offers, their cases may proceed to trial. However, most cases are settled during the negotiation phase to avoid lengthy court proceedings."
     ],
-    "from": "Business Law Training · Day 4, slide 17",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Complaints: Complaints - Legal Assistant Tasks: Attach Supporting Forms. Civil Case Cover Sheet (state courts). Summons form. Fee waiver (if applicable)."
+    "from": "Mass Tort Training · Day 4, slide 17",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Distribution of Settlement Funds and Case Dismissal: Case Dismissal - Court Dismissal of Remaining Cases: For any plaintiffs who reject settlement offers, their cases may proceed to trial. However, most cases are settled during the negotiation phase to avoid lengthy court proceedings."
    },
    {
     "n": 18,
-    "img": "/decks/bl-day4/18.webp",
-    "title": "Complaints - Check Local Rules",
-    "section": "Litigation Support: Complaints",
+    "img": "/decks/mt-day4/18.webp",
+    "title": "Trial Resolution: If Cases Do Not Settle",
+    "section": "Trial Resolution, Regulatory Action and Court Oversight",
     "text": [
-     "Complaints - Legal Assistant Tasks: Check Local Rules. Ensure formatting, page limits, font size, and margin rules are followed. Confirm filing venue (state vs. federal) and jurisdictional thresholds (e.g., amount in controversy)."
+     "Trial Resolution (If Cases Do Not Settle): Unsettled Cases Go to Trial: If some plaintiffs reject settlement offers, they can continue to trial. Trials may result in a verdict either in favor of the plaintiff (with an award of damages) or the defendant. Appeals: If a trial leads to a verdict, either side may appeal the decision, potentially prolonging the case until the appellate court issues a ruling."
     ],
-    "from": "Business Law Training · Day 4, slide 18",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Complaints: Complaints - Legal Assistant Tasks: Check Local Rules. Ensure formatting, page limits, font size, and margin rules are followed. Confirm filing venue (state vs. federal) and jurisdictional thresholds (e.g., amount in controversy)."
+    "from": "Mass Tort Training · Day 4, slide 18",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Trial Resolution, Regulatory Action and Court Oversight: Trial Resolution (If Cases Do Not Settle): Unsettled Cases Go to Trial: If some plaintiffs reject settlement offers, they can continue to trial. Trials may result in a verdict either in favor of the plaintiff (with an award of damages) or the defendant. Appeals: If a trial leads to a verdict, either side may appeal the decision, potentially prolonging the case until the appellate court issues a ruling."
    },
    {
     "n": 19,
-    "img": "/decks/bl-day4/19.webp",
-    "title": "Complaints - File the Complaint",
-    "section": "Litigation Support: Complaints",
+    "img": "/decks/mt-day4/19.webp",
+    "title": "Trial Resolution: Final Appeals and Legal Closure",
+    "section": "Trial Resolution, Regulatory Action and Court Oversight",
     "text": [
-     "Complaints - Legal Assistant Tasks: File the Complaint. Use the correct e-filing system: federal court - CM/ECF; state court - local portal (e.g., Odyssey, eCourts). Pay or waive filing fees. Confirm receipt and obtain a timestamped copy."
+     "Trial Resolution - Final Appeals and Legal Closure: Appeal Outcomes: In some cases, plaintiffs or defendants may appeal decisions reached during trials or bellwether cases. Once appeals are exhausted, the case is considered legally closed. Post-Appeal Settlements: Sometimes, settlements are reached after appeals, particularly if one side wishes to avoid further legal battles."
     ],
-    "from": "Business Law Training · Day 4, slide 19",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Complaints: Complaints - Legal Assistant Tasks: File the Complaint. Use the correct e-filing system: federal court - CM/ECF; state court - local portal (e.g., Odyssey, eCourts). Pay or waive filing fees. Confirm receipt and obtain a timestamped copy."
+    "from": "Mass Tort Training · Day 4, slide 19",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Trial Resolution, Regulatory Action and Court Oversight: Trial Resolution - Final Appeals and Legal Closure: Appeal Outcomes: In some cases, plaintiffs or defendants may appeal decisions reached during trials or bellwether cases. Once appeals are exhausted, the case is considered legally closed. Post-Appeal Settlements: Sometimes, settlements are reached after appeals, particularly if one side wishes to avoid further legal battles."
    },
    {
     "n": 20,
-    "img": "/decks/bl-day4/20.webp",
-    "title": "Complaints - Service of Process",
-    "section": "Litigation Support: Complaints",
+    "img": "/decks/mt-day4/20.webp",
+    "title": "Regulatory Involvement",
+    "section": "Trial Resolution, Regulatory Action and Court Oversight",
     "text": [
-     "Complaints - Legal Assistant Tasks: Service of Process. Arrange for personal service, mail service, or service via process server. File Proof of Service or Declaration of Service. Track service timelines and defendant response deadlines (e.g., 21 days in federal court)."
+     "Regulatory: In some cases, a mass tort resolution may involve government agencies or regulatory bodies (e.g., FDA, EPA). For instance, regulatory action might require a company to create a victim compensation fund."
     ],
-    "from": "Business Law Training · Day 4, slide 20",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Complaints: Complaints - Legal Assistant Tasks: Service of Process. Arrange for personal service, mail service, or service via process server. File Proof of Service or Declaration of Service. Track service timelines and defendant response deadlines (e.g., 21 days in federal court)."
+    "from": "Mass Tort Training · Day 4, slide 20",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Trial Resolution, Regulatory Action and Court Oversight: Regulatory: In some cases, a mass tort resolution may involve government agencies or regulatory bodies (e.g., FDA, EPA). For instance, regulatory action might require a company to create a victim compensation fund."
    },
    {
     "n": 21,
-    "img": "/decks/bl-day4/21.webp",
-    "title": "Discovery: Overview",
-    "section": "Litigation Support: Discovery",
+    "img": "/decks/mt-day4/21.webp",
+    "title": "Court-Mandated Trust Funds",
+    "section": "Trial Resolution, Regulatory Action and Court Oversight",
     "text": [
-     "Litigation Support Essentials - Discovery. Discovery is the formal process of exchanging information between parties in litigation. Legal assistants are essential in managing the lifecycle of discovery - drafting request documents, organizing evidence, scheduling depositions, and tracking compliance deadlines. Efficient discovery support ensures attorneys are trial-ready and prevents procedural missteps."
+     "Court-Mandated Trust Funds: In some cases, courts may establish trust funds to compensate victims over time, especially if the defendant declares bankruptcy (e.g., asbestos litigation cases)."
     ],
-    "from": "Business Law Training · Day 4, slide 21",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Discovery: Litigation Support Essentials - Discovery. Discovery is the formal process of exchanging information between parties in litigation. Legal assistants are essential in managing the lifecycle of discovery - drafting request documents, organizing evidence, scheduling depositions, and tracking compliance deadlines. Efficient discovery support ensures attorneys are trial-ready and prevents procedural missteps."
+    "from": "Mass Tort Training · Day 4, slide 21",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Trial Resolution, Regulatory Action and Court Oversight: Court-Mandated Trust Funds: In some cases, courts may establish trust funds to compensate victims over time, especially if the defendant declares bankruptcy (e.g., asbestos litigation cases)."
    },
    {
     "n": 22,
-    "img": "/decks/bl-day4/22.webp",
-    "title": "Purpose of Discovery",
-    "section": "Litigation Support: Discovery",
+    "img": "/decks/mt-day4/22.webp",
+    "title": "Ongoing Monitoring and Reporting: Reporting and Compliance",
+    "section": "Trial Resolution, Regulatory Action and Court Oversight",
     "text": [
-     "Purpose of discovery: To gather relevant facts, documents, and witness information. To preserve evidence and assess case strengths/weaknesses. To comply with court-ordered disclosure and procedural rules."
+     "Ongoing Monitoring and Reporting - Reporting and Compliance: Depending on the settlement terms, defendants may be required to report back to the court or regulatory bodies on their compliance with the settlement or regulatory actions."
     ],
-    "from": "Business Law Training · Day 4, slide 22",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Discovery: Purpose of discovery: To gather relevant facts, documents, and witness information. To preserve evidence and assess case strengths/weaknesses. To comply with court-ordered disclosure and procedural rules."
+    "from": "Mass Tort Training · Day 4, slide 22",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Trial Resolution, Regulatory Action and Court Oversight: Ongoing Monitoring and Reporting - Reporting and Compliance: Depending on the settlement terms, defendants may be required to report back to the court or regulatory bodies on their compliance with the settlement or regulatory actions."
    },
    {
     "n": 23,
-    "img": "/decks/bl-day4/23.webp",
-    "title": "Main Types of Discovery Tools",
-    "section": "Litigation Support: Discovery",
+    "img": "/decks/mt-day4/23.webp",
+    "title": "Ongoing Monitoring and Reporting: Monitoring Settlement Terms",
+    "section": "Trial Resolution, Regulatory Action and Court Oversight",
     "text": [
-     "Main types of discovery tools: Interrogatories - written questions that must be answered under oath. Requests for Production (RFPs) - request for documents, emails, contracts, etc. Requests for Admission (RFAs) - ask opposing party to admit or deny statements. Depositions - oral testimony under oath, recorded by a court reporter. Subpoenas - compel non-parties to produce documents or appear."
+     "Ongoing Monitoring and Reporting - Monitoring Settlement Terms: Settlements might include ongoing obligations for the defendant, such as product recalls, updated safety information, or ongoing compensation payments for long-term injuries."
     ],
-    "from": "Business Law Training · Day 4, slide 23",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Discovery: Main types of discovery tools: Interrogatories - written questions that must be answered under oath. Requests for Production (RFPs) - request for documents, emails, contracts, etc. Requests for Admission (RFAs) - ask opposing party to admit or deny statements. Depositions - oral testimony under oath, recorded by a court reporter. Subpoenas - compel non-parties to produce documents or appear."
+    "from": "Mass Tort Training · Day 4, slide 23",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Trial Resolution, Regulatory Action and Court Oversight: Ongoing Monitoring and Reporting - Monitoring Settlement Terms: Settlements might include ongoing obligations for the defendant, such as product recalls, updated safety information, or ongoing compensation payments for long-term injuries."
    },
    {
     "n": 24,
-    "img": "/decks/bl-day4/24.webp",
-    "title": "Discovery - Before Discovery Begins",
-    "section": "Litigation Support: Discovery",
+    "img": "/decks/mt-day4/24.webp",
+    "title": "Lien Negotiation",
+    "section": "Trial Resolution, Regulatory Action and Court Oversight",
     "text": [
-     "Discovery - Legal Assistant Tasks: Before Discovery Begins. Draft preliminary discovery requests (interrogatories, RFPs, RFAs) using firm templates. Customize request language based on complaint allegations or case type. Assist in identifying categories of documents needed from the client. Organize client documents for attorney review."
+     "Lien Negotiation: Medical and insurance liens must be resolved before settlement funds can be distributed."
     ],
-    "from": "Business Law Training · Day 4, slide 24",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Discovery: Discovery - Legal Assistant Tasks: Before Discovery Begins. Draft preliminary discovery requests (interrogatories, RFPs, RFAs) using firm templates. Customize request language based on complaint allegations or case type. Assist in identifying categories of documents needed from the client. Organize client documents for attorney review."
+    "from": "Mass Tort Training · Day 4, slide 24",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Trial Resolution, Regulatory Action and Court Oversight: Lien Negotiation: Medical and insurance liens must be resolved before settlement funds can be distributed."
    },
    {
     "n": 25,
-    "img": "/decks/bl-day4/25.webp",
-    "title": "Discovery - During the Discovery Period (1)",
-    "section": "Litigation Support: Discovery",
+    "img": "/decks/mt-day4/25.webp",
+    "title": "Finality of Resolution",
+    "section": "Trial Resolution, Regulatory Action and Court Oversight",
     "text": [
-     "Discovery - Legal Assistant Tasks: During the Discovery Period. Track service and due dates (typically 30 days from service). Log incoming discovery requests from opposing counsel. Draft shells for responses with space for attorney input and objections. Prepare and send out discovery responses after the attorney finalizes content."
+     "Finality of Resolution: Once the case is resolved, plaintiffs cannot bring future claims related to the same injury."
     ],
-    "from": "Business Law Training · Day 4, slide 25",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Discovery: Discovery - Legal Assistant Tasks: During the Discovery Period. Track service and due dates (typically 30 days from service). Log incoming discovery requests from opposing counsel. Draft shells for responses with space for attorney input and objections. Prepare and send out discovery responses after the attorney finalizes content."
+    "from": "Mass Tort Training · Day 4, slide 25",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Trial Resolution, Regulatory Action and Court Oversight: Finality of Resolution: Once the case is resolved, plaintiffs cannot bring future claims related to the same injury."
    },
    {
     "n": 26,
-    "img": "/decks/bl-day4/26.webp",
-    "title": "Discovery - During the Discovery Period (2): Coordinate Depositions",
-    "section": "Litigation Support: Discovery",
+    "img": "/decks/mt-day4/26.webp",
+    "title": "Court Supervision",
+    "section": "Trial Resolution, Regulatory Action and Court Oversight",
     "text": [
-     "Discovery - Legal Assistant Tasks: During the Discovery Period. Coordinate depositions: Schedule with opposing counsel and court reporter. Prepare deposition notices and exhibits. Confirm attendance and locations."
+     "Court Supervision: The court often oversees the settlement and resolution process to ensure fairness, particularly in large or complex mass torts."
     ],
-    "from": "Business Law Training · Day 4, slide 26",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Discovery: Discovery - Legal Assistant Tasks: During the Discovery Period. Coordinate depositions: Schedule with opposing counsel and court reporter. Prepare deposition notices and exhibits. Confirm attendance and locations."
+    "from": "Mass Tort Training · Day 4, slide 26",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Trial Resolution, Regulatory Action and Court Oversight: Court Supervision: The court often oversees the settlement and resolution process to ensure fairness, particularly in large or complex mass torts."
    },
    {
     "n": 27,
-    "img": "/decks/bl-day4/27.webp",
-    "title": "Discovery - After Discovery Responses",
-    "section": "Litigation Support: Discovery",
+    "img": "/decks/mt-day4/27.webp",
+    "title": "Section Divider: CMO40",
+    "section": "CMO40: Key Components and Importance",
     "text": [
-     "Discovery - Legal Assistant Tasks: After Discovery Responses. Ensure proof of service is filed or logged. Follow up on overdue responses from opposing counsel. Organize all discovery documents in indexed folders or databases."
+     "Section divider: 'CMO40' (shown with a fist punching through a wall)."
     ],
-    "from": "Business Law Training · Day 4, slide 27",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Discovery: Discovery - Legal Assistant Tasks: After Discovery Responses. Ensure proof of service is filed or logged. Follow up on overdue responses from opposing counsel. Organize all discovery documents in indexed folders or databases."
+    "from": "Mass Tort Training · Day 4, slide 27",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "CMO40: Key Components and Importance: Section divider: 'CMO40' (shown with a fist punching through a wall)."
    },
    {
     "n": 28,
-    "img": "/decks/bl-day4/28.webp",
-    "title": "Discovery - Compliance Tips",
-    "section": "Litigation Support: Discovery",
+    "img": "/decks/mt-day4/28.webp",
+    "title": "CMO40 Key Components: Discovery Process",
+    "section": "CMO40: Key Components and Importance",
     "text": [
-     "Discovery - Legal Assistant Tasks: Compliance Tips. Confirm response dates with court rules (e.g., FRCP or local rules). Never send unreviewed responses or client documents to opposing counsel. Secure sensitive documents before transmitting (encrypt, use secure portals). Keep detailed logs of all requests, responses, and deadlines."
+     "Key Components - Discovery Process: CMO40 typically sets clear guidelines for the discovery phase, where parties exchange evidence and information. This includes deadlines for document production, depositions, and interrogatories. The goal is to minimize delays and ensure that all parties are on the same page regarding the evidence being used."
     ],
-    "from": "Business Law Training · Day 4, slide 28",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Discovery: Discovery - Legal Assistant Tasks: Compliance Tips. Confirm response dates with court rules (e.g., FRCP or local rules). Never send unreviewed responses or client documents to opposing counsel. Secure sensitive documents before transmitting (encrypt, use secure portals). Keep detailed logs of all requests, responses, and deadlines."
+    "from": "Mass Tort Training · Day 4, slide 28",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "CMO40: Key Components and Importance: Key Components - Discovery Process: CMO40 typically sets clear guidelines for the discovery phase, where parties exchange evidence and information. This includes deadlines for document production, depositions, and interrogatories. The goal is to minimize delays and ensure that all parties are on the same page regarding the evidence being used."
    },
    {
     "n": 29,
-    "img": "/decks/bl-day4/29.webp",
-    "title": "Litigation Calendaring: Overview",
-    "section": "Litigation Support: Calendaring",
+    "img": "/decks/mt-day4/29.webp",
+    "title": "CMO40 Key Components: Case Coordination",
+    "section": "CMO40: Key Components and Importance",
     "text": [
-     "Litigation Support Essentials - Litigation Calendaring. Litigation calendaring is the process of calculating and scheduling all critical deadlines and events in a legal case. Legal assistants help ensure no deadline is missed, protecting the client's interests and supporting attorney compliance."
+     "Key Components - Case Coordination: In mass torts, many plaintiffs may have similar claims against the same defendants. CMO40 outlines how these cases are coordinated, often allowing for bellwether trials. These are test cases that help gauge potential outcomes for the remaining cases, facilitating more efficient settlement discussions and trial preparations."
     ],
-    "from": "Business Law Training · Day 4, slide 29",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Calendaring: Litigation Support Essentials - Litigation Calendaring. Litigation calendaring is the process of calculating and scheduling all critical deadlines and events in a legal case. Legal assistants help ensure no deadline is missed, protecting the client's interests and supporting attorney compliance."
+    "from": "Mass Tort Training · Day 4, slide 29",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "CMO40: Key Components and Importance: Key Components - Case Coordination: In mass torts, many plaintiffs may have similar claims against the same defendants. CMO40 outlines how these cases are coordinated, often allowing for bellwether trials. These are test cases that help gauge potential outcomes for the remaining cases, facilitating more efficient settlement discussions and trial preparations."
    },
    {
     "n": 30,
-    "img": "/decks/bl-day4/30.webp",
-    "title": "Litigation Calendaring - Legal Assistant Tasks",
-    "section": "Litigation Support: Calendaring",
+    "img": "/decks/mt-day4/30.webp",
+    "title": "CMO40 Key Components: Individual Lawsuits",
+    "section": "CMO40: Key Components and Importance",
     "text": [
-     "Litigation Calendaring - Legal Assistant Tasks: Litigation Calendaring. From pleadings, discovery schedules, hearing notices, and court orders. Based on rules like the Federal Rules of Civil Procedure (FRCP) or state/local rules."
+     "Key Components - Individual Lawsuits: Unlike class actions, where claims are combined into one lawsuit, mass torts allow each plaintiff to maintain their separate claim. CMO40 reinforces this distinction, emphasizing that each plaintiff's case is handled individually, which preserves their right to pursue specific damages based on their circumstances."
     ],
-    "from": "Business Law Training · Day 4, slide 30",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Calendaring: Litigation Calendaring - Legal Assistant Tasks: Litigation Calendaring. From pleadings, discovery schedules, hearing notices, and court orders. Based on rules like the Federal Rules of Civil Procedure (FRCP) or state/local rules."
+    "from": "Mass Tort Training · Day 4, slide 30",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "CMO40: Key Components and Importance: Key Components - Individual Lawsuits: Unlike class actions, where claims are combined into one lawsuit, mass torts allow each plaintiff to maintain their separate claim. CMO40 reinforces this distinction, emphasizing that each plaintiff's case is handled individually, which preserves their right to pursue specific damages based on their circumstances."
    },
    {
     "n": 31,
-    "img": "/decks/bl-day4/31.webp",
-    "title": "Litigation Calendaring - Calculate Deadlines",
-    "section": "Litigation Support: Calendaring",
+    "img": "/decks/mt-day4/31.webp",
+    "title": "CMO40 Key Components: Settlement Procedures",
+    "section": "CMO40: Key Components and Importance",
     "text": [
-     "Litigation Calendaring - Legal Assistant Tasks: Calculate Deadlines. Use rule-based calculators or count calendar days manually. Account for weekends, holidays, and service methods (mail vs. electronic)."
+     "Key Components - Settlement Procedures: CMO40 often encourages early settlement negotiations. By establishing timelines and frameworks for mediation, it aims to resolve disputes without the need for prolonged litigation. This can lead to faster compensation for plaintiffs and reduce court congestion."
     ],
-    "from": "Business Law Training · Day 4, slide 31",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Calendaring: Litigation Calendaring - Legal Assistant Tasks: Calculate Deadlines. Use rule-based calculators or count calendar days manually. Account for weekends, holidays, and service methods (mail vs. electronic)."
+    "from": "Mass Tort Training · Day 4, slide 31",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "CMO40: Key Components and Importance: Key Components - Settlement Procedures: CMO40 often encourages early settlement negotiations. By establishing timelines and frameworks for mediation, it aims to resolve disputes without the need for prolonged litigation. This can lead to faster compensation for plaintiffs and reduce court congestion."
    },
    {
     "n": 32,
-    "img": "/decks/bl-day4/32.webp",
-    "title": "Litigation Calendaring - Enter and Monitor Calendar Events",
-    "section": "Litigation Support: Calendaring",
+    "img": "/decks/mt-day4/32.webp",
+    "title": "CMO40 Key Components: Trial Scheduling",
+    "section": "CMO40: Key Components and Importance",
     "text": [
-     "Litigation Calendaring - Legal Assistant Tasks: Enter and Monitor Calendar Events. Log in digital calendars (Outlook, Google Calendar). Add reminders (30, 15, and 7 days before deadlines). Update for continuances, extensions, and reschedules."
+     "Key Components - Trial Scheduling: The order typically specifies deadlines for when cases need to be ready for trial. This includes outlining the procedures for selecting which cases will go to trial first, helping manage court resources effectively."
     ],
-    "from": "Business Law Training · Day 4, slide 32",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Calendaring: Litigation Calendaring - Legal Assistant Tasks: Enter and Monitor Calendar Events. Log in digital calendars (Outlook, Google Calendar). Add reminders (30, 15, and 7 days before deadlines). Update for continuances, extensions, and reschedules."
+    "from": "Mass Tort Training · Day 4, slide 32",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "CMO40: Key Components and Importance: Key Components - Trial Scheduling: The order typically specifies deadlines for when cases need to be ready for trial. This includes outlining the procedures for selecting which cases will go to trial first, helping manage court resources effectively."
    },
    {
     "n": 33,
-    "img": "/decks/bl-day4/33.webp",
-    "title": "Litigation Calendaring - Communicate Deadlines",
-    "section": "Litigation Support: Calendaring",
+    "img": "/decks/mt-day4/33.webp",
+    "title": "CMO40 Key Components: Communication Protocols",
+    "section": "CMO40: Key Components and Importance",
     "text": [
-     "Litigation Calendaring - Legal Assistant Tasks: Communicate Deadlines. Provide weekly deadline reports or reminders to attorneys. Flag urgent tasks or bottlenecks."
+     "Key Components - Communication Protocols: Clear communication guidelines among attorneys and parties are often included to facilitate the sharing of information and minimize misunderstandings. This is crucial in mass torts, where many individuals are involved, and coordination is necessary to ensure all parties are informed."
     ],
-    "from": "Business Law Training · Day 4, slide 33",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Calendaring: Litigation Calendaring - Legal Assistant Tasks: Communicate Deadlines. Provide weekly deadline reports or reminders to attorneys. Flag urgent tasks or bottlenecks."
+    "from": "Mass Tort Training · Day 4, slide 33",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "CMO40: Key Components and Importance: Key Components - Communication Protocols: Clear communication guidelines among attorneys and parties are often included to facilitate the sharing of information and minimize misunderstandings. This is crucial in mass torts, where many individuals are involved, and coordination is necessary to ensure all parties are informed."
    },
    {
     "n": 34,
-    "img": "/decks/bl-day4/34.webp",
-    "title": "Common Litigation Deadlines to Track",
-    "section": "Litigation Support: Calendaring",
+    "img": "/decks/mt-day4/34.webp",
+    "title": "Importance of CMO40: Efficiency",
+    "section": "CMO40: Key Components and Importance",
     "text": [
-     "Litigation Calendaring - Common Litigation Deadlines to Track (table: Deadline Type; Example). Answer to complaint: 21 days after service (federal court). Discovery response: 30 days after service of discovery. Motion filing: 15 days before hearing. Deposition scheduling: confirm within discovery cutoff. Trial or hearing dates: from court-issued scheduling order. Statute of limitations: varies by claim type and jurisdiction."
+     "Importance - Efficiency: By streamlining the processes involved in mass tort cases, CMO40 helps reduce the time and resources spent on litigation, benefiting both plaintiffs and defendants."
     ],
-    "from": "Business Law Training · Day 4, slide 34",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Calendaring: Litigation Calendaring - Common Litigation Deadlines to Track (table: Deadline Type; Example). Answer to complaint: 21 days after service (federal court). Discovery response: 30 days after service of discovery. Motion filing: 15 days before hearing. Deposition scheduling: confirm within discovery cutoff. Trial or hearing dates: from court-issued scheduling order. Statute of limitations: varies by claim type and jurisdiction."
+    "from": "Mass Tort Training · Day 4, slide 34",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "CMO40: Key Components and Importance: Importance - Efficiency: By streamlining the processes involved in mass tort cases, CMO40 helps reduce the time and resources spent on litigation, benefiting both plaintiffs and defendants."
    },
    {
     "n": 35,
-    "img": "/decks/bl-day4/35.webp",
-    "title": "Litigation Calendaring - Best Practices",
-    "section": "Litigation Support: Calendaring",
+    "img": "/decks/mt-day4/35.webp",
+    "title": "Importance of CMO40: Fairness",
+    "section": "CMO40: Key Components and Importance",
     "text": [
-     "Litigation Calendaring - Legal Assistant Tasks: Best Practices. Always verify rules with current court procedure guides. Double-enter deadlines in both digital and manual backups. Avoid vague calendar entries - include matter number and task. Confirm all dates with the supervising attorney."
+     "Importance - Fairness: It ensures that each plaintiff's case is treated fairly while still allowing for the collective management of similar claims. This balance is essential in protecting individual rights."
     ],
-    "from": "Business Law Training · Day 4, slide 35",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Litigation Support: Calendaring: Litigation Calendaring - Legal Assistant Tasks: Best Practices. Always verify rules with current court procedure guides. Double-enter deadlines in both digital and manual backups. Avoid vague calendar entries - include matter number and task. Confirm all dates with the supervising attorney."
+    "from": "Mass Tort Training · Day 4, slide 35",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "CMO40: Key Components and Importance: Importance - Fairness: It ensures that each plaintiff's case is treated fairly while still allowing for the collective management of similar claims. This balance is essential in protecting individual rights."
    },
    {
     "n": 36,
-    "img": "/decks/bl-day4/36.webp",
-    "title": "Regulatory Compliance: Definition",
-    "section": "Regulatory Compliance: Employment Law Basics",
+    "img": "/decks/mt-day4/36.webp",
+    "title": "Importance of CMO40: Predictability",
+    "section": "CMO40: Key Components and Importance",
     "text": [
-     "Regulatory Compliance - Definition. Regulatory compliance is vital for businesses to operate lawfully and avoid costly penalties. Legal assistants support compliance by tracking regulatory deadlines, organizing compliance documents, and assisting attorneys in audits or investigations. While attorneys provide legal interpretation, assistants ensure documentation and processes stay organized and up to date. (Image: a person writing at a desk beside a gavel.)"
+     "Importance - Predictability: By establishing clear timelines and procedures, CMO40 provides predictability for all parties involved, making it easier for plaintiffs to understand what to expect throughout the litigation process."
     ],
-    "from": "Business Law Training · Day 4, slide 36",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Employment Law Basics: Regulatory Compliance - Definition. Regulatory compliance is vital for businesses to operate lawfully and avoid costly penalties. Legal assistants support compliance by tracking regulatory deadlines, organizing compliance documents, and assisting attorneys in audits or investigations. While attorneys provide legal interpretation, assistants ensure documentation and processes stay organized and up to date. (Image: a person writing at a desk beside a gavel.)"
+    "from": "Mass Tort Training · Day 4, slide 36",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "CMO40: Key Components and Importance: Importance - Predictability: By establishing clear timelines and procedures, CMO40 provides predictability for all parties involved, making it easier for plaintiffs to understand what to expect throughout the litigation process."
    },
    {
     "n": 37,
-    "img": "/decks/bl-day4/37.webp",
-    "title": "Employment Law Basics: At-Will Employment & Termination",
-    "section": "Regulatory Compliance: Employment Law Basics",
+    "img": "/decks/mt-day4/37.webp",
+    "title": "CMO40 Summary",
+    "section": "CMO40: Key Components and Importance",
     "text": [
-     "Section 1: Employment Law Basics - At-Will Employment & Termination. What it means: In most states, employment is 'at-will,' meaning an employer or employee can terminate the relationship at any time, for any lawful reason. Legal assistant tasks: File termination letters or separation agreements. Ensure proper documentation of disciplinary actions and terminations. Maintain records of exit interviews and return of company property checklists."
+     "Summary: In conclusion, CMO40 is essential in navigating the complexities of mass tort litigation, facilitating the efficient resolution of individual cases while safeguarding the rights of every plaintiff."
     ],
-    "from": "Business Law Training · Day 4, slide 37",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Employment Law Basics: Section 1: Employment Law Basics - At-Will Employment & Termination. What it means: In most states, employment is 'at-will,' meaning an employer or employee can terminate the relationship at any time, for any lawful reason. Legal assistant tasks: File termination letters or separation agreements. Ensure proper documentation of disciplinary actions and terminations. Maintain records of exit interviews and return of company property checklists."
+    "from": "Mass Tort Training · Day 4, slide 37",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "CMO40: Key Components and Importance: Summary: In conclusion, CMO40 is essential in navigating the complexities of mass tort litigation, facilitating the efficient resolution of individual cases while safeguarding the rights of every plaintiff."
    },
    {
     "n": 38,
-    "img": "/decks/bl-day4/38.webp",
-    "title": "Employment Law Basics: Wage & Hour Compliance",
-    "section": "Regulatory Compliance: Employment Law Basics",
+    "img": "/decks/mt-day4/38.webp",
+    "title": "CMO40 Packet: Cover Letter",
+    "section": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate",
     "text": [
-     "Section 1: Employment Law Basics - Wage & Hour Compliance. What it covers: The Fair Labor Standards Act (FLSA) sets minimum wage, overtime, and classification standards (exempt vs. non-exempt). Legal assistant tasks: Organize timesheet and payroll audit files. Maintain wage posters and state/federal labor notices. Track meal/rest break compliance documentation (especially in CA and NY). Flag missing wage statements or late payments for attorney review."
+     "CMO40 Packet - Cover Letter (a sample client letter on Bachus & Schanker letterhead dated March 13, 2024, 'RE: Case Management Order 40, and Willingness to Participate'; the recipient's name and address are placeholders). Recently, Federal Judge Jane Milazzo in the Eastern District of Louisiana issued (CMO40) Case Management Order 40. This order requires all Sanofi/Taxotere hair loss plaintiffs make an appointment with a licensed dermatologist and be officially diagnosed with \"PCIA\" otherwise known as Permanent Chemotherapy Induced Alopecia. Referencing page 2 and 3 of the CMO40 order, it states plaintiff must provide an Expert Medical Declaration Confirming Permanent Chemotherapy Induced Alopecia on Physical Examination and, if Medically Necessary, Scalp Biopsy. By July 1st, 2024, plaintiff must upload a signed expert declaration, authored by a qualified physician in good standing with his or her state licensing authority. Physical examination must be performed by an expert with appropriate specialized qualifications required to diagnose the PCIA injury and its cause (such as certain dermatologists, dermatopathologists, or potentially, certain oncologists). A general practitioner, for example, will not suffice. Furthermore, the declaration shall state that, based on the expert's physical examination of Plaintiff and review of the pertinent medical records, the expert is prepared to testify that, to a reasonable degree of medical probability, the Plaintiff has suffered permanent chemotherapy induced alopecia (\"PCIA\") as alleged in her Complaint. The expert declaration must include: (i) Certification that the physician physically examined the plaintiff in person (not via telemedicine or other remote application) as well as a description of his or her findings; (ii) Identification of all documents, including lab results, pathology reports, photographs, medical records, or physical examination reviewed; and (iii) Where the physician's normal practices would require the same to rule out other forms of alopecia, said declaration must also include the gross and microscopic pathological findings, on scalp biopsy, of the plaintiff. The medical declaration shall be physically signed by the physician under penalty of perjury. Second page: This must take place in the next few weeks to continue with the Taxotere hair loss case. If you do not get a formal diagnosis of PCIA prior to the July 1st hearing, your case will be dismissed with prejudice. While we disagree with the ruling, it is binding on all plaintiffs. We know this process has been difficult. We do really believe we are getting close to the end! Please take the enclosed Expert Medical Declaration to your dermatologist and ask them to complete and sign the form. If you have any difficulties getting the form signed, please call our office immediately and we will do what we can to assist you in accomplishing this court-ordered task. After your dermatologist has completed the enclosed Expert Medical Declaration, please return it to our office immediately by email to PFS@coloradolaw.net along with your completed and signed Willingness to Participate Certificate acknowledging your ongoing participation in the Taxotere Litigation. Enclosed is a copy of the CASE MANAGEMENT ORDER #40. Please read carefully. Should you have any questions please contact Brett Baker in client services or Mildred Mora (phone numbers shown). Best Regards, Bachus & Schanker."
     ],
-    "from": "Business Law Training · Day 4, slide 38",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Employment Law Basics: Section 1: Employment Law Basics - Wage & Hour Compliance. What it covers: The Fair Labor Standards Act (FLSA) sets minimum wage, overtime, and classification standards (exempt vs. non-exempt). Legal assistant tasks: Organize timesheet and payroll audit files. Maintain wage posters and state/federal labor notices. Track meal/rest break compliance documentation (especially in CA and NY). Flag missing wage statements or late payments for attorney review."
+    "from": "Mass Tort Training · Day 4, slide 38",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate: CMO40 Packet - Cover Letter (a sample client letter on Bachus & Schanker letterhead dated March 13, 2024, 'RE: Case Management Order 40, and Willingness to Participate'; the recipient's name and address are placeholders). Recently, Federal Judge Jane Milazzo in the Eastern District of Louisiana issued (CMO40) Case Management Order 40. This order requires all Sanofi/Taxotere hair loss plaintiffs make an appointment with a licensed dermatologist and be officially diagnosed with \"PCIA\" otherwise known as Permanent Chemotherapy Induced Alopecia. Referencing page 2 and 3 of the CMO40 order, it states plaintiff must provide an Expert Medical Declaration Confirming Permanent Chemotherapy Induced Alopecia on Physical Examination and, if Medically Necessary, Scalp Biopsy. By July 1st, 2024, plaintiff must upload a signed expert declaration, authored by a qualified physician in good standing with his or her state licensing authority. Physical examination must be performed by an expert with appropriate specialized qualifications required to diagnose the PCIA injury and its cause (such as certain dermatologists, dermatopathologists, or potentially, certain oncologists). A general practitioner, for example, will not suffice. Furthermore, the declaration shall state that, based on the expert's physical examination of Plaintiff and review of the pertinent medical records, the expert is prepared to testify that, to a reasonable degree of medical probability, the Plaintiff has suffered permanent chemotherapy induced alopecia (\"PCIA\") as alleged in her Complaint. The expert declaration must include: (i) Certification that the physician physically examined the plaintiff in person (not via telemedicine or other remote application) as well as a description of his or her findings; (ii) Identification of all documents, including lab results, pathology reports, photographs, medical records, or physical examination reviewed; and (iii) Where the physician's normal practices would require the same to rule out other forms of alopecia, said declaration must also include the gross and microscopic pathological findings, on scalp biopsy, of the plaintiff. The medical declaration shall be physically signed by the physician under penalty of perjury. Second page: This must take place in the next few weeks to continue with the Taxotere hair loss case. If you do not get a formal diagnosis of PCIA prior to the July 1st hearing, your case will be dismissed with prejudice. While we disagree with the ruling, it is binding on all plaintiffs. We know this process has been difficult. We do really believe we are getting close to the end! Please take the enclosed Expert Medical Declaration to your dermatologist and ask them to complete and sign the form. If you have any difficulties getting the form signed, please call our office immediately and we will do what we can to assist you in accomplishing this court-ordered task. After your dermatologist has completed the enclosed Expert Medical Declaration, please return it to our office immediately by email to PFS@coloradolaw.net along with your completed and signed Willingness to Participate Certificate acknowledging your ongoing participation in the Taxotere Litigation. Enclosed is a copy of the CASE MANAGEMENT ORDER #40. Please read carefully. Should you have any questions please contact Brett Baker in client services or Mildred Mora (phone numbers shown). Best Regards, Bachus & Schanker."
    },
    {
     "n": 39,
-    "img": "/decks/bl-day4/39.webp",
-    "title": "Employment Law Basics: Anti-Discrimination Laws",
-    "section": "Regulatory Compliance: Employment Law Basics",
+    "img": "/decks/mt-day4/39.webp",
+    "title": "CMO40 Packet: Expert Medical Declaration Form",
+    "section": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate",
     "text": [
-     "Section 1: Employment Law Basics - Anti-Discrimination Laws. What it covers: Prohibits discrimination based on race, gender, religion, disability, and more in hiring, promotion, and termination. Legal assistant tasks: Assist in compiling documentation in internal investigations (emails, policies, incident logs). Calendar EEOC charge response deadlines. Maintain training logs (anti-harassment, diversity training). Help attorneys prepare position statements and supporting exhibits."
+     "CMO40 Packet - Expert Medical Declaration (form): Based on my knowledge, training, experience and education, and my in-person physical examination, the patient history and review of pertinent records, it is my medical opinion within a reasonable degree of medical probability (that medically it is more likely true than not true) that ____ (Patient Name) has permanent chemotherapy induced alopecia. Additional Comments: ___. Physician Printed Name; Physician Signature; Physician Title; Date."
     ],
-    "from": "Business Law Training · Day 4, slide 39",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Employment Law Basics: Section 1: Employment Law Basics - Anti-Discrimination Laws. What it covers: Prohibits discrimination based on race, gender, religion, disability, and more in hiring, promotion, and termination. Legal assistant tasks: Assist in compiling documentation in internal investigations (emails, policies, incident logs). Calendar EEOC charge response deadlines. Maintain training logs (anti-harassment, diversity training). Help attorneys prepare position statements and supporting exhibits."
+    "from": "Mass Tort Training · Day 4, slide 39",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate: CMO40 Packet - Expert Medical Declaration (form): Based on my knowledge, training, experience and education, and my in-person physical examination, the patient history and review of pertinent records, it is my medical opinion within a reasonable degree of medical probability (that medically it is more likely true than not true) that ____ (Patient Name) has permanent chemotherapy induced alopecia. Additional Comments: ___. Physician Printed Name; Physician Signature; Physician Title; Date."
    },
    {
     "n": 40,
-    "img": "/decks/bl-day4/40.webp",
-    "title": "Employment Law Basics: Leave Requirements",
-    "section": "Regulatory Compliance: Employment Law Basics",
+    "img": "/decks/mt-day4/40.webp",
+    "title": "Expert Medical Declaration: Definition",
+    "section": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate",
     "text": [
-     "Section 1: Employment Law Basics - Leave Requirements. What it covers: FMLA entitles eligible employees to unpaid leave for medical/family reasons. States may offer broader protections. Legal assistant tasks: Track FMLA eligibility notices and approvals. Organize physician certifications or return-to-work documentation. Calendar leave start and end dates. Maintain leave request logs and updates to personnel files."
+     "Expert Medical Declaration: An Expert Medical Declaration is a formal document prepared by a qualified medical professional that provides evidence related to a patient's condition, treatment, or prognosis. This declaration is often used in legal contexts, particularly in mass tort cases, to establish the medical basis for claims made by plaintiffs."
     ],
-    "from": "Business Law Training · Day 4, slide 40",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Employment Law Basics: Section 1: Employment Law Basics - Leave Requirements. What it covers: FMLA entitles eligible employees to unpaid leave for medical/family reasons. States may offer broader protections. Legal assistant tasks: Track FMLA eligibility notices and approvals. Organize physician certifications or return-to-work documentation. Calendar leave start and end dates. Maintain leave request logs and updates to personnel files."
+    "from": "Mass Tort Training · Day 4, slide 40",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate: Expert Medical Declaration: An Expert Medical Declaration is a formal document prepared by a qualified medical professional that provides evidence related to a patient's condition, treatment, or prognosis. This declaration is often used in legal contexts, particularly in mass tort cases, to establish the medical basis for claims made by plaintiffs."
    },
    {
     "n": 41,
-    "img": "/decks/bl-day4/41.webp",
-    "title": "Employment Law Basics: I-9 and E-Verify Compliance",
-    "section": "Regulatory Compliance: Employment Law Basics",
+    "img": "/decks/mt-day4/41.webp",
+    "title": "Expert Medical Declaration: Significance in Legal Contexts",
+    "section": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate",
     "text": [
-     "Section 1: Employment Law Basics - I-9 and E-Verify Compliance. What it covers: Employers must verify employee eligibility to work in the U.S. via Form I-9 and may use E-Verify for electronic verification. Legal assistant tasks: Ensure timely completion of Form I-9 (within 3 business days of hire). Monitor expiration of work authorization documents. Audit I-9s for accuracy (e.g., missing signatures, expired IDs). Track E-Verify confirmations and maintain secure digital copies."
+     "Expert Medical Declaration - Significance in Legal Contexts: Establishing Causation: Demonstrates the link between the defendant's actions and the plaintiff's injuries in mass tort cases. Supporting Claims for Damages: Offers medical justification for the damages claimed, quantifying economic and non-economic losses. Expert Testimony: Serves as a precursor to expert testimony in court, where experts elaborate on findings and address questions."
     ],
-    "from": "Business Law Training · Day 4, slide 41",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Employment Law Basics: Section 1: Employment Law Basics - I-9 and E-Verify Compliance. What it covers: Employers must verify employee eligibility to work in the U.S. via Form I-9 and may use E-Verify for electronic verification. Legal assistant tasks: Ensure timely completion of Form I-9 (within 3 business days of hire). Monitor expiration of work authorization documents. Audit I-9s for accuracy (e.g., missing signatures, expired IDs). Track E-Verify confirmations and maintain secure digital copies."
+    "from": "Mass Tort Training · Day 4, slide 41",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate: Expert Medical Declaration - Significance in Legal Contexts: Establishing Causation: Demonstrates the link between the defendant's actions and the plaintiff's injuries in mass tort cases. Supporting Claims for Damages: Offers medical justification for the damages claimed, quantifying economic and non-economic losses. Expert Testimony: Serves as a precursor to expert testimony in court, where experts elaborate on findings and address questions."
    },
    {
     "n": 42,
-    "img": "/decks/bl-day4/42.webp",
-    "title": "What Is Form I-9?",
-    "section": "Regulatory Compliance: Employment Law Basics",
+    "img": "/decks/mt-day4/42.webp",
+    "title": "CMO40 Packet: Willingness to Participate Certificate Form",
+    "section": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate",
     "text": [
-     "What is Form I-9? I-9 refers to the Employment Eligibility Verification form, required by U.S. Citizenship and Immigration Services (USCIS). Key points: Must be completed within 3 business days of hire. Employees must provide acceptable identification (e.g., passport, green card, driver's license + Social Security card). Employers must review and verify the documents and complete Section 2. Must be retained for 3 years after the hire date or 1 year after termination - whichever is later. (Image: a team of office workers gathered around a laptop.)"
+     "CMO40 Packet - Willingness to Participate Certificate (form): WILLINGNESS TO PARTICIPATE CERTIFICATE. ONLY SIGN THIS SHEET IF YOU ARE WILLING TO PARTICIPATE. ___ (Initial) I am willing to continue with the Taxotere hair loss case. ___ (Initial) I understand to continue with the Taxotere hair loss case, I must be formally diagnosed with \"PCIA\" known as Permanent Chemotherapy Induced Alopecia prior to the July 1st, 2024, or my case will be dismissed with prejudice. ___ (Initial) I agree to read all instructions in CMO40 attached. Printed Plaintiff's Name; Plaintiff's Signature; Date."
     ],
-    "from": "Business Law Training · Day 4, slide 42",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Employment Law Basics: What is Form I-9? I-9 refers to the Employment Eligibility Verification form, required by U.S. Citizenship and Immigration Services (USCIS). Key points: Must be completed within 3 business days of hire. Employees must provide acceptable identification (e.g., passport, green card, driver's license + Social Security card). Employers must review and verify the documents and complete Section 2. Must be retained for 3 years after the hire date or 1 year after termination - whichever is later. (Image: a team of office workers gathered around a laptop.)"
+    "from": "Mass Tort Training · Day 4, slide 42",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate: CMO40 Packet - Willingness to Participate Certificate (form): WILLINGNESS TO PARTICIPATE CERTIFICATE. ONLY SIGN THIS SHEET IF YOU ARE WILLING TO PARTICIPATE. ___ (Initial) I am willing to continue with the Taxotere hair loss case. ___ (Initial) I understand to continue with the Taxotere hair loss case, I must be formally diagnosed with \"PCIA\" known as Permanent Chemotherapy Induced Alopecia prior to the July 1st, 2024, or my case will be dismissed with prejudice. ___ (Initial) I agree to read all instructions in CMO40 attached. Printed Plaintiff's Name; Plaintiff's Signature; Date."
    },
    {
     "n": 43,
-    "img": "/decks/bl-day4/43.webp",
-    "title": "What Is FLSA?",
-    "section": "Regulatory Compliance: Employment Law Basics",
+    "img": "/decks/mt-day4/43.webp",
+    "title": "Willingness to Participate Certificate: Definition",
+    "section": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate",
     "text": [
-     "What is FLSA? FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL). Key points: Establishes the federal minimum wage (state law may require higher pay). Requires 1.5x pay for hours worked over 40 per week for non-exempt employees. Distinguishes between exempt (salaried, not eligible for overtime) and non-exempt (hourly, eligible). Requires employers to keep accurate time and pay records. Covers meal/rest break laws in conjunction with state laws (e.g., CA, NY)."
+     "Willingness to Participate Certificate: A Willingness to Participate Certificate is a document that typically signifies an individual's or an organization's readiness to engage in a specific program, study, trial, or project. This certificate may be required in various contexts, such as research studies, clinical trials, or community programs. It serves to confirm that the participant has been informed of the relevant details and agrees to participate under the outlined conditions."
     ],
-    "from": "Business Law Training · Day 4, slide 43",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Employment Law Basics: What is FLSA? FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL). Key points: Establishes the federal minimum wage (state law may require higher pay). Requires 1.5x pay for hours worked over 40 per week for non-exempt employees. Distinguishes between exempt (salaried, not eligible for overtime) and non-exempt (hourly, eligible). Requires employers to keep accurate time and pay records. Covers meal/rest break laws in conjunction with state laws (e.g., CA, NY)."
+    "from": "Mass Tort Training · Day 4, slide 43",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate: Willingness to Participate Certificate: A Willingness to Participate Certificate is a document that typically signifies an individual's or an organization's readiness to engage in a specific program, study, trial, or project. This certificate may be required in various contexts, such as research studies, clinical trials, or community programs. It serves to confirm that the participant has been informed of the relevant details and agrees to participate under the outlined conditions."
    },
    {
     "n": 44,
-    "img": "/decks/bl-day4/44.webp",
-    "title": "What Is the EEOC?",
-    "section": "Regulatory Compliance: Employment Law Basics",
+    "img": "/decks/mt-day4/44.webp",
+    "title": "Willingness to Participate Certificate: Role in Mass Tort Cases",
+    "section": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate",
     "text": [
-     "What is the EEOC? The slide's opening line repeats the FLSA definition ('FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL)'); the EEOC is in fact the U.S. Equal Employment Opportunity Commission, the federal agency that enforces federal anti-discrimination laws. Key points: Handles complaints ('charges') filed by employees against employers. Employers must respond with a position statement and evidence, usually within 30 days. EEOC may mediate, investigate, or file lawsuits in extreme cases. Employers must post anti-discrimination notices and maintain policies."
+     "WTP Certificate: A Willingness to Participate Certificate plays a crucial role for several reasons in Mass Tort Cases. Its significance extends to the legal, ethical, and procedural aspects of mass tort litigation."
     ],
-    "from": "Business Law Training · Day 4, slide 44",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Employment Law Basics: What is the EEOC? The slide's opening line repeats the FLSA definition ('FLSA stands for the Fair Labor Standards Act, a federal law administered by the U.S. Department of Labor (DOL)'); the EEOC is in fact the U.S. Equal Employment Opportunity Commission, the federal agency that enforces federal anti-discrimination laws. Key points: Handles complaints ('charges') filed by employees against employers. Employers must respond with a position statement and evidence, usually within 30 days. EEOC may mediate, investigate, or file lawsuits in extreme cases. Employers must post anti-discrimination notices and maintain policies."
+    "from": "Mass Tort Training · Day 4, slide 44",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate: WTP Certificate: A Willingness to Participate Certificate plays a crucial role for several reasons in Mass Tort Cases. Its significance extends to the legal, ethical, and procedural aspects of mass tort litigation."
    },
    {
     "n": 45,
-    "img": "/decks/bl-day4/45.webp",
-    "title": "Data Privacy Compliance: Overview",
-    "section": "Regulatory Compliance: Data Privacy",
+    "img": "/decks/mt-day4/45.webp",
+    "title": "Willingness to Participate Certificate Impact: Establishing Participant Readiness",
+    "section": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate",
     "text": [
-     "Section 2: Data Privacy Compliance. As businesses collect more digital information, data privacy laws have become critical to protect consumers and organizations. Legal assistants help enforce policies, monitor deadlines, prepare documentation, and track client obligations under evolving privacy regulations."
+     "WTP - Impact - Establishing Participant Readiness: Informed Consent: The certificate ensures that individuals understand the nature of the mass tort claim, the legal processes involved, and the potential risks and benefits of participating. This is vital in cases involving medical treatments or exposure to harmful substances. Documenting Agreement: It provides documented evidence that plaintiffs are willing to participate, which can be important in future legal proceedings to demonstrate consent and understanding."
     ],
-    "from": "Business Law Training · Day 4, slide 45",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Data Privacy: Section 2: Data Privacy Compliance. As businesses collect more digital information, data privacy laws have become critical to protect consumers and organizations. Legal assistants help enforce policies, monitor deadlines, prepare documentation, and track client obligations under evolving privacy regulations."
+    "from": "Mass Tort Training · Day 4, slide 45",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate: WTP - Impact - Establishing Participant Readiness: Informed Consent: The certificate ensures that individuals understand the nature of the mass tort claim, the legal processes involved, and the potential risks and benefits of participating. This is vital in cases involving medical treatments or exposure to harmful substances. Documenting Agreement: It provides documented evidence that plaintiffs are willing to participate, which can be important in future legal proceedings to demonstrate consent and understanding."
    },
    {
     "n": 46,
-    "img": "/decks/bl-day4/46.webp",
-    "title": "Key Data Privacy Laws to Know",
-    "section": "Regulatory Compliance: Data Privacy",
+    "img": "/decks/mt-day4/46.webp",
+    "title": "Willingness to Participate Certificate Impact: Facilitating Legal Proceedings",
+    "section": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate",
     "text": [
-     "Section 2: Data Privacy Compliance - Key Data Privacy Laws to Know (table: Law; Description; Applies to). CCPA (California Consumer Privacy Act): grants CA residents the right to know, delete, and opt out of data collection; businesses serving CA residents and meeting revenue thresholds. GDPR (General Data Protection Regulation): strict EU data privacy law governing consent and data usage; any business handling data of EU individuals (even U.S.-based firms). HIPAA (Health Insurance Portability & Accountability Act): protects health information and medical records; healthcare providers, insurers, business associates. FTC Act: prohibits deceptive data practices; all U.S. businesses engaged in commerce. State laws (e.g., Virginia CDPA, Colorado CPA, Illinois Biometric Law): state-level protections similar to CCPA or stricter; varies by state."
+     "WTP - Impact - Facilitating Legal Proceedings: Streamlining Cases: In mass torts, a large number of individuals may be involved. Having a standardized certificate helps streamline the process by clearly documenting the willingness of multiple plaintiffs to join the case. Managing Expectations: The certificate helps set clear expectations about participation, responsibilities, and potential outcomes, which can be crucial for maintaining communication among plaintiffs and their attorneys."
     ],
-    "from": "Business Law Training · Day 4, slide 46",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Data Privacy: Section 2: Data Privacy Compliance - Key Data Privacy Laws to Know (table: Law; Description; Applies to). CCPA (California Consumer Privacy Act): grants CA residents the right to know, delete, and opt out of data collection; businesses serving CA residents and meeting revenue thresholds. GDPR (General Data Protection Regulation): strict EU data privacy law governing consent and data usage; any business handling data of EU individuals (even U.S.-based firms). HIPAA (Health Insurance Portability & Accountability Act): protects health information and medical records; healthcare providers, insurers, business associates. FTC Act: prohibits deceptive data practices; all U.S. businesses engaged in commerce. State laws (e.g., Virginia CDPA, Colorado CPA, Illinois Biometric Law): state-level protections similar to CCPA or stricter; varies by state."
+    "from": "Mass Tort Training · Day 4, slide 46",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate: WTP - Impact - Facilitating Legal Proceedings: Streamlining Cases: In mass torts, a large number of individuals may be involved. Having a standardized certificate helps streamline the process by clearly documenting the willingness of multiple plaintiffs to join the case. Managing Expectations: The certificate helps set clear expectations about participation, responsibilities, and potential outcomes, which can be crucial for maintaining communication among plaintiffs and their attorneys."
    },
    {
     "n": 47,
-    "img": "/decks/bl-day4/47.webp",
-    "title": "GDPR: Reach Beyond the EU",
-    "section": "Regulatory Compliance: Data Privacy",
+    "img": "/decks/mt-day4/47.webp",
+    "title": "Willingness to Participate Certificate Impact: Enhancing Credibility",
+    "section": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate",
     "text": [
-     "Section 2: Data Privacy Compliance. The GDPR is a comprehensive data privacy law that took effect in the European Union (EU) in 2018, but it applies to businesses worldwide - including those in the United States - if they: offer goods or services to EU residents, or monitor the behavior (like web tracking) of individuals in the EU."
+     "WTP - Impact - Enhancing Credibility: Strengthening Claims: A willingness to participate certificate enhances the credibility of the plaintiffs' claims. It shows that they are not only aware of their rights but also actively engaged in seeking justice for the harm they have suffered. Defending Against Challenges: Defendants in mass tort cases often challenge the legitimacy of claims. A well-documented willingness to participate can counter such arguments, reinforcing the authenticity of the plaintiffs' positions."
     ],
-    "from": "Business Law Training · Day 4, slide 47",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Data Privacy: Section 2: Data Privacy Compliance. The GDPR is a comprehensive data privacy law that took effect in the European Union (EU) in 2018, but it applies to businesses worldwide - including those in the United States - if they: offer goods or services to EU residents, or monitor the behavior (like web tracking) of individuals in the EU."
+    "from": "Mass Tort Training · Day 4, slide 47",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate: WTP - Impact - Enhancing Credibility: Strengthening Claims: A willingness to participate certificate enhances the credibility of the plaintiffs' claims. It shows that they are not only aware of their rights but also actively engaged in seeking justice for the harm they have suffered. Defending Against Challenges: Defendants in mass tort cases often challenge the legitimacy of claims. A well-documented willingness to participate can counter such arguments, reinforcing the authenticity of the plaintiffs' positions."
    },
    {
     "n": 48,
-    "img": "/decks/bl-day4/48.webp",
-    "title": "GDPR: Why It Affects U.S. Companies",
-    "section": "Regulatory Compliance: Data Privacy",
+    "img": "/decks/mt-day4/48.webp",
+    "title": "Willingness to Participate Certificate Impact: Ethical Considerations",
+    "section": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate",
     "text": [
-     "Section 2: Data Privacy Compliance - Why It Affects U.S. Companies. Even if your business is based in the U.S., you must comply with GDPR if you: sell products to EU customers (e.g., an online store ships to France); track behavior of EU users (e.g., use cookies or analytics); collect emails from EU users (e.g., newsletter signups). Non-compliance penalties: fines up to EUR 20 million or 4% of global annual revenue - whichever is higher."
+     "WTP - Impact - Ethical Considerations: Protecting Participants: The certificate demonstrates a commitment to ethical standards in research or litigation. It shows that the legal team is taking steps to ensure that participants are not coerced and fully understand what their involvement entails. Transparency: This document promotes transparency in the mass tort process, allowing plaintiffs to know exactly what they are signing up for and what implications their participation may have."
     ],
-    "from": "Business Law Training · Day 4, slide 48",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Data Privacy: Section 2: Data Privacy Compliance - Why It Affects U.S. Companies. Even if your business is based in the U.S., you must comply with GDPR if you: sell products to EU customers (e.g., an online store ships to France); track behavior of EU users (e.g., use cookies or analytics); collect emails from EU users (e.g., newsletter signups). Non-compliance penalties: fines up to EUR 20 million or 4% of global annual revenue - whichever is higher."
+    "from": "Mass Tort Training · Day 4, slide 48",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate: WTP - Impact - Ethical Considerations: Protecting Participants: The certificate demonstrates a commitment to ethical standards in research or litigation. It shows that the legal team is taking steps to ensure that participants are not coerced and fully understand what their involvement entails. Transparency: This document promotes transparency in the mass tort process, allowing plaintiffs to know exactly what they are signing up for and what implications their participation may have."
    },
    {
     "n": 49,
-    "img": "/decks/bl-day4/49.webp",
-    "title": "Data Privacy - Legal Assistant Support Tasks",
-    "section": "Regulatory Compliance: Data Privacy",
+    "img": "/decks/mt-day4/49.webp",
+    "title": "Willingness to Participate Certificate Impact: Building a Supportive Community",
+    "section": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate",
     "text": [
-     "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks. Maintain GDPR-compliant privacy policy versions. Track and log subject access or deletion requests. Use secure storage and encryption for personal data. Flag international client activities that may trigger GDPR applicability."
+     "WTP - Impact - Building a Supportive Community: Fostering Solidarity: In mass tort cases, participants often share similar experiences and injuries. The process of signing a willingness to participate certificate can foster a sense of community among plaintiffs, encouraging them to support each other throughout the litigation process. Encouraging Further Participation: Seeing others commit to the case can encourage additional individuals to join, strengthening the overall case against the defendants."
     ],
-    "from": "Business Law Training · Day 4, slide 49",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Data Privacy: Section 2: Data Privacy Compliance - Legal Assistant Support Tasks. Maintain GDPR-compliant privacy policy versions. Track and log subject access or deletion requests. Use secure storage and encryption for personal data. Flag international client activities that may trigger GDPR applicability."
+    "from": "Mass Tort Training · Day 4, slide 49",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate: WTP - Impact - Building a Supportive Community: Fostering Solidarity: In mass tort cases, participants often share similar experiences and injuries. The process of signing a willingness to participate certificate can foster a sense of community among plaintiffs, encouraging them to support each other throughout the litigation process. Encouraging Further Participation: Seeing others commit to the case can encourage additional individuals to join, strengthening the overall case against the defendants."
    },
    {
     "n": 50,
-    "img": "/decks/bl-day4/50.webp",
-    "title": "Data Privacy - Maintain Internal Compliance Records",
-    "section": "Regulatory Compliance: Data Privacy",
+    "img": "/decks/mt-day4/50.webp",
+    "title": "Willingness to Participate Certificate Impact: Documentation for Settlement Negotiations",
+    "section": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate",
     "text": [
-     "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Maintain Internal Compliance Records. Organize client privacy policies, terms of service, and version history. Ensure latest disclosures are posted on company websites. Track employee training on privacy/security awareness."
+     "WTP - Impact - Documentation for Settlement Negotiations: Aid in Negotiations: During settlement discussions, having documented proof of participants' willingness to engage can serve as a powerful tool for attorneys to advocate for fair compensation based on the collective harm suffered. Structuring Settlements: This documentation can also help in structuring any settlement offers by demonstrating the breadth of participation and the legitimacy of the claims made by the group."
     ],
-    "from": "Business Law Training · Day 4, slide 50",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Data Privacy: Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Maintain Internal Compliance Records. Organize client privacy policies, terms of service, and version history. Ensure latest disclosures are posted on company websites. Track employee training on privacy/security awareness."
+    "from": "Mass Tort Training · Day 4, slide 50",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Cover Letter, Expert Medical Declaration and Willingness to Participate: WTP - Impact - Documentation for Settlement Negotiations: Aid in Negotiations: During settlement discussions, having documented proof of participants' willingness to engage can serve as a powerful tool for attorneys to advocate for fair compensation based on the collective harm suffered. Structuring Settlements: This documentation can also help in structuring any settlement offers by demonstrating the breadth of participation and the legitimacy of the claims made by the group."
    },
    {
     "n": 51,
-    "img": "/decks/bl-day4/51.webp",
-    "title": "Data Privacy - Track and Log Consumer Requests",
-    "section": "Regulatory Compliance: Data Privacy",
+    "img": "/decks/mt-day4/51.webp",
+    "title": "CMO40 Packet: Court Order (Case Management Order No. 40)",
+    "section": "The CMO40 Packet: Court Order and Opt-In Form",
     "text": [
-     "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Track and Log Consumer Requests. Log CCPA/GDPR access, deletion, or opt-out requests in a privacy response log. Confirm identity verification steps are complete before processing requests. Coordinate timely responses with attorney supervision (usually within 30-45 days)."
+     "CMO40 Packet - Court Order CMO40 (first page of the order shown; the case number is redacted): UNITED STATES DISTRICT COURT, EASTERN DISTRICT OF LOUISIANA. IN RE: TAXOTERE (DOCETAXEL) PRODUCTS LIABILITY LITIGATION. THIS DOCUMENT RELATES TO: ALL CASES. CASE MANAGEMENT ORDER NO. 40. Before the Court is a Motion for Entry of an Order Requiring Proof of Diagnosis filed by Defendants sanofi-aventis U.S. LLC and Sanofi U.S. Services Inc. (collectively \"Sanofi\") (Rec. Doc. 16607). For the reasons set forth in the foregoing Order and Reasons, Sanofi's Motion is GRANTED IN PART. Accordingly, the Court enters the following Case Management Order: I. Wave 3 Plaintiffs. a. Criteria. This Order applies to all \"Wave 3 Plaintiffs.\" Wave 3 Plaintiffs are those whose cases i. have not been remanded, ii. have not settled, and iii. satisfy the eligibility criteria for transfer as set forth in Case Management Order No. 33 ¶ 3(a) (Sanofi-only Product Identification) and the exclusion criteria set forth in ¶ 4(a) (CMO 12A, Single-Manufacturer Product Identification). b. Identification of non-settling cases. On or before June 14, 2024, the Court will identify all cases the court-appointed mediator in this matter indicates were not settled in the agreement dated February 9, 2024."
     ],
-    "from": "Business Law Training · Day 4, slide 51",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Data Privacy: Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Track and Log Consumer Requests. Log CCPA/GDPR access, deletion, or opt-out requests in a privacy response log. Confirm identity verification steps are complete before processing requests. Coordinate timely responses with attorney supervision (usually within 30-45 days)."
+    "from": "Mass Tort Training · Day 4, slide 51",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Court Order and Opt-In Form: CMO40 Packet - Court Order CMO40 (first page of the order shown; the case number is redacted): UNITED STATES DISTRICT COURT, EASTERN DISTRICT OF LOUISIANA. IN RE: TAXOTERE (DOCETAXEL) PRODUCTS LIABILITY LITIGATION. THIS DOCUMENT RELATES TO: ALL CASES. CASE MANAGEMENT ORDER NO. 40. Before the Court is a Motion for Entry of an Order Requiring Proof of Diagnosis filed by Defendants sanofi-aventis U.S. LLC and Sanofi U.S. Services Inc. (collectively \"Sanofi\") (Rec. Doc. 16607). For the reasons set forth in the foregoing Order and Reasons, Sanofi's Motion is GRANTED IN PART. Accordingly, the Court enters the following Case Management Order: I. Wave 3 Plaintiffs. a. Criteria. This Order applies to all \"Wave 3 Plaintiffs.\" Wave 3 Plaintiffs are those whose cases i. have not been remanded, ii. have not settled, and iii. satisfy the eligibility criteria for transfer as set forth in Case Management Order No. 33 ¶ 3(a) (Sanofi-only Product Identification) and the exclusion criteria set forth in ¶ 4(a) (CMO 12A, Single-Manufacturer Product Identification). b. Identification of non-settling cases. On or before June 14, 2024, the Court will identify all cases the court-appointed mediator in this matter indicates were not settled in the agreement dated February 9, 2024."
    },
    {
     "n": 52,
-    "img": "/decks/bl-day4/52.webp",
-    "title": "Data Privacy - Assist with Breach Response Procedures",
-    "section": "Regulatory Compliance: Data Privacy",
+    "img": "/decks/mt-day4/52.webp",
+    "title": "CMO40 Packet: Opt-In Form",
+    "section": "The CMO40 Packet: Court Order and Opt-In Form",
     "text": [
-     "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Assist with Breach Response Procedures. Prepare initial breach notification letters from firm templates. Maintain incident log and compile forensic investigation records. Calendar deadlines for breach reporting (e.g., within 72 hours under GDPR)."
+     "CMO40 Packet - Opt In Form (image): OPT-IN FORM. TAXOTERE RESOLUTION PROGRAM - NOTICE OF INTENT TO OPT IN FORM. This form applies to all Enrolled Participants who wish to participate in the Taxotere Resolution Program. This Form must be submitted within 90 days of the Parties' execution of the Master Settlement Agreement as part of the Claim Package Submission process. CLAIMANT INFORMATION: Claimant Name (Last, First, Middle). ATTORNEY INFORMATION: Attorney Name; Firm Name; Telephone Number; Email. SIGNATURE: By signing this form, I acknowledge that: 1. I have been fully advised of my rights under the Master Settlement Agreement; 2. I elect to participate in the Program and UNDERSTAND that such election is irrevocable. Signature; Date (month/day/year); Printed Name (First, MI, Last)."
     ],
-    "from": "Business Law Training · Day 4, slide 52",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Data Privacy: Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Assist with Breach Response Procedures. Prepare initial breach notification letters from firm templates. Maintain incident log and compile forensic investigation records. Calendar deadlines for breach reporting (e.g., within 72 hours under GDPR)."
+    "from": "Mass Tort Training · Day 4, slide 52",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Court Order and Opt-In Form: CMO40 Packet - Opt In Form (image): OPT-IN FORM. TAXOTERE RESOLUTION PROGRAM - NOTICE OF INTENT TO OPT IN FORM. This form applies to all Enrolled Participants who wish to participate in the Taxotere Resolution Program. This Form must be submitted within 90 days of the Parties' execution of the Master Settlement Agreement as part of the Claim Package Submission process. CLAIMANT INFORMATION: Claimant Name (Last, First, Middle). ATTORNEY INFORMATION: Attorney Name; Firm Name; Telephone Number; Email. SIGNATURE: By signing this form, I acknowledge that: 1. I have been fully advised of my rights under the Master Settlement Agreement; 2. I elect to participate in the Program and UNDERSTAND that such election is irrevocable. Signature; Date (month/day/year); Printed Name (First, MI, Last)."
    },
    {
     "n": 53,
-    "img": "/decks/bl-day4/53.webp",
-    "title": "Data Privacy - Support Data Security Measures",
-    "section": "Regulatory Compliance: Data Privacy",
+    "img": "/decks/mt-day4/53.webp",
+    "title": "Opt-In Form: Definition",
+    "section": "The CMO40 Packet: Court Order and Opt-In Form",
     "text": [
-     "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Support Data Security Measures. Label and organize confidential documents properly. Upload sensitive files to encrypted platforms (not email). Monitor document destruction schedules for outdated data. Ensure NDAs and data protection agreements are executed."
+     "Opt In Form: An Opt-In Form is a document used to obtain consent from individuals to participate in a program, study, mailing list, or legal action, such as a mass tort case. This form is essential for ensuring that participants are aware of what they are consenting to and that they agree to participate voluntarily."
     ],
-    "from": "Business Law Training · Day 4, slide 53",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Data Privacy: Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Support Data Security Measures. Label and organize confidential documents properly. Upload sensitive files to encrypted platforms (not email). Monitor document destruction schedules for outdated data. Ensure NDAs and data protection agreements are executed."
+    "from": "Mass Tort Training · Day 4, slide 53",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "The CMO40 Packet: Court Order and Opt-In Form: Opt In Form: An Opt-In Form is a document used to obtain consent from individuals to participate in a program, study, mailing list, or legal action, such as a mass tort case. This form is essential for ensuring that participants are aware of what they are consenting to and that they agree to participate voluntarily."
    },
    {
     "n": 54,
-    "img": "/decks/bl-day4/54.webp",
-    "title": "Data Privacy - Best Practices",
-    "section": "Regulatory Compliance: Data Privacy",
+    "img": "/decks/mt-day4/54.webp",
+    "title": "Section Divider: Finance and Costing",
+    "section": "Finance and Costing: Resolved Cases",
     "text": [
-     "Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Best Practices. Never send confidential files over unsecured email. Always double-check deadlines for consumer rights requests. Keep records of all privacy notices, opt-outs, and retention schedules. Know when to flag an issue for attorney review (e.g., suspected breach)."
+     "Section divider: 'Finance and Costing' (shown with a fist punching through a wall)."
     ],
-    "from": "Business Law Training · Day 4, slide 54",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Data Privacy: Section 2: Data Privacy Compliance - Legal Assistant Support Tasks: Best Practices. Never send confidential files over unsecured email. Always double-check deadlines for consumer rights requests. Keep records of all privacy notices, opt-outs, and retention schedules. Know when to flag an issue for attorney review (e.g., suspected breach)."
+    "from": "Mass Tort Training · Day 4, slide 54",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Resolved Cases: Section divider: 'Finance and Costing' (shown with a fist punching through a wall)."
    },
    {
     "n": 55,
-    "img": "/decks/bl-day4/55.webp",
-    "title": "Industry-Specific Rules: Overview",
-    "section": "Regulatory Compliance: Industry-Specific Rules",
+    "img": "/decks/mt-day4/55.webp",
+    "title": "Win or Lose",
+    "section": "Finance and Costing: Resolved Cases",
     "text": [
-     "Section 3: Industry-Specific Rules. Many industries are subject to specific federal and state laws that go beyond general business rules. Legal assistants play a vital role in supporting attorneys by organizing licenses, tracking renewals, maintaining documentation, and staying current with regulatory alerts."
+     "Photo slide: 'Win' over a group of cheering business people and 'Lose' over a distressed woman holding her head, introducing the financial outcomes of resolved and lost cases."
     ],
-    "from": "Business Law Training · Day 4, slide 55",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Industry-Specific Rules: Section 3: Industry-Specific Rules. Many industries are subject to specific federal and state laws that go beyond general business rules. Legal assistants play a vital role in supporting attorneys by organizing licenses, tracking renewals, maintaining documentation, and staying current with regulatory alerts."
+    "from": "Mass Tort Training · Day 4, slide 55",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Resolved Cases: Photo slide: 'Win' over a group of cheering business people and 'Lose' over a distressed woman holding her head, introducing the financial outcomes of resolved and lost cases."
    },
    {
     "n": 56,
-    "img": "/decks/bl-day4/56.webp",
-    "title": "Key Regulated Industries and Laws",
-    "section": "Regulatory Compliance: Industry-Specific Rules",
+    "img": "/decks/mt-day4/56.webp",
+    "title": "Resolved Cases: Settlement Amount",
+    "section": "Finance and Costing: Resolved Cases",
     "text": [
-     "Key Regulated Industries and Laws (table: Industry; Key Laws & Agencies; Compliance Focus). Healthcare: HIPAA, HITECH, CMS, state health codes; medical record privacy, billing standards, disclosures. Finance & Banking: SEC, FINRA, Gramm-Leach-Bliley Act (GLBA), CFPB; client disclosures, investor protections, fraud prevention. Technology & eCommerce: FTC Act, COPPA, GDPR, CCPA; data privacy, consumer consent, children's online safety. Construction & Contracting: OSHA, local building codes, state contractor licensing boards; safety training, permits, bonding, license tracking. Education (EdTech, K-12): FERPA, COPPA, state school regulations; student privacy, parent consent, data sharing rules. (The slide header still reads 'Section 2: Data Privacy Compliance'.)"
+     "Resolved Cases - Settlement Amount: Total Settlement: The agreed-upon amount during settlement negotiations. Gross vs. Net Settlement: a. Gross Settlement: Total amount awarded. b. Net Settlement: Amount received by the client after deductions."
     ],
-    "from": "Business Law Training · Day 4, slide 56",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Industry-Specific Rules: Key Regulated Industries and Laws (table: Industry; Key Laws & Agencies; Compliance Focus). Healthcare: HIPAA, HITECH, CMS, state health codes; medical record privacy, billing standards, disclosures. Finance & Banking: SEC, FINRA, Gramm-Leach-Bliley Act (GLBA), CFPB; client disclosures, investor protections, fraud prevention. Technology & eCommerce: FTC Act, COPPA, GDPR, CCPA; data privacy, consumer consent, children's online safety. Construction & Contracting: OSHA, local building codes, state contractor licensing boards; safety training, permits, bonding, license tracking. Education (EdTech, K-12): FERPA, COPPA, state school regulations; student privacy, parent consent, data sharing rules. (The slide header still reads 'Section 2: Data Privacy Compliance'.)"
+    "from": "Mass Tort Training · Day 4, slide 56",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Resolved Cases: Resolved Cases - Settlement Amount: Total Settlement: The agreed-upon amount during settlement negotiations. Gross vs. Net Settlement: a. Gross Settlement: Total amount awarded. b. Net Settlement: Amount received by the client after deductions."
    },
    {
     "n": 57,
-    "img": "/decks/bl-day4/57.webp",
-    "title": "Legal Assistant Tasks by Industry: Healthcare",
-    "section": "Regulatory Compliance: Industry-Specific Rules",
+    "img": "/decks/mt-day4/57.webp",
+    "title": "Resolved Cases: Legal Fees",
+    "section": "Finance and Costing: Resolved Cases",
     "text": [
-     "Legal Assistant Tasks by Industry - Healthcare: Maintain HIPAA training certificates and business associate agreements. Track patient disclosure logs and retention policies. File licensing documents for clinics and medical professionals."
+     "Resolved Cases - Legal Fees: Attorney's Fees: Typically based on a contingency fee (commonly 25%-40% of the settlement). Expert Fees: Costs associated with hiring experts (medical professionals, economists, etc.) to strengthen the case."
     ],
-    "from": "Business Law Training · Day 4, slide 57",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Industry-Specific Rules: Legal Assistant Tasks by Industry - Healthcare: Maintain HIPAA training certificates and business associate agreements. Track patient disclosure logs and retention policies. File licensing documents for clinics and medical professionals."
+    "from": "Mass Tort Training · Day 4, slide 57",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Resolved Cases: Resolved Cases - Legal Fees: Attorney's Fees: Typically based on a contingency fee (commonly 25%-40% of the settlement). Expert Fees: Costs associated with hiring experts (medical professionals, economists, etc.) to strengthen the case."
    },
    {
     "n": 58,
-    "img": "/decks/bl-day4/58.webp",
-    "title": "Legal Assistant Tasks by Industry: Finance",
-    "section": "Regulatory Compliance: Industry-Specific Rules",
+    "img": "/decks/mt-day4/58.webp",
+    "title": "Resolved Cases: Case Costs",
+    "section": "Finance and Costing: Resolved Cases",
     "text": [
-     "Legal Assistant Tasks by Industry - Finance: Organize SEC/FINRA filing archives (Forms ADV, 10-K, 8-K). Track anti-money laundering (AML) training compliance. Maintain logs of privacy notices sent to customers (GLBA requirement)."
+     "Resolved Cases - Case Costs: Administrative Costs: Expenses for managing the case (court filing fees, travel, document production, etc.). Discovery and Research: Costs incurred during the evidence-gathering process."
     ],
-    "from": "Business Law Training · Day 4, slide 58",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Industry-Specific Rules: Legal Assistant Tasks by Industry - Finance: Organize SEC/FINRA filing archives (Forms ADV, 10-K, 8-K). Track anti-money laundering (AML) training compliance. Maintain logs of privacy notices sent to customers (GLBA requirement)."
+    "from": "Mass Tort Training · Day 4, slide 58",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Resolved Cases: Resolved Cases - Case Costs: Administrative Costs: Expenses for managing the case (court filing fees, travel, document production, etc.). Discovery and Research: Costs incurred during the evidence-gathering process."
    },
    {
     "n": 59,
-    "img": "/decks/bl-day4/59.webp",
-    "title": "Legal Assistant Tasks by Industry: Technology",
-    "section": "Regulatory Compliance: Industry-Specific Rules",
+    "img": "/decks/mt-day4/59.webp",
+    "title": "Resolved Cases: Medical Liens and Bills",
+    "section": "Finance and Costing: Resolved Cases",
     "text": [
-     "Legal Assistant Tasks by Industry - Technology: Assist with COPPA and GDPR consent log tracking for apps or websites. Maintain terms of service and privacy policy update logs. File bug bounty or cybersecurity incident reports for audit defense."
+     "Resolved Cases - Medical Liens and Bills: Medical Liens: Liens placed by healthcare providers or insurance companies on the settlement amount must be resolved. Negotiations: Efforts to reduce the amount of medical liens to maximize the client's net settlement."
     ],
-    "from": "Business Law Training · Day 4, slide 59",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Industry-Specific Rules: Legal Assistant Tasks by Industry - Technology: Assist with COPPA and GDPR consent log tracking for apps or websites. Maintain terms of service and privacy policy update logs. File bug bounty or cybersecurity incident reports for audit defense."
+    "from": "Mass Tort Training · Day 4, slide 59",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Resolved Cases: Resolved Cases - Medical Liens and Bills: Medical Liens: Liens placed by healthcare providers or insurance companies on the settlement amount must be resolved. Negotiations: Efforts to reduce the amount of medical liens to maximize the client's net settlement."
    },
    {
     "n": 60,
-    "img": "/decks/bl-day4/60.webp",
-    "title": "Legal Assistant Tasks by Industry: Construction",
-    "section": "Regulatory Compliance: Industry-Specific Rules",
+    "img": "/decks/mt-day4/60.webp",
+    "title": "Resolved Cases: Client's Net Compensation",
+    "section": "Finance and Costing: Resolved Cases",
     "text": [
-     "Legal Assistant Tasks by Industry - Construction: Track general contractor/subcontractor license expiration dates. Organize OSHA 300 logs and safety audit documentation. Calendar inspection deadlines and bonding renewals."
+     "Resolved Cases - Client's Net Compensation: Amount received after deducting attorney fees, case costs, and resolving medical liens."
     ],
-    "from": "Business Law Training · Day 4, slide 60",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Industry-Specific Rules: Legal Assistant Tasks by Industry - Construction: Track general contractor/subcontractor license expiration dates. Organize OSHA 300 logs and safety audit documentation. Calendar inspection deadlines and bonding renewals."
+    "from": "Mass Tort Training · Day 4, slide 60",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Resolved Cases: Resolved Cases - Client's Net Compensation: Amount received after deducting attorney fees, case costs, and resolving medical liens."
    },
    {
     "n": 61,
-    "img": "/decks/bl-day4/61.webp",
-    "title": "Legal Assistant Tasks by Industry: Education",
-    "section": "Regulatory Compliance: Industry-Specific Rules",
+    "img": "/decks/mt-day4/61.webp",
+    "title": "Resolved Cases: Structured Settlements (Optional)",
+    "section": "Finance and Costing: Resolved Cases",
     "text": [
-     "Legal Assistant Tasks by Industry - Education: Maintain FERPA policy logs and data access records. Help log and track parental consent forms. Support attorneys in responding to student privacy inquiries or audits."
+     "Resolved Cases - Structured Settlements (Optional): Payments spread over time instead of a lump sum, offering potential tax advantages and ongoing financial support."
     ],
-    "from": "Business Law Training · Day 4, slide 61",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Industry-Specific Rules: Legal Assistant Tasks by Industry - Education: Maintain FERPA policy logs and data access records. Help log and track parental consent forms. Support attorneys in responding to student privacy inquiries or audits."
+    "from": "Mass Tort Training · Day 4, slide 61",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Resolved Cases: Resolved Cases - Structured Settlements (Optional): Payments spread over time instead of a lump sum, offering potential tax advantages and ongoing financial support."
    },
    {
     "n": 62,
-    "img": "/decks/bl-day4/62.webp",
-    "title": "Industry Compliance - Best Practices",
-    "section": "Regulatory Compliance: Industry-Specific Rules",
+    "img": "/decks/mt-day4/62.webp",
+    "title": "Resolved Cases: Tax Implications",
+    "section": "Finance and Costing: Resolved Cases",
     "text": [
-     "Legal Assistant Tasks by Industry - Best Practices: Calendar all license renewals at least 60 days before expiration. Organize documents by industry and jurisdiction (especially for multi-state clients). Never give legal advice - always defer legal interpretation to supervising attorneys. Keep updated with regulatory newsletters or alerts for industries your clients operate in."
+     "Resolved Cases - Tax Implications: Certain parts of the settlement may not be taxable (e.g., physical injury compensation), while others may be (e.g., punitive damages)."
     ],
-    "from": "Business Law Training · Day 4, slide 62",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Regulatory Compliance: Industry-Specific Rules: Legal Assistant Tasks by Industry - Best Practices: Calendar all license renewals at least 60 days before expiration. Organize documents by industry and jurisdiction (especially for multi-state clients). Never give legal advice - always defer legal interpretation to supervising attorneys. Keep updated with regulatory newsletters or alerts for industries your clients operate in."
+    "from": "Mass Tort Training · Day 4, slide 62",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Resolved Cases: Resolved Cases - Tax Implications: Certain parts of the settlement may not be taxable (e.g., physical injury compensation), while others may be (e.g., punitive damages)."
    },
    {
     "n": 63,
-    "img": "/decks/bl-day4/63.webp",
-    "title": "Mergers & Acquisitions: Due Diligence - Preparing for the Deal",
-    "section": "Mergers & Acquisitions: Due Diligence",
+    "img": "/decks/mt-day4/63.webp",
+    "title": "Resolved Cases: Long-Term Cost Management",
+    "section": "Finance and Costing: Resolved Cases",
     "text": [
-     "Mergers & Acquisitions - Due Diligence: Preparing for the Deal. Due diligence is the process by which the acquiring party carefully examines the target company's operations, legal risks, contracts, and financials prior to completing a merger or acquisition. It serves as a deep dive or legal audit to uncover any liabilities, validate the business's value, and ensure there are no surprises after the deal closes."
+     "Resolved Cases - Long-Term Cost Management: Ongoing Support: Planning for long-term financial impacts, especially for ongoing medical treatments or disabilities. Future Liabilities: Awareness of potential future costs that may arise from the injury or issue."
     ],
-    "from": "Business Law Training · Day 4, slide 63",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions - Due Diligence: Preparing for the Deal. Due diligence is the process by which the acquiring party carefully examines the target company's operations, legal risks, contracts, and financials prior to completing a merger or acquisition. It serves as a deep dive or legal audit to uncover any liabilities, validate the business's value, and ensure there are no surprises after the deal closes."
+    "from": "Mass Tort Training · Day 4, slide 63",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Resolved Cases: Resolved Cases - Long-Term Cost Management: Ongoing Support: Planning for long-term financial impacts, especially for ongoing medical treatments or disabilities. Future Liabilities: Awareness of potential future costs that may arise from the injury or issue."
    },
    {
     "n": 64,
-    "img": "/decks/bl-day4/64.webp",
-    "title": "Due Diligence - Build and Maintain the Checklist",
-    "section": "Mergers & Acquisitions: Due Diligence",
+    "img": "/decks/mt-day4/64.webp",
+    "title": "Lost Cases: Legal Fees",
+    "section": "Finance and Costing: Lost Cases",
     "text": [
-     "Mergers & Acquisitions - Legal Assistant Responsibilities: Build and Maintain the Due Diligence Checklist. Use a structured checklist categorized by: Corporate records (e.g., articles, bylaws, stock ledger); Contracts (customer, vendor, licensing); Human resources (employment agreements, policies); Litigation (pending or prior lawsuits, claims); Intellectual property (patents, trademarks, copyrights); Tax documents (returns, audits, correspondence); Real estate (leases, titles, zoning)."
+     "Lost Cases - Legal Fees: Contingency Fees: If the case is lost, clients typically do not owe any attorney's fees, as most mass tort attorneys work on a contingency fee basis. However, it's essential to clarify the fee agreement beforehand, as some firms may have clauses regarding costs incurred during the case. Retainer Fees: In some cases, clients may have paid a retainer fee, which is non-refundable, even if the case is unsuccessful."
     ],
-    "from": "Business Law Training · Day 4, slide 64",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions: Due Diligence: Mergers & Acquisitions - Legal Assistant Responsibilities: Build and Maintain the Due Diligence Checklist. Use a structured checklist categorized by: Corporate records (e.g., articles, bylaws, stock ledger); Contracts (customer, vendor, licensing); Human resources (employment agreements, policies); Litigation (pending or prior lawsuits, claims); Intellectual property (patents, trademarks, copyrights); Tax documents (returns, audits, correspondence); Real estate (leases, titles, zoning)."
+    "from": "Mass Tort Training · Day 4, slide 64",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Lost Cases: Lost Cases - Legal Fees: Contingency Fees: If the case is lost, clients typically do not owe any attorney's fees, as most mass tort attorneys work on a contingency fee basis. However, it's essential to clarify the fee agreement beforehand, as some firms may have clauses regarding costs incurred during the case. Retainer Fees: In some cases, clients may have paid a retainer fee, which is non-refundable, even if the case is unsuccessful."
    },
    {
     "n": 65,
-    "img": "/decks/bl-day4/65.webp",
-    "title": "Due Diligence - Data Room Setup (1)",
-    "section": "Mergers & Acquisitions: Due Diligence",
+    "img": "/decks/mt-day4/65.webp",
+    "title": "Lost Cases: Case Valuation (Out-of-Pocket Expenses)",
+    "section": "Finance and Costing: Lost Cases",
     "text": [
-     "Mergers & Acquisitions - Legal Assistant Responsibilities: Data Room Setup. Set up a secure Virtual Data Room (VDR) using tools like SharePoint, Dropbox Business, or iManage or a firm portal."
+     "Lost Cases - Case Valuation: Out-of-Pocket Expenses: Clients may be responsible for any costs incurred during the litigation process. This can include: Court Filing Fees: Fees associated with filing documents in court. Expert Witness Fees: Payments made to experts who provided testimony or reports during the case. Deposition Costs: Costs related to recording depositions, including transcriptions. Discovery Costs: Expenses incurred during the discovery process, such as document retrieval and analysis, which may be billed to the client."
     ],
-    "from": "Business Law Training · Day 4, slide 65",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions: Due Diligence: Mergers & Acquisitions - Legal Assistant Responsibilities: Data Room Setup. Set up a secure Virtual Data Room (VDR) using tools like SharePoint, Dropbox Business, or iManage or a firm portal."
+    "from": "Mass Tort Training · Day 4, slide 65",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Lost Cases: Lost Cases - Case Valuation: Out-of-Pocket Expenses: Clients may be responsible for any costs incurred during the litigation process. This can include: Court Filing Fees: Fees associated with filing documents in court. Expert Witness Fees: Payments made to experts who provided testimony or reports during the case. Deposition Costs: Costs related to recording depositions, including transcriptions. Discovery Costs: Expenses incurred during the discovery process, such as document retrieval and analysis, which may be billed to the client."
    },
    {
     "n": 66,
-    "img": "/decks/bl-day4/66.webp",
-    "title": "Due Diligence - Data Room Setup (2)",
-    "section": "Mergers & Acquisitions: Due Diligence",
+    "img": "/decks/mt-day4/66.webp",
+    "title": "Lost Cases: Medical Liens and Bills",
+    "section": "Finance and Costing: Lost Cases",
     "text": [
-     "Mergers & Acquisitions - Legal Assistant Responsibilities: Data Room Setup. Control folder permissions, monitor upload activity, and maintain a record of document uploads. Clearly label folders for each category to streamline attorney and client review."
+     "Lost Cases - Medical Liens and Bills: Outstanding Medical Expenses: Clients may still be responsible for any medical expenses incurred during the litigation. If the case was related to injuries, ongoing treatment costs can continue to accumulate. Medical Liens: If medical providers placed liens on the potential recovery, those liens remain in effect even after a loss. Clients may need to negotiate these liens or face the obligation to pay."
     ],
-    "from": "Business Law Training · Day 4, slide 66",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions: Due Diligence: Mergers & Acquisitions - Legal Assistant Responsibilities: Data Room Setup. Control folder permissions, monitor upload activity, and maintain a record of document uploads. Clearly label folders for each category to streamline attorney and client review."
+    "from": "Mass Tort Training · Day 4, slide 66",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Lost Cases: Lost Cases - Medical Liens and Bills: Outstanding Medical Expenses: Clients may still be responsible for any medical expenses incurred during the litigation. If the case was related to injuries, ongoing treatment costs can continue to accumulate. Medical Liens: If medical providers placed liens on the potential recovery, those liens remain in effect even after a loss. Clients may need to negotiate these liens or face the obligation to pay."
    },
    {
     "n": 67,
-    "img": "/decks/bl-day4/67.webp",
-    "title": "Due Diligence - Maintain Confidentiality",
-    "section": "Mergers & Acquisitions: Due Diligence",
+    "img": "/decks/mt-day4/67.webp",
+    "title": "Lost Cases: Financial Impact on Clients",
+    "section": "Finance and Costing: Lost Cases",
     "text": [
-     "Mergers & Acquisitions - Legal Assistant Responsibilities: Maintain Confidentiality. Confirm that an executed NDA (Non-Disclosure Agreement) is in place before sharing or receiving any confidential materials. Avoid sending documents through unsecured email. Use secure uploads or encrypted file-sharing platforms. Password-protect sensitive files where needed."
+     "Lost Cases - Financial Impact on Clients: Loss of Potential Recovery: A lost case means clients do not receive any financial compensation for their injuries, pain, suffering, or other damages claimed, which can lead to significant financial hardship. Uncompensated Losses: Clients may experience loss of income and ongoing medical expenses without the benefit of compensation to cover these costs."
     ],
-    "from": "Business Law Training · Day 4, slide 67",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions: Due Diligence: Mergers & Acquisitions - Legal Assistant Responsibilities: Maintain Confidentiality. Confirm that an executed NDA (Non-Disclosure Agreement) is in place before sharing or receiving any confidential materials. Avoid sending documents through unsecured email. Use secure uploads or encrypted file-sharing platforms. Password-protect sensitive files where needed."
+    "from": "Mass Tort Training · Day 4, slide 67",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Lost Cases: Lost Cases - Financial Impact on Clients: Loss of Potential Recovery: A lost case means clients do not receive any financial compensation for their injuries, pain, suffering, or other damages claimed, which can lead to significant financial hardship. Uncompensated Losses: Clients may experience loss of income and ongoing medical expenses without the benefit of compensation to cover these costs."
    },
    {
     "n": 68,
-    "img": "/decks/bl-day4/68.webp",
-    "title": "Letters of Intent (LOIs): Framing the Deal",
-    "section": "Mergers & Acquisitions: Letters of Intent",
+    "img": "/decks/mt-day4/68.webp",
+    "title": "Lost Cases: Emotional and Psychological Costs",
+    "section": "Finance and Costing: Lost Cases",
     "text": [
-     "Mergers & Acquisitions - Letters of Intent (LOIs): Framing the Deal. An LOI typically sets out: the purchase price; the transaction structure (e.g., asset vs. stock purchase); timeline and closing conditions; confidentiality provisions; exclusivity/no-shop clauses."
+     "Lost Cases - Emotional and Psychological Costs: Emotional Impact: Losing a case can be emotionally devastating for clients, leading to stress, anxiety, or depression. The financial burden can exacerbate these feelings. Loss of Trust in the Legal System: Clients may feel disillusioned or distrustful of the legal process or their attorneys, which can affect future legal decisions."
     ],
-    "from": "Business Law Training · Day 4, slide 68",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions: Letters of Intent: Mergers & Acquisitions - Letters of Intent (LOIs): Framing the Deal. An LOI typically sets out: the purchase price; the transaction structure (e.g., asset vs. stock purchase); timeline and closing conditions; confidentiality provisions; exclusivity/no-shop clauses."
+    "from": "Mass Tort Training · Day 4, slide 68",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Lost Cases: Lost Cases - Emotional and Psychological Costs: Emotional Impact: Losing a case can be emotionally devastating for clients, leading to stress, anxiety, or depression. The financial burden can exacerbate these feelings. Loss of Trust in the Legal System: Clients may feel disillusioned or distrustful of the legal process or their attorneys, which can affect future legal decisions."
    },
    {
     "n": 69,
-    "img": "/decks/bl-day4/69.webp",
-    "title": "LOIs: Binding and Non-Binding Provisions",
-    "section": "Mergers & Acquisitions: Letters of Intent",
+    "img": "/decks/mt-day4/69.webp",
+    "title": "Lost Cases: Appeals and Additional Costs",
+    "section": "Finance and Costing: Lost Cases",
     "text": [
-     "Mergers & Acquisitions - Letters of Intent (LOIs): Framing the Deal. Although LOIs are not usually enforceable as contracts, some provisions may be legally binding, so legal assistants must handle them with care."
+     "Lost Cases - Appeals and Additional Costs: Consideration of Appeals: If there are grounds for an appeal, clients may incur additional legal fees and costs associated with pursuing an appellate process. This involves further legal analysis, additional documentation, and potential hearings. Financial Risk of Appeals: Clients need to assess the financial risks versus potential benefits when considering an appeal, as not all appeals result in a favorable outcome."
     ],
-    "from": "Business Law Training · Day 4, slide 69",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions: Letters of Intent: Mergers & Acquisitions - Letters of Intent (LOIs): Framing the Deal. Although LOIs are not usually enforceable as contracts, some provisions may be legally binding, so legal assistants must handle them with care."
+    "from": "Mass Tort Training · Day 4, slide 69",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Lost Cases: Lost Cases - Appeals and Additional Costs: Consideration of Appeals: If there are grounds for an appeal, clients may incur additional legal fees and costs associated with pursuing an appellate process. This involves further legal analysis, additional documentation, and potential hearings. Financial Risk of Appeals: Clients need to assess the financial risks versus potential benefits when considering an appeal, as not all appeals result in a favorable outcome."
    },
    {
     "n": 70,
-    "img": "/decks/bl-day4/70.webp",
-    "title": "LOIs - Draft Using Templates in Confidentiality (1)",
-    "section": "Mergers & Acquisitions: Letters of Intent",
+    "img": "/decks/mt-day4/70.webp",
+    "title": "Lost Cases: Future Legal Strategy",
+    "section": "Finance and Costing: Lost Cases",
     "text": [
-     "Mergers & Acquisitions - Legal Assistant Responsibilities: Draft Using Templates in Confidentiality. Use attorney-approved LOI templates to fill in core details: legal names of buyer/seller; anticipated purchase price or valuation range; target closing date or transaction timeline."
+     "Lost Cases - Future Legal Strategy: Reviewing Case Strategy: After a lost case, it's crucial to analyze what went wrong and how future strategies can be improved. This may involve additional costs for legal consultations or expert evaluations. Potential for Other Claims: Depending on the circumstances, there may be opportunities to pursue other claims or legal actions related to the case, which could involve additional costs."
     ],
-    "from": "Business Law Training · Day 4, slide 70",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions: Letters of Intent: Mergers & Acquisitions - Legal Assistant Responsibilities: Draft Using Templates in Confidentiality. Use attorney-approved LOI templates to fill in core details: legal names of buyer/seller; anticipated purchase price or valuation range; target closing date or transaction timeline."
+    "from": "Mass Tort Training · Day 4, slide 70",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Lost Cases: Lost Cases - Future Legal Strategy: Reviewing Case Strategy: After a lost case, it's crucial to analyze what went wrong and how future strategies can be improved. This may involve additional costs for legal consultations or expert evaluations. Potential for Other Claims: Depending on the circumstances, there may be opportunities to pursue other claims or legal actions related to the case, which could involve additional costs."
    },
    {
     "n": 71,
-    "img": "/decks/bl-day4/71.webp",
-    "title": "LOIs - Draft Using Templates in Confidentiality (2)",
-    "section": "Mergers & Acquisitions: Letters of Intent",
+    "img": "/decks/mt-day4/71.webp",
+    "title": "Lost Cases: Communication with Clients",
+    "section": "Finance and Costing: Lost Cases",
     "text": [
-     "Mergers & Acquisitions - Legal Assistant Responsibilities: Draft Using Templates in Confidentiality. Clearly mark drafts as 'DRAFT - Subject to Attorney Review.' Insert relevant attachments (e.g., NDA, proposed term sheet)."
+     "Lost Cases - Communication with Clients: Transparent Communication: Keeping clients informed about the financial implications of a lost case is essential. This includes a breakdown of any outstanding costs and a discussion about the next steps. Support Resources: Providing information on emotional and financial support resources can help clients cope with the aftermath of a lost case."
     ],
-    "from": "Business Law Training · Day 4, slide 71",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions: Letters of Intent: Mergers & Acquisitions - Legal Assistant Responsibilities: Draft Using Templates in Confidentiality. Clearly mark drafts as 'DRAFT - Subject to Attorney Review.' Insert relevant attachments (e.g., NDA, proposed term sheet)."
-   },
-   {
-    "n": 72,
-    "img": "/decks/bl-day4/72.webp",
-    "title": "LOIs - Draft Using Templates in Confidentiality (3)",
-    "section": "Mergers & Acquisitions: Letters of Intent",
-    "text": [
-     "Mergers & Acquisitions - Legal Assistant Responsibilities: Draft Using Templates in Confidentiality. (Repeats the previous slide.) Clearly mark drafts as 'DRAFT - Subject to Attorney Review.' Insert relevant attachments (e.g., NDA, proposed term sheet)."
-    ],
-    "from": "Business Law Training · Day 4, slide 72",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions: Letters of Intent: Mergers & Acquisitions - Legal Assistant Responsibilities: Draft Using Templates in Confidentiality. (Repeats the previous slide.) Clearly mark drafts as 'DRAFT - Subject to Attorney Review.' Insert relevant attachments (e.g., NDA, proposed term sheet)."
-   },
-   {
-    "n": 73,
-    "img": "/decks/bl-day4/73.webp",
-    "title": "LOIs - Track Versions and Signatures (1)",
-    "section": "Mergers & Acquisitions: Letters of Intent",
-    "text": [
-     "Mergers & Acquisitions - Legal Assistant Responsibilities: Track Versions and Signatures. Maintain a version control log: date of each draft and revisions; who reviewed or approved; final signature date."
-    ],
-    "from": "Business Law Training · Day 4, slide 73",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions: Letters of Intent: Mergers & Acquisitions - Legal Assistant Responsibilities: Track Versions and Signatures. Maintain a version control log: date of each draft and revisions; who reviewed or approved; final signature date."
-   },
-   {
-    "n": 74,
-    "img": "/decks/bl-day4/74.webp",
-    "title": "LOIs - Track Versions and Signatures (2)",
-    "section": "Mergers & Acquisitions: Letters of Intent",
-    "text": [
-     "Mergers & Acquisitions - Legal Assistant Responsibilities: Track Versions and Signatures. Confirm the LOI has been properly executed (signatures and date lines filled). Track LOI expiration dates and alert attorneys before deadlines lapse."
-    ],
-    "from": "Business Law Training · Day 4, slide 74",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions: Letters of Intent: Mergers & Acquisitions - Legal Assistant Responsibilities: Track Versions and Signatures. Confirm the LOI has been properly executed (signatures and date lines filled). Track LOI expiration dates and alert attorneys before deadlines lapse."
-   },
-   {
-    "n": 75,
-    "img": "/decks/bl-day4/75.webp",
-    "title": "LOIs - Organize LOI-Related Communications",
-    "section": "Mergers & Acquisitions: Letters of Intent",
-    "text": [
-     "Mergers & Acquisitions - Legal Assistant Responsibilities: Organize LOI-Related Communications. Save all email threads, redline versions, and negotiation notes in the matter folder. Maintain clear subfolders (e.g., LOI Communications, LOI Drafts, Executed LOI). Tag and highlight any important negotiation points that attorneys may revisit later."
-    ],
-    "from": "Business Law Training · Day 4, slide 75",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions: Letters of Intent: Mergers & Acquisitions - Legal Assistant Responsibilities: Organize LOI-Related Communications. Save all email threads, redline versions, and negotiation notes in the matter folder. Maintain clear subfolders (e.g., LOI Communications, LOI Drafts, Executed LOI). Tag and highlight any important negotiation points that attorneys may revisit later."
-   },
-   {
-    "n": 76,
-    "img": "/decks/bl-day4/76.webp",
-    "title": "LOIs - Monitor Binding Clauses",
-    "section": "Mergers & Acquisitions: Letters of Intent",
-    "text": [
-     "Mergers & Acquisitions - Legal Assistant Responsibilities: Monitor Binding Clauses. Help attorneys identify and track binding provisions in the LOI, such as: confidentiality clauses - prohibit parties from disclosing deal terms; exclusivity ('no-shop') clauses - restrict seller from negotiating with others; governing law or dispute resolution clauses."
-    ],
-    "from": "Business Law Training · Day 4, slide 76",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions: Letters of Intent: Mergers & Acquisitions - Legal Assistant Responsibilities: Monitor Binding Clauses. Help attorneys identify and track binding provisions in the LOI, such as: confidentiality clauses - prohibit parties from disclosing deal terms; exclusivity ('no-shop') clauses - restrict seller from negotiating with others; governing law or dispute resolution clauses."
-   },
-   {
-    "n": 77,
-    "img": "/decks/bl-day4/77.webp",
-    "title": "M&A - Maintain Confidentiality",
-    "section": "Mergers & Acquisitions: Letters of Intent",
-    "text": [
-     "Mergers & Acquisitions - Legal Assistant Responsibilities: Maintain Confidentiality. Confirm that an executed NDA (Non-Disclosure Agreement) is in place before sharing or receiving any confidential materials. Avoid sending documents through unsecured email. Use secure uploads or encrypted file-sharing platforms. Password-protect sensitive files where needed."
-    ],
-    "from": "Business Law Training · Day 4, slide 77",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Mergers & Acquisitions: Letters of Intent: Mergers & Acquisitions - Legal Assistant Responsibilities: Maintain Confidentiality. Confirm that an executed NDA (Non-Disclosure Agreement) is in place before sharing or receiving any confidential materials. Avoid sending documents through unsecured email. Use secure uploads or encrypted file-sharing platforms. Password-protect sensitive files where needed."
-   },
-   {
-    "n": 78,
-    "img": "/decks/bl-day4/78.webp",
-    "title": "Updating Corporate Records Post-M&A",
-    "section": "Updating Corporate Records and Drafting Resolutions After M&A",
-    "text": [
-     "Updating Corporate Records Post-M&A. After a merger or acquisition closes, several corporate records must be updated to reflect the new ownership structure, management, and entity changes. Legal assistants play a crucial role in ensuring compliance and accurate documentation."
-    ],
-    "from": "Business Law Training · Day 4, slide 78",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Updating Corporate Records and Drafting Resolutions After M&A: Updating Corporate Records Post-M&A. After a merger or acquisition closes, several corporate records must be updated to reflect the new ownership structure, management, and entity changes. Legal assistants play a crucial role in ensuring compliance and accurate documentation."
-   },
-   {
-    "n": 79,
-    "img": "/decks/bl-day4/79.webp",
-    "title": "Updating Corporate Records: Post-M&A Actions",
-    "section": "Updating Corporate Records and Drafting Resolutions After M&A",
-    "text": [
-     "Updating Corporate Records (table: Record Type; Post-M&A Action Required). Banking and tax records: assist in preparing IRS Form 8822-B or other IRS notifications. Corporate minute book: insert executed M&A documents, new resolutions, and consents. Entity name (if changed): update Articles of Incorporation/Organization with the Secretary of State. Officers & directors: update organizational charts and public filings (e.g., IRS, Secretary of State). Operating agreement / bylaws: amend or restate to reflect new control, members, or officers. Registered agent: confirm updated if changed as part of acquisition. State annual filings: update management info or responsible party in upcoming annual filings. Stock ledger / cap table: update to reflect new ownership (buyer, merged shareholders, investors)."
-    ],
-    "from": "Business Law Training · Day 4, slide 79",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Updating Corporate Records and Drafting Resolutions After M&A: Updating Corporate Records (table: Record Type; Post-M&A Action Required). Banking and tax records: assist in preparing IRS Form 8822-B or other IRS notifications. Corporate minute book: insert executed M&A documents, new resolutions, and consents. Entity name (if changed): update Articles of Incorporation/Organization with the Secretary of State. Officers & directors: update organizational charts and public filings (e.g., IRS, Secretary of State). Operating agreement / bylaws: amend or restate to reflect new control, members, or officers. Registered agent: confirm updated if changed as part of acquisition. State annual filings: update management info or responsible party in upcoming annual filings. Stock ledger / cap table: update to reflect new ownership (buyer, merged shareholders, investors)."
-   },
-   {
-    "n": 80,
-    "img": "/decks/bl-day4/80.webp",
-    "title": "Sample Resolutions: Name Change, New Officers, Dissolving a Subsidiary",
-    "section": "Updating Corporate Records and Drafting Resolutions After M&A",
-    "text": [
-     "Sample: Resolution Approving Name Change. RESOLVED, that the Corporation shall file an amendment to its Articles of Incorporation to change the name of the Corporation from 'OldCo, Inc.' to 'NewCo, Inc.'; and FURTHER RESOLVED, that the President and Secretary of the Corporation are hereby authorized and directed to take all necessary steps, including executing and filing the necessary forms with the Secretary of State, to effectuate the foregoing resolution. Resolution to Appoint New Officers (the text under this heading is actually the bylaws resolution): RESOLVED, that the Board of Directors hereby approves the Amended and Restated Bylaws of the Corporation, in the form presented to the Board and attached hereto as Exhibit A. FURTHER RESOLVED, that the officers of the Corporation are authorized and directed to execute the Bylaws and retain a copy in the corporate minute book. Resolution to Dissolve Subsidiary: RESOLVED, that it is in the best interests of the Corporation to voluntarily dissolve its wholly owned subsidiary, [Subsidiary Name], a [State] [LLC or Corporation]. FURTHER RESOLVED, that the officers are authorized to prepare and file Articles of Dissolution and to take all actions necessary to wind up the subsidiary's affairs in accordance with applicable law."
-    ],
-    "from": "Business Law Training · Day 4, slide 80",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Updating Corporate Records and Drafting Resolutions After M&A: Sample: Resolution Approving Name Change. RESOLVED, that the Corporation shall file an amendment to its Articles of Incorporation to change the name of the Corporation from 'OldCo, Inc.' to 'NewCo, Inc.'; and FURTHER RESOLVED, that the President and Secretary of the Corporation are hereby authorized and directed to take all necessary steps, including executing and filing the necessary forms with the Secretary of State, to effectuate the foregoing resolution. Resolution to Appoint New Officers (the text under this heading is actually the bylaws resolution): RESOLVED, that the Board of Directors hereby approves the Amended and Restated Bylaws of the Corporation, in the form presented to the Board and attached hereto as Exhibit A. FURTHER RESOLVED, that the officers of the Corporation are authorized and directed to execute the Bylaws and retain a copy in the corporate minute book. Resolution to Dissolve Subsidiary: RESOLVED, that it is in the best interests of the Corporation to voluntarily dissolve its wholly owned subsidiary, [Subsidiary Name], a [State] [LLC or Corporation]. FURTHER RESOLVED, that the officers are authorized to prepare and file Articles of Dissolution and to take all actions necessary to wind up the subsidiary's affairs in accordance with applicable law."
-   },
-   {
-    "n": 81,
-    "img": "/decks/bl-day4/81.webp",
-    "title": "Sample Resolutions: Amended Bylaws / Officers and Bank Accounts",
-    "section": "Updating Corporate Records and Drafting Resolutions After M&A",
-    "text": [
-     "Resolution to Approve Amended and Restated Bylaws / Operating Agreement (the text under this heading is actually the officer appointment resolution): RESOLVED, that the following individuals are hereby appointed to serve as officers of the Corporation, to serve until their successors are duly elected and qualified: 'President: [Name]'; 'Secretary: [Name]'; 'Treasurer: [Name]'. FURTHER RESOLVED, that the President and Secretary are authorized to take all necessary actions to implement these appointments and notify applicable agencies. Resolution Authorizing Bank Account Changes: RESOLVED, that [New Officer Name], in their capacity as [Title], is hereby authorized to open, close, and manage any and all business banking accounts for the Corporation. FURTHER RESOLVED, that the Corporation's officers are authorized to execute signature cards, resolutions, and any other forms required by [Bank Name]."
-    ],
-    "from": "Business Law Training · Day 4, slide 81",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Updating Corporate Records and Drafting Resolutions After M&A: Resolution to Approve Amended and Restated Bylaws / Operating Agreement (the text under this heading is actually the officer appointment resolution): RESOLVED, that the following individuals are hereby appointed to serve as officers of the Corporation, to serve until their successors are duly elected and qualified: 'President: [Name]'; 'Secretary: [Name]'; 'Treasurer: [Name]'. FURTHER RESOLVED, that the President and Secretary are authorized to take all necessary actions to implement these appointments and notify applicable agencies. Resolution Authorizing Bank Account Changes: RESOLVED, that [New Officer Name], in their capacity as [Title], is hereby authorized to open, close, and manage any and all business banking accounts for the Corporation. FURTHER RESOLVED, that the Corporation's officers are authorized to execute signature cards, resolutions, and any other forms required by [Bank Name]."
-   },
-   {
-    "n": 82,
-    "img": "/decks/bl-day4/82.webp",
-    "title": "Legal Assistant Checklist: Drafting Resolutions",
-    "section": "Updating Corporate Records and Drafting Resolutions After M&A",
-    "text": [
-     "Legal Assistant Checklist: Drafting Resolutions. Confirm proper entity name and jurisdiction. Include exact date and place of meeting or consent. Use correct format (Board vs. Member vs. Manager). Confirm authorized signatories. Attach relevant exhibits or referenced documents. Save editable and final PDF versions to firm DMS."
-    ],
-    "from": "Business Law Training · Day 4, slide 82",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Updating Corporate Records and Drafting Resolutions After M&A: Legal Assistant Checklist: Drafting Resolutions. Confirm proper entity name and jurisdiction. Include exact date and place of meeting or consent. Use correct format (Board vs. Member vs. Manager). Confirm authorized signatories. Attach relevant exhibits or referenced documents. Save editable and final PDF versions to firm DMS."
-   },
-   {
-    "n": 83,
-    "img": "/decks/bl-day4/83.webp",
-    "title": "Drafting Board Resolutions Post-M&A",
-    "section": "Updating Corporate Records and Drafting Resolutions After M&A",
-    "text": [
-     "Updating Corporate Records Post-M&A - Drafting Board Resolutions Post-M&A. Board and/or member resolutions are needed to approve and memorialize actions taken after closing. Legal assistants can help by preparing drafts for attorney review."
-    ],
-    "from": "Business Law Training · Day 4, slide 83",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Updating Corporate Records and Drafting Resolutions After M&A: Updating Corporate Records Post-M&A - Drafting Board Resolutions Post-M&A. Board and/or member resolutions are needed to approve and memorialize actions taken after closing. Legal assistants can help by preparing drafts for attorney review."
-   },
-   {
-    "n": 84,
-    "img": "/decks/bl-day4/84.webp",
-    "title": "Common Post-M&A Resolutions",
-    "section": "Updating Corporate Records and Drafting Resolutions After M&A",
-    "text": [
-     "Common Post-M&A Resolutions (table: Type of Resolution; Purpose). Approval of merger/acquisition: authorizes the transaction, often done pre-closing but ratified again. Appointment of officers/directors: names new executives, board members, or managers. Adoption of new bylaws or OA: ratifies new or amended governance documents. Authorization to open bank accounts: grants authority to officers to open and manage new financial accounts. Filing of documents: authorizes officers to file merger certificates or other documents. Business name change approval: formal approval of entity rebranding or name change. Dissolution of subsidiary or entity: approves formal winding up of absorbed/target entities."
-    ],
-    "from": "Business Law Training · Day 4, slide 84",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Updating Corporate Records and Drafting Resolutions After M&A: Common Post-M&A Resolutions (table: Type of Resolution; Purpose). Approval of merger/acquisition: authorizes the transaction, often done pre-closing but ratified again. Appointment of officers/directors: names new executives, board members, or managers. Adoption of new bylaws or OA: ratifies new or amended governance documents. Authorization to open bank accounts: grants authority to officers to open and manage new financial accounts. Filing of documents: authorizes officers to file merger certificates or other documents. Business name change approval: formal approval of entity rebranding or name change. Dissolution of subsidiary or entity: approves formal winding up of absorbed/target entities."
-   },
-   {
-    "n": 85,
-    "img": "/decks/bl-day4/85.webp",
-    "title": "What Is a UCC Filing?",
-    "section": "UCC Filings: Lien Searches, UCC-1s and Terminations",
-    "text": [
-     "What Is a UCC Filing? (The slide header still reads 'Common Post-M&A Resolutions'.) Under the Uniform Commercial Code (UCC) Article 9, secured parties (typically lenders) file UCC-1 financing statements to perfect a security interest in a debtor's personal property. This filing serves as public notice to establish lien priority."
-    ],
-    "from": "Business Law Training · Day 4, slide 85",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "UCC Filings: Lien Searches, UCC-1s and Terminations: What Is a UCC Filing? (The slide header still reads 'Common Post-M&A Resolutions'.) Under the Uniform Commercial Code (UCC) Article 9, secured parties (typically lenders) file UCC-1 financing statements to perfect a security interest in a debtor's personal property. This filing serves as public notice to establish lien priority."
-   },
-   {
-    "n": 86,
-    "img": "/decks/bl-day4/86.webp",
-    "title": "UCC Filings: Where Filings Are Made",
-    "section": "UCC Filings: Lien Searches, UCC-1s and Terminations",
-    "text": [
-     "UCC Filings: Lien Searches, UCC-1s, and Terminations - What Is a UCC Filing? Filings are typically made: with the Secretary of State in the debtor's state of incorporation or organization; occasionally at the county level for fixtures or other local interests."
-    ],
-    "from": "Business Law Training · Day 4, slide 86",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "UCC Filings: Lien Searches, UCC-1s and Terminations: UCC Filings: Lien Searches, UCC-1s, and Terminations - What Is a UCC Filing? Filings are typically made: with the Secretary of State in the debtor's state of incorporation or organization; occasionally at the county level for fixtures or other local interests."
-   },
-   {
-    "n": 87,
-    "img": "/decks/bl-day4/87.webp",
-    "title": "UCC Lien Searches: Purpose",
-    "section": "UCC Filings: Lien Searches, UCC-1s and Terminations",
-    "text": [
-     "UCC Filings: Lien Searches, UCC-1s, and Terminations - UCC Lien Searches. Purpose: to identify existing liens or security interests on a business's assets before acquisitions, asset-based loans, and mergers or reorganizations."
-    ],
-    "from": "Business Law Training · Day 4, slide 87",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "UCC Filings: Lien Searches, UCC-1s and Terminations: UCC Filings: Lien Searches, UCC-1s, and Terminations - UCC Lien Searches. Purpose: to identify existing liens or security interests on a business's assets before acquisitions, asset-based loans, and mergers or reorganizations."
-   },
-   {
-    "n": 88,
-    "img": "/decks/bl-day4/88.webp",
-    "title": "UCC Lien Searches - Legal Assistant Tasks",
-    "section": "UCC Filings: Lien Searches, UCC-1s and Terminations",
-    "text": [
-     "UCC Filings - Legal Assistant Tasks (table: Task; Description). Request searches: order UCC lien searches via online SOS portal or through a vendor (e.g., CSC, CT Corp, Capitol Services). Search jurisdictions: primary - state of formation; also check other states, d/b/a names, past addresses. Search variations: search under exact legal name, trade names, and spelling variations. Review results: flag active filings, especially conflicting liens, blanket security interests, or older UCCs that may need terminating. Summarize in chart: create a UCC search summary table (Creditor, Filing Date, Collateral Description, Status, Lapse Date)."
-    ],
-    "from": "Business Law Training · Day 4, slide 88",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "UCC Filings: Lien Searches, UCC-1s and Terminations: UCC Filings - Legal Assistant Tasks (table: Task; Description). Request searches: order UCC lien searches via online SOS portal or through a vendor (e.g., CSC, CT Corp, Capitol Services). Search jurisdictions: primary - state of formation; also check other states, d/b/a names, past addresses. Search variations: search under exact legal name, trade names, and spelling variations. Review results: flag active filings, especially conflicting liens, blanket security interests, or older UCCs that may need terminating. Summarize in chart: create a UCC search summary table (Creditor, Filing Date, Collateral Description, Status, Lapse Date)."
-   },
-   {
-    "n": 89,
-    "img": "/decks/bl-day4/89.webp",
-    "title": "Preparing and Filing UCC-1 Financing Statements",
-    "section": "UCC Filings: Lien Searches, UCC-1s and Terminations",
-    "text": [
-     "UCC Filings - Preparing and Filing UCC-1 Financing Statements. Purpose: to perfect a lender's or secured party's interest in the debtor's personal property. Key info needed: debtor's exact legal name; debtor's jurisdiction and mailing address; secured party name and address; collateral description (e.g., 'All assets,' 'Equipment described in Exhibit A')."
-    ],
-    "from": "Business Law Training · Day 4, slide 89",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "UCC Filings: Lien Searches, UCC-1s and Terminations: UCC Filings - Preparing and Filing UCC-1 Financing Statements. Purpose: to perfect a lender's or secured party's interest in the debtor's personal property. Key info needed: debtor's exact legal name; debtor's jurisdiction and mailing address; secured party name and address; collateral description (e.g., 'All assets,' 'Equipment described in Exhibit A')."
-   },
-   {
-    "n": 90,
-    "img": "/decks/bl-day4/90.webp",
-    "title": "UCC-1 Filing - Legal Assistant Tasks",
-    "section": "UCC Filings: Lien Searches, UCC-1s and Terminations",
-    "text": [
-     "UCC Filings - Legal Assistant Tasks (table: Task; Description). Gather debtor details: confirm legal entity name and formation state (check Secretary of State). Draft UCC-1: fill the UCC-1 form with accurate party and collateral info. Attach exhibits: include an exhibit for specific collateral (if applicable). File electronically: submit via SOS website or service provider. Save acknowledgments: retain SOS filing confirmations and file-stamped copies. Docket lapse date: note the 5-year expiration in calendar for continuation (if needed)."
-    ],
-    "from": "Business Law Training · Day 4, slide 90",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "UCC Filings: Lien Searches, UCC-1s and Terminations: UCC Filings - Legal Assistant Tasks (table: Task; Description). Gather debtor details: confirm legal entity name and formation state (check Secretary of State). Draft UCC-1: fill the UCC-1 form with accurate party and collateral info. Attach exhibits: include an exhibit for specific collateral (if applicable). File electronically: submit via SOS website or service provider. Save acknowledgments: retain SOS filing confirmations and file-stamped copies. Docket lapse date: note the 5-year expiration in calendar for continuation (if needed)."
-   },
-   {
-    "n": 91,
-    "img": "/decks/bl-day4/91.webp",
-    "title": "UCC-3 Filings: Amendments, Continuations, Terminations",
-    "section": "UCC Filings: Lien Searches, UCC-1s and Terminations",
-    "text": [
-     "UCC Filings - UCC-3 Filings (Amendments, Continuations, Terminations) (table: Type; Use Case; Notes - the Notes column is blank). Amendment: update debtor name, secured party, or collateral description. Continuation: extend filing 5 more years (must be filed within 6 months before lapse). Termination: remove lien after payoff or expiration."
-    ],
-    "from": "Business Law Training · Day 4, slide 91",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "UCC Filings: Lien Searches, UCC-1s and Terminations: UCC Filings - UCC-3 Filings (Amendments, Continuations, Terminations) (table: Type; Use Case; Notes - the Notes column is blank). Amendment: update debtor name, secured party, or collateral description. Continuation: extend filing 5 more years (must be filed within 6 months before lapse). Termination: remove lien after payoff or expiration."
-   },
-   {
-    "n": 92,
-    "img": "/decks/bl-day4/92.webp",
-    "title": "UCC Terminations - Legal Assistant Tasks",
-    "section": "UCC Filings: Lien Searches, UCC-1s and Terminations",
-    "text": [
-     "UCC Filings - Legal Assistant Tasks. Confirm release is authorized by the secured party (often post-closing or payoff). Prepare UCC-3 termination statement. File in the same jurisdiction as the original UCC-1. Deliver a copy to the debtor, if required. Update internal records and minute books."
-    ],
-    "from": "Business Law Training · Day 4, slide 92",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "UCC Filings: Lien Searches, UCC-1s and Terminations: UCC Filings - Legal Assistant Tasks. Confirm release is authorized by the secured party (often post-closing or payoff). Prepare UCC-3 termination statement. File in the same jurisdiction as the original UCC-1. Deliver a copy to the debtor, if required. Update internal records and minute books."
-   },
-   {
-    "n": 93,
-    "img": "/decks/bl-day4/93.webp",
-    "title": "UCC Filings - Best Practices",
-    "section": "UCC Filings: Lien Searches, UCC-1s and Terminations",
-    "text": [
-     "UCC Filings - Best Practices. Double-check entity names with SOS records. Keep a UCC filing tracker spreadsheet (Debtor, State, File Date, Lapse Date, Termination Status). Use vendor services for multi-state or bulk filings. Maintain both PDF and paper copies of filed statements. Flag expiring UCCs for attorney review at least 6 months in advance."
-    ],
-    "from": "Business Law Training · Day 4, slide 93",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "UCC Filings: Lien Searches, UCC-1s and Terminations: UCC Filings - Best Practices. Double-check entity names with SOS records. Keep a UCC filing tracker spreadsheet (Debtor, State, File Date, Lapse Date, Termination Status). Use vendor services for multi-state or bulk filings. Maintain both PDF and paper copies of filed statements. Flag expiring UCCs for attorney review at least 6 months in advance."
-   },
-   {
-    "n": 94,
-    "img": "/decks/bl-day4/94.webp",
-    "title": "Managing Investor and Cap Tables: Overview",
-    "section": "Managing Investor and Cap Tables",
-    "text": [
-     "Managing Investor and Capitalization (Cap) Tables - Legal Assistant Responsibilities + Spreadsheet Structure. Cap tables track ownership, equity classes, and dilution over time. Accurate management is critical during financings, mergers, or restructuring. (Image: two professionals seen from above reviewing papers and an open book at a table.)"
-    ],
-    "from": "Business Law Training · Day 4, slide 94",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Managing Investor and Capitalization (Cap) Tables - Legal Assistant Responsibilities + Spreadsheet Structure. Cap tables track ownership, equity classes, and dilution over time. Accurate management is critical during financings, mergers, or restructuring. (Image: two professionals seen from above reviewing papers and an open book at a table.)"
-   },
-   {
-    "n": 95,
-    "img": "/decks/bl-day4/95.webp",
-    "title": "Cap Tables - Legal Assistant Responsibilities",
-    "section": "Managing Investor and Cap Tables",
-    "text": [
-     "Managing Investor and Cap Tables - Legal Assistant Responsibilities (table: Task; Description). Maintain cap table spreadsheet: track equity ownership by shareholder, share class, % ownership, and vesting schedules. Track share issuances: update as new stock is issued (e.g., SAFEs, preferred rounds, options exercised). Monitor option pool: track grants, remaining pool, and vesting schedules. Assist with board approvals: confirm that share issuances, grants, and transfers are backed by board resolutions. Generate reports: export summaries for use in financing rounds, diligence, or audit. Coordinate with outside counsel/finance: ensure alignment with legal docs and accounting records. Prepare ownership certificates: draft templates and fill out stock/unit certificates and ledgers."
-    ],
-    "from": "Business Law Training · Day 4, slide 95",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Managing Investor and Cap Tables: Managing Investor and Cap Tables - Legal Assistant Responsibilities (table: Task; Description). Maintain cap table spreadsheet: track equity ownership by shareholder, share class, % ownership, and vesting schedules. Track share issuances: update as new stock is issued (e.g., SAFEs, preferred rounds, options exercised). Monitor option pool: track grants, remaining pool, and vesting schedules. Assist with board approvals: confirm that share issuances, grants, and transfers are backed by board resolutions. Generate reports: export summaries for use in financing rounds, diligence, or audit. Coordinate with outside counsel/finance: ensure alignment with legal docs and accounting records. Prepare ownership certificates: draft templates and fill out stock/unit certificates and ledgers."
-   },
-   {
-    "n": 96,
-    "img": "/decks/bl-day4/96.webp",
-    "title": "Basic Cap Table Spreadsheet Structure",
-    "section": "Managing Investor and Cap Tables",
-    "text": [
-     "Managing Investor and Cap Tables - Basic Cap Table Spreadsheet Structure (table: Column; Example/Description). Shareholder/Entity: Jane Smith, VC Fund I LP, company founders, employees. Share Class/Type: Common, Series A Preferred, Options, SAFEs. Shares Owned/Units: 100,000; 1,200,000; etc. % Ownership (Fully Diluted): auto-calculate - shares / total fully diluted shares. Issue Date: MM/DD/YYYY. Price per Share: $0.01 (common), $1.00 (preferred). Vesting Details: 4-year, 1-year cliff; fully vested; subject to repurchase. Board Approval Date: include reference to resolution or consent. Notes: transfer restrictions, option grant number, SAFE discount."
-    ],
-    "from": "Business Law Training · Day 4, slide 96",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Managing Investor and Cap Tables: Managing Investor and Cap Tables - Basic Cap Table Spreadsheet Structure (table: Column; Example/Description). Shareholder/Entity: Jane Smith, VC Fund I LP, company founders, employees. Share Class/Type: Common, Series A Preferred, Options, SAFEs. Shares Owned/Units: 100,000; 1,200,000; etc. % Ownership (Fully Diluted): auto-calculate - shares / total fully diluted shares. Issue Date: MM/DD/YYYY. Price per Share: $0.01 (common), $1.00 (preferred). Vesting Details: 4-year, 1-year cliff; fully vested; subject to repurchase. Board Approval Date: include reference to resolution or consent. Notes: transfer restrictions, option grant number, SAFE discount."
-   },
-   {
-    "n": 97,
-    "img": "/decks/bl-day4/97.webp",
-    "title": "Cap Tables - Legal Assistant Pro Tips",
-    "section": "Managing Investor and Cap Tables",
-    "text": [
-     "Managing Investor and Cap Tables - Legal Assistant Pro Tips. Always check if shares are authorized before issuance (verify charter or operating agreement). Use color-coded highlights to show fully vested vs. unvested equity. Link spreadsheets with Form D filings, stock certificates, and board approvals. Track dilution by round to ensure transparency with investors and founders. Periodically reconcile with the company's accountant or Carta/CooleyGo records."
-    ],
-    "from": "Business Law Training · Day 4, slide 97",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Managing Investor and Cap Tables: Managing Investor and Cap Tables - Legal Assistant Pro Tips. Always check if shares are authorized before issuance (verify charter or operating agreement). Use color-coded highlights to show fully vested vs. unvested equity. Link spreadsheets with Form D filings, stock certificates, and board approvals. Track dilution by round to ensure transparency with investors and founders. Periodically reconcile with the company's accountant or Carta/CooleyGo records."
-   },
-   {
-    "n": 98,
-    "img": "/decks/bl-day4/98.webp",
-    "title": "Cap Table Toolkit - Step 1: Build Your Cap Table",
-    "section": "Managing Investor and Cap Tables",
-    "text": [
-     "Investor & Cap Table Toolkit - Manual Build Guide. Step 1: Build your cap table in Excel or Google Sheets. Worksheet name: Cap Table (table: Column; Description/Example). Shareholder: Jane Smith, VC Fund I LP, Employee Pool. Share Class/Type: Common, Series A Preferred, Options, SAFEs. Shares/Units: 100,000; 1,200,000; 200,000. % Ownership: formula = Shares / Total Shares (use Excel formula =C2/SUM(C2:C5)). Issue Date: date shares were issued. Price per Share: $0.01 (Common), $1.00 (Preferred), $0.00 (Options). Vesting Details: 'Fully Vested' or '4 years with 1-year cliff'. Board Approval Date: date when issuance was authorized. Notes: example - 'Founder's shares,' 'Issued via SAFE,' 'Employee Option Grant.' (Image: a smiling group of businesspeople.)"
-    ],
-    "from": "Business Law Training · Day 4, slide 98",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Managing Investor and Cap Tables: Investor & Cap Table Toolkit - Manual Build Guide. Step 1: Build your cap table in Excel or Google Sheets. Worksheet name: Cap Table (table: Column; Description/Example). Shareholder: Jane Smith, VC Fund I LP, Employee Pool. Share Class/Type: Common, Series A Preferred, Options, SAFEs. Shares/Units: 100,000; 1,200,000; 200,000. % Ownership: formula = Shares / Total Shares (use Excel formula =C2/SUM(C2:C5)). Issue Date: date shares were issued. Price per Share: $0.01 (Common), $1.00 (Preferred), $0.00 (Options). Vesting Details: 'Fully Vested' or '4 years with 1-year cliff'. Board Approval Date: date when issuance was authorized. Notes: example - 'Founder's shares,' 'Issued via SAFE,' 'Employee Option Grant.' (Image: a smiling group of businesspeople.)"
-   },
-   {
-    "n": 99,
-    "img": "/decks/bl-day4/99.webp",
-    "title": "Cap Table Toolkit - Step 2: Option Grant Tracker",
-    "section": "Managing Investor and Cap Tables",
-    "text": [
-     "Investor & Cap Table Toolkit - Manual Build Guide. Step 2: Create an option grant tracker. Worksheet name: Option Tracker (table: Column; Description/Example). Employee Name: Alex Employee. Grant Date: MM/DD/YYYY. Total Options Granted: 10,000. Vesting Schedule: 4 years, 1-year cliff. Vested to Date: 2,500 (can be calculated based on date). Expiration Date: typically 10 years from grant date. Board Approval Date: date approved by board. Notes: 'Signed Grant Letter on File,' 'Pending Acceptance.'"
-    ],
-    "from": "Business Law Training · Day 4, slide 99",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Managing Investor and Cap Tables: Investor & Cap Table Toolkit - Manual Build Guide. Step 2: Create an option grant tracker. Worksheet name: Option Tracker (table: Column; Description/Example). Employee Name: Alex Employee. Grant Date: MM/DD/YYYY. Total Options Granted: 10,000. Vesting Schedule: 4 years, 1-year cliff. Vested to Date: 2,500 (can be calculated based on date). Expiration Date: typically 10 years from grant date. Board Approval Date: date approved by board. Notes: 'Signed Grant Letter on File,' 'Pending Acceptance.'"
-   },
-   {
-    "n": 100,
-    "img": "/decks/bl-day4/100.webp",
-    "title": "Cap Table Toolkit - Step 3: Summary Table",
-    "section": "Managing Investor and Cap Tables",
-    "text": [
-     "Investor & Cap Table Toolkit - Manual Build Guide. Step 3: Build a summary table (optional). Worksheet name: Summary (table: Equity Class; Total Shares). Common: 1,000,000. Series A Preferred: 1,200,000. Options: 300,000. Fully Diluted Total: 2,500,000."
-    ],
-    "from": "Business Law Training · Day 4, slide 100",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Managing Investor and Cap Tables: Investor & Cap Table Toolkit - Manual Build Guide. Step 3: Build a summary table (optional). Worksheet name: Summary (table: Equity Class; Total Shares). Common: 1,000,000. Series A Preferred: 1,200,000. Options: 300,000. Fully Diluted Total: 2,500,000."
-   },
-   {
-    "n": 101,
-    "img": "/decks/bl-day4/101.webp",
-    "title": "Cap Table Toolkit - Step 4: Draft a Stock Certificate",
-    "section": "Managing Investor and Cap Tables",
-    "text": [
-     "Investor & Cap Table Toolkit - Manual Build Guide. Step 4: Draft a stock certificate (MS Word template). Sample stock certificate language: 'STOCK CERTIFICATE. Number: 001. Shares: 100,000. This certifies that JANE SMITH is the holder of 100,000 fully paid and non-assessable shares of Common Stock of ABC, INC., a Delaware corporation. This certificate is subject to the provisions of the Corporation's Certificate of Incorporation and Bylaws, and to restrictions on transfer contained in any agreement between the stockholder and the Corporation. IN WITNESS WHEREOF, the Corporation has caused this Certificate to be signed this 1st day of January, 2025.' Signature lines: President; Secretary."
-    ],
-    "from": "Business Law Training · Day 4, slide 101",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Managing Investor and Cap Tables: Investor & Cap Table Toolkit - Manual Build Guide. Step 4: Draft a stock certificate (MS Word template). Sample stock certificate language: 'STOCK CERTIFICATE. Number: 001. Shares: 100,000. This certifies that JANE SMITH is the holder of 100,000 fully paid and non-assessable shares of Common Stock of ABC, INC., a Delaware corporation. This certificate is subject to the provisions of the Corporation's Certificate of Incorporation and Bylaws, and to restrictions on transfer contained in any agreement between the stockholder and the Corporation. IN WITNESS WHEREOF, the Corporation has caused this Certificate to be signed this 1st day of January, 2025.' Signature lines: President; Secretary."
-   },
-   {
-    "n": 102,
-    "img": "/decks/bl-day4/102.webp",
-    "title": "Cap Table Toolkit - Step 5: Board Resolution Approving Grants",
-    "section": "Managing Investor and Cap Tables",
-    "text": [
-     "Investor & Cap Table Toolkit - Manual Build Guide. Step 5: Draft a board resolution approving grants (Word or PDF). The sample (labeled 'Sample Stock Certificate Language' on the slide) reads: 'BOARD RESOLUTION OF ABC, INC. WHEREAS, the Board has reviewed and approved the grant of stock options to the following employees: Alex Employee - 10,000 options; Sam Developer - 15,000 options. RESOLVED, that the Board hereby authorizes the issuance of the above-referenced options pursuant to the Company's Stock Option Plan, subject to the terms of individual grant agreements. FURTHER RESOLVED, that the officers of the Corporation are authorized to prepare and execute the necessary agreements and updates to the Cap Table. Dated: July 7, 2025. [Chairperson] [Secretary].'"
-    ],
-    "from": "Business Law Training · Day 4, slide 102",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Managing Investor and Cap Tables: Investor & Cap Table Toolkit - Manual Build Guide. Step 5: Draft a board resolution approving grants (Word or PDF). The sample (labeled 'Sample Stock Certificate Language' on the slide) reads: 'BOARD RESOLUTION OF ABC, INC. WHEREAS, the Board has reviewed and approved the grant of stock options to the following employees: Alex Employee - 10,000 options; Sam Developer - 15,000 options. RESOLVED, that the Board hereby authorizes the issuance of the above-referenced options pursuant to the Company's Stock Option Plan, subject to the terms of individual grant agreements. FURTHER RESOLVED, that the officers of the Corporation are authorized to prepare and execute the necessary agreements and updates to the Cap Table. Dated: July 7, 2025. [Chairperson] [Secretary].'"
-   },
-   {
-    "n": 103,
-    "img": "/decks/bl-day4/103.webp",
-    "title": "Cap Tables - Pro Tips",
-    "section": "Managing Investor and Cap Tables",
-    "text": [
-     "Pro Tips: Use data validation dropdowns in Excel for 'Class,' 'Vesting,' and 'Approval Status.' Always back up cap tables - store in a DMS or secure cloud drive. Make calendar reminders for vesting cliffs, expiration dates, and 5-year option limits."
-    ],
-    "from": "Business Law Training · Day 4, slide 103",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Managing Investor and Cap Tables: Pro Tips: Use data validation dropdowns in Excel for 'Class,' 'Vesting,' and 'Approval Status.' Always back up cap tables - store in a DMS or secure cloud drive. Make calendar reminders for vesting cliffs, expiration dates, and 5-year option limits."
-   },
-   {
-    "n": 104,
-    "img": "/decks/bl-day4/104.webp",
-    "title": "Notarization: Purpose and Process",
-    "section": "Notarization, Due Diligence Takeaway and Wrap-up",
-    "text": [
-     "Notarization and Apostille Procedures for Business Clients - Notarization: Purpose and Process. Notarization is the official act of a commissioned notary public who: verifies the identity of a signer; confirms the signer's willingness and awareness; applies a notarial certificate, stamp, and signature."
-    ],
-    "from": "Business Law Training · Day 4, slide 104",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Notarization, Due Diligence Takeaway and Wrap-up: Notarization and Apostille Procedures for Business Clients - Notarization: Purpose and Process. Notarization is the official act of a commissioned notary public who: verifies the identity of a signer; confirms the signer's willingness and awareness; applies a notarial certificate, stamp, and signature."
-   },
-   {
-    "n": 105,
-    "img": "/decks/bl-day4/105.webp",
-    "title": "Due Diligence: Primary Techniques - Takeaway",
-    "section": "Notarization, Due Diligence Takeaway and Wrap-up",
-    "text": [
-     "Due Diligence - Primary Techniques. Takeaway: Effective due diligence adopts a multi-disciplinary, risk-based, and continuous approach, combining manual legal/financial reviews with operational assessments, management evaluation, cybersecurity checks, and third-party monitoring. Technology like AI-driven due diligence platforms and ongoing surveillance tools are increasingly indispensable to manage scale and dynamic risk."
-    ],
-    "from": "Business Law Training · Day 4, slide 105",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Notarization, Due Diligence Takeaway and Wrap-up: Due Diligence - Primary Techniques. Takeaway: Effective due diligence adopts a multi-disciplinary, risk-based, and continuous approach, combining manual legal/financial reviews with operational assessments, management evaluation, cybersecurity checks, and third-party monitoring. Technology like AI-driven due diligence platforms and ongoing surveillance tools are increasingly indispensable to manage scale and dynamic risk."
-   },
-   {
-    "n": 106,
-    "img": "/decks/bl-day4/106.webp",
-    "title": "Thank You",
-    "section": "Notarization, Due Diligence Takeaway and Wrap-up",
-    "text": [
-     "Closing slide: 'Thank You!' with the Legal Support Help logo and a scales-of-justice icon over a photo of a team stacking their hands together."
-    ],
-    "from": "Business Law Training · Day 4, slide 106",
-    "handout": "/handouts/bl-day4.pdf",
-    "notes": "Notarization, Due Diligence Takeaway and Wrap-up: Closing slide: 'Thank You!' with the Legal Support Help logo and a scales-of-justice icon over a photo of a team stacking their hands together."
+    "from": "Mass Tort Training · Day 4, slide 71",
+    "handout": "/handouts/mt-day4.pdf",
+    "notes": "Finance and Costing: Lost Cases: Lost Cases - Communication with Clients: Transparent Communication: Keeping clients informed about the financial implications of a lost case is essential. This includes a breakdown of any outstanding costs and a discussion about the next steps. Support Resources: Providing information on emotional and financial support resources can help clients cope with the aftermath of a lost case."
    }
   ]
  },
- "bl-day5": {
-  "title": "Business Law Training · Day 5",
+ "mt-day5": {
+  "title": "Mass Tort Training · Day 5",
   "slides": [
    {
     "n": 1,
-    "img": "/decks/bl-day5/01.webp",
-    "title": "Business Law Training - Day 5",
+    "img": "/decks/mt-day5/01.webp",
+    "title": "Legal Support Help",
     "section": "Overview",
     "text": [
-     "Title slide: 'Business Law Training, Day 5' with the Legal Support Help logo, beside a photo of two businesspeople shaking hands over a desk with scales of justice, a gavel and a stack of law books."
+     "Title/logo slide: the Legal Support Help (LSH) logo over a photo of a team working around a table with laptops."
     ],
-    "from": "Business Law Training · Day 5, slide 1",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Welcome to Day 5 of the Business Law training: Legal Tech, Case Management & Certification. The systems and habits behind organized legal support: the legal advisory services workflow, using a judge's website and court portals, contract automation and document generation tools, file naming, version control and templates, client file management and intake forms, and calendaring with a case management plan, including the sample phases of a litigation matter."
+    "from": "Mass Tort Training · Day 5, slide 1",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Welcome to Day 5 of the Mass Tort training: Cases Involving Death, Lost Cases, Appeals and Sample Mass Torts. The last day of the course covers mass tort cases involving death (wrongful death and survivorship claims, damages and other considerations), the implications of a lost case and of one client losing while others win, the appeal process and its outcomes, the consequences of losing an appeal, and a tour of sample mass torts from asbestos and Taxotere to AFFF, CPAP, Bard PowerPort and the Ohio State University mold case."
    },
    {
     "n": 2,
-    "img": "/decks/bl-day5/02.webp",
-    "title": "Objective",
+    "img": "/decks/mt-day5/02.webp",
+    "title": "Mass Tort Training - Day 5",
     "section": "Overview",
     "text": [
-     "Objective: Equip Legal Assistants with the essential tools, systems, and best practices to support Attorneys in document automation, Client file management, case calendaring, and compliance with court-specific procedures."
+     "Title slide: 'Mass Tort, Training Day 5' with the Legal Support Help logo, over an overhead photo of a team at a table with laptops."
     ],
-    "from": "Business Law Training · Day 5, slide 2",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Overview: Objective: Equip Legal Assistants with the essential tools, systems, and best practices to support Attorneys in document automation, Client file management, case calendaring, and compliance with court-specific procedures."
+    "from": "Mass Tort Training · Day 5, slide 2",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Overview: Title slide: 'Mass Tort, Training Day 5' with the Legal Support Help logo, over an overhead photo of a team at a table with laptops."
    },
    {
     "n": 3,
-    "img": "/decks/bl-day5/03.webp",
-    "title": "Table of Contents",
+    "img": "/decks/mt-day5/03.webp",
+    "title": "Course Outline",
     "section": "Overview",
     "text": [
-     "Table of Contents: Legal Tech, Case Management & Certification Legal CMS Overview. Legal Advisory Services Program; Utilization of Judge's Website; Contract Automation and Document Generation Tools; File Naming Protocols, Version Control, and Template Systems; Client File Management, Intake Forms, Contract Samples, Fee Agreements and Workflow Tools; Calendaring and Case Management Plan."
+     "Course Outline: Cases involving Death; Implications for Other Cases Following a Lost Case; Appeals; Sample Cases - Mass Tort."
     ],
-    "from": "Business Law Training · Day 5, slide 3",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Overview: Table of Contents: Legal Tech, Case Management & Certification Legal CMS Overview. Legal Advisory Services Program; Utilization of Judge's Website; Contract Automation and Document Generation Tools; File Naming Protocols, Version Control, and Template Systems; Client File Management, Intake Forms, Contract Samples, Fee Agreements and Workflow Tools; Calendaring and Case Management Plan."
+    "from": "Mass Tort Training · Day 5, slide 3",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Overview: Course Outline: Cases involving Death; Implications for Other Cases Following a Lost Case; Appeals; Sample Cases - Mass Tort."
    },
    {
     "n": 4,
-    "img": "/decks/bl-day5/04.webp",
-    "title": "What Are Legal Advisory Services?",
-    "section": "Understanding Legal Advisory Services",
+    "img": "/decks/mt-day5/04.webp",
+    "title": "Section: Cases Involving Death",
+    "section": "Cases Involving Death",
     "text": [
-     "Understanding Legal Advisory Services. What are legal advisory services? Legal Advisory Services involve providing professional legal guidance, analysis, or strategic advice to clients, without necessarily engaging in litigation or transactional execution. Attorneys in advisory roles help clients understand legal risks, navigate regulations, and make informed business or operational decisions. Legal assistants support this process by managing documentation, research, and client communications."
+     "Section divider: 'Cases involving Death' (a fist breaking through a wall)."
     ],
-    "from": "Business Law Training · Day 5, slide 4",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Understanding Legal Advisory Services: Understanding Legal Advisory Services. What are legal advisory services? Legal Advisory Services involve providing professional legal guidance, analysis, or strategic advice to clients, without necessarily engaging in litigation or transactional execution. Attorneys in advisory roles help clients understand legal risks, navigate regulations, and make informed business or operational decisions. Legal assistants support this process by managing documentation, research, and client communications."
+    "from": "Mass Tort Training · Day 5, slide 4",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Section divider: 'Cases involving Death' (a fist breaking through a wall)."
    },
    {
     "n": 5,
-    "img": "/decks/bl-day5/05.webp",
-    "title": "Common Types of Legal Advisory Services: Risk Assessments",
-    "section": "Understanding Legal Advisory Services",
+    "img": "/decks/mt-day5/05.webp",
+    "title": "Cases Involving Death: Why They Are Different",
+    "section": "Cases Involving Death",
     "text": [
-     "Understanding Legal Advisory Services. Common types of legal advisory services: Risk Assessments. Evaluating a client's potential legal exposure. Example: Reviewing operations for liability risks or regulatory red flags."
+     "Mass tort cases involving death can be particularly complex and sensitive, often requiring a nuanced approach due to the emotional, legal, and financial ramifications for the plaintiffs and their families."
     ],
-    "from": "Business Law Training · Day 5, slide 5",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Understanding Legal Advisory Services: Understanding Legal Advisory Services. Common types of legal advisory services: Risk Assessments. Evaluating a client's potential legal exposure. Example: Reviewing operations for liability risks or regulatory red flags."
+    "from": "Mass Tort Training · Day 5, slide 5",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Mass tort cases involving death can be particularly complex and sensitive, often requiring a nuanced approach due to the emotional, legal, and financial ramifications for the plaintiffs and their families."
    },
    {
     "n": 6,
-    "img": "/decks/bl-day5/06.webp",
-    "title": "Common Types of Legal Advisory Services: Compliance Reviews",
-    "section": "Understanding Legal Advisory Services",
+    "img": "/decks/mt-day5/06.webp",
+    "title": "Cases Involving Death: Legal Framework",
+    "section": "Cases Involving Death",
     "text": [
-     "Understanding Legal Advisory Services. Common types of legal advisory services: Compliance Reviews. Ensuring client policies or procedures comply with applicable laws. Example: Reviewing HR manuals for employment law compliance."
+     "Legal Framework. Wrongful Death Claims: families of deceased individuals can file wrongful death lawsuits against responsible parties. These claims seek compensation for loss of income, emotional distress, and funeral expenses. Survivorship Claims: in some jurisdictions, a separate survivorship claim can be filed for damages the deceased experienced before their death, covering medical bills and pain and suffering."
     ],
-    "from": "Business Law Training · Day 5, slide 6",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Understanding Legal Advisory Services: Understanding Legal Advisory Services. Common types of legal advisory services: Compliance Reviews. Ensuring client policies or procedures comply with applicable laws. Example: Reviewing HR manuals for employment law compliance."
+    "from": "Mass Tort Training · Day 5, slide 6",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Legal Framework. Wrongful Death Claims: families of deceased individuals can file wrongful death lawsuits against responsible parties. These claims seek compensation for loss of income, emotional distress, and funeral expenses. Survivorship Claims: in some jurisdictions, a separate survivorship claim can be filed for damages the deceased experienced before their death, covering medical bills and pain and suffering."
    },
    {
     "n": 7,
-    "img": "/decks/bl-day5/07.webp",
-    "title": "Common Types of Legal Advisory Services: Internal Audits",
-    "section": "Understanding Legal Advisory Services",
+    "img": "/decks/mt-day5/07.webp",
+    "title": "Financial Implications: Cost of Litigation and Damages",
+    "section": "Cases Involving Death",
     "text": [
-     "Understanding Legal Advisory Services. Common types of legal advisory services: Internal Audits. Helping clients examine internal practices from a legal perspective. Example: Privacy and data handling audits under GDPR or HIPAA."
+     "Cost of Litigation. Cases involving death can be costly due to the need for expert witnesses, extensive research, and trial preparation. Damages Awarded: compensation in wrongful death cases can include: Economic Damages: loss of financial support, funeral expenses, and medical bills incurred before death; Non-Economic Damages: pain and suffering, loss of companionship, and emotional distress experienced by surviving family members."
     ],
-    "from": "Business Law Training · Day 5, slide 7",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Understanding Legal Advisory Services: Understanding Legal Advisory Services. Common types of legal advisory services: Internal Audits. Helping clients examine internal practices from a legal perspective. Example: Privacy and data handling audits under GDPR or HIPAA."
+    "from": "Mass Tort Training · Day 5, slide 7",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Cases Involving Death: Cost of Litigation. Cases involving death can be costly due to the need for expert witnesses, extensive research, and trial preparation. Damages Awarded: compensation in wrongful death cases can include: Economic Damages: loss of financial support, funeral expenses, and medical bills incurred before death; Non-Economic Damages: pain and suffering, loss of companionship, and emotional distress experienced by surviving family members."
    },
    {
     "n": 8,
-    "img": "/decks/bl-day5/08.webp",
-    "title": "Common Types of Legal Advisory Services: Policy Reviews and Development",
-    "section": "Understanding Legal Advisory Services",
+    "img": "/decks/mt-day5/08.webp",
+    "title": "Financial Implications: Other Considerations",
+    "section": "Cases Involving Death",
     "text": [
-     "Understanding Legal Advisory Services. Common types of legal advisory services: Policy Reviews and Development. Reviewing or drafting internal corporate policies for legal soundness. Example: Workplace harassment or whistleblower protection policies."
+     "Other Considerations. Public and Media Attention: high-profile cases may attract media coverage, impacting the emotional state of the family and the proceedings. Insurance Issues: insurance companies may be involved, and the adequacy of coverage can influence settlement negotiations. Complexities of Multiple Claimants: in mass tort situations, there may be multiple plaintiffs involved, leading to complexities in managing claims and settlements."
     ],
-    "from": "Business Law Training · Day 5, slide 8",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Understanding Legal Advisory Services: Understanding Legal Advisory Services. Common types of legal advisory services: Policy Reviews and Development. Reviewing or drafting internal corporate policies for legal soundness. Example: Workplace harassment or whistleblower protection policies."
+    "from": "Mass Tort Training · Day 5, slide 8",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Cases Involving Death: Other Considerations. Public and Media Attention: high-profile cases may attract media coverage, impacting the emotional state of the family and the proceedings. Insurance Issues: insurance companies may be involved, and the adequacy of coverage can influence settlement negotiations. Complexities of Multiple Claimants: in mass tort situations, there may be multiple plaintiffs involved, leading to complexities in managing claims and settlements."
    },
    {
     "n": 9,
-    "img": "/decks/bl-day5/09.webp",
-    "title": "Advisory vs. Litigation vs. Transactional Work",
-    "section": "Understanding Legal Advisory Services",
+    "img": "/decks/mt-day5/09.webp",
+    "title": "Financial Implications: Long-Term Implications",
+    "section": "Cases Involving Death",
     "text": [
-     "Understanding Legal Advisory Services. Advisory vs. Litigation vs. Transactional Work. Table (Feature: Legal Advisory; Litigation; Transactional). Goal: minimize risk and ensure legal compliance; resolve disputes through courts; draft and close business deals. Legal Assistant Role: support research, organize advisory memos, manage timelines; prepare pleadings, discovery, track court dates; draft contracts, manage closings, file documents. Client Output: memorandums, risk reports, compliance guidance; complaints, motions, court filings; contracts, agreements, closing binders. Nature of Work: proactive, consultative; reactive, adversarial; transaction-focused, procedural."
+     "Long-Term Implications. Policy Changes: cases that result in significant settlements or verdicts may lead to changes in industry practices, regulations, or product recalls. Impact on Future Litigation: the outcome of one case can influence others, shaping legal strategies and expectations in subsequent cases involving similar issues."
     ],
-    "from": "Business Law Training · Day 5, slide 9",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Understanding Legal Advisory Services: Understanding Legal Advisory Services. Advisory vs. Litigation vs. Transactional Work. Table (Feature: Legal Advisory; Litigation; Transactional). Goal: minimize risk and ensure legal compliance; resolve disputes through courts; draft and close business deals. Legal Assistant Role: support research, organize advisory memos, manage timelines; prepare pleadings, discovery, track court dates; draft contracts, manage closings, file documents. Client Output: memorandums, risk reports, compliance guidance; complaints, motions, court filings; contracts, agreements, closing binders. Nature of Work: proactive, consultative; reactive, adversarial; transaction-focused, procedural."
+    "from": "Mass Tort Training · Day 5, slide 9",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Cases Involving Death: Long-Term Implications. Policy Changes: cases that result in significant settlements or verdicts may lead to changes in industry practices, regulations, or product recalls. Impact on Future Litigation: the outcome of one case can influence others, shaping legal strategies and expectations in subsequent cases involving similar issues."
    },
    {
     "n": 10,
-    "img": "/decks/bl-day5/10.webp",
-    "title": "Legal Advisory Services Workflow: Purpose",
-    "section": "Legal Advisory Services Workflow",
+    "img": "/decks/mt-day5/10.webp",
+    "title": "Section: Implications of a Lost Case",
+    "section": "Implications of a Lost Case",
     "text": [
-     "Legal Advisory Services Workflow, Legal Assistant Edition. Purpose: To ensure smooth support of attorneys in delivering advisory services, from intake through delivery, while maintaining compliance, organization, and efficiency. Image: a gavel resting on a chalkboard with the words 'Business Law', 'regulations' and 'contracts' written on it."
+     "Section divider: 'Implications of a Lost Case'."
     ],
-    "from": "Business Law Training · Day 5, slide 10",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Legal Advisory Services Workflow, Legal Assistant Edition. Purpose: To ensure smooth support of attorneys in delivering advisory services, from intake through delivery, while maintaining compliance, organization, and efficiency. Image: a gavel resting on a chalkboard with the words 'Business Law', 'regulations' and 'contracts' written on it."
+    "from": "Mass Tort Training · Day 5, slide 10",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Section divider: 'Implications of a Lost Case'."
    },
    {
     "n": 11,
-    "img": "/decks/bl-day5/11.webp",
-    "title": "Workflow: Client Intake & Matter Setup",
-    "section": "Legal Advisory Services Workflow",
+    "img": "/decks/mt-day5/11.webp",
+    "title": "Lost Case: Impact on Settlement Negotiations",
+    "section": "Implications of a Lost Case",
     "text": [
-     "Legal Advisory Services Workflow, Legal Assistant Edition. Client Intake & Matter Setup. Legal Assistant Tasks: Receive or generate client intake forms. Create and name the client matter in the case management system (e.g., 'ABC Corp - Data Privacy Audit'). Set up folders in the document management system (DMS). Enter key dates and deadlines on the advisory calendar."
+     "Financial Implications - Impact on Settlement Negotiations. Judicial Attitudes: a lost case can affect how judges view subsequent cases, potentially leading to increased skepticism regarding the merits of similar claims. Precedent Setting: if the lost case sets a legal precedent, it may influence the outcomes of future cases, especially if the same legal arguments are applied."
     ],
-    "from": "Business Law Training · Day 5, slide 11",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Legal Advisory Services Workflow: Legal Advisory Services Workflow, Legal Assistant Edition. Client Intake & Matter Setup. Legal Assistant Tasks: Receive or generate client intake forms. Create and name the client matter in the case management system (e.g., 'ABC Corp - Data Privacy Audit'). Set up folders in the document management system (DMS). Enter key dates and deadlines on the advisory calendar."
+    "from": "Mass Tort Training · Day 5, slide 11",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Implications of a Lost Case: Financial Implications - Impact on Settlement Negotiations. Judicial Attitudes: a lost case can affect how judges view subsequent cases, potentially leading to increased skepticism regarding the merits of similar claims. Precedent Setting: if the lost case sets a legal precedent, it may influence the outcomes of future cases, especially if the same legal arguments are applied."
    },
    {
     "n": 12,
-    "img": "/decks/bl-day5/12.webp",
-    "title": "Workflow: Client Intake & Matter Setup (repeat)",
-    "section": "Legal Advisory Services Workflow",
+    "img": "/decks/mt-day5/12.webp",
+    "title": "Lost Case: Influence on Court Perception",
+    "section": "Implications of a Lost Case",
     "text": [
-     "Legal Advisory Services Workflow, Legal Assistant Edition. Repeat of the previous slide. Client Intake & Matter Setup. Legal Assistant Tasks: Receive or generate client intake forms. Create and name the client matter in the case management system (e.g., 'ABC Corp - Data Privacy Audit'). Set up folders in the document management system (DMS). Enter key dates and deadlines on the advisory calendar."
+     "Financial Implications - Influence on Court Perception. Increased Difficulty in Future Settlements: a loss may weaken the negotiating position of other plaintiffs, as defense attorneys might argue that the loss reflects the overall merit of the claims. Pressure on Settlements: defendants may feel emboldened to offer lower settlements or refuse to negotiate, believing that the chances of winning are higher after a loss."
     ],
-    "from": "Business Law Training · Day 5, slide 12",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Legal Advisory Services Workflow: Legal Advisory Services Workflow, Legal Assistant Edition. Repeat of the previous slide. Client Intake & Matter Setup. Legal Assistant Tasks: Receive or generate client intake forms. Create and name the client matter in the case management system (e.g., 'ABC Corp - Data Privacy Audit'). Set up folders in the document management system (DMS). Enter key dates and deadlines on the advisory calendar."
+    "from": "Mass Tort Training · Day 5, slide 12",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Implications of a Lost Case: Financial Implications - Influence on Court Perception. Increased Difficulty in Future Settlements: a loss may weaken the negotiating position of other plaintiffs, as defense attorneys might argue that the loss reflects the overall merit of the claims. Pressure on Settlements: defendants may feel emboldened to offer lower settlements or refuse to negotiate, believing that the chances of winning are higher after a loss."
    },
    {
     "n": 13,
-    "img": "/decks/bl-day5/13.webp",
-    "title": "Workflow: Background Research & Document Gathering",
-    "section": "Legal Advisory Services Workflow",
+    "img": "/decks/mt-day5/13.webp",
+    "title": "Lost Case: Effect on Public Perception",
+    "section": "Implications of a Lost Case",
     "text": [
-     "Legal Advisory Services Workflow, Legal Assistant Edition. Background Research & Document Gathering. Legal Assistant Tasks: Collect relevant client documents (policies, procedures, past audits). Research regulations or statutes (for attorney review). Use checklists/templates for common advisory topics (e.g., compliance checklist). Summarize findings in a memo or table format for attorney review."
+     "Financial Implications - Effect on Public Perception. Reputation Damage: a high-profile loss may damage public perception of the claims being made, leading to increased scrutiny and skepticism from juries in future cases. Media Coverage: negative media coverage of a lost case can further influence public opinion and juror attitudes in ongoing or future litigation."
     ],
-    "from": "Business Law Training · Day 5, slide 13",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Legal Advisory Services Workflow: Legal Advisory Services Workflow, Legal Assistant Edition. Background Research & Document Gathering. Legal Assistant Tasks: Collect relevant client documents (policies, procedures, past audits). Research regulations or statutes (for attorney review). Use checklists/templates for common advisory topics (e.g., compliance checklist). Summarize findings in a memo or table format for attorney review."
+    "from": "Mass Tort Training · Day 5, slide 13",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Implications of a Lost Case: Financial Implications - Effect on Public Perception. Reputation Damage: a high-profile loss may damage public perception of the claims being made, leading to increased scrutiny and skepticism from juries in future cases. Media Coverage: negative media coverage of a lost case can further influence public opinion and juror attitudes in ongoing or future litigation."
    },
    {
     "n": 14,
-    "img": "/decks/bl-day5/14.webp",
-    "title": "Workflow: Drafting Support",
-    "section": "Legal Advisory Services Workflow",
+    "img": "/decks/mt-day5/14.webp",
+    "title": "Lost Case: Impact on Plaintiffs' Confidence",
+    "section": "Implications of a Lost Case",
     "text": [
-     "Legal Advisory Services Workflow, Legal Assistant Edition. Drafting Support. Legal Assistant Tasks: Prepare initial drafts of cover letters, transmittals, or memo shells. Organize attachments, charts, or compliance matrices. Track edits, versions, and reviewer notes (using version control). Ensure formatting and branding compliance."
+     "Financial Implications - Impact on Plaintiffs' Confidence. Decreased Morale: plaintiffs involved in related cases may experience decreased confidence in their claims, leading to concerns about the viability of their own cases. Settlement Pressures: some plaintiffs may choose to settle their cases early, fearing the possibility of a loss and the financial implications it carries."
     ],
-    "from": "Business Law Training · Day 5, slide 14",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Legal Advisory Services Workflow: Legal Advisory Services Workflow, Legal Assistant Edition. Drafting Support. Legal Assistant Tasks: Prepare initial drafts of cover letters, transmittals, or memo shells. Organize attachments, charts, or compliance matrices. Track edits, versions, and reviewer notes (using version control). Ensure formatting and branding compliance."
+    "from": "Mass Tort Training · Day 5, slide 14",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Implications of a Lost Case: Financial Implications - Impact on Plaintiffs' Confidence. Decreased Morale: plaintiffs involved in related cases may experience decreased confidence in their claims, leading to concerns about the viability of their own cases. Settlement Pressures: some plaintiffs may choose to settle their cases early, fearing the possibility of a loss and the financial implications it carries."
    },
    {
     "n": 15,
-    "img": "/decks/bl-day5/15.webp",
-    "title": "Workflow: Project Management & Workflow Tracking",
-    "section": "Legal Advisory Services Workflow",
+    "img": "/decks/mt-day5/15.webp",
+    "title": "Lost Case: Legal Strategy Adjustments",
+    "section": "Implications of a Lost Case",
     "text": [
-     "Legal Advisory Services Workflow, Legal Assistant Edition. Project Management & Workflow Tracking. Legal Assistant Tasks: Maintain task lists and deadlines in workflow tools (e.g., Trello, Clio, Asana). Coordinate attorney-client meetings and status calls. Track deliverable timelines (e.g., when client needs final report). Follow up on missing items from client or internal team."
+     "Financial Implications - Legal Strategy Adjustments. Reviewing Strategies: legal teams may reassess their strategies for other ongoing cases in light of the loss, looking for weaknesses in their arguments or areas that need strengthening. Revising Evidence and Expert Testimonies: adjustments might be made regarding the evidence presented or expert witnesses used in related cases to bolster their chances of success."
     ],
-    "from": "Business Law Training · Day 5, slide 15",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Legal Advisory Services Workflow: Legal Advisory Services Workflow, Legal Assistant Edition. Project Management & Workflow Tracking. Legal Assistant Tasks: Maintain task lists and deadlines in workflow tools (e.g., Trello, Clio, Asana). Coordinate attorney-client meetings and status calls. Track deliverable timelines (e.g., when client needs final report). Follow up on missing items from client or internal team."
+    "from": "Mass Tort Training · Day 5, slide 15",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Implications of a Lost Case: Financial Implications - Legal Strategy Adjustments. Reviewing Strategies: legal teams may reassess their strategies for other ongoing cases in light of the loss, looking for weaknesses in their arguments or areas that need strengthening. Revising Evidence and Expert Testimonies: adjustments might be made regarding the evidence presented or expert witnesses used in related cases to bolster their chances of success."
    },
    {
     "n": 16,
-    "img": "/decks/bl-day5/16.webp",
-    "title": "Workflow: Delivery of Final Work Product",
-    "section": "Legal Advisory Services Workflow",
+    "img": "/decks/mt-day5/16.webp",
+    "title": "Lost Case: Potential for Appeals",
+    "section": "Implications of a Lost Case",
     "text": [
-     "Legal Advisory Services Workflow, Legal Assistant Edition. Delivery of Final Work Product. Legal Assistant Tasks: Assemble the final advisory memo, audit report, or compliance guide. Ensure attorney sign-off on all materials. Send the finalized documents to the client securely. Save all finalized files in the client folder and update matter notes."
+     "Financial Implications - Potential for Appeals. Encouraging Appeals: if there are grounds for an appeal, a loss may lead to further legal actions, not just for the lost case but potentially for others based on shared legal theories. Cost and Resources: resources may be allocated toward pursuing an appeal, which could impact the focus and funding for other ongoing cases."
     ],
-    "from": "Business Law Training · Day 5, slide 16",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Legal Advisory Services Workflow: Legal Advisory Services Workflow, Legal Assistant Edition. Delivery of Final Work Product. Legal Assistant Tasks: Assemble the final advisory memo, audit report, or compliance guide. Ensure attorney sign-off on all materials. Send the finalized documents to the client securely. Save all finalized files in the client folder and update matter notes."
+    "from": "Mass Tort Training · Day 5, slide 16",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Implications of a Lost Case: Financial Implications - Potential for Appeals. Encouraging Appeals: if there are grounds for an appeal, a loss may lead to further legal actions, not just for the lost case but potentially for others based on shared legal theories. Cost and Resources: resources may be allocated toward pursuing an appeal, which could impact the focus and funding for other ongoing cases."
    },
    {
     "n": 17,
-    "img": "/decks/bl-day5/17.webp",
-    "title": "Workflow: Closing & Recordkeeping",
-    "section": "Legal Advisory Services Workflow",
+    "img": "/decks/mt-day5/17.webp",
+    "title": "Lost Case: Collaboration Among Plaintiffs",
+    "section": "Implications of a Lost Case",
     "text": [
-     "Legal Advisory Services Workflow, Legal Assistant Edition. Closing & Recordkeeping. Legal Assistant Tasks: Archive the matter in DMS. Mark all tasks as complete. Update client file with billing details, notes, and closing memo. Prepare a debrief or handoff summary if there's follow-up advisory work."
+     "Financial Implications - Collaboration Among Plaintiffs. Strengthening Alliances: plaintiffs may come together to reassess their collective approach, sharing resources and information to strengthen their cases moving forward. Support Networks: increased collaboration can help address emotional and psychological impacts stemming from the loss."
     ],
-    "from": "Business Law Training · Day 5, slide 17",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Legal Advisory Services Workflow: Legal Advisory Services Workflow, Legal Assistant Edition. Closing & Recordkeeping. Legal Assistant Tasks: Archive the matter in DMS. Mark all tasks as complete. Update client file with billing details, notes, and closing memo. Prepare a debrief or handoff summary if there's follow-up advisory work."
+    "from": "Mass Tort Training · Day 5, slide 17",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Implications of a Lost Case: Financial Implications - Collaboration Among Plaintiffs. Strengthening Alliances: plaintiffs may come together to reassess their collective approach, sharing resources and information to strengthen their cases moving forward. Support Networks: increased collaboration can help address emotional and psychological impacts stemming from the loss."
    },
    {
     "n": 18,
-    "img": "/decks/bl-day5/18.webp",
-    "title": "Judge's Website: Standing Orders and Procedures",
-    "section": "Utilization of Judge's Website: What You Will Find",
+    "img": "/decks/mt-day5/18.webp",
+    "title": "Lost Case: Impact on Legal Representation",
+    "section": "Implications of a Lost Case",
     "text": [
-     "Utilization of Judge's Website. What is found on a judge's website or court portal? Standing Orders and Procedures. Judges often publish standing orders that outline their courtroom expectations. These documents are essential references that legal assistants should review before preparing any filings or setting hearings. They may include: how to format and submit motions; procedures for submitting proposed orders; requirements for delivering courtesy copies; preferences on scheduling hearings or appearances. Always confirm you're reviewing the most current version, as these can change during the year."
+     "Financial Implications - Impact on Legal Representation. Shifts in Representation: some clients may choose to change legal representation after a loss, seeking lawyers with a stronger track record in similar cases. Law Firm Reputation: a firm's reputation may be affected by a high-profile loss, impacting its ability to attract new clients for future mass tort cases."
     ],
-    "from": "Business Law Training · Day 5, slide 18",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Utilization of Judge's Website: What You Will Find: Utilization of Judge's Website. What is found on a judge's website or court portal? Standing Orders and Procedures. Judges often publish standing orders that outline their courtroom expectations. These documents are essential references that legal assistants should review before preparing any filings or setting hearings. They may include: how to format and submit motions; procedures for submitting proposed orders; requirements for delivering courtesy copies; preferences on scheduling hearings or appearances. Always confirm you're reviewing the most current version, as these can change during the year."
+    "from": "Mass Tort Training · Day 5, slide 18",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Implications of a Lost Case: Financial Implications - Impact on Legal Representation. Shifts in Representation: some clients may choose to change legal representation after a loss, seeking lawyers with a stronger track record in similar cases. Law Firm Reputation: a firm's reputation may be affected by a high-profile loss, impacting its ability to attract new clients for future mass tort cases."
    },
    {
     "n": 19,
-    "img": "/decks/bl-day5/19.webp",
-    "title": "Judge's Website: Hearing Schedules and Calendars",
-    "section": "Utilization of Judge's Website: What You Will Find",
+    "img": "/decks/mt-day5/19.webp",
+    "title": "Lost Case: Summary",
+    "section": "Implications of a Lost Case",
     "text": [
-     "Utilization of Judge's Website. What is found on a judge's website or court portal? Hearing Schedules and Calendars. Judges may post a daily or weekly courtroom calendar online. Legal assistants should: use this to verify whether a case is set for hearing and confirm the date, time, and location (or courtroom number); double-check that the correct matter is listed on the docket; help attorneys prepare by knowing when motions or appearances are scheduled. Tip: Save or print the hearing calendar the day before to catch last-minute changes."
+     "A lost mass tort case can have wide-ranging implications for other cases, influencing negotiations, public perception, legal strategies, and the overall morale of plaintiffs. Legal teams must be proactive in addressing these effects to mitigate risks and maximize the chances of success in future litigation."
     ],
-    "from": "Business Law Training · Day 5, slide 19",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Utilization of Judge's Website: What You Will Find: Utilization of Judge's Website. What is found on a judge's website or court portal? Hearing Schedules and Calendars. Judges may post a daily or weekly courtroom calendar online. Legal assistants should: use this to verify whether a case is set for hearing and confirm the date, time, and location (or courtroom number); double-check that the correct matter is listed on the docket; help attorneys prepare by knowing when motions or appearances are scheduled. Tip: Save or print the hearing calendar the day before to catch last-minute changes."
+    "from": "Mass Tort Training · Day 5, slide 19",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Implications of a Lost Case: A lost mass tort case can have wide-ranging implications for other cases, influencing negotiations, public perception, legal strategies, and the overall morale of plaintiffs. Legal teams must be proactive in addressing these effects to mitigate risks and maximize the chances of success in future litigation."
    },
    {
     "n": 20,
-    "img": "/decks/bl-day5/20.webp",
-    "title": "Judge's Website: Courtroom Technology Instructions",
-    "section": "Utilization of Judge's Website: What You Will Find",
+    "img": "/decks/mt-day5/20.webp",
+    "title": "One Client Loses While Others Win: Impact on the Individual Client",
+    "section": "One Client Losing While Others Win",
     "text": [
-     "Utilization of Judge's Website. What is found on a judge's website or court portal? Courtroom Technology Instructions. With remote and hybrid hearings now common, legal assistants should always check for courtroom tech instructions. This section may include: Zoom or WebEx login credentials for virtual hearings; rules about screen sharing exhibits or submitting electronic evidence; microphone/video requirements; instructions for remote interpretation services or breakout rooms. Make sure clients and attorneys are briefed on how to join and participate smoothly."
+     "Implications of One Client Losing While Others Win - Impact on the Individual Client. Emotional Distress: the loss may cause significant emotional distress for the individual client, especially if they were heavily invested in the case or experienced personal hardship. Financial Consequences: the client may face financial implications, such as legal fees and the costs associated with the case. They may also have lost potential compensation for damages suffered. Future Legal Options: the client might have limited options to appeal or pursue other legal avenues, depending on the grounds for the loss and the specific circumstances of the case."
     ],
-    "from": "Business Law Training · Day 5, slide 20",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Utilization of Judge's Website: What You Will Find: Utilization of Judge's Website. What is found on a judge's website or court portal? Courtroom Technology Instructions. With remote and hybrid hearings now common, legal assistants should always check for courtroom tech instructions. This section may include: Zoom or WebEx login credentials for virtual hearings; rules about screen sharing exhibits or submitting electronic evidence; microphone/video requirements; instructions for remote interpretation services or breakout rooms. Make sure clients and attorneys are briefed on how to join and participate smoothly."
+    "from": "Mass Tort Training · Day 5, slide 20",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "One Client Losing While Others Win: Implications of One Client Losing While Others Win - Impact on the Individual Client. Emotional Distress: the loss may cause significant emotional distress for the individual client, especially if they were heavily invested in the case or experienced personal hardship. Financial Consequences: the client may face financial implications, such as legal fees and the costs associated with the case. They may also have lost potential compensation for damages suffered. Future Legal Options: the client might have limited options to appeal or pursue other legal avenues, depending on the grounds for the loss and the specific circumstances of the case."
    },
    {
     "n": 21,
-    "img": "/decks/bl-day5/21.webp",
-    "title": "Judge's Website: Filing Preferences",
-    "section": "Utilization of Judge's Website: What You Will Find",
+    "img": "/decks/mt-day5/21.webp",
+    "title": "One Client Loses While Others Win: Effect on the Group of Plaintiffs",
+    "section": "One Client Losing While Others Win",
     "text": [
-     "Utilization of Judge's Website. What is found on a judge's website or court portal? Filing Preferences. Judges often have preferences for how documents are filed and submitted, even beyond what local rules require. Look for: specific formatting instructions (e.g., font size, line spacing, tabbing); binder or tab requirements for motions or exhibit books; guidelines for email submissions or online portals; whether paper courtesy copies are required and how to deliver them (by mail, drop box, or e-delivery). Following these preferences shows professionalism and avoids rejected filings."
+     "Effect on the Group of Plaintiffs. Strengthened Position for Other Plaintiffs: the success of other clients can bolster the strength of their claims and negotiations, potentially leading to better settlement offers or outcomes. Reputation and Credibility: the loss of one client may not significantly impact the overall credibility of the mass tort litigation, especially if the remaining cases have strong evidence and arguments. Focus on Commonalities: legal teams may analyze the differences between the losing case and the winning cases, identifying what factors contributed to the different outcomes."
     ],
-    "from": "Business Law Training · Day 5, slide 21",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Utilization of Judge's Website: What You Will Find: Utilization of Judge's Website. What is found on a judge's website or court portal? Filing Preferences. Judges often have preferences for how documents are filed and submitted, even beyond what local rules require. Look for: specific formatting instructions (e.g., font size, line spacing, tabbing); binder or tab requirements for motions or exhibit books; guidelines for email submissions or online portals; whether paper courtesy copies are required and how to deliver them (by mail, drop box, or e-delivery). Following these preferences shows professionalism and avoids rejected filings."
+    "from": "Mass Tort Training · Day 5, slide 21",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "One Client Losing While Others Win: Effect on the Group of Plaintiffs. Strengthened Position for Other Plaintiffs: the success of other clients can bolster the strength of their claims and negotiations, potentially leading to better settlement offers or outcomes. Reputation and Credibility: the loss of one client may not significantly impact the overall credibility of the mass tort litigation, especially if the remaining cases have strong evidence and arguments. Focus on Commonalities: legal teams may analyze the differences between the losing case and the winning cases, identifying what factors contributed to the different outcomes."
    },
    {
     "n": 22,
-    "img": "/decks/bl-day5/22.webp",
-    "title": "Judge's Website: Rules for Ex Parte Applications or Emergency Motions",
-    "section": "Utilization of Judge's Website: What You Will Find",
+    "img": "/decks/mt-day5/22.webp",
+    "title": "One Client Loses While Others Win: Potential Reasons for the Loss",
+    "section": "One Client Losing While Others Win",
     "text": [
-     "Utilization of Judge's Website. What is found on a judge's website or court portal? Rules for Ex Parte Applications or Emergency Motions. Ex parte filings are time-sensitive and often have strict procedural rules. Judges may require: notice to the opposing party within a certain time frame (e.g., 24 hours before filing); a phone call to chambers before the application is submitted; proof of urgent circumstances and a declaration of notice attempts. Legal assistants must be aware of these rules to help attorneys move quickly and correctly."
+     "Potential Reasons for the Loss. Case-Specific Issues: the individual case may have had unique factors that led to the loss, such as: insufficient evidence to support the claim; different circumstances or facts surrounding the client's situation; legal technicalities or errors made during the trial. Variations in Juror Perception: jurors may have different reactions to individual cases based on their unique narratives, evidence, or how the arguments were presented. Defendant Strategy: the defendant's legal team may have successfully targeted the specific weaknesses in the losing client's case while the other cases had stronger narratives or evidence."
     ],
-    "from": "Business Law Training · Day 5, slide 22",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Utilization of Judge's Website: What You Will Find: Utilization of Judge's Website. What is found on a judge's website or court portal? Rules for Ex Parte Applications or Emergency Motions. Ex parte filings are time-sensitive and often have strict procedural rules. Judges may require: notice to the opposing party within a certain time frame (e.g., 24 hours before filing); a phone call to chambers before the application is submitted; proof of urgent circumstances and a declaration of notice attempts. Legal assistants must be aware of these rules to help attorneys move quickly and correctly."
+    "from": "Mass Tort Training · Day 5, slide 22",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "One Client Losing While Others Win: Potential Reasons for the Loss. Case-Specific Issues: the individual case may have had unique factors that led to the loss, such as: insufficient evidence to support the claim; different circumstances or facts surrounding the client's situation; legal technicalities or errors made during the trial. Variations in Juror Perception: jurors may have different reactions to individual cases based on their unique narratives, evidence, or how the arguments were presented. Defendant Strategy: the defendant's legal team may have successfully targeted the specific weaknesses in the losing client's case while the other cases had stronger narratives or evidence."
    },
    {
     "n": 23,
-    "img": "/decks/bl-day5/23.webp",
-    "title": "Judge's Website: Contact Information for Judicial Assistants or Court Clerks",
-    "section": "Utilization of Judge's Website: What You Will Find",
+    "img": "/decks/mt-day5/23.webp",
+    "title": "One Client Loses While Others Win: Legal and Financial Considerations",
+    "section": "One Client Losing While Others Win",
     "text": [
-     "Utilization of Judge's Website. What is found on a judge's website or court portal? Contact Information for Judicial Assistants or Court Clerks. Some judge profiles list a courtroom clerk or judicial assistant's contact info. Before using it: confirm that contacting chambers is permitted in your situation; only contact them with attorney approval and for procedural clarifications; always be professional, courteous, and brief in communication; never contact the judge directly. Knowing when and how to reach out, without overstepping, is key to maintaining courtroom professionalism."
+     "Legal and Financial Considerations. Review of Case: the client may want to consult with their attorney to review the case, understanding the reasons for the loss and whether there are any grounds for appeal or other legal action. Settlement vs. Appeal: the client might need to weigh the benefits of pursuing an appeal against the financial and emotional costs involved. Insurance and Coverage Issues: if the case involved insurance claims, the outcome may affect how claims are handled for the individual client versus those of other plaintiffs."
     ],
-    "from": "Business Law Training · Day 5, slide 23",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Utilization of Judge's Website: What You Will Find: Utilization of Judge's Website. What is found on a judge's website or court portal? Contact Information for Judicial Assistants or Court Clerks. Some judge profiles list a courtroom clerk or judicial assistant's contact info. Before using it: confirm that contacting chambers is permitted in your situation; only contact them with attorney approval and for procedural clarifications; always be professional, courteous, and brief in communication; never contact the judge directly. Knowing when and how to reach out, without overstepping, is key to maintaining courtroom professionalism."
+    "from": "Mass Tort Training · Day 5, slide 23",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "One Client Losing While Others Win: Legal and Financial Considerations. Review of Case: the client may want to consult with their attorney to review the case, understanding the reasons for the loss and whether there are any grounds for appeal or other legal action. Settlement vs. Appeal: the client might need to weigh the benefits of pursuing an appeal against the financial and emotional costs involved. Insurance and Coverage Issues: if the case involved insurance claims, the outcome may affect how claims are handled for the individual client versus those of other plaintiffs."
    },
    {
     "n": 24,
-    "img": "/decks/bl-day5/24.webp",
-    "title": "Navigating Court Websites: Before Filing",
-    "section": "Navigating Court Websites and Common Pitfalls",
+    "img": "/decks/mt-day5/24.webp",
+    "title": "One Client Loses While Others Win: Communication and Support",
+    "section": "One Client Losing While Others Win",
     "text": [
-     "Utilization of Judge's Website. Navigating Court Websites. Before Filing: Check for any formatting requirements or procedural rules specific to the judge. Confirm whether courtesy copies are required (and if so, how and when they must be delivered). Review any updated standing orders that may impact your motion or pleading."
+     "Communication and Support. Support from Legal Counsel: the client should maintain open communication with their legal team, discussing any concerns, options, and next steps. Peer Support: engaging with other plaintiffs who won their cases can provide emotional support and reassurance, as they navigate the aftermath of the trial."
     ],
-    "from": "Business Law Training · Day 5, slide 24",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Navigating Court Websites and Common Pitfalls: Utilization of Judge's Website. Navigating Court Websites. Before Filing: Check for any formatting requirements or procedural rules specific to the judge. Confirm whether courtesy copies are required (and if so, how and when they must be delivered). Review any updated standing orders that may impact your motion or pleading."
+    "from": "Mass Tort Training · Day 5, slide 24",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "One Client Losing While Others Win: Communication and Support. Support from Legal Counsel: the client should maintain open communication with their legal team, discussing any concerns, options, and next steps. Peer Support: engaging with other plaintiffs who won their cases can provide emotional support and reassurance, as they navigate the aftermath of the trial."
    },
    {
     "n": 25,
-    "img": "/decks/bl-day5/25.webp",
-    "title": "Navigating Court Websites: Before a Hearing",
-    "section": "Navigating Court Websites and Common Pitfalls",
+    "img": "/decks/mt-day5/25.webp",
+    "title": "One Client Loses While Others Win: Long-Term Implications",
+    "section": "One Client Losing While Others Win",
     "text": [
-     "Utilization of Judge's Website. Navigating Court Websites. Before a Hearing: Confirm the time, location (or Zoom link), and whether the hearing is in person or remote. Check the judge's calendar to verify docket placement. Print or prepare exhibits according to the judge's preferences."
+     "Long-Term Implications. Impact on Future Litigation: the individual loss may influence how future cases are presented or how attorneys approach similar claims, refining strategies based on lessons learned. Broader Legal Precedent: depending on the legal findings, the case's outcome may affect the future landscape of mass tort litigation related to similar claims."
     ],
-    "from": "Business Law Training · Day 5, slide 25",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Navigating Court Websites and Common Pitfalls: Utilization of Judge's Website. Navigating Court Websites. Before a Hearing: Confirm the time, location (or Zoom link), and whether the hearing is in person or remote. Check the judge's calendar to verify docket placement. Print or prepare exhibits according to the judge's preferences."
+    "from": "Mass Tort Training · Day 5, slide 25",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "One Client Losing While Others Win: Long-Term Implications. Impact on Future Litigation: the individual loss may influence how future cases are presented or how attorneys approach similar claims, refining strategies based on lessons learned. Broader Legal Precedent: depending on the legal findings, the case's outcome may affect the future landscape of mass tort litigation related to similar claims."
    },
    {
     "n": 26,
-    "img": "/decks/bl-day5/26.webp",
-    "title": "Navigating Court Websites: During Case Planning",
-    "section": "Navigating Court Websites and Common Pitfalls",
+    "img": "/decks/mt-day5/26.webp",
+    "title": "Section: Appeals",
+    "section": "Appeals",
     "text": [
-     "Utilization of Judge's Website. Navigating Court Websites. During Case Planning: Add relevant deadlines based on judicial preferences (e.g., motion cutoff 45 days before trial). Inform the attorney of any peculiar preferences (e.g., judge requires chambers copies of all discovery motions)."
+     "Section divider: 'Appeals'."
     ],
-    "from": "Business Law Training · Day 5, slide 26",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Navigating Court Websites and Common Pitfalls: Utilization of Judge's Website. Navigating Court Websites. During Case Planning: Add relevant deadlines based on judicial preferences (e.g., motion cutoff 45 days before trial). Inform the attorney of any peculiar preferences (e.g., judge requires chambers copies of all discovery motions)."
+    "from": "Mass Tort Training · Day 5, slide 26",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Section divider: 'Appeals'."
    },
    {
     "n": 27,
-    "img": "/decks/bl-day5/27.webp",
-    "title": "Common Pitfalls: Failing to Check Updated Rules",
-    "section": "Navigating Court Websites and Common Pitfalls",
+    "img": "/decks/mt-day5/27.webp",
+    "title": "Appeals: Definition",
+    "section": "Appeals",
     "text": [
-     "Common Pitfalls to Avoid. Failing to check updated rules: Judges may revise their procedures often. Always use the latest posted order or instruction. Image: a team of four young professionals gathered around a desk with a laptop and notes."
+     "An appeal is a legal process where the losing party (appellant) requests a higher court to review and potentially reverse or modify a decision made by a lower court. Appeals focus on legal errors that might have occurred during the trial, rather than reexamining the facts of the case. In mass tort cases, appeals are common because of the large number of claimants and the potential for complex legal issues."
     ],
-    "from": "Business Law Training · Day 5, slide 27",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Navigating Court Websites and Common Pitfalls: Common Pitfalls to Avoid. Failing to check updated rules: Judges may revise their procedures often. Always use the latest posted order or instruction. Image: a team of four young professionals gathered around a desk with a laptop and notes."
+    "from": "Mass Tort Training · Day 5, slide 27",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "An appeal is a legal process where the losing party (appellant) requests a higher court to review and potentially reverse or modify a decision made by a lower court. Appeals focus on legal errors that might have occurred during the trial, rather than reexamining the facts of the case. In mass tort cases, appeals are common because of the large number of claimants and the potential for complex legal issues."
    },
    {
     "n": 28,
-    "img": "/decks/bl-day5/28.webp",
-    "title": "Common Pitfalls: Assuming One Judge's Rule Applies to All",
-    "section": "Navigating Court Websites and Common Pitfalls",
+    "img": "/decks/mt-day5/28.webp",
+    "title": "Grounds for Appeal",
+    "section": "Appeals",
     "text": [
-     "Common Pitfalls to Avoid. Assuming one judge's rule applies to all: Don't carry over practices from one courtroom to another. Verify everything. Image: the same team of professionals working around a desk."
+     "Legal Misinterpretations: arguing that the court incorrectly interpreted laws applicable to the case. Improper Exclusion or Admission of Evidence: if evidence that was vital to the case was wrongly admitted or excluded, it could form the basis of an appeal. Jury Instructions: claims that the jury was improperly instructed on legal principles, leading to an unfair verdict. Inadequate Compensation: plaintiffs may appeal if they believe the awarded compensation does not reflect the severity of their injuries or damages. Procedural Errors: issues with the trial process, such as incorrect filing or discovery processes, can lead to an appeal."
     ],
-    "from": "Business Law Training · Day 5, slide 28",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Navigating Court Websites and Common Pitfalls: Common Pitfalls to Avoid. Assuming one judge's rule applies to all: Don't carry over practices from one courtroom to another. Verify everything. Image: the same team of professionals working around a desk."
+    "from": "Mass Tort Training · Day 5, slide 28",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: Legal Misinterpretations: arguing that the court incorrectly interpreted laws applicable to the case. Improper Exclusion or Admission of Evidence: if evidence that was vital to the case was wrongly admitted or excluded, it could form the basis of an appeal. Jury Instructions: claims that the jury was improperly instructed on legal principles, leading to an unfair verdict. Inadequate Compensation: plaintiffs may appeal if they believe the awarded compensation does not reflect the severity of their injuries or damages. Procedural Errors: issues with the trial process, such as incorrect filing or discovery processes, can lead to an appeal."
    },
    {
     "n": 29,
-    "img": "/decks/bl-day5/29.webp",
-    "title": "Common Pitfalls: Contacting Chambers Without Permission",
-    "section": "Navigating Court Websites and Common Pitfalls",
+    "img": "/decks/mt-day5/29.webp",
+    "title": "The Appeal Process",
+    "section": "Appeals",
     "text": [
-     "Common Pitfalls to Avoid. Contacting chambers without permission: Never call or email a judge's staff unless authorized under local rules or with attorney instruction. Image: the same team of professionals working around a desk."
+     "The Appeal Process (flow diagram): Notice of Appeal; Record on Appeal; Written Briefs; Oral Arguments; Appellate Decision."
     ],
-    "from": "Business Law Training · Day 5, slide 29",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Navigating Court Websites and Common Pitfalls: Common Pitfalls to Avoid. Contacting chambers without permission: Never call or email a judge's staff unless authorized under local rules or with attorney instruction. Image: the same team of professionals working around a desk."
+    "from": "Mass Tort Training · Day 5, slide 29",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: The Appeal Process (flow diagram): Notice of Appeal; Record on Appeal; Written Briefs; Oral Arguments; Appellate Decision."
    },
    {
     "n": 30,
-    "img": "/decks/bl-day5/30.webp",
-    "title": "Common Pitfalls: Missing Deadlines Due to Misreading Calendars",
-    "section": "Navigating Court Websites and Common Pitfalls",
+    "img": "/decks/mt-day5/30.webp",
+    "title": "Notice of Appeal",
+    "section": "Appeals",
     "text": [
-     "Common Pitfalls to Avoid. Missing deadlines due to misreading calendars: Make sure to confirm the correct courtroom, time zone (especially for federal courts), and docket number. Image: the same team of professionals working around a desk."
+     "The first step is to file a notice of appeal within a specified timeframe after the judgment (usually within 30 days, but this varies by jurisdiction)."
     ],
-    "from": "Business Law Training · Day 5, slide 30",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Navigating Court Websites and Common Pitfalls: Common Pitfalls to Avoid. Missing deadlines due to misreading calendars: Make sure to confirm the correct courtroom, time zone (especially for federal courts), and docket number. Image: the same team of professionals working around a desk."
+    "from": "Mass Tort Training · Day 5, slide 30",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: The first step is to file a notice of appeal within a specified timeframe after the judgment (usually within 30 days, but this varies by jurisdiction)."
    },
    {
     "n": 31,
-    "img": "/decks/bl-day5/31.webp",
-    "title": "Access Methods: Start at the Official Court Website",
-    "section": "Step-by-Step Access Methods",
+    "img": "/decks/mt-day5/31.webp",
+    "title": "Preparation of the Record",
+    "section": "Appeals",
     "text": [
-     "Step-by-Step Access Methods. Start at the official court website: Go to the website for the county, circuit, or federal court where the case is filed. Look for sections labeled 'Judicial Directory,' 'Judges,' 'Courtroom Information,' or 'Departments.' Image: a team of professionals working around a desk."
+     "The appellant (the party appealing) must prepare a record of the trial proceedings, including transcripts, evidence, and any relevant documents."
     ],
-    "from": "Business Law Training · Day 5, slide 31",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Step-by-Step Access Methods: Step-by-Step Access Methods. Start at the official court website: Go to the website for the county, circuit, or federal court where the case is filed. Look for sections labeled 'Judicial Directory,' 'Judges,' 'Courtroom Information,' or 'Departments.' Image: a team of professionals working around a desk."
+    "from": "Mass Tort Training · Day 5, slide 31",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: The appellant (the party appealing) must prepare a record of the trial proceedings, including transcripts, evidence, and any relevant documents."
    },
    {
     "n": 32,
-    "img": "/decks/bl-day5/32.webp",
-    "title": "Access Methods: Locate the Judge's Profile Page",
-    "section": "Step-by-Step Access Methods",
+    "img": "/decks/mt-day5/32.webp",
+    "title": "Briefs",
+    "section": "Appeals",
     "text": [
-     "Step-by-Step Access Methods. Locate the judge's profile page: Once inside the directory, click on the specific judge assigned to your case. Their page typically includes links to: standing orders and local procedures; hearing calendars and courtroom assignments; contact details for their courtroom clerk or assistant."
+     "Appellant's Brief: outlines the errors alleged and the legal basis for the appeal. Appellee's Brief: responds to the appellant's arguments and defends the lower court's decision."
     ],
-    "from": "Business Law Training · Day 5, slide 32",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Step-by-Step Access Methods: Step-by-Step Access Methods. Locate the judge's profile page: Once inside the directory, click on the specific judge assigned to your case. Their page typically includes links to: standing orders and local procedures; hearing calendars and courtroom assignments; contact details for their courtroom clerk or assistant."
+    "from": "Mass Tort Training · Day 5, slide 32",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: Appellant's Brief: outlines the errors alleged and the legal basis for the appeal. Appellee's Brief: responds to the appellant's arguments and defends the lower court's decision."
    },
    {
     "n": 33,
-    "img": "/decks/bl-day5/33.webp",
-    "title": "Access Methods: Use Your State Bar's Judicial Portal",
-    "section": "Step-by-Step Access Methods",
+    "img": "/decks/mt-day5/33.webp",
+    "title": "Oral Arguments",
+    "section": "Appeals",
     "text": [
-     "Step-by-Step Access Methods. Use your state bar's judicial portal: Some state bars maintain centralized links to judges' standing orders, court policies, or preferred practices. Use this for state-specific rules or updates. Image: a team of professionals working around a desk."
+     "In some cases, the appellate court may schedule oral arguments where attorneys for both sides can present their case and answer judges' questions."
     ],
-    "from": "Business Law Training · Day 5, slide 33",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Step-by-Step Access Methods: Step-by-Step Access Methods. Use your state bar's judicial portal: Some state bars maintain centralized links to judges' standing orders, court policies, or preferred practices. Use this for state-specific rules or updates. Image: a team of professionals working around a desk."
+    "from": "Mass Tort Training · Day 5, slide 33",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: In some cases, the appellate court may schedule oral arguments where attorneys for both sides can present their case and answer judges' questions."
    },
    {
     "n": 34,
-    "img": "/decks/bl-day5/34.webp",
-    "title": "Access Methods: For Federal Judges, Check PACER and Local Rules",
-    "section": "Step-by-Step Access Methods",
+    "img": "/decks/mt-day5/34.webp",
+    "title": "Decision",
+    "section": "Appeals",
     "text": [
-     "Step-by-Step Access Methods. For federal judges, check PACER and local rules: On PACER (Public Access to Court Electronic Records), navigate to the local court's website. Federal judges often have dedicated 'Chambers Rules' or 'Procedures' pages, outlining preferences for filings, motions, and hearings."
+     "The appellate court will issue a written decision, which can: affirm the lower court's ruling; reverse the ruling, which may lead to a new trial or other remedies; remand the case back to the lower court for further proceedings."
     ],
-    "from": "Business Law Training · Day 5, slide 34",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Step-by-Step Access Methods: Step-by-Step Access Methods. For federal judges, check PACER and local rules: On PACER (Public Access to Court Electronic Records), navigate to the local court's website. Federal judges often have dedicated 'Chambers Rules' or 'Procedures' pages, outlining preferences for filings, motions, and hearings."
+    "from": "Mass Tort Training · Day 5, slide 34",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: The appellate court will issue a written decision, which can: affirm the lower court's ruling; reverse the ruling, which may lead to a new trial or other remedies; remand the case back to the lower court for further proceedings."
    },
    {
     "n": 35,
-    "img": "/decks/bl-day5/35.webp",
-    "title": "Access Methods: Bookmark Frequently Used Judges",
-    "section": "Step-by-Step Access Methods",
+    "img": "/decks/mt-day5/35.webp",
+    "title": "Implications of an Appeal: Delay in Final Resolution",
+    "section": "Appeals",
     "text": [
-     "Step-by-Step Access Methods. Bookmark frequently used judges: Save the profiles of judges you regularly work with to speed up access. If your firm handles many cases, build a shared reference list or spreadsheet that includes: judge's name and department; direct link to their profile; notes on key preferences (e.g., 'Requires hard copies for all MSJs')."
+     "Delay in Final Resolution. The appeals process can significantly delay the final resolution of the case, sometimes taking months or years to complete."
     ],
-    "from": "Business Law Training · Day 5, slide 35",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Step-by-Step Access Methods: Step-by-Step Access Methods. Bookmark frequently used judges: Save the profiles of judges you regularly work with to speed up access. If your firm handles many cases, build a shared reference list or spreadsheet that includes: judge's name and department; direct link to their profile; notes on key preferences (e.g., 'Requires hard copies for all MSJs')."
+    "from": "Mass Tort Training · Day 5, slide 35",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: Delay in Final Resolution. The appeals process can significantly delay the final resolution of the case, sometimes taking months or years to complete."
    },
    {
     "n": 36,
-    "img": "/decks/bl-day5/36.webp",
-    "title": "Introduction to Contract Automation: Why It Matters",
-    "section": "Contract Automation: Why It Matters and Common Tools",
+    "img": "/decks/mt-day5/36.webp",
+    "title": "Implications of an Appeal: Financial Impact",
+    "section": "Appeals",
     "text": [
-     "Contract Automation & Document Generation Tools. Introduction to Contract Automation. Understanding judge-specific resources. Why It Matters: Reduces human error. Saves time. Ensures consistency in legal language and formatting. Supports compliance with firm style and legal best practices."
+     "Financial Impact. Legal costs for appeals can be substantial, including attorney fees, filing fees, and costs associated with preparing the record and briefs."
     ],
-    "from": "Business Law Training · Day 5, slide 36",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Contract Automation: Why It Matters and Common Tools: Contract Automation & Document Generation Tools. Introduction to Contract Automation. Understanding judge-specific resources. Why It Matters: Reduces human error. Saves time. Ensures consistency in legal language and formatting. Supports compliance with firm style and legal best practices."
+    "from": "Mass Tort Training · Day 5, slide 36",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: Financial Impact. Legal costs for appeals can be substantial, including attorney fees, filing fees, and costs associated with preparing the record and briefs."
    },
    {
     "n": 37,
-    "img": "/decks/bl-day5/37.webp",
-    "title": "Overview of Common Tools & Platforms",
-    "section": "Contract Automation: Why It Matters and Common Tools",
+    "img": "/decks/mt-day5/37.webp",
+    "title": "Implications of an Appeal: Impact on Other Cases",
+    "section": "Appeals",
     "text": [
-     "Contract Automation & Document Generation Tools. Overview of Common Tools & Platforms. Table (Tool/Platform: Purpose; Features; Notes). HotDocs: complex document automation; logical if-then rules, custom scripts; often used in estate planning and corporate work. Lawyaw: legal form automation; client intake to document flow; great for state-specific forms. Gavel.io (formerly Documate): document workflow builder; public-facing forms, APIs; good for firms with client portals. Woodpecker: MS Word plugin; fillable fields, clause insertion; lightweight for Word-heavy firms. DocuSign CLM: contract lifecycle + e-signature; workflow approval, redlining, signatures; best for midsize-large firms. Smokeball / Clio Grow: case management + doc generation; integrates with practice management; small to midsize firms."
+     "Impact on Other Cases. The outcome of an appeal can influence other cases within the same mass tort litigation, particularly if the appellate court establishes a legal precedent or clarifies legal standards."
     ],
-    "from": "Business Law Training · Day 5, slide 37",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Contract Automation: Why It Matters and Common Tools: Contract Automation & Document Generation Tools. Overview of Common Tools & Platforms. Table (Tool/Platform: Purpose; Features; Notes). HotDocs: complex document automation; logical if-then rules, custom scripts; often used in estate planning and corporate work. Lawyaw: legal form automation; client intake to document flow; great for state-specific forms. Gavel.io (formerly Documate): document workflow builder; public-facing forms, APIs; good for firms with client portals. Woodpecker: MS Word plugin; fillable fields, clause insertion; lightweight for Word-heavy firms. DocuSign CLM: contract lifecycle + e-signature; workflow approval, redlining, signatures; best for midsize-large firms. Smokeball / Clio Grow: case management + doc generation; integrates with practice management; small to midsize firms."
+    "from": "Mass Tort Training · Day 5, slide 37",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: Impact on Other Cases. The outcome of an appeal can influence other cases within the same mass tort litigation, particularly if the appellate court establishes a legal precedent or clarifies legal standards."
    },
    {
     "n": 38,
-    "img": "/decks/bl-day5/38.webp",
-    "title": "Legal Assistant Responsibilities: Pre-Drafting Setup",
-    "section": "Contract Automation: Legal Assistant Responsibilities",
+    "img": "/decks/mt-day5/38.webp",
+    "title": "Types of Outcomes: Affirmation",
+    "section": "Appeals",
     "text": [
-     "Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Pre-Drafting Setup: Choose the correct template based on matter type. Double-check that all client intake data is complete and accurate. Confirm jurisdiction-specific rules or clauses (e.g., FL vs. NY NDA language)."
+     "Affirmation. If the appellate court affirms the lower court's decision, the original ruling stands, and the losing party may have limited options for further appeal (e.g., to a higher appellate court)."
     ],
-    "from": "Business Law Training · Day 5, slide 38",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Contract Automation: Legal Assistant Responsibilities: Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Pre-Drafting Setup: Choose the correct template based on matter type. Double-check that all client intake data is complete and accurate. Confirm jurisdiction-specific rules or clauses (e.g., FL vs. NY NDA language)."
+    "from": "Mass Tort Training · Day 5, slide 38",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: Affirmation. If the appellate court affirms the lower court's decision, the original ruling stands, and the losing party may have limited options for further appeal (e.g., to a higher appellate court)."
    },
    {
     "n": 39,
-    "img": "/decks/bl-day5/39.webp",
-    "title": "Legal Assistant Responsibilities: Document Generation",
-    "section": "Contract Automation: Legal Assistant Responsibilities",
+    "img": "/decks/mt-day5/39.webp",
+    "title": "Types of Outcomes: Reversal",
+    "section": "Appeals",
     "text": [
-     "Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Document Generation: Populate the tool's form or data entry fields with party names, dates, contract amounts and key terms (e.g., confidentiality period). Generate the draft document. Review output for blank fields, logical errors, or inconsistencies."
+     "Reversal. A reversal can lead to various outcomes, including a new trial, a reduction of damages awarded, or dismissal of the case."
     ],
-    "from": "Business Law Training · Day 5, slide 39",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Contract Automation: Legal Assistant Responsibilities: Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Document Generation: Populate the tool's form or data entry fields with party names, dates, contract amounts and key terms (e.g., confidentiality period). Generate the draft document. Review output for blank fields, logical errors, or inconsistencies."
+    "from": "Mass Tort Training · Day 5, slide 39",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: Reversal. A reversal can lead to various outcomes, including a new trial, a reduction of damages awarded, or dismissal of the case."
    },
    {
     "n": 40,
-    "img": "/decks/bl-day5/40.webp",
-    "title": "Legal Assistant Responsibilities: Customization",
-    "section": "Contract Automation: Legal Assistant Responsibilities",
+    "img": "/decks/mt-day5/40.webp",
+    "title": "Types of Outcomes: Remand",
+    "section": "Appeals",
     "text": [
-     "Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Customization: Insert pre-approved optional clauses or alternative language from a clause library. Make small formatting or language tweaks as allowed by firm policy. Add metadata (e.g., author, version, client name) in document properties."
+     "Remand. The appellate court may remand the case back to the lower court, often with instructions on how to proceed. This may include reconsidering certain aspects of the case or conducting a new trial."
     ],
-    "from": "Business Law Training · Day 5, slide 40",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Contract Automation: Legal Assistant Responsibilities: Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Customization: Insert pre-approved optional clauses or alternative language from a clause library. Make small formatting or language tweaks as allowed by firm policy. Add metadata (e.g., author, version, client name) in document properties."
+    "from": "Mass Tort Training · Day 5, slide 40",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: Remand. The appellate court may remand the case back to the lower court, often with instructions on how to proceed. This may include reconsidering certain aspects of the case or conducting a new trial."
    },
    {
     "n": 41,
-    "img": "/decks/bl-day5/41.webp",
-    "title": "Legal Assistant Responsibilities: Version Control and Saving",
-    "section": "Contract Automation: Legal Assistant Responsibilities",
+    "img": "/decks/mt-day5/41.webp",
+    "title": "Considerations for Mass Tort Cases: Collective Appeals",
+    "section": "Appeals",
     "text": [
-     "Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Version Control and Saving: Save the document using firm naming conventions. Track changes during attorney review. Maintain a clear folder structure (Templates / Drafts / Executed / Archive)."
+     "Collective Appeals. In mass tort situations, multiple plaintiffs may join together in a collective appeal if their cases are based on similar legal issues."
     ],
-    "from": "Business Law Training · Day 5, slide 41",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Contract Automation: Legal Assistant Responsibilities: Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Version Control and Saving: Save the document using firm naming conventions. Track changes during attorney review. Maintain a clear folder structure (Templates / Drafts / Executed / Archive)."
+    "from": "Mass Tort Training · Day 5, slide 41",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Collective Appeals. In mass tort situations, multiple plaintiffs may join together in a collective appeal if their cases are based on similar legal issues."
    },
    {
     "n": 42,
-    "img": "/decks/bl-day5/42.webp",
-    "title": "Legal Assistant Responsibilities: Customization (repeat)",
-    "section": "Contract Automation: Legal Assistant Responsibilities",
+    "img": "/decks/mt-day5/42.webp",
+    "title": "Considerations for Mass Tort Cases: Impact on Plaintiffs",
+    "section": "Appeals",
     "text": [
-     "Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Repeat of the Customization slide: Insert pre-approved optional clauses or alternative language from a clause library. Make small formatting or language tweaks as allowed by firm policy. Add metadata (e.g., author, version, client name) in document properties."
+     "Impact on Plaintiffs. The emotional and financial toll of an appeal can be significant for plaintiffs, particularly in cases involving wrongful death, where families are already dealing with loss and grief."
     ],
-    "from": "Business Law Training · Day 5, slide 42",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Contract Automation: Legal Assistant Responsibilities: Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Repeat of the Customization slide: Insert pre-approved optional clauses or alternative language from a clause library. Make small formatting or language tweaks as allowed by firm policy. Add metadata (e.g., author, version, client name) in document properties."
+    "from": "Mass Tort Training · Day 5, slide 42",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: Impact on Plaintiffs. The emotional and financial toll of an appeal can be significant for plaintiffs, particularly in cases involving wrongful death, where families are already dealing with loss and grief."
    },
    {
     "n": 43,
-    "img": "/decks/bl-day5/43.webp",
-    "title": "Legal Assistant Responsibilities: Document Generation (repeat)",
-    "section": "Contract Automation: Legal Assistant Responsibilities",
+    "img": "/decks/mt-day5/43.webp",
+    "title": "Considerations for Mass Tort Cases: Future Legal Strategy",
+    "section": "Appeals",
     "text": [
-     "Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Repeat of the Document Generation slide: Populate the tool's form or data entry fields with party names, dates, contract amounts and key terms (e.g., confidentiality period). Generate the draft document. Review output for blank fields, logical errors, or inconsistencies."
+     "Future Legal Strategy. The outcome of appeals can shape future litigation strategies, influencing how attorneys approach similar cases or appeals in the future."
     ],
-    "from": "Business Law Training · Day 5, slide 43",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Contract Automation: Legal Assistant Responsibilities: Contract Automation & Document Generation Tools. Legal Assistant Responsibilities. Repeat of the Document Generation slide: Populate the tool's form or data entry fields with party names, dates, contract amounts and key terms (e.g., confidentiality period). Generate the draft document. Review output for blank fields, logical errors, or inconsistencies."
+    "from": "Mass Tort Training · Day 5, slide 43",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: Future Legal Strategy. The outcome of appeals can shape future litigation strategies, influencing how attorneys approach similar cases or appeals in the future."
    },
    {
     "n": 44,
-    "img": "/decks/bl-day5/44.webp",
-    "title": "Workflow Integration",
-    "section": "Contract Automation: Legal Assistant Responsibilities",
+    "img": "/decks/mt-day5/44.webp",
+    "title": "Legal Representation: Choosing Counsel",
+    "section": "Appeals",
     "text": [
-     "Contract Automation & Document Generation Tools. Workflow Integration. How automation fits into daily workflows: Client Intake Form Submitted, then the legal assistant reviews data and confirms completeness. Trigger Automation Tool (e.g., Lawyaw), then launch the template and populate it with client details. Generate Draft & Review, then run spellcheck, review fields, verify formatting."
+     "Choosing Counsel. Engaging an attorney experienced in appellate law is crucial, as the appeals process requires different strategies and skills compared to trial litigation."
     ],
-    "from": "Business Law Training · Day 5, slide 44",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Contract Automation: Legal Assistant Responsibilities: Contract Automation & Document Generation Tools. Workflow Integration. How automation fits into daily workflows: Client Intake Form Submitted, then the legal assistant reviews data and confirms completeness. Trigger Automation Tool (e.g., Lawyaw), then launch the template and populate it with client details. Generate Draft & Review, then run spellcheck, review fields, verify formatting."
+    "from": "Mass Tort Training · Day 5, slide 44",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Appeals: Choosing Counsel. Engaging an attorney experienced in appellate law is crucial, as the appeals process requires different strategies and skills compared to trial litigation."
    },
    {
     "n": 45,
-    "img": "/decks/bl-day5/45.webp",
-    "title": "Dos and Don'ts: Dos",
-    "section": "Contract Automation: Legal Assistant Responsibilities",
+    "img": "/decks/mt-day5/45.webp",
+    "title": "Appeals: Conclusion",
+    "section": "Appeals",
     "text": [
-     "Contract Automation & Document Generation Tools. Dos and Don'ts. Dos: Double-check data entry before generating documents. Always verify that template version is up to date. Save drafts in an organized folder structure. (The last point, 'Save drafts in an organized folder structure,' appears twice on the slide.)"
+     "Conclusion. The appeals process in mass tort cases, particularly those involving wrongful death, can be lengthy and complicated. Understanding the procedural steps, potential outcomes, and implications for all parties involved is essential for navigating this critical aspect of litigation."
     ],
-    "from": "Business Law Training · Day 5, slide 45",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Contract Automation: Legal Assistant Responsibilities: Contract Automation & Document Generation Tools. Dos and Don'ts. Dos: Double-check data entry before generating documents. Always verify that template version is up to date. Save drafts in an organized folder structure. (The last point, 'Save drafts in an organized folder structure,' appears twice on the slide.)"
+    "from": "Mass Tort Training · Day 5, slide 45",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Conclusion. The appeals process in mass tort cases, particularly those involving wrongful death, can be lengthy and complicated. Understanding the procedural steps, potential outcomes, and implications for all parties involved is essential for navigating this critical aspect of litigation."
    },
    {
     "n": 46,
-    "img": "/decks/bl-day5/46.webp",
-    "title": "Dos and Don'ts: Don'ts",
-    "section": "Contract Automation: Legal Assistant Responsibilities",
+    "img": "/decks/mt-day5/46.webp",
+    "title": "Section: Losing an Appeal",
+    "section": "Losing an Appeal",
     "text": [
-     "Contract Automation & Document Generation Tools. Dos and Don'ts. Don'ts: Manually edit critical legal clauses without attorney approval. Skip fields assuming they're 'not important'. Store client documents on local desktop or unsecure platforms. Use outdated templates without confirming validity."
+     "Section divider: 'Losing an Appeal'."
     ],
-    "from": "Business Law Training · Day 5, slide 46",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Contract Automation: Legal Assistant Responsibilities: Contract Automation & Document Generation Tools. Dos and Don'ts. Don'ts: Manually edit critical legal clauses without attorney approval. Skip fields assuming they're 'not important'. Store client documents on local desktop or unsecure platforms. Use outdated templates without confirming validity."
+    "from": "Mass Tort Training · Day 5, slide 46",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Section divider: 'Losing an Appeal'."
    },
    {
     "n": 47,
-    "img": "/decks/bl-day5/47.webp",
-    "title": "File Naming Protocols: Why It Matters",
-    "section": "File Naming Protocols, Version Control and Template Systems",
+    "img": "/decks/mt-day5/47.webp",
+    "title": "Consequences of Losing an Appeal in Mass Tort Cases (Defendants)",
+    "section": "Losing an Appeal",
     "text": [
-     "File Naming Protocols, Version Control, and Template Systems. File Naming Protocols. Why It Matters: Facilitates fast document retrieval. Prevents errors due to incorrect or outdated files. Supports collaboration across teams and offices. Enables smooth client handoffs and audits. Standard Naming Format: [ClientName][DocumentType][Version]_[Date].ext"
+     "Losing an appeal in a mass tort case can greatly amplify the consequences for a defendant, making it crucial to assess risks at every stage of litigation and consider settlement options before it escalates further."
     ],
-    "from": "Business Law Training · Day 5, slide 47",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "File Naming Protocols, Version Control and Template Systems: File Naming Protocols, Version Control, and Template Systems. File Naming Protocols. Why It Matters: Facilitates fast document retrieval. Prevents errors due to incorrect or outdated files. Supports collaboration across teams and offices. Enables smooth client handoffs and audits. Standard Naming Format: [ClientName][DocumentType][Version]_[Date].ext"
+    "from": "Mass Tort Training · Day 5, slide 47",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Losing an appeal in a mass tort case can greatly amplify the consequences for a defendant, making it crucial to assess risks at every stage of litigation and consider settlement options before it escalates further."
    },
    {
     "n": 48,
-    "img": "/decks/bl-day5/48.webp",
-    "title": "File Naming Protocols: Best Practices",
-    "section": "File Naming Protocols, Version Control and Template Systems",
+    "img": "/decks/mt-day5/48.webp",
+    "title": "Consequences of Losing an Appeal in Mass Tort Cases (Both Sides)",
+    "section": "Losing an Appeal",
     "text": [
-     "File Naming Protocols, Version Control, and Template Systems. File Naming Protocols. Best Practices: Avoid vague labels like 'New Doc' or 'Updated version'. Use consistent date formats (YYYY-MM-DD). Don't overwrite files; create new versions. No special characters or spaces (use underscores or camelCase)."
+     "Losing an appeal can have particularly significant consequences for both the plaintiffs and defendants, given the large number of claimants and the potential scale of liabilities."
     ],
-    "from": "Business Law Training · Day 5, slide 48",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "File Naming Protocols, Version Control and Template Systems: File Naming Protocols, Version Control, and Template Systems. File Naming Protocols. Best Practices: Avoid vague labels like 'New Doc' or 'Updated version'. Use consistent date formats (YYYY-MM-DD). Don't overwrite files; create new versions. No special characters or spaces (use underscores or camelCase)."
+    "from": "Mass Tort Training · Day 5, slide 48",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Losing an appeal can have particularly significant consequences for both the plaintiffs and defendants, given the large number of claimants and the potential scale of liabilities."
    },
    {
     "n": 49,
-    "img": "/decks/bl-day5/49.webp",
-    "title": "Version Control: Why It Matters",
-    "section": "File Naming Protocols, Version Control and Template Systems",
+    "img": "/decks/mt-day5/49.webp",
+    "title": "Binding Precedent on Future Cases",
+    "section": "Losing an Appeal",
     "text": [
-     "File Naming Protocols, Version Control, and Template Systems. Version Control. Why It Matters: Tracks changes over time. Clarifies which draft is the most current. Reduces confusion when collaborating. Ensures that the final document is based on the right version."
+     "In mass torts, losing an appeal often sets a legal precedent that can impact thousands of other similar claims. If the appellate court rules against the party (usually the defendant), this decision can be cited in ongoing and future cases, leading to potentially unfavorable outcomes for them in other jurisdictions."
     ],
-    "from": "Business Law Training · Day 5, slide 49",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "File Naming Protocols, Version Control and Template Systems: File Naming Protocols, Version Control, and Template Systems. Version Control. Why It Matters: Tracks changes over time. Clarifies which draft is the most current. Reduces confusion when collaborating. Ensures that the final document is based on the right version."
+    "from": "Mass Tort Training · Day 5, slide 49",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Losing an Appeal: In mass torts, losing an appeal often sets a legal precedent that can impact thousands of other similar claims. If the appellate court rules against the party (usually the defendant), this decision can be cited in ongoing and future cases, leading to potentially unfavorable outcomes for them in other jurisdictions."
    },
    {
     "n": 50,
-    "img": "/decks/bl-day5/50.webp",
-    "title": "Version Control: How to Manage Versions",
-    "section": "File Naming Protocols, Version Control and Template Systems",
+    "img": "/decks/mt-day5/50.webp",
+    "title": "Increased Settlement Pressure",
+    "section": "Losing an Appeal",
     "text": [
-     "File Naming Protocols, Version Control, and Template Systems. Version Control. How to Manage Versions: Use consistent version suffixes (Draft1, Final, Executed). Store old drafts in a '/Versions' subfolder if needed. Use DMS (Document Management Systems) with auto-versioning when possible (e.g., NetDocuments, iManage)."
+     "For defendants, an adverse appellate ruling may escalate the pressure to settle the remaining cases. With the likelihood of further unfavorable rulings, companies may opt for large-scale settlements to mitigate the risk of even larger liabilities in future cases."
     ],
-    "from": "Business Law Training · Day 5, slide 50",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "File Naming Protocols, Version Control and Template Systems: File Naming Protocols, Version Control, and Template Systems. Version Control. How to Manage Versions: Use consistent version suffixes (Draft1, Final, Executed). Store old drafts in a '/Versions' subfolder if needed. Use DMS (Document Management Systems) with auto-versioning when possible (e.g., NetDocuments, iManage)."
+    "from": "Mass Tort Training · Day 5, slide 50",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Losing an Appeal: For defendants, an adverse appellate ruling may escalate the pressure to settle the remaining cases. With the likelihood of further unfavorable rulings, companies may opt for large-scale settlements to mitigate the risk of even larger liabilities in future cases."
    },
    {
     "n": 51,
-    "img": "/decks/bl-day5/51.webp",
-    "title": "Template Systems: Purpose of Templates",
-    "section": "File Naming Protocols, Version Control and Template Systems",
+    "img": "/decks/mt-day5/51.webp",
+    "title": "Enforcement of Judgment Across Multiple Cases",
+    "section": "Losing an Appeal",
     "text": [
-     "File Naming Protocols, Version Control, and Template Systems. Template Systems. Purpose of Templates: Speed up drafting. Reduce errors. Maintain consistent legal language. Preserve firm branding and formatting."
+     "If the appeal involves a bellwether trial or representative case, losing the appeal could trigger the enforcement of judgments in related cases. Defendants may face immediate financial obligations, such as large payouts to claimants across the mass tort."
     ],
-    "from": "Business Law Training · Day 5, slide 51",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "File Naming Protocols, Version Control and Template Systems: File Naming Protocols, Version Control, and Template Systems. Template Systems. Purpose of Templates: Speed up drafting. Reduce errors. Maintain consistent legal language. Preserve firm branding and formatting."
+    "from": "Mass Tort Training · Day 5, slide 51",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Losing an Appeal: If the appeal involves a bellwether trial or representative case, losing the appeal could trigger the enforcement of judgments in related cases. Defendants may face immediate financial obligations, such as large payouts to claimants across the mass tort."
    },
    {
     "n": 52,
-    "img": "/decks/bl-day5/52.webp",
-    "title": "Template Systems: Legal Assistant Tasks",
-    "section": "File Naming Protocols, Version Control and Template Systems",
+    "img": "/decks/mt-day5/52.webp",
+    "title": "Heightened Liability and Damages",
+    "section": "Losing an Appeal",
     "text": [
-     "File Naming Protocols, Version Control, and Template Systems. Template Systems. Legal Assistant Tasks: Locate and use the correct template for each matter type. Avoid editing base templates directly; use 'Save As' to work on copies. Keep templates updated with latest approved language and court formatting. Notify attorneys or management if updates are needed (e.g., law changes)."
+     "In mass torts, an appellate loss could mean that the defendant is responsible for compensating thousands of claimants for damages related to the tort (e.g., medical expenses, lost wages, pain and suffering). This can result in multi-million or billion-dollar liabilities."
     ],
-    "from": "Business Law Training · Day 5, slide 52",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "File Naming Protocols, Version Control and Template Systems: File Naming Protocols, Version Control, and Template Systems. Template Systems. Legal Assistant Tasks: Locate and use the correct template for each matter type. Avoid editing base templates directly; use 'Save As' to work on copies. Keep templates updated with latest approved language and court formatting. Notify attorneys or management if updates are needed (e.g., law changes)."
+    "from": "Mass Tort Training · Day 5, slide 52",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Losing an Appeal: In mass torts, an appellate loss could mean that the defendant is responsible for compensating thousands of claimants for damages related to the tort (e.g., medical expenses, lost wages, pain and suffering). This can result in multi-million or billion-dollar liabilities."
    },
    {
     "n": 53,
-    "img": "/decks/bl-day5/53.webp",
-    "title": "Workflow Integration: From Template to Archive",
-    "section": "File Naming Protocols, Version Control and Template Systems",
+    "img": "/decks/mt-day5/53.webp",
+    "title": "Legal Fees and Costs",
+    "section": "Losing an Appeal",
     "text": [
-     "File Naming Protocols, Version Control, and Template Systems. Workflow Integration. Start with the correct template: located in shared folder, document library, or automation tool. Use a proper file name when saving the draft: follow protocol immediately (never 'Save As Untitled'). Track versions as the document evolves: save changes as Draft2, Redline, etc. Organize in shared folder or DMS for review: label folders as Working, Finalized, Signed, etc. Archive final and executed versions properly: tag or move to closed-matter folder, and update matter logs."
+     "In addition to the potential payouts, losing an appeal may result in the losing party (typically the defendant) being required to pay legal fees and court costs, which can add significant financial strain, especially in large-scale mass tort cases."
     ],
-    "from": "Business Law Training · Day 5, slide 53",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "File Naming Protocols, Version Control and Template Systems: File Naming Protocols, Version Control, and Template Systems. Workflow Integration. Start with the correct template: located in shared folder, document library, or automation tool. Use a proper file name when saving the draft: follow protocol immediately (never 'Save As Untitled'). Track versions as the document evolves: save changes as Draft2, Redline, etc. Organize in shared folder or DMS for review: label folders as Working, Finalized, Signed, etc. Archive final and executed versions properly: tag or move to closed-matter folder, and update matter logs."
+    "from": "Mass Tort Training · Day 5, slide 53",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Losing an Appeal: In addition to the potential payouts, losing an appeal may result in the losing party (typically the defendant) being required to pay legal fees and court costs, which can add significant financial strain, especially in large-scale mass tort cases."
    },
    {
     "n": 54,
-    "img": "/decks/bl-day5/54.webp",
-    "title": "Client File Management: Why It Matters",
-    "section": "Client File Management, Intake Forms and Workflow Tools",
+    "img": "/decks/mt-day5/54.webp",
+    "title": "Negative Publicity and Reputation Damage",
+    "section": "Losing an Appeal",
     "text": [
-     "Client File Management, Intake Forms, and Workflow Tools. Client File Management. Why It Matters: Proper file management ensures that legal records are complete, organized, and easily retrievable. It helps prevent errors, supports compliance with retention policies, and protects confidentiality. Image: a gavel beside a hand signing papers."
+     "Mass tort cases are often highly publicized, and losing an appeal can result in significant reputational harm. The public and media may perceive the appellate loss as confirmation of the defendant's liability, further damaging the company's brand and consumer trust."
     ],
-    "from": "Business Law Training · Day 5, slide 54",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Client File Management, Intake Forms and Workflow Tools: Client File Management, Intake Forms, and Workflow Tools. Client File Management. Why It Matters: Proper file management ensures that legal records are complete, organized, and easily retrievable. It helps prevent errors, supports compliance with retention policies, and protects confidentiality. Image: a gavel beside a hand signing papers."
+    "from": "Mass Tort Training · Day 5, slide 54",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Losing an Appeal: Mass tort cases are often highly publicized, and losing an appeal can result in significant reputational harm. The public and media may perceive the appellate loss as confirmation of the defendant's liability, further damaging the company's brand and consumer trust."
    },
    {
     "n": 55,
-    "img": "/decks/bl-day5/55.webp",
-    "title": "Client File Management: Key Responsibilities",
-    "section": "Client File Management, Intake Forms and Workflow Tools",
+    "img": "/decks/mt-day5/55.webp",
+    "title": "Difficulty in Future Appeals",
+    "section": "Losing an Appeal",
     "text": [
-     "Client File Management, Intake Forms, and Workflow Tools. Client File Management. Key Responsibilities: Set up digital and/or physical files for each client using a consistent folder structure. Organize key materials into clear categories such as: client information; engagement agreements; legal work product; filed court documents; billing records; correspondence; final deliverables. Ensure that documents are labeled clearly and consistently, using a naming protocol that includes the client name, document type, and date. Avoid vague or redundant labels like 'NewDoc' or 'FinalFinal.' Save all client documents to secure firm-approved systems (not local desktops or personal devices)."
+     "While further appeals to higher courts (e.g., the Supreme Court) are theoretically possible, these courts rarely accept mass tort cases unless there are significant constitutional issues at play. Losing an appeal at the appellate level may mark the end of the road for most legal remedies."
     ],
-    "from": "Business Law Training · Day 5, slide 55",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Client File Management, Intake Forms and Workflow Tools: Client File Management, Intake Forms, and Workflow Tools. Client File Management. Key Responsibilities: Set up digital and/or physical files for each client using a consistent folder structure. Organize key materials into clear categories such as: client information; engagement agreements; legal work product; filed court documents; billing records; correspondence; final deliverables. Ensure that documents are labeled clearly and consistently, using a naming protocol that includes the client name, document type, and date. Avoid vague or redundant labels like 'NewDoc' or 'FinalFinal.' Save all client documents to secure firm-approved systems (not local desktops or personal devices)."
+    "from": "Mass Tort Training · Day 5, slide 55",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Losing an Appeal: While further appeals to higher courts (e.g., the Supreme Court) are theoretically possible, these courts rarely accept mass tort cases unless there are significant constitutional issues at play. Losing an appeal at the appellate level may mark the end of the road for most legal remedies."
    },
    {
     "n": 56,
-    "img": "/decks/bl-day5/56.webp",
-    "title": "Intake Forms and Initial Data Collection: Purpose",
-    "section": "Client File Management, Intake Forms and Workflow Tools",
+    "img": "/decks/mt-day5/56.webp",
+    "title": "Potential for Regulatory Action",
+    "section": "Losing an Appeal",
     "text": [
-     "Client File Management, Intake Forms, and Workflow Tools. Intake Forms and Initial Data Collection. Purpose: Intake forms gather all relevant information about the client and the legal matter, allowing attorneys to evaluate the situation, conduct conflict checks, and prepare legal documents efficiently."
+     "An appellate loss in a mass tort case, especially if it involves serious allegations (e.g., product defects, environmental damage, pharmaceutical harm), could invite regulatory action or investigations. Companies might face fines, restrictions, or mandates from government agencies in addition to civil liabilities."
     ],
-    "from": "Business Law Training · Day 5, slide 56",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Client File Management, Intake Forms and Workflow Tools: Client File Management, Intake Forms, and Workflow Tools. Intake Forms and Initial Data Collection. Purpose: Intake forms gather all relevant information about the client and the legal matter, allowing attorneys to evaluate the situation, conduct conflict checks, and prepare legal documents efficiently."
+    "from": "Mass Tort Training · Day 5, slide 56",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Losing an Appeal: An appellate loss in a mass tort case, especially if it involves serious allegations (e.g., product defects, environmental damage, pharmaceutical harm), could invite regulatory action or investigations. Companies might face fines, restrictions, or mandates from government agencies in addition to civil liabilities."
    },
    {
     "n": 57,
-    "img": "/decks/bl-day5/57.webp",
-    "title": "Intake Forms and Initial Data Collection: Legal Assistant Tasks",
-    "section": "Client File Management, Intake Forms and Workflow Tools",
+    "img": "/decks/mt-day5/57.webp",
+    "title": "Impact on Related Litigation",
+    "section": "Losing an Appeal",
     "text": [
-     "Client File Management, Intake Forms, and Workflow Tools. Intake Forms and Initial Data Collection. Legal Assistant Tasks: Send clients the correct intake form based on the practice area (e.g., general form, estate planning, personal injury, business formation, etc.). Ensure all required fields are completed before submitting the form to the attorney. Follow up with the client for any missing information or signatures. Upload completed intake forms into the client file and link them to the matter in the case management system. Run a preliminary conflict check, or assist in collecting the data for the conflict system (names of parties, affiliates, prior counsel). Log the date the intake form was received and note any key dates or deadlines."
+     "In many mass tort cases, multiple jurisdictions are involved. Losing an appeal in one jurisdiction can have a ripple effect, influencing outcomes in parallel lawsuits across the country, especially where courts may look to the appellate ruling as persuasive authority."
     ],
-    "from": "Business Law Training · Day 5, slide 57",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Client File Management, Intake Forms and Workflow Tools: Client File Management, Intake Forms, and Workflow Tools. Intake Forms and Initial Data Collection. Legal Assistant Tasks: Send clients the correct intake form based on the practice area (e.g., general form, estate planning, personal injury, business formation, etc.). Ensure all required fields are completed before submitting the form to the attorney. Follow up with the client for any missing information or signatures. Upload completed intake forms into the client file and link them to the matter in the case management system. Run a preliminary conflict check, or assist in collecting the data for the conflict system (names of parties, affiliates, prior counsel). Log the date the intake form was received and note any key dates or deadlines."
+    "from": "Mass Tort Training · Day 5, slide 57",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Losing an Appeal: In many mass tort cases, multiple jurisdictions are involved. Losing an appeal in one jurisdiction can have a ripple effect, influencing outcomes in parallel lawsuits across the country, especially where courts may look to the appellate ruling as persuasive authority."
    },
    {
     "n": 58,
-    "img": "/decks/bl-day5/58.webp",
-    "title": "Workflow and Task Management Tools",
-    "section": "Client File Management, Intake Forms and Workflow Tools",
+    "img": "/decks/mt-day5/58.webp",
+    "title": "Impact on Related Litigation (Repeated Slide)",
+    "section": "Losing an Appeal",
     "text": [
-     "Client File Management, Intake Forms, and Workflow Tools. Workflow and Task Management Tools. Why They're Important: Legal assistants juggle many tasks across multiple cases. Workflow tools help track what needs to be done, when it's due, and who is responsible, reducing the risk of missed deadlines or overlooked steps. Common Platforms Used by Legal Teams: Clio Manage or PracticePanther, used for case intake, task assignment, document storage, calendaring, and billing. Trello, Asana, or Notion, used for visual task tracking using cards, checklists, and tags. Some firms use Google Workspace or Microsoft Teams to track simple task lists or shared checklists."
+     "In many mass tort cases, multiple jurisdictions are involved. Losing an appeal in one jurisdiction can have a ripple effect, influencing outcomes in parallel lawsuits across the country, especially where courts may look to the appellate ruling as persuasive authority. (This slide repeats the previous slide.)"
     ],
-    "from": "Business Law Training · Day 5, slide 58",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Client File Management, Intake Forms and Workflow Tools: Client File Management, Intake Forms, and Workflow Tools. Workflow and Task Management Tools. Why They're Important: Legal assistants juggle many tasks across multiple cases. Workflow tools help track what needs to be done, when it's due, and who is responsible, reducing the risk of missed deadlines or overlooked steps. Common Platforms Used by Legal Teams: Clio Manage or PracticePanther, used for case intake, task assignment, document storage, calendaring, and billing. Trello, Asana, or Notion, used for visual task tracking using cards, checklists, and tags. Some firms use Google Workspace or Microsoft Teams to track simple task lists or shared checklists."
+    "from": "Mass Tort Training · Day 5, slide 58",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Losing an Appeal: In many mass tort cases, multiple jurisdictions are involved. Losing an appeal in one jurisdiction can have a ripple effect, influencing outcomes in parallel lawsuits across the country, especially where courts may look to the appellate ruling as persuasive authority. (This slide repeats the previous slide.)"
    },
    {
     "n": 59,
-    "img": "/decks/bl-day5/59.webp",
-    "title": "Workflow Integration: Five Steps (numbered)",
-    "section": "Client File Management, Intake Forms and Workflow Tools",
+    "img": "/decks/mt-day5/59.webp",
+    "title": "Section: Sample Cases We Handle",
+    "section": "Sample Cases We Handle",
     "text": [
-     "File Naming Protocols, Version Control, and Template Systems. Workflow Integration (numbered version of the earlier slide). 1. Start with the correct template: located in shared folder, document library, or automation tool. 2. Use a proper file name when saving the draft: follow protocol immediately (never 'Save As Untitled'). 3. Track versions as the document evolves: save changes as Draft2, Redline, etc. 4. Organize in shared folder or DMS for review: label folders as Working, Finalized, Signed, etc. 5. Archive final and executed versions properly: tag or move to closed-matter folder, and update matter logs."
+     "Section divider: 'Sample Cases we Handle'."
     ],
-    "from": "Business Law Training · Day 5, slide 59",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Client File Management, Intake Forms and Workflow Tools: File Naming Protocols, Version Control, and Template Systems. Workflow Integration (numbered version of the earlier slide). 1. Start with the correct template: located in shared folder, document library, or automation tool. 2. Use a proper file name when saving the draft: follow protocol immediately (never 'Save As Untitled'). 3. Track versions as the document evolves: save changes as Draft2, Redline, etc. 4. Organize in shared folder or DMS for review: label folders as Working, Finalized, Signed, etc. 5. Archive final and executed versions properly: tag or move to closed-matter folder, and update matter logs."
+    "from": "Mass Tort Training · Day 5, slide 59",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Section divider: 'Sample Cases we Handle'."
    },
    {
     "n": 60,
-    "img": "/decks/bl-day5/60.webp",
-    "title": "Calendaring & Case Management Plan: Why It Matters",
-    "section": "Calendaring Essentials",
+    "img": "/decks/mt-day5/60.webp",
+    "title": "Sample Case: Asbestos",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Calendaring & Case Management Plan. Why It Matters: Deadlines in legal matters are unforgiving. A missed filing date or hearing can lead to serious consequences: dismissals, sanctions, or malpractice claims. Legal assistants are often the first line of defense in deadline tracking. A sound calendaring system, paired with a case management plan, keeps matters on track from start to finish. Image: two professionals reviewing open law books and papers at a table."
+     "The Asbestos mass tort is a landmark in American legal history, representing one of the most significant and long-lasting litigation efforts. It has led to substantial changes in how companies manage workplace safety and the legal system's approach to handling mass tort claims. Asbestos litigation continues to provide compensation for victims of mesothelioma, lung cancer, and other asbestos-related illnesses, with trust funds and ongoing lawsuits ensuring that responsible parties are held accountable for their negligence."
     ],
-    "from": "Business Law Training · Day 5, slide 60",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Calendaring Essentials: Calendaring & Case Management Plan. Why It Matters: Deadlines in legal matters are unforgiving. A missed filing date or hearing can lead to serious consequences: dismissals, sanctions, or malpractice claims. Legal assistants are often the first line of defense in deadline tracking. A sound calendaring system, paired with a case management plan, keeps matters on track from start to finish. Image: two professionals reviewing open law books and papers at a table."
+    "from": "Mass Tort Training · Day 5, slide 60",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: The Asbestos mass tort is a landmark in American legal history, representing one of the most significant and long-lasting litigation efforts. It has led to substantial changes in how companies manage workplace safety and the legal system's approach to handling mass tort claims. Asbestos litigation continues to provide compensation for victims of mesothelioma, lung cancer, and other asbestos-related illnesses, with trust funds and ongoing lawsuits ensuring that responsible parties are held accountable for their negligence."
    },
    {
     "n": 61,
-    "img": "/decks/bl-day5/61.webp",
-    "title": "Legal Calendaring Essentials",
-    "section": "Calendaring Essentials",
+    "img": "/decks/mt-day5/61.webp",
+    "title": "Sample Case: Asbestos - What It Is",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Calendaring & Case Management Plan. Legal Calendaring Essentials: Legal Assistants are critical to ensuring that no deadline is missed. You are responsible for maintaining an accurate and up-to-date calendar that reflects all legal, procedural, and internal deadlines associated with a matter. Image: overhead view of two professionals reviewing law books at a table."
+     "Asbestos is a naturally occurring mineral that was once widely used in construction, manufacturing, and various industries due to its heat resistance, strength, and insulating properties. Common products that contained asbestos included insulation, roofing materials, automotive brakes, cement, textiles, and flooring."
     ],
-    "from": "Business Law Training · Day 5, slide 61",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Calendaring & Case Management Plan. Legal Calendaring Essentials: Legal Assistants are critical to ensuring that no deadline is missed. You are responsible for maintaining an accurate and up-to-date calendar that reflects all legal, procedural, and internal deadlines associated with a matter. Image: overhead view of two professionals reviewing law books at a table."
+    "from": "Mass Tort Training · Day 5, slide 61",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: Asbestos is a naturally occurring mineral that was once widely used in construction, manufacturing, and various industries due to its heat resistance, strength, and insulating properties. Common products that contained asbestos included insulation, roofing materials, automotive brakes, cement, textiles, and flooring."
    },
    {
     "n": 62,
-    "img": "/decks/bl-day5/62.webp",
-    "title": "Key Duties: Input and Monitor Key Dates",
-    "section": "Calendaring Essentials",
+    "img": "/decks/mt-day5/62.webp",
+    "title": "Sample Case: Asbestos - Litigation Today",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Calendaring & Case Management Plan. Key Duties. Input and monitor all key dates, such as: court-imposed deadlines; statutes of limitations; client and attorney meetings; filing and service windows; discovery and disclosure cutoff dates."
+     "Asbestos litigation remains active, even decades after its health risks became widely known. Despite asbestos being banned or heavily regulated in many countries, new cases continue to emerge due to the long latency period of diseases like mesothelioma. New Claims: new asbestos-related cases are still being filed, though the number has decreased since the peak of litigation in the 1980s and 1990s. Trust Fund Claims: asbestos trust funds continue to pay out billions in compensation to individuals diagnosed with asbestos-related diseases. Global Impact: asbestos litigation is not limited to the U.S.; countries like the UK, Australia, and Canada have also faced significant litigation related to asbestos exposure."
     ],
-    "from": "Business Law Training · Day 5, slide 62",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Calendaring Essentials: Calendaring & Case Management Plan. Key Duties. Input and monitor all key dates, such as: court-imposed deadlines; statutes of limitations; client and attorney meetings; filing and service windows; discovery and disclosure cutoff dates."
+    "from": "Mass Tort Training · Day 5, slide 62",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: Asbestos litigation remains active, even decades after its health risks became widely known. Despite asbestos being banned or heavily regulated in many countries, new cases continue to emerge due to the long latency period of diseases like mesothelioma. New Claims: new asbestos-related cases are still being filed, though the number has decreased since the peak of litigation in the 1980s and 1990s. Trust Fund Claims: asbestos trust funds continue to pay out billions in compensation to individuals diagnosed with asbestos-related diseases. Global Impact: asbestos litigation is not limited to the U.S.; countries like the UK, Australia, and Canada have also faced significant litigation related to asbestos exposure."
    },
    {
     "n": 63,
-    "img": "/decks/bl-day5/63.webp",
-    "title": "Key Duties: Reminders and Shared Calendars",
-    "section": "Calendaring Essentials",
+    "img": "/decks/mt-day5/63.webp",
+    "title": "Sample Case: Taxotere - The Drug and the Claim",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Calendaring & Case Management Plan. Key Duties. Set reminders and alerts for both internal review deadlines and hard external deadlines. Use shared calendaring tools to promote visibility and collaboration across the legal team: 1. Microsoft Outlook; 2. Google Calendar; 3. Case management software (Clio, PracticePanther, MyCase, etc.)."
+     "Taxotere (docetaxel) is a chemotherapy drug that has been used to treat various cancers, including breast, lung, prostate, stomach, and head and neck cancers. It is produced by the pharmaceutical company Sanofi-Aventis. While hair loss is a common side effect of many chemotherapy drugs, plaintiffs in the Taxotere case allege that the hair loss caused by Taxotere is permanent or lasts significantly longer than expected and that Sanofi failed to warn patients and doctors about this risk adequately."
     ],
-    "from": "Business Law Training · Day 5, slide 63",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Calendaring Essentials: Calendaring & Case Management Plan. Key Duties. Set reminders and alerts for both internal review deadlines and hard external deadlines. Use shared calendaring tools to promote visibility and collaboration across the legal team: 1. Microsoft Outlook; 2. Google Calendar; 3. Case management software (Clio, PracticePanther, MyCase, etc.)."
+    "from": "Mass Tort Training · Day 5, slide 63",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: Taxotere (docetaxel) is a chemotherapy drug that has been used to treat various cancers, including breast, lung, prostate, stomach, and head and neck cancers. It is produced by the pharmaceutical company Sanofi-Aventis. While hair loss is a common side effect of many chemotherapy drugs, plaintiffs in the Taxotere case allege that the hair loss caused by Taxotere is permanent or lasts significantly longer than expected and that Sanofi failed to warn patients and doctors about this risk adequately."
    },
    {
     "n": 64,
-    "img": "/decks/bl-day5/64.webp",
-    "title": "Key Duties: Review Notices and Check Jurisdiction Rules",
-    "section": "Calendaring Essentials",
+    "img": "/decks/mt-day5/64.webp",
+    "title": "Sample Case: Taxotere - The Litigation",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Calendaring & Case Management Plan. Key Duties. Review court notices, orders, and scheduling updates daily or weekly. Adjust the calendar promptly to reflect any changes. Double-check jurisdiction-specific rules to ensure deadlines are calculated correctly. Local holidays, weekends, and procedural rules may shift filing windows."
+     "The Taxotere mass tort case concerns claims of permanent hair loss caused by the chemotherapy drug Taxotere. Plaintiffs allege that Sanofi-Aventis failed to adequately warn about this serious side effect and misled patients about the drug's risks. With thousands of cases still in litigation, the outcome will likely depend on future bellwether trials and potential settlements. The litigation serves as an important example of the complex interplay between pharmaceutical companies, patient safety, and legal accountability in mass tort cases."
     ],
-    "from": "Business Law Training · Day 5, slide 64",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Calendaring Essentials: Calendaring & Case Management Plan. Key Duties. Review court notices, orders, and scheduling updates daily or weekly. Adjust the calendar promptly to reflect any changes. Double-check jurisdiction-specific rules to ensure deadlines are calculated correctly. Local holidays, weekends, and procedural rules may shift filing windows."
+    "from": "Mass Tort Training · Day 5, slide 64",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: The Taxotere mass tort case concerns claims of permanent hair loss caused by the chemotherapy drug Taxotere. Plaintiffs allege that Sanofi-Aventis failed to adequately warn about this serious side effect and misled patients about the drug's risks. With thousands of cases still in litigation, the outcome will likely depend on future bellwether trials and potential settlements. The litigation serves as an important example of the complex interplay between pharmaceutical companies, patient safety, and legal accountability in mass tort cases."
    },
    {
     "n": 65,
-    "img": "/decks/bl-day5/65.webp",
-    "title": "Types of Calendar Events: Meetings and Administrative & Regulatory Dates",
-    "section": "Calendaring Essentials",
+    "img": "/decks/mt-day5/65.webp",
+    "title": "Sample Case: Clergy Abuse - Overview",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Calendaring & Case Management Plan. Types of Calendar Events Legal Assistants Must Track. Your calendaring responsibilities will vary depending on the practice area, but the following categories are essential in most matters. Client & Internal Meetings: attorney-client calls; in-house prep sessions; document review appointments. Administrative & Regulatory Dates: annual filings; UCC renewals; registered agent updates; contract renewal or termination notices."
+     "Clergy abuse refers to sexual abuse or other forms of misconduct perpetrated by members of religious institutions, such as priests, ministers, or other clergy members, typically against minors or vulnerable adults. This form of abuse has led to significant legal actions, public scrutiny, and social movements across various religious denominations, particularly in the Catholic Church, where numerous high-profile cases have emerged over the past few decades."
     ],
-    "from": "Business Law Training · Day 5, slide 65",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Calendaring Essentials: Calendaring & Case Management Plan. Types of Calendar Events Legal Assistants Must Track. Your calendaring responsibilities will vary depending on the practice area, but the following categories are essential in most matters. Client & Internal Meetings: attorney-client calls; in-house prep sessions; document review appointments. Administrative & Regulatory Dates: annual filings; UCC renewals; registered agent updates; contract renewal or termination notices."
+    "from": "Mass Tort Training · Day 5, slide 65",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: Clergy abuse refers to sexual abuse or other forms of misconduct perpetrated by members of religious institutions, such as priests, ministers, or other clergy members, typically against minors or vulnerable adults. This form of abuse has led to significant legal actions, public scrutiny, and social movements across various religious denominations, particularly in the Catholic Church, where numerous high-profile cases have emerged over the past few decades."
    },
    {
     "n": 66,
-    "img": "/decks/bl-day5/66.webp",
-    "title": "Types of Calendar Events: Drafting Benchmarks and Limitations Deadlines",
-    "section": "Calendaring Essentials",
+    "img": "/decks/mt-day5/66.webp",
+    "title": "Sample Case: Clergy Abuse - Accountability",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Calendaring & Case Management Plan. Types of Calendar Events Legal Assistants Must Track. Your calendaring responsibilities will vary depending on the practice area, but the following categories are essential in most matters. Drafting and Review Benchmarks: internal deadlines for preparing or reviewing pleadings, agreements, or correspondence before finalization. Statutes of Limitations & Tolling Deadlines: verify the correct date to preserve claims; watch for tolling events or negotiated extensions."
+     "Clergy abuse cases, particularly those involving the Catholic Church, have exposed systemic failures in protecting vulnerable individuals and brought attention to the significant impact of abuse on victims. Through mass tort litigation, bankruptcy filings, and compensation programs, many victims have received some level of justice, though challenges in the legal system and church accountability remain ongoing. The exposure of these cases has sparked a global reckoning with how religious institutions handle allegations of abuse and their responsibility to the communities they serve."
     ],
-    "from": "Business Law Training · Day 5, slide 66",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Calendaring Essentials: Calendaring & Case Management Plan. Types of Calendar Events Legal Assistants Must Track. Your calendaring responsibilities will vary depending on the practice area, but the following categories are essential in most matters. Drafting and Review Benchmarks: internal deadlines for preparing or reviewing pleadings, agreements, or correspondence before finalization. Statutes of Limitations & Tolling Deadlines: verify the correct date to preserve claims; watch for tolling events or negotiated extensions."
+    "from": "Mass Tort Training · Day 5, slide 66",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: Clergy abuse cases, particularly those involving the Catholic Church, have exposed systemic failures in protecting vulnerable individuals and brought attention to the significant impact of abuse on victims. Through mass tort litigation, bankruptcy filings, and compensation programs, many victims have received some level of justice, though challenges in the legal system and church accountability remain ongoing. The exposure of these cases has sparked a global reckoning with how religious institutions handle allegations of abuse and their responsibility to the communities they serve."
    },
    {
     "n": 67,
-    "img": "/decks/bl-day5/67.webp",
-    "title": "Creating a Case Management Plan",
-    "section": "Creating a Case Management Plan",
+    "img": "/decks/mt-day5/67.webp",
+    "title": "Sample Case: Boy Scouts - Overview",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Calendaring & Case Management Plan. Creating a Case Management Plan: A Case Management Plan is a structured outline that breaks down a legal matter into manageable phases. It includes the major tasks, key deadlines, responsible parties, and important documents that must be completed at each stage. Think of it as a project plan for legal cases, ensuring that Attorneys and support staff stay on track, stay ahead, and stay compliant."
+     "The Boy Scouts of America's sexual abuse scandal has been one of the most significant institutional abuse cases in modern history, both in terms of the number of victims and the financial and legal consequences for the organization. The combination of mass tort litigation, bankruptcy filings, and the establishment of a compensation fund has provided a pathway for survivors to seek justice and compensation, although the trauma of the abuse continues to affect many lives. The legacy of this crisis has also reshaped the way youth organizations handle allegations of abuse, reinforcing the importance of transparency, accountability, and robust protection policies to safeguard vulnerable individuals from harm."
     ],
-    "from": "Business Law Training · Day 5, slide 67",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Calendaring & Case Management Plan. Creating a Case Management Plan: A Case Management Plan is a structured outline that breaks down a legal matter into manageable phases. It includes the major tasks, key deadlines, responsible parties, and important documents that must be completed at each stage. Think of it as a project plan for legal cases, ensuring that Attorneys and support staff stay on track, stay ahead, and stay compliant."
+    "from": "Mass Tort Training · Day 5, slide 67",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: The Boy Scouts of America's sexual abuse scandal has been one of the most significant institutional abuse cases in modern history, both in terms of the number of victims and the financial and legal consequences for the organization. The combination of mass tort litigation, bankruptcy filings, and the establishment of a compensation fund has provided a pathway for survivors to seek justice and compensation, although the trauma of the abuse continues to affect many lives. The legacy of this crisis has also reshaped the way youth organizations handle allegations of abuse, reinforcing the importance of transparency, accountability, and robust protection policies to safeguard vulnerable individuals from harm."
    },
    {
     "n": 68,
-    "img": "/decks/bl-day5/68.webp",
-    "title": "Steps to Build a Case Plan: Break the Matter into Phases",
-    "section": "Creating a Case Management Plan",
+    "img": "/decks/mt-day5/68.webp",
+    "title": "Sample Case: Boy Scouts - The Abuse",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Calendaring & Case Management Plan. Steps to Build an Effective Case Plan. Break the matter into phases. Common phases may include: Client Intake; Legal Research; Drafting; Discovery; Pre-Trial or Pre-Closing; Resolution or Judgment; Post-Case File Closure."
+     "The abuse primarily involved sexual misconduct by troop leaders, volunteers, and other adults in supervisory roles. The victims were typically young boys who were members of the Boy Scouts, often abused while participating in scouting activities like camping trips, meetings, or outings. Similar to other institutional abuse cases, the perpetrators took advantage of their positions of authority and trust to prey on vulnerable children."
     ],
-    "from": "Business Law Training · Day 5, slide 68",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Creating a Case Management Plan: Calendaring & Case Management Plan. Steps to Build an Effective Case Plan. Break the matter into phases. Common phases may include: Client Intake; Legal Research; Drafting; Discovery; Pre-Trial or Pre-Closing; Resolution or Judgment; Post-Case File Closure."
+    "from": "Mass Tort Training · Day 5, slide 68",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: The abuse primarily involved sexual misconduct by troop leaders, volunteers, and other adults in supervisory roles. The victims were typically young boys who were members of the Boy Scouts, often abused while participating in scouting activities like camping trips, meetings, or outings. Similar to other institutional abuse cases, the perpetrators took advantage of their positions of authority and trust to prey on vulnerable children."
    },
    {
     "n": 69,
-    "img": "/decks/bl-day5/69.webp",
-    "title": "Steps to Build a Case Plan: Assign Tasks and Track Documents",
-    "section": "Creating a Case Management Plan",
+    "img": "/decks/mt-day5/69.webp",
+    "title": "Sample Case: Hernia Mesh - The Device",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Calendaring & Case Management Plan. Steps to Build an Effective Case Plan. Assign tasks and deadlines to each phase: Assign Tasks and Deadlines to Each Phase. Track key documents and deliverables: Identify what must be prepared, served, filed, or signed in each phase."
+     "Hernia mesh is a medical device used to provide support and reinforce tissue during hernia repair surgeries. A hernia occurs when an organ or tissue protrudes through a weak spot in the muscle or surrounding tissue wall. Surgeons often use mesh to strengthen the area and prevent recurrence. While hernia mesh has been widely used, many patients have experienced serious complications due to defective mesh products."
     ],
-    "from": "Business Law Training · Day 5, slide 69",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Creating a Case Management Plan: Calendaring & Case Management Plan. Steps to Build an Effective Case Plan. Assign tasks and deadlines to each phase: Assign Tasks and Deadlines to Each Phase. Track key documents and deliverables: Identify what must be prepared, served, filed, or signed in each phase."
+    "from": "Mass Tort Training · Day 5, slide 69",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: Hernia mesh is a medical device used to provide support and reinforce tissue during hernia repair surgeries. A hernia occurs when an organ or tissue protrudes through a weak spot in the muscle or surrounding tissue wall. Surgeons often use mesh to strengthen the area and prevent recurrence. While hernia mesh has been widely used, many patients have experienced serious complications due to defective mesh products."
    },
    {
     "n": 70,
-    "img": "/decks/bl-day5/70.webp",
-    "title": "Steps to Build a Case Plan: Track Documents and Flag Pending Items",
-    "section": "Creating a Case Management Plan",
+    "img": "/decks/mt-day5/70.webp",
+    "title": "Sample Case: Hernia Mesh - The Litigation",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Calendaring & Case Management Plan. Steps to Build an Effective Case Plan. Track key documents and deliverables: Identify what must be prepared, served, filed, or signed in each phase. Flag pending items: Track what's waiting on the client, the attorney, or opposing counsel."
+     "The hernia mesh mass tort litigation has drawn significant attention due to the widespread complications experienced by patients. As the cases progress, they continue to highlight the importance of ensuring medical device safety and holding manufacturers accountable for defective products. For patients who have suffered due to faulty hernia mesh implants, these lawsuits offer a pathway to seek justice and compensation for their injuries."
     ],
-    "from": "Business Law Training · Day 5, slide 70",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Creating a Case Management Plan: Calendaring & Case Management Plan. Steps to Build an Effective Case Plan. Track key documents and deliverables: Identify what must be prepared, served, filed, or signed in each phase. Flag pending items: Track what's waiting on the client, the attorney, or opposing counsel."
+    "from": "Mass Tort Training · Day 5, slide 70",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: The hernia mesh mass tort litigation has drawn significant attention due to the widespread complications experienced by patients. As the cases progress, they continue to highlight the importance of ensuring medical device safety and holding manufacturers accountable for defective products. For patients who have suffered due to faulty hernia mesh implants, these lawsuits offer a pathway to seek justice and compensation for their injuries."
    },
    {
     "n": 71,
-    "img": "/decks/bl-day5/71.webp",
-    "title": "Steps to Build a Case Plan: Update the Plan Regularly",
-    "section": "Creating a Case Management Plan",
+    "img": "/decks/mt-day5/71.webp",
+    "title": "Sample Case: Zantac - The Drug",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Calendaring & Case Management Plan. Steps to Build an Effective Case Plan. Update the plan regularly: As new court orders come in or delays arise, revise the plan accordingly. Communicate status updates to the attorney consistently."
+     "Zantac (ranitidine) was widely used to treat heartburn, acid reflux, and gastroesophageal reflux disease (GERD). It was available both over-the-counter and by prescription. It became a household name since its approval in the 1980s and was sold in generic form by several manufacturers."
     ],
-    "from": "Business Law Training · Day 5, slide 71",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Creating a Case Management Plan: Calendaring & Case Management Plan. Steps to Build an Effective Case Plan. Update the plan regularly: As new court orders come in or delays arise, revise the plan accordingly. Communicate status updates to the attorney consistently."
+    "from": "Mass Tort Training · Day 5, slide 71",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: Zantac (ranitidine) was widely used to treat heartburn, acid reflux, and gastroesophageal reflux disease (GERD). It was available both over-the-counter and by prescription. It became a household name since its approval in the 1980s and was sold in generic form by several manufacturers."
    },
    {
     "n": 72,
-    "img": "/decks/bl-day5/72.webp",
-    "title": "Sample Phases - Litigation Matter: Intake & Opening",
-    "section": "Sample Phases of a Litigation Matter: Intake and Pleadings",
+    "img": "/decks/mt-day5/72.webp",
+    "title": "Sample Case: Zantac - The Litigation",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Review Client Intake Form. Ensure all necessary client information has been provided: names, addresses, incident timeline, and legal goals. Follow up for any missing data."
+     "The Zantac mass tort litigation highlights the complex and often troubling relationship between drug manufacturers, regulatory oversight, and consumer safety. For those who have suffered from cancer or other serious health conditions after taking Zantac, these lawsuits offer a chance for compensation and accountability. However, the legal process is far from over, and many cases are still pending as both sides continue to navigate this high-stakes litigation."
     ],
-    "from": "Business Law Training · Day 5, slide 72",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases of a Litigation Matter: Intake and Pleadings: Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Review Client Intake Form. Ensure all necessary client information has been provided: names, addresses, incident timeline, and legal goals. Follow up for any missing data."
+    "from": "Mass Tort Training · Day 5, slide 72",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: The Zantac mass tort litigation highlights the complex and often troubling relationship between drug manufacturers, regulatory oversight, and consumer safety. For those who have suffered from cancer or other serious health conditions after taking Zantac, these lawsuits offer a chance for compensation and accountability. However, the legal process is far from over, and many cases are still pending as both sides continue to navigate this high-stakes litigation."
    },
    {
     "n": 73,
-    "img": "/decks/bl-day5/73.webp",
-    "title": "Intake & Opening: Perform Conflict Check",
-    "section": "Sample Phases of a Litigation Matter: Intake and Pleadings",
+    "img": "/decks/mt-day5/73.webp",
+    "title": "Sample Case: Vaccine Injury - Overview",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Perform Conflict Check. Use the firm's conflict check system to screen for potential conflicts of interest. Flag any issues for attorney review."
+     "Vaccine injury claims and mass tort litigation remain significant areas of concern as they balance the benefits of vaccination against potential risks. The VICP provides a crucial avenue for compensation for individuals injured by vaccines, while ongoing developments, particularly in response to the COVID-19 pandemic, continue to shape the landscape of vaccine-related litigation. As research and data on vaccine safety evolve, so too will the legal frameworks surrounding vaccine injuries."
     ],
-    "from": "Business Law Training · Day 5, slide 73",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases of a Litigation Matter: Intake and Pleadings: Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Perform Conflict Check. Use the firm's conflict check system to screen for potential conflicts of interest. Flag any issues for attorney review."
+    "from": "Mass Tort Training · Day 5, slide 73",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: Vaccine injury claims and mass tort litigation remain significant areas of concern as they balance the benefits of vaccination against potential risks. The VICP provides a crucial avenue for compensation for individuals injured by vaccines, while ongoing developments, particularly in response to the COVID-19 pandemic, continue to shape the landscape of vaccine-related litigation. As research and data on vaccine safety evolve, so too will the legal frameworks surrounding vaccine injuries."
    },
    {
     "n": 74,
-    "img": "/decks/bl-day5/74.webp",
-    "title": "Intake & Opening: Open Case in Firm System",
-    "section": "Sample Phases of a Litigation Matter: Intake and Pleadings",
+    "img": "/decks/mt-day5/74.webp",
+    "title": "Sample Case: Vaccine Injury - VICP and Lawsuits",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Open Case in Firm System. Assign a matter number, create a client folder (digital or physical), and label it according to file naming protocols."
+     "While the Vaccine Injury Compensation Program (VICP) addresses most vaccine injury claims, some individuals may choose to pursue traditional lawsuits against vaccine manufacturers or healthcare providers in certain circumstances. Mass tort litigation can arise from: Specific Vaccines: cases involving alleged injuries from specific vaccines, such as the COVID-19 vaccines, may lead to coordinated litigation efforts if a significant number of claims are filed. Tort Claims: individuals may seek to claim negligence or product liability against manufacturers if they can prove that a vaccine was defectively designed or that the manufacturer failed to provide adequate warnings about potential risks."
     ],
-    "from": "Business Law Training · Day 5, slide 74",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases of a Litigation Matter: Intake and Pleadings: Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Open Case in Firm System. Assign a matter number, create a client folder (digital or physical), and label it according to file naming protocols."
+    "from": "Mass Tort Training · Day 5, slide 74",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: While the Vaccine Injury Compensation Program (VICP) addresses most vaccine injury claims, some individuals may choose to pursue traditional lawsuits against vaccine manufacturers or healthcare providers in certain circumstances. Mass tort litigation can arise from: Specific Vaccines: cases involving alleged injuries from specific vaccines, such as the COVID-19 vaccines, may lead to coordinated litigation efforts if a significant number of claims are filed. Tort Claims: individuals may seek to claim negligence or product liability against manufacturers if they can prove that a vaccine was defectively designed or that the manufacturer failed to provide adequate warnings about potential risks."
    },
    {
     "n": 75,
-    "img": "/decks/bl-day5/75.webp",
-    "title": "Intake & Opening: Draft and Send Engagement Letter",
-    "section": "Sample Phases of a Litigation Matter: Intake and Pleadings",
+    "img": "/decks/mt-day5/75.webp",
+    "title": "Sample Case: AFFF - What It Is",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Draft and Send Engagement Letter. Use the firm's standard retainer template. Insert correct fee structure, scope of services, and billing terms. Send for client signature and save the executed copy."
+     "Aqueous Film-Forming Foam (AFFF) is a firefighting agent commonly used to suppress flammable liquid fires, particularly those involving petroleum products. AFFF is known for its effectiveness in quickly extinguishing fires and forming a barrier that prevents re-ignition. However, its use has raised significant concerns due to the environmental and health impacts associated with its chemical components, particularly per- and polyfluoroalkyl substances (PFAS)."
     ],
-    "from": "Business Law Training · Day 5, slide 75",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases of a Litigation Matter: Intake and Pleadings: Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Draft and Send Engagement Letter. Use the firm's standard retainer template. Insert correct fee structure, scope of services, and billing terms. Send for client signature and save the executed copy."
+    "from": "Mass Tort Training · Day 5, slide 75",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: Aqueous Film-Forming Foam (AFFF) is a firefighting agent commonly used to suppress flammable liquid fires, particularly those involving petroleum products. AFFF is known for its effectiveness in quickly extinguishing fires and forming a barrier that prevents re-ignition. However, its use has raised significant concerns due to the environmental and health impacts associated with its chemical components, particularly per- and polyfluoroalkyl substances (PFAS)."
    },
    {
     "n": 76,
-    "img": "/decks/bl-day5/76.webp",
-    "title": "Intake & Opening: Initial Calendar Entry",
-    "section": "Sample Phases of a Litigation Matter: Intake and Pleadings",
+    "img": "/decks/mt-day5/76.webp",
+    "title": "Sample Case: AFFF - The Litigation",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Initial Calendar Entry. Add statute of limitations, first attorney meeting, and any known pre-filing deadlines to the shared calendar."
+     "The use of AFFF has become a significant public health and environmental issue due to the dangers posed by PFAS. Ongoing litigation, regulatory scrutiny, and public awareness continue to evolve, creating a complex landscape for individuals and communities affected by AFFF exposure. As the legal landscape unfolds, the focus will be on accountability for manufacturers and the protection of public health and the environment."
     ],
-    "from": "Business Law Training · Day 5, slide 76",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases of a Litigation Matter: Intake and Pleadings: Litigation Matter, Sample Phases. Intake & Opening: This is the initial phase where the Legal Assistant plays a key role in opening a new matter and ensuring all preliminary groundwork is laid. Key Tasks: Initial Calendar Entry. Add statute of limitations, first attorney meeting, and any known pre-filing deadlines to the shared calendar."
+    "from": "Mass Tort Training · Day 5, slide 76",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: The use of AFFF has become a significant public health and environmental issue due to the dangers posed by PFAS. Ongoing litigation, regulatory scrutiny, and public awareness continue to evolve, creating a complex landscape for individuals and communities affected by AFFF exposure. As the legal landscape unfolds, the focus will be on accountability for manufacturers and the protection of public health and the environment."
    },
    {
     "n": 77,
-    "img": "/decks/bl-day5/77.webp",
-    "title": "Pleading Stage: Draft Complaint or Answer",
-    "section": "Sample Phases of a Litigation Matter: Intake and Pleadings",
+    "img": "/decks/mt-day5/77.webp",
+    "title": "Sample Case: CPAP - The Device",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: Draft Complaint or Answer. Use standard templates or clauses for the jurisdiction. Ensure client facts and legal claims/defenses are clearly and accurately stated."
+     "Continuous Positive Airway Pressure (CPAP) therapy is a common treatment for individuals with obstructive sleep apnea (OSA), a condition characterized by repeated interruptions in breathing during sleep. CPAP devices help maintain open airways by providing a continuous flow of air, which prevents the airway from collapsing during sleep."
     ],
-    "from": "Business Law Training · Day 5, slide 77",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases of a Litigation Matter: Intake and Pleadings: Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: Draft Complaint or Answer. Use standard templates or clauses for the jurisdiction. Ensure client facts and legal claims/defenses are clearly and accurately stated."
+    "from": "Mass Tort Training · Day 5, slide 77",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: Continuous Positive Airway Pressure (CPAP) therapy is a common treatment for individuals with obstructive sleep apnea (OSA), a condition characterized by repeated interruptions in breathing during sleep. CPAP devices help maintain open airways by providing a continuous flow of air, which prevents the airway from collapsing during sleep."
    },
    {
     "n": 78,
-    "img": "/decks/bl-day5/78.webp",
-    "title": "Pleading Stage: Review with Attorney",
-    "section": "Sample Phases of a Litigation Matter: Intake and Pleadings",
+    "img": "/decks/mt-day5/78.webp",
+    "title": "Sample Case: CPAP - The Litigation",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: Review with Attorney. Ensure the document is reviewed and approved before filing."
+     "CPAP therapy remains a crucial treatment for sleep apnea, offering significant health benefits. However, safety concerns regarding certain CPAP devices have raised legal issues that impact users. The evolving landscape of product safety, user compliance, and potential health risks will continue to shape the dialogue surrounding CPAP therapy and its regulation. Affected individuals should stay informed about their rights and available options, particularly regarding recalls and litigation related to defective devices."
     ],
-    "from": "Business Law Training · Day 5, slide 78",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases of a Litigation Matter: Intake and Pleadings: Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: Review with Attorney. Ensure the document is reviewed and approved before filing."
+    "from": "Mass Tort Training · Day 5, slide 78",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: CPAP therapy remains a crucial treatment for sleep apnea, offering significant health benefits. However, safety concerns regarding certain CPAP devices have raised legal issues that impact users. The evolving landscape of product safety, user compliance, and potential health risks will continue to shape the dialogue surrounding CPAP therapy and its regulation. Affected individuals should stay informed about their rights and available options, particularly regarding recalls and litigation related to defective devices."
    },
    {
     "n": 79,
-    "img": "/decks/bl-day5/79.webp",
-    "title": "Pleading Stage: File with Court",
-    "section": "Sample Phases of a Litigation Matter: Intake and Pleadings",
+    "img": "/decks/mt-day5/79.webp",
+    "title": "Sample Case: Bard PowerPort - The Device",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: File with Court. Prepare the correct filing format (e-filing, paper filing, or portal upload). Double-check fees and supporting documents (e.g., summons, civil cover sheet)."
+     "Bard PowerPort is a type of implantable vascular access device (IVAD) used for long-term medication delivery, blood sampling, and chemotherapy administration. This device is commonly employed in patients requiring frequent access to the venous system, such as those undergoing cancer treatment, long-term antibiotic therapy, or other chronic medical conditions."
     ],
-    "from": "Business Law Training · Day 5, slide 79",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases of a Litigation Matter: Intake and Pleadings: Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: File with Court. Prepare the correct filing format (e-filing, paper filing, or portal upload). Double-check fees and supporting documents (e.g., summons, civil cover sheet)."
+    "from": "Mass Tort Training · Day 5, slide 79",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: Bard PowerPort is a type of implantable vascular access device (IVAD) used for long-term medication delivery, blood sampling, and chemotherapy administration. This device is commonly employed in patients requiring frequent access to the venous system, such as those undergoing cancer treatment, long-term antibiotic therapy, or other chronic medical conditions."
    },
    {
     "n": 80,
-    "img": "/decks/bl-day5/80.webp",
-    "title": "Pleading Stage: Service of Process",
-    "section": "Sample Phases of a Litigation Matter: Intake and Pleadings",
+    "img": "/decks/mt-day5/80.webp",
+    "title": "Sample Case: Bard PowerPort - The Litigation",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: Service of Process. Arrange for a process server or authorized method of service. Track proof of service and file it with the court once returned."
+     "The Bard PowerPort mass tort litigation highlights significant concerns about the safety and efficacy of implantable vascular access devices. As affected patients seek justice through legal avenues, the outcomes of these cases could impact the future of the Bard PowerPort and similar devices, prompting changes in manufacturing practices, regulatory oversight, and safety protocols. Affected individuals should remain informed about their rights and the legal options available to them, especially if they experience complications related to the use of Bard PowerPorts."
     ],
-    "from": "Business Law Training · Day 5, slide 80",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases of a Litigation Matter: Intake and Pleadings: Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: Service of Process. Arrange for a process server or authorized method of service. Track proof of service and file it with the court once returned."
+    "from": "Mass Tort Training · Day 5, slide 80",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: The Bard PowerPort mass tort litigation highlights significant concerns about the safety and efficacy of implantable vascular access devices. As affected patients seek justice through legal avenues, the outcomes of these cases could impact the future of the Bard PowerPort and similar devices, prompting changes in manufacturing practices, regulatory oversight, and safety protocols. Affected individuals should remain informed about their rights and the legal options available to them, especially if they experience complications related to the use of Bard PowerPorts."
    },
    {
     "n": 81,
-    "img": "/decks/bl-day5/81.webp",
-    "title": "Pleading Stage: Calendar Responsive Deadlines",
-    "section": "Sample Phases of a Litigation Matter: Intake and Pleadings",
+    "img": "/decks/mt-day5/81.webp",
+    "title": "Sample Case: Ohio State University Mold",
+    "section": "Sample Cases We Handle",
     "text": [
-     "Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: Calendar Responsive Deadlines. Based on the date of filing or service, calendar opposition, reply, or default cutoffs."
+     "In January 2025, students and parents filed a mass tort lawsuit against Ohio State University (OSU) over mold infestations in Lawrence Tower dormitory, alleging negligence, breach of habitability, and fraud due to unaddressed mold issues since 2009. Affected students reported health problems linked to mold on ceilings, HVAC units, and walls. OSU responded by relocating residents for spring 2025 and offered alternative housing or contract cancellations, but did not comment on the litigation. The case focuses on health, safety, and misrepresentation of dormitory conditions."
     ],
-    "from": "Business Law Training · Day 5, slide 81",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases of a Litigation Matter: Intake and Pleadings: Litigation Matter, Sample Phases. Pleading Stage: This phase focuses on initiating or responding to a formal legal claim. Key Tasks: Calendar Responsive Deadlines. Based on the date of filing or service, calendar opposition, reply, or default cutoffs."
-   },
-   {
-    "n": 82,
-    "img": "/decks/bl-day5/82.webp",
-    "title": "Motions & Hearings: Prepare Motion Drafts",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: Prepare Motion Drafts. Use templates or prior examples. Insert facts, legal standards, declarations, and exhibits as needed. Coordinate with attorney for final content."
-    ],
-    "from": "Business Law Training · Day 5, slide 82",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: Prepare Motion Drafts. Use templates or prior examples. Insert facts, legal standards, declarations, and exhibits as needed. Coordinate with attorney for final content."
-   },
-   {
-    "n": 83,
-    "img": "/decks/bl-day5/83.webp",
-    "title": "Motions & Hearings: File and Serve Motions",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: File and Serve Motions. Ensure the motion is formatted properly, e-filed or filed with the clerk, and served on opposing counsel."
-    ],
-    "from": "Business Law Training · Day 5, slide 83",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: File and Serve Motions. Ensure the motion is formatted properly, e-filed or filed with the clerk, and served on opposing counsel."
-   },
-   {
-    "n": 84,
-    "img": "/decks/bl-day5/84.webp",
-    "title": "Motions & Hearings: Schedule Hearing Dates",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: Schedule Hearing Dates. Use the judge's website or court reservation system to confirm a hearing slot. Add to the calendar with all corresponding deadlines (e.g., opposition/reply dates)."
-    ],
-    "from": "Business Law Training · Day 5, slide 84",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: Schedule Hearing Dates. Use the judge's website or court reservation system to confirm a hearing slot. Add to the calendar with all corresponding deadlines (e.g., opposition/reply dates)."
-   },
-   {
-    "n": 85,
-    "img": "/decks/bl-day5/85.webp",
-    "title": "Motions & Hearings: Prepare Hearing Materials",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: Prepare Hearing Materials. Create exhibit tabs, compile declarations, and draft any necessary proof of service or hearing binders."
-    ],
-    "from": "Business Law Training · Day 5, slide 85",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: Prepare Hearing Materials. Create exhibit tabs, compile declarations, and draft any necessary proof of service or hearing binders."
-   },
-   {
-    "n": 86,
-    "img": "/decks/bl-day5/86.webp",
-    "title": "Motions & Hearings: Confirm Courtroom Logistics",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: Confirm Courtroom Logistics. Check if the hearing is remote or in-person. Confirm Zoom links or courtroom assignments and ensure attorney is briefed."
-    ],
-    "from": "Business Law Training · Day 5, slide 86",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Motions & Hearings: This phase involves formal requests to the court for rulings on issues in the case. Key Tasks: Confirm Courtroom Logistics. Check if the hearing is remote or in-person. Confirm Zoom links or courtroom assignments and ensure attorney is briefed."
-   },
-   {
-    "n": 87,
-    "img": "/decks/bl-day5/87.webp",
-    "title": "Pre-Trial Preparation: Prepare Exhibit Lists",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Prepare Exhibit Lists. Work with the attorney to identify trial exhibits. Organize, label, and number each exhibit properly."
-    ],
-    "from": "Business Law Training · Day 5, slide 87",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Prepare Exhibit Lists. Work with the attorney to identify trial exhibits. Organize, label, and number each exhibit properly."
-   },
-   {
-    "n": 88,
-    "img": "/decks/bl-day5/88.webp",
-    "title": "Pre-Trial Preparation: Assemble Trial Binders",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Assemble Trial Binders. Create organized trial notebooks with tabs for pleadings, evidence, motions in limine, and witness outlines."
-    ],
-    "from": "Business Law Training · Day 5, slide 88",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Assemble Trial Binders. Create organized trial notebooks with tabs for pleadings, evidence, motions in limine, and witness outlines."
-   },
-   {
-    "n": 89,
-    "img": "/decks/bl-day5/89.webp",
-    "title": "Pre-Trial Preparation: Draft Witness Notices and Subpoenas",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Draft Witness Notices and Subpoenas. Help prepare and serve notices to witnesses and/or third-party subpoenas for appearance."
-    ],
-    "from": "Business Law Training · Day 5, slide 89",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Draft Witness Notices and Subpoenas. Help prepare and serve notices to witnesses and/or third-party subpoenas for appearance."
-   },
-   {
-    "n": 90,
-    "img": "/decks/bl-day5/90.webp",
-    "title": "Pre-Trial Preparation: Submit Pre-Trial Documents",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Submit Pre-Trial Documents. File required pre-trial filings: trial brief, statement of the case, jury instructions, etc."
-    ],
-    "from": "Business Law Training · Day 5, slide 90",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Submit Pre-Trial Documents. File required pre-trial filings: trial brief, statement of the case, jury instructions, etc."
-   },
-   {
-    "n": 91,
-    "img": "/decks/bl-day5/91.webp",
-    "title": "Pre-Trial Preparation: Coordinate Logistics",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Coordinate Logistics. Reserve conference rooms, arrange transportation, check courtroom rules, and confirm tech support for exhibits or remote witnesses."
-    ],
-    "from": "Business Law Training · Day 5, slide 91",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Pre-Trial Preparation: This phase is about organizing and presenting the case for trial. Key Tasks: Coordinate Logistics. Reserve conference rooms, arrange transportation, check courtroom rules, and confirm tech support for exhibits or remote witnesses."
-   },
-   {
-    "n": 92,
-    "img": "/decks/bl-day5/92.webp",
-    "title": "Post-Trial or Resolution: Draft Final Judgment or Settlement Agreement",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: Draft Final Judgment or Settlement Agreement. Format the final documents, ensure accuracy, and confirm all parties have signed."
-    ],
-    "from": "Business Law Training · Day 5, slide 92",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: Draft Final Judgment or Settlement Agreement. Format the final documents, ensure accuracy, and confirm all parties have signed."
-   },
-   {
-    "n": 93,
-    "img": "/decks/bl-day5/93.webp",
-    "title": "Post-Trial or Resolution: File Final Documents with the Court",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: File Final Documents with the Court. Submit judgment or settlement documents, dismissals, or satisfaction of judgment forms."
-    ],
-    "from": "Business Law Training · Day 5, slide 93",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: File Final Documents with the Court. Submit judgment or settlement documents, dismissals, or satisfaction of judgment forms."
-   },
-   {
-    "n": 94,
-    "img": "/decks/bl-day5/94.webp",
-    "title": "Post-Trial or Resolution: Disburse Settlement Funds",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: Disburse Settlement Funds. Assist in routing funds to the appropriate recipients if applicable, and prepare distribution summaries."
-    ],
-    "from": "Business Law Training · Day 5, slide 94",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: Disburse Settlement Funds. Assist in routing funds to the appropriate recipients if applicable, and prepare distribution summaries."
-   },
-   {
-    "n": 95,
-    "img": "/decks/bl-day5/95.webp",
-    "title": "Post-Trial or Resolution: Close the File",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: Close the File. Organize and archive the digital or physical file, ensuring confidentiality and retention compliance."
-    ],
-    "from": "Business Law Training · Day 5, slide 95",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: Close the File. Organize and archive the digital or physical file, ensuring confidentiality and retention compliance."
-   },
-   {
-    "n": 96,
-    "img": "/decks/bl-day5/96.webp",
-    "title": "Post-Trial or Resolution: Update Case Management System",
-    "section": "Sample Phases: Motions, Pre-Trial and Resolution",
-    "text": [
-     "Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: Update Case Management System. Mark the matter as closed, add closing memo or status, and document final billing if required."
-    ],
-    "from": "Business Law Training · Day 5, slide 96",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Sample Phases: Motions, Pre-Trial and Resolution: Litigation Matter, Sample Phases. Post-Trial or Resolution: Closing out the case professionally and thoroughly is essential. Key Tasks: Update Case Management System. Mark the matter as closed, add closing memo or status, and document final billing if required."
-   },
-   {
-    "n": 97,
-    "img": "/decks/bl-day5/97.webp",
-    "title": "Calendar All Major Milestones, Not Just Court Dates",
-    "section": "Coordination Strategies to Keep Systems in Sync",
-    "text": [
-     "Coordination Strategies to Keep Systems in Sync. Calendar all major milestones, not just court dates. Legal calendars should include more than hearings and filing deadlines. Add: drafting timelines (e.g., '1st draft due to Attorney'); client communication checkpoints (e.g., 'Client follow-up: discovery responses'); internal sign-off and review periods; administrative tasks (e.g., renewal of UCC filings, closing checklist reviews). Every item in your case plan with a due date should be reflected in your shared calendar."
-    ],
-    "from": "Business Law Training · Day 5, slide 97",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Coordination Strategies to Keep Systems in Sync: Coordination Strategies to Keep Systems in Sync. Calendar all major milestones, not just court dates. Legal calendars should include more than hearings and filing deadlines. Add: drafting timelines (e.g., '1st draft due to Attorney'); client communication checkpoints (e.g., 'Client follow-up: discovery responses'); internal sign-off and review periods; administrative tasks (e.g., renewal of UCC filings, closing checklist reviews). Every item in your case plan with a due date should be reflected in your shared calendar."
-   },
-   {
-    "n": 98,
-    "img": "/decks/bl-day5/98.webp",
-    "title": "Use Task Management Tools to Track Progress",
-    "section": "Coordination Strategies to Keep Systems in Sync",
-    "text": [
-     "Coordination Strategies to Keep Systems in Sync. Use task management tools to track progress. Case Management Systems allow you to: assign tasks to specific team members; set deadlines and attach related documents; create progress bars or checklists per phase; link tasks to calendar events for visibility and reminders. Legal assistants should be comfortable updating task boards and cross-referencing deadlines daily or weekly."
-    ],
-    "from": "Business Law Training · Day 5, slide 98",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Coordination Strategies to Keep Systems in Sync: Coordination Strategies to Keep Systems in Sync. Use task management tools to track progress. Case Management Systems allow you to: assign tasks to specific team members; set deadlines and attach related documents; create progress bars or checklists per phase; link tasks to calendar events for visibility and reminders. Legal assistants should be comfortable updating task boards and cross-referencing deadlines daily or weekly."
-   },
-   {
-    "n": 99,
-    "img": "/decks/bl-day5/99.webp",
-    "title": "Send Weekly Deadline Summaries",
-    "section": "Coordination Strategies to Keep Systems in Sync",
-    "text": [
-     "Coordination Strategies to Keep Systems in Sync. Send weekly deadline summaries. At the start of each week: review the case management plan and the calendar side-by-side; prepare a brief summary email or report to the attorney or team showing 1. what's due this week, 2. what's overdue, 3. what's coming up next week; highlight items that need attention (e.g., 'Waiting on client documents' or 'Discovery due Thursday'). These summaries prevent last-minute scrambles and keep the team aligned."
-    ],
-    "from": "Business Law Training · Day 5, slide 99",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Coordination Strategies to Keep Systems in Sync: Coordination Strategies to Keep Systems in Sync. Send weekly deadline summaries. At the start of each week: review the case management plan and the calendar side-by-side; prepare a brief summary email or report to the attorney or team showing 1. what's due this week, 2. what's overdue, 3. what's coming up next week; highlight items that need attention (e.g., 'Waiting on client documents' or 'Discovery due Thursday'). These summaries prevent last-minute scrambles and keep the team aligned."
-   },
-   {
-    "n": 100,
-    "img": "/decks/bl-day5/100.webp",
-    "title": "Adjust in Real Time",
-    "section": "Coordination Strategies to Keep Systems in Sync",
-    "text": [
-     "Coordination Strategies to Keep Systems in Sync. Adjust in real time. Legal deadlines often shift: a hearing may be continued; a motion may be filed earlier than expected; a client may delay a response. When any change happens: immediately update the calendar and case plan; adjust all dependent tasks; communicate changes to the attorney or team. Never assume someone else will update the system; this is a core assistant responsibility."
-    ],
-    "from": "Business Law Training · Day 5, slide 100",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Coordination Strategies to Keep Systems in Sync: Coordination Strategies to Keep Systems in Sync. Adjust in real time. Legal deadlines often shift: a hearing may be continued; a motion may be filed earlier than expected; a client may delay a response. When any change happens: immediately update the calendar and case plan; adjust all dependent tasks; communicate changes to the attorney or team. Never assume someone else will update the system; this is a core assistant responsibility."
-   },
-   {
-    "n": 101,
-    "img": "/decks/bl-day5/101.webp",
-    "title": "Use Consistent Naming Conventions",
-    "section": "Coordination Strategies to Keep Systems in Sync",
-    "text": [
-     "Coordination Strategies to Keep Systems in Sync. Use consistent naming conventions. Clear, standardized naming makes deadlines and tasks instantly recognizable. Examples: Good: 'Smith - MSJ Draft Due - 07/18/25'. Good: 'Johnson - Discovery Cutoff - 08/05/25'. Avoid: 'DUE - next week', 'final edits', or ambiguous labels. This ensures: calendar views are scannable; everyone understands what's due and why; tasks and events can be easily searched or filtered by case. Never assume someone else will update the system; this is a core assistant responsibility."
-    ],
-    "from": "Business Law Training · Day 5, slide 101",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Coordination Strategies to Keep Systems in Sync: Coordination Strategies to Keep Systems in Sync. Use consistent naming conventions. Clear, standardized naming makes deadlines and tasks instantly recognizable. Examples: Good: 'Smith - MSJ Draft Due - 07/18/25'. Good: 'Johnson - Discovery Cutoff - 08/05/25'. Avoid: 'DUE - next week', 'final edits', or ambiguous labels. This ensures: calendar views are scannable; everyone understands what's due and why; tasks and events can be easily searched or filtered by case. Never assume someone else will update the system; this is a core assistant responsibility."
-   },
-   {
-    "n": 102,
-    "img": "/decks/bl-day5/102.webp",
-    "title": "Thank You!",
-    "section": "Coordination Strategies to Keep Systems in Sync",
-    "text": [
-     "Closing slide: 'Thank You!' beside an orange scales-of-justice icon, over a photo of a team stacking their hands together in the center."
-    ],
-    "from": "Business Law Training · Day 5, slide 102",
-    "handout": "/handouts/bl-day5.pdf",
-    "notes": "Coordination Strategies to Keep Systems in Sync: Closing slide: 'Thank You!' beside an orange scales-of-justice icon, over a photo of a team stacking their hands together in the center."
+    "from": "Mass Tort Training · Day 5, slide 81",
+    "handout": "/handouts/mt-day5.pdf",
+    "notes": "Sample Cases We Handle: In January 2025, students and parents filed a mass tort lawsuit against Ohio State University (OSU) over mold infestations in Lawrence Tower dormitory, alleging negligence, breach of habitability, and fraud due to unaddressed mold issues since 2009. Affected students reported health problems linked to mold on ceilings, HVAC units, and walls. OSU responded by relocating residents for spring 2025 and offered alternative housing or contract cancellations, but did not comment on the litigation. The case focuses on health, safety, and misrepresentation of dormitory conditions."
    }
   ]
  }

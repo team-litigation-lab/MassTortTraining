@@ -1,0 +1,1521 @@
+{
+ "day": 2,
+ "title": "Mass Tort Characteristics, Documents That Matter, the Plaintiff Fact Sheet, Bellwether Trials and MDL",
+ "subtitle": "The key characteristics of mass tort cases, the documents that build a claim (medical, proof of product use, injury, financial, legal, insurance and regulatory), limited authorizations, the Plaintiff Fact Sheet and its purposes, bellwether trials, and how Multidistrict Litigation (MDL) works from JPML transfer to remand.",
+ "objective": "Day 2 builds on the mass tort foundations by explaining what makes a mass tort a mass tort and how a plaintiff's claim is documented and moved through consolidated litigation. Participants learn the key characteristics of mass tort cases; identify the documents that matter (medical records, proof of product use or exposure, personal injury documentation, financial, legal, insurance and regulatory records); understand why limited authorizations are signed to begin assembling the Plaintiff Fact Sheet; read and complete a PFS and explain its purposes; and explain how bellwether trials and Multidistrict Litigation shape the direction, timing and resolution of mass tort cases.",
+ "learningOutcomes": [
+  "Describe the key characteristics of mass tort cases",
+  "Sort the documents that matter in a mass tort file",
+  "Audit a limited authorization before it is sent",
+  "Prepare and check Plaintiff Fact Sheet answers and attachments",
+  "Explain how bellwether trials are chosen and what their results mean",
+  "Outline the MDL process, and answer claimants without giving legal advice"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "The deck opens with the Legal Support Help logo, the 'Mass Tort Training Day 2' title and a course outline of five topics.",
+   "keyPoints": [
+    "Day 2 covers five topics: Characteristics; Documents that Matter; Plaintiff Fact Sheet; Bellwether Trials; Multi District Litigation.",
+    "The day moves from what a mass tort is, to how each plaintiff's claim is documented, to how thousands of claims are managed together.",
+    "The deck has no separate Objective slide; the outline sets the scope of the day."
+   ]
+  },
+  {
+   "title": "Key Characteristics",
+   "start": 4,
+   "end": 14,
+   "summary": "Mass torts involve many plaintiffs harmed by a common product, event or action, usually against common defendants, with shared legal issues but individualized damages. They focus on causation and liability, carry significant financial stakes, need coordination among plaintiffs' firms, involve extensive discovery and consolidated management, and can take years.",
+   "keyPoints": [
+    "Many plaintiffs with similar harm from a common product, event or action, but each plaintiff's damages are treated individually and each keeps an individual right to compensation.",
+    "Shared legal issues include defective products, corporate negligence and failure to warn about known risks.",
+    "Unlike a class action's single resolution, each plaintiff must show how they were personally affected (injuries, treatments, financial losses) and a direct connection between the injury and the defendant's product or negligence.",
+    "Cases are managed together (consolidated) for efficiency while preserving each claim, and they need coordination among firms and extensive discovery.",
+    "Mass torts can span years because of their complexity, the number of plaintiffs and long discovery and pretrial phases."
+   ]
+  },
+  {
+   "title": "Documents That Matter",
+   "start": 15,
+   "end": 26,
+   "summary": "Comprehensive documentation is essential to building a strong case. The deck groups the documents into medical records, proof of product use or exposure, personal injury documentation, financial documents, legal documents, insurance information and regulatory or product information. Slide 26 is a conclusion about funding mass tort cases.",
+   "keyPoints": [
+    "Medical records: complete medical history before, during and after exposure; diagnosis reports; treatment records; prescriptions; hospital and doctor visits; specialist consultations.",
+    "Proof of product use or exposure: receipts or purchase records, labels or packaging, usage records showing frequency and duration, and employment records for workplace exposure.",
+    "Personal injury documentation: photographs, a symptom journal and witness statements; financial documents: medical bills, lost wages and out-of-pocket expenses.",
+    "Legal documents (the PFS, prior claims or lawsuits, prior settlements), insurance information (health policy, claims and denials, disability or workers' compensation) and regulatory information (FDA reports or recalls, scientific studies).",
+    "The funding conclusion (slide 26): funding requires strategic financial planning through firm financing, litigation funding companies, co-counsel arrangements or plaintiff funding."
+   ]
+  },
+  {
+   "title": "Limited Authorization",
+   "start": 27,
+   "end": 30,
+   "summary": "Limited authorizations are signed to initiate the assembly of the PFS. The deck shows sample forms for disability claims records, employment records, health information and psychiatric or mental health records, each limited in time and scope.",
+   "keyPoints": [
+    "Limited authorizations are the first documents signed to start assembling the Plaintiff Fact Sheet.",
+    "Sample lookbacks: disability claims for the last 10 years; employment records for 7 years before signing; health information for 12 years before signing; mental health records for 10 years before signing.",
+    "The health form excludes psychotherapy notes (45 CFR 164.501), which a separate mental health authorization covers; providers may not discuss the patient with defense counsel without a further authorization.",
+    "The forms can be revoked in writing (not undoing releases already made), expire in one year unless revoked, need no notary, and a copy works as an original; the claimant or a personal representative with proof of authority signs and dates them."
+   ]
+  },
+  {
+   "title": "Plaintiff Fact Sheet",
+   "start": 31,
+   "end": 51,
+   "summary": "A PFS gathers essential information from each plaintiff in a structured form. Its content varies by tort, jurisdiction and the requirements of those handling the case. The sample (Benicar MDL No. 2606) shows the instructions, core case information, personal, family, education, employment, claims and lawsuit history, product use and injury sections. The deck then lists the purposes of a PFS.",
+   "keyPoints": [
+    "The plaintiff answers under oath, must give true and complete information to the best of their knowledge, and must supplement answers that turn out to be incomplete or incorrect.",
+    "The PFS requires attached records proving product use (prescription or pharmacy records) and medical records demonstrating the alleged injury.",
+    "It covers 10 years of addresses and employers, time out of work over 30 days, military service, workers' compensation and disability claims, other lawsuits, convictions, internet and social media posts, bankruptcy, product details, packaging, advertising, contact with defendants, and treatment.",
+    "Collecting the documents establishes proof of injury, causation and liability and helps maximize potential settlements or verdicts (slide 34).",
+    "Purposes: streamlines information gathering, facilitates case evaluation, enhances discovery, promotes transparency, identifies patterns and trends, supports settlement, meets court requirements, informs experts and improves client management."
+   ]
+  },
+  {
+   "title": "Bellwether Trials",
+   "start": 52,
+   "end": 61,
+   "summary": "Bellwether trials are test trials used to gauge how a larger group of similar cases might resolve. Cases are chosen for strength of evidence, a range of plaintiff demographics and relevance to the overarching issues; they follow normal trial procedure and their results influence settlements and strategy without being binding.",
+   "keyPoints": [
+    "Selection factors: strength of evidence and legal claims, representation of a range of plaintiff demographics, and relevance to the overarching issues.",
+    "Bellwether trials follow standard trial procedure (jury selection, evidence, closing arguments); a plaintiff or defense verdict can change the trajectory of related claims.",
+    "Impact: a plaintiff win may encourage settlements, a defense win may prompt plaintiffs to rethink strategy, and early resolutions can reduce the backlog.",
+    "Challenges: no guarantee the results predict other cases, and jury variability can produce inconsistent results.",
+    "Purposes: guide settlement discussions, test legal theories in front of a jury and set a tone for related cases, while not binding."
+   ]
+  },
+  {
+   "title": "Multi District Litigation",
+   "start": 62,
+   "end": 75,
+   "summary": "MDL consolidates related federal civil cases from different districts into one court for pretrial proceedings to gain efficiency, consistency and better use of resources. The JPML transfers cases on a party's motion; a single judge oversees coordinated discovery and motions; bellwether trials may follow; unresolved cases are remanded to their original courts for trial. The deck closes with a thank-you slide.",
+   "keyPoints": [
+    "MDL handles numerous cases sharing common questions of fact by centralizing pretrial activity such as discovery and motion practice.",
+    "Purposes: efficiency, consistency of pretrial rulings and resource management for evidence-heavy, expert-heavy cases.",
+    "Process: a motion to the Judicial Panel on Multidistrict Litigation (JPML), transfer to a designated district court and a single judge, coordinated discovery and pretrial motions, bellwether trials, and remand of unsettled cases.",
+    "Benefits: fewer duplicate trials, lower litigation costs and faster resolution; challenges: individual differences may be missed, MDL rulings strongly influence related cases, and the volume of information is hard to manage."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Mass tort",
+   "definition": "A civil action in which many plaintiffs who suffered similar harm from a common product, event or action sue one or more common defendants. The cases are often managed together, but each plaintiff's damages are assessed individually."
+  },
+  {
+   "term": "Individualized damages",
+   "definition": "The rule that each mass tort plaintiff must show how they were personally affected (their own injuries, treatment and financial losses), in contrast to a class action, where members share a single resolution."
+  },
+  {
+   "term": "Causation",
+   "definition": "The link between the defendant's product or conduct and the plaintiff's injury. In mass torts each plaintiff must show a direct connection between their injuries and the defendant's product or negligence."
+  },
+  {
+   "term": "Failure to warn",
+   "definition": "A shared legal theory in many mass torts: the manufacturer knew or should have known of a risk and did not adequately warn users about it."
+  },
+  {
+   "term": "Consolidated litigation",
+   "definition": "Managing many related cases together to increase efficiency and reduce the burden on the court, while each claim keeps its individual character."
+  },
+  {
+   "term": "Discovery",
+   "definition": "The pretrial exchange of information and evidence. In mass torts it is lengthy and covers medical records, expert testimony, product research and corporate documents."
+  },
+  {
+   "term": "Proof of use (product exposure)",
+   "definition": "Documents showing the plaintiff actually used or was exposed to the product: receipts or purchase and pharmacy records, product labels or packaging, usage records showing frequency and duration, and employment records for workplace exposure."
+  },
+  {
+   "term": "Usage records",
+   "definition": "Records that show how often and for how long the plaintiff used the product or was exposed, such as purchase histories or salon appointment records."
+  },
+  {
+   "term": "Symptom journal",
+   "definition": "A personal record kept by the plaintiff of symptoms, pain levels and quality of life before and after exposure."
+  },
+  {
+   "term": "Witness statement",
+   "definition": "A statement from someone who can verify the plaintiff's condition or product use. It must contain only what the witness personally knows; staff never tell a witness what to say."
+  },
+  {
+   "term": "Lost wages",
+   "definition": "Income lost because of the injury or illness, documented with pay stubs or employer statements."
+  },
+  {
+   "term": "Out-of-pocket expenses",
+   "definition": "Other costs caused by the injury, such as transportation, equipment and home care, documented with receipts."
+  },
+  {
+   "term": "Plaintiff Fact Sheet (PFS)",
+   "definition": "A standardized questionnaire, answered under oath, that each plaintiff in a mass tort completes about their exposure, injuries, medical history, background and damages, with required records attached. It often serves as initial discovery and must be supplemented if answers change."
+  },
+  {
+   "term": "Limited authorization",
+   "definition": "A signed release, limited in time and scope, that lets a records holder (provider, employer, insurer) release a plaintiff's records. Limited authorizations are signed to initiate assembly of the PFS."
+  },
+  {
+   "term": "HIPAA authorization",
+   "definition": "A written authorization meeting 45 CFR 164.508 that permits a covered entity to disclose protected health information. It must be signed and dated, name who may receive the records, and state an expiration; it can be revoked in writing."
+  },
+  {
+   "term": "Psychotherapy notes",
+   "definition": "Notes a mental health professional records about counseling sessions and keeps separate from the rest of the record (45 CFR 164.501). The general health authorization excludes them; a separate mental health authorization is needed."
+  },
+  {
+   "term": "Personal representative",
+   "definition": "A person with legal authority to act for the claimant (for example, a court-appointed representative of an estate). A relative without that authority cannot sign a claimant's authorization, and the representative must attach proof of authority."
+  },
+  {
+   "term": "Loss of consortium",
+   "definition": "A spouse's claim for the loss of companionship and services caused by the plaintiff's injury. The PFS asks whether a spouse has filed one."
+  },
+  {
+   "term": "Bellwether trial",
+   "definition": "A test trial of a selected case, chosen for strength of evidence, plaintiff demographics and relevance to the common issues, used to gauge how the larger group of similar cases might resolve. Results are not binding on other cases."
+  },
+  {
+   "term": "Multidistrict Litigation (MDL)",
+   "definition": "A federal procedure (28 U.S.C. 1407) that transfers related civil cases filed in different districts to one court for coordinated pretrial proceedings. The hair relaxer cases are In re Hair Relaxer, MDL No. 3060, in the Northern District of Illinois."
+  },
+  {
+   "term": "Judicial Panel on Multidistrict Litigation (JPML)",
+   "definition": "The federal panel of judges that decides whether cases share common issues and are suitable for consolidation, and transfers them to a designated district court."
+  },
+  {
+   "term": "Transferee court",
+   "definition": "The district court and single judge to which the JPML sends MDL cases to oversee coordinated discovery and pretrial motions."
+  },
+  {
+   "term": "Remand",
+   "definition": "Sending an MDL case that has not settled back to its original court for trial once pretrial proceedings are complete."
+  },
+  {
+   "term": "Supplementation",
+   "definition": "The plaintiff's duty to update PFS or discovery answers when they learn an answer is incomplete or incorrect in a material way."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Legal Support Help",
+   "text": "Title slide: the Legal Support Help (LSH) logo over a faded overhead photo of a team working around a table with laptops."
+  },
+  {
+   "n": 2,
+   "title": "Mass Tort Training - Day 2",
+   "text": "Title slide: 'Mass Tort, Training Day 2' with the Legal Support Help logo."
+  },
+  {
+   "n": 3,
+   "title": "Course Outline",
+   "text": "Course Outline: Characteristics; Documents that Matter; Plaintiff Fact Sheet; Bellwether Trials; Multi District Litigation."
+  },
+  {
+   "n": 4,
+   "title": "Key Characteristics",
+   "text": "Section divider: 'Key Characteristics'."
+  },
+  {
+   "n": 5,
+   "title": "Key Characteristics: Multiple Plaintiffs",
+   "text": "Multiple Plaintiffs. Mass tort cases typically involve a large group of plaintiffs (individuals) who have suffered similar harm from a common product, event, or action. However, each plaintiff's case is treated individually in terms of the specific damages they sustained."
+  },
+  {
+   "n": 6,
+   "title": "Key Characteristics: Common Defendant(s)",
+   "text": "Common Defendant(s). Each plaintiff retains their individual right to compensation, allowing for unique damages and claims to be presented."
+  },
+  {
+   "n": 7,
+   "title": "Key Characteristics: Shared Legal Issues",
+   "text": "Shared Legal Issues. While each plaintiff's case is unique, mass torts share similar legal issues. These can include liability for defective products, corporate negligence, or failure to warn about known risks."
+  },
+  {
+   "n": 8,
+   "title": "Key Characteristics: Individualized Damages",
+   "text": "Individualized Damages. In contrast to class actions where plaintiffs share a single resolution, mass tort cases require individualized assessments of damages. Each plaintiff must demonstrate how they were personally affected (e.g., different injuries, treatments, financial losses)."
+  },
+  {
+   "n": 9,
+   "title": "Key Characteristics: Focus on Causation and Liability",
+   "text": "Focus on Causation and Liability. A major focus of mass torts is establishing that the defendant's product or action caused the harm. Plaintiffs must show a direct connection between their injuries and the defendant's negligence or product."
+  },
+  {
+   "n": 10,
+   "title": "Key Characteristics: Significant Financial Stakes",
+   "text": "Significant Financial Stakes. Given the number of plaintiffs and the potential scope of damages, mass tort cases often involve substantial financial compensation, both for medical expenses, lost wages, and pain and suffering."
+  },
+  {
+   "n": 11,
+   "title": "Key Characteristics: Coordination Among Plaintiffs' Attorneys",
+   "text": "Coordination Among Plaintiffs' Attorneys. Mass torts require significant coordination among different law firms and attorneys representing plaintiffs across various jurisdictions. Strategies and evidence are often shared to build stronger cases against the defendant."
+  },
+  {
+   "n": 12,
+   "title": "Key Characteristics: Extensive Discovery Process",
+   "text": "Extensive Discovery Process. Mass tort cases involve a lengthy and detailed discovery process, including gathering medical records, expert testimony, product research, and corporate documentation to prove liability and harm."
+  },
+  {
+   "n": 13,
+   "title": "Key Characteristics: Consolidated Litigation",
+   "text": "Consolidated Litigation. Cases are often managed together to increase efficiency and reduce court burden while preserving the individuality of each claim."
+  },
+  {
+   "n": 14,
+   "title": "Key Characteristics: Litigation Can Span Years",
+   "text": "Litigation Can Span Years. Mass tort cases can take several years to resolve due to their complexity, the number of plaintiffs, and the extensive discovery and pre-trial phases involved."
+  },
+  {
+   "n": 15,
+   "title": "Documents that Matter",
+   "text": "Section divider: 'Documents that Matter'."
+  },
+  {
+   "n": 16,
+   "title": "Docs that Matter: Why Documentation Is Essential",
+   "text": "Docs that Matter. When handling mass tort cases, gathering comprehensive documentation is essential to building a strong case and ensuring successful outcomes."
+  },
+  {
+   "n": 17,
+   "title": "Medical Records: History, Diagnosis and Treatment",
+   "text": "Medical Records. Complete Medical History: records showing the plaintiff's health before, during, and after the exposure to the harmful product or event. Diagnosis Reports: documentation of any diagnosis related to the alleged injury or illness. Treatment Records: records of all treatments received, including medications, surgeries, and therapies."
+  },
+  {
+   "n": 18,
+   "title": "Medical Records: Prescriptions, Visits and Specialists",
+   "text": "Medical Records. Prescriptions: history of prescribed drugs and any side effects experienced. Hospital and Doctor Visits: dates, summaries, and details of medical consultations and hospital stays. Specialist Consultations: notes from any specialist physicians consulted regarding the injury or condition."
+  },
+  {
+   "n": 19,
+   "title": "Proof of Product or Exposure: Receipts and Labels",
+   "text": "Proof of Product or Exposure. Receipts or Purchase Records: documentation showing the purchase or use of the product in question (e.g., drug prescription records, product receipts). Product Labels or Packaging: labels, packaging, or containers from the product that caused harm."
+  },
+  {
+   "n": 20,
+   "title": "Proof of Product or Exposure: Usage and Employment Records",
+   "text": "Proof of Product or Exposure. Usage Records: records showing frequency and duration of product use or exposure. Employment Records: if exposure occurred in a work environment, records proving employment during the period of exposure."
+  },
+  {
+   "n": 21,
+   "title": "Personal Injury Documentation",
+   "text": "Personal Injury Documentation. Photographs of Injuries: visual evidence showing physical harm or injury. Symptom Journal: a personal record documenting symptoms, pain levels, and quality of life before and after exposure. Witness Statements: testimonies from people who can verify the plaintiff's condition or product use."
+  },
+  {
+   "n": 22,
+   "title": "Financial Documents",
+   "text": "Financial Documents. Medical Bills: statements from hospitals, clinics, and pharmacies to calculate medical expenses. Lost Wages: pay stubs or employer statements to demonstrate lost income due to injury or illness. Out-of-Pocket Expenses: receipts for any other expenses incurred as a result of the injury (e.g., transportation, equipment, home care)."
+  },
+  {
+   "n": 23,
+   "title": "Legal Documents",
+   "text": "Legal Documents. Plaintiff Fact Sheet (PFS): a detailed document specific to mass tort cases, providing essential information about the plaintiff's exposure and medical history. Prior Claims or Lawsuits: any records of previous claims or lawsuits related to the same or similar injuries. Settlement Agreements: documents from any prior settlements, if applicable."
+  },
+  {
+   "n": 24,
+   "title": "Insurance Information",
+   "text": "Insurance Information. Health Insurance Policy: information about health coverage at the time of injury. Insurance Claims and Denials: documentation of any claims made and denials received for medical treatment. Disability or Workers' Compensation Claims: records if claims were filed due to inability to work or disability caused by exposure."
+  },
+  {
+   "n": 25,
+   "title": "Regulatory or Product Information",
+   "text": "Regulatory or Product Information. FDA Reports or Recalls: any reports or recall notices from regulatory agencies (e.g., FDA) regarding the product in question. Research or Scientific Studies: documentation of studies linking the product or exposure to the specific injury or illness."
+  },
+  {
+   "n": 26,
+   "title": "Conclusion: Funding Mass Tort Cases",
+   "text": "Conclusion. Funding mass tort cases requires strategic financial planning due to the substantial costs and extended timelines involved. Whether through law firm financing, litigation funding companies, co-counsel arrangements, or plaintiff funding, securing adequate resources is crucial to ensuring the case is handled effectively and that plaintiffs receive the justice they deserve."
+  },
+  {
+   "n": 27,
+   "title": "Limited Authorization",
+   "text": "Section divider: 'Limited Authorization'."
+  },
+  {
+   "n": 28,
+   "title": "Limited Authorization: Purpose",
+   "text": "Limited Authorization. These documents are signed to initiate the assembly of the PFS."
+  },
+  {
+   "n": 29,
+   "title": "Sample Forms: Disability Claims and Employment Records Authorizations",
+   "text": "Two sample forms (personal details redacted). Left: 'Limited Authorization for Release of Disability Claims Records', addressed to a named records holder, authorizing copies of any and all records of any disability claim(s) filed within the last ten (10) years (statements, applications, disclosures, correspondence, notes, settlements, agreements, contracts or other documents) concerning the named claimant, identified by date of birth and Social Security number, to be released to the defendants' representatives, who agree to pay reasonable copying charges; it ends with blanks for the name, capacity (attorney, records requestor, agent, etc.) and address of the representative. Right: 'Limited Authorization to Disclose Employment Records and Information (HIPAA compliant authorization form pursuant to 45 CFR 164.508)', addressed to the employer, with blanks for employee name, AKA, date of birth, Social Security number and address. It authorizes the limited disclosure of employment records, including medical information protected by HIPAA, for review and evaluation in connection with a legal claim, only for the seven (7) years before the date the authorization is signed: applications, resumes, positions held, job descriptions, wage and income or compensation records, wage increases and decreases, evaluations and performance summaries, W-2s, employee health files, and correspondence. It is continuing in nature, can be revoked in writing (not affecting actions already taken), and a facsimile or photocopy is valid. A 'SIGN HERE' flag points to the signature, date and printed-name lines for the employee or personal representative, with a line describing a representative's authority (attach documents showing authority)."
+  },
+  {
+   "n": 30,
+   "title": "Sample Forms: Health Information and Mental Health Records Authorizations",
+   "text": "Two more sample forms (names redacted). Left: 'Limited Authorization to Disclose Health Information pursuant to HIPAA (excluding psychiatric, psychological and mental health treatment notes/records)', addressed to the provider with patient name, DOB and SSN. The patient authorizes release to a list of defense law firms and their agents of records from the twelve (12) years before the date the authorization is signed: all medical records (inpatient, outpatient and emergency room treatment, clinical charts, reports, correspondence, test results, questionnaires, office and handwritten notes, records received from other physicians, including AIDS and HIV information); all autopsy, laboratory, histology, cytology, pathology, radiology and imaging records, films and reports; all pharmacy/prescription records including NDC numbers; and all billing records, itemized bills and insurance records. It does not authorize release of psychotherapy notes as defined at 45 CFR 164.501. The provider is not authorized to discuss the patient with defense attorneys (no ex parte communication) without a further authorization. The patient may revoke it in writing at any time (not affecting information already released); unless revoked it expires in one year; signing is voluntary and treatment cannot be conditioned on it; a notarized signature is not required and a copy may be used as an original. 'SIGN HERE' flags point to the print name (plaintiff/representative), signature and date lines. Right: 'Limited Authorization to Disclose Psychiatric, Psychological and/or Mental Health Treatment Notes/Records', with the same terms but covering the ten (10) years before signing and including psychotherapy notes as defined by HIPAA; the sample is signed and dated 8-6-2017."
+  },
+  {
+   "n": 31,
+   "title": "Plaintiff Fact Sheet",
+   "text": "Section divider: 'Plaintiff Fact Sheet'."
+  },
+  {
+   "n": 32,
+   "title": "PFS: Definition",
+   "text": "PFS. A Plaintiff Fact Sheet (PFS) is a document used in mass tort litigation to gather essential information from plaintiffs regarding their claims."
+  },
+  {
+   "n": 33,
+   "title": "PFS: Content Varies",
+   "text": "PFS. The specific content of a Plaintiff Fact Sheet can vary depending on the nature of the mass tort, the jurisdiction, and the specific requirements of the law firm or legal entity handling the case. Always consult with legal counsel or relevant authorities to ensure compliance with legal standards and practices."
+  },
+  {
+   "n": 34,
+   "title": "Conclusion: Why Documentation Matters",
+   "text": "Conclusion. Collecting these documents helps establish proof of injury, causation, and liability, providing the necessary foundation for mass tort cases. Proper documentation supports the plaintiff's claim, strengthens legal arguments, and assists in maximizing potential settlements or verdicts."
+  },
+  {
+   "n": 35,
+   "title": "Sample PFS: Pages 1-2 (Instructions and Core Case Information)",
+   "text": "Sample Plaintiff's Fact Sheet, pages 1-2: United States District Court, District of New Jersey, In re: Benicar (Olmesartan) Products Liability Litigation, MDL No. 2606, with blanks for the plaintiff and MDL case number. Instructions: the Fact Sheet must be completed by each plaintiff who has filed a lawsuit related to use of Benicar, Benicar HCT, Azor or Tribenzor; answer every question to the best of your knowledge; you are under oath and must provide information that is true and correct; if you cannot recall all details, provide as much information as you can; you must supplement your responses if you learn they are incomplete or incorrect in any material respect; attach additional sheets, clearly labeled, if the space is not enough. Definitions of 'health care provider', 'document' and 'Olmesartan Product'. Information provided will only be used for purposes related to this litigation; the Fact Sheet is completed pursuant to the Federal Rules of Civil Procedure governing discovery (or the state's rules for a state court case). Section I, Core Case Information: A. caption, court and docket number, plaintiff's attorney; B. name, address, Social Security number and date of birth of the individual on whose behalf the action was filed (and any representative or spouse plaintiff); C. product usage (Benicar, Benicar HCT, Azor, Tribenzor) with dosage, dates of use, reason for prescription, prescribing physician(s) and pharmacy(ies), in bold: 'You must attach copies of prescription and/or pharmacy records demonstrating product use'; D. 'Do you allege sprue-like enteropathy?' Yes/No."
+  },
+  {
+   "n": 36,
+   "title": "Sample PFS: Pages 3-4 (Injury, Representative Capacity, Personal Information)",
+   "text": "Sample PFS, pages 3-4. If 'yes', attach contemporaneous medical records showing the diagnosis of sprue-like enteropathy; if 'no', attach contemporaneous medical records showing the diagnosis of the injury claimed; in bold: 'You must attach medical records demonstrating alleged injury'. Specify date of diagnosis, diagnosing physician(s), whether hospitalized, dates of and reasons for hospitalization. E. If completing the questionnaire in a representative capacity (e.g., for the estate of a deceased person): name, address, capacity, court appointment (state, court and case number), relationship to the represented person, and date and place of death; the remaining questions are then answered for the person who used the product, as of the time immediately before death if deceased. Section II, Personal Information: A. Background Information: name; maiden or other names; Social Security number; Medicare Health Insurance Claim Number (if applicable); current address and date you began living there; every address in the last ten (10) years with dates (most recent first); date and place of birth; sex; driver's license. B. Family Information: 1. Have you ever been married? If yes, each spouse's name, date of marriage, date and nature of termination (death, divorce, etc.) and present address."
+  },
+  {
+   "n": 37,
+   "title": "Sample PFS: Pages 3-4 (Repeated)",
+   "text": "Sample PFS, pages 3-4, shown again (same as the previous slide): the instruction to attach contemporaneous medical records demonstrating the alleged injury, with date of diagnosis, diagnosing physician(s) and hospitalization details; Section E for a representative completing the questionnaire on behalf of another person or an estate; and Section II, Personal Information: name, other names, Social Security number, Medicare number, current address, all addresses in the last ten (10) years, date and place of birth, sex, driver's license, and marriage history."
+  },
+  {
+   "n": 38,
+   "title": "Sample PFS: Pages 5-6 (Family, Education, Employment, Military)",
+   "text": "Sample PFS, pages 5-6. Spouse table (name, date of marriage, date marriage ended, nature of termination, present address); 2. Has your spouse filed a loss of consortium or other claim in this lawsuit?; 3. children's names, addresses and dates of birth. C. Educational History: each high school, vocational school, college, university or other post-secondary institution attended, its address, dates of attendance and diplomas or degrees. D. Employment History (answer whether or not you are making a lost wage claim): 1. Are you currently employed? Current employer, address, telephone and position; have you ever left this job for a medical reason? 2. Each employer over the past ten (10) years, most recent first, with address, type of business and position, dates of employment and pay rate (pay rate only if making a lost wage claim; include self-employment). 3. Have you been out of work for more than thirty (30) days for reasons related to your health in the past ten (10) years? If yes, dates, employer and health condition. E. Military Service: branch and dates of service; were you discharged for any reason relating to your health? If yes, the condition."
+  },
+  {
+   "n": 39,
+   "title": "Sample PFS: Pages 7-8 (Claims, Lawsuits, Convictions, Computer Use, Bankruptcy)",
+   "text": "Sample PFS, pages 7-8. 2. Have you ever been rejected from military service for a health reason? F. Worker's Compensation and Disability Claims: have you ever filed for worker's compensation, Social Security and/or state or federal disability benefits related to any gastrointestinal issues or your ingestion of any Olmesartan products? If yes, for each application: year filed, where filed, claim/docket number, agency or company, nature of claimed injury, period of disability, amount awarded, whether denied. G. Life Insurance: within the last ten (10) years, have you been denied life insurance based on health reasons? H. Other Lawsuits: have you ever filed a lawsuit or made a legal claim of any type, other than the present suit? If yes: nature of the case, state and county, caption, docket number, attorney, current status. I. Convictions: have you ever been convicted of, or pled guilty (or no contest) to, a felony and/or a crime involving fraud or dishonesty? J. Computer Use: access to a computer in the past five (5) years; did you visit any website about the products, ARBs, hypertension, intestinal disease, sprue-like enteropathy and/or colitis; did you communicate in the past ten (10) years via email, chat rooms, or public posts (including social networks such as Twitter, Facebook, MySpace, LinkedIn or blogs) about your health or the products? If yes, where, when and the substance. K. Bankruptcy: have you or your spouse ever filed for bankruptcy? If yes, when, which court, docket number and orders of discharge."
+  },
+  {
+   "n": 40,
+   "title": "Sample PFS: Pages 9-10 (Claim Information: Hypertension and Olmesartan Use)",
+   "text": "Sample PFS, pages 9-10. Section III, Claim Information. A. Hypertension, Relevant History: a. when were you first diagnosed with hypertension? b. before taking the products, how did you manage or treat hypertension? d. all healthcare providers who treated you for hypertension (name and address). B. Olmesartan: 1. all medical conditions for which you took the products, dates, and all prescribers; 2. are you currently taking the products?; 3. name and address of the pharmacy(ies), other store(s), mail order entity or location(s) from which you obtained the products; 4. have you ever received samples (who gave them, when, how many)?; 5. were you ever given written instructions (prescriptions, packaging, package inserts, literature, medication guides or dosing instructions)? If you have the documents, produce them or make them available for inspection; 6. were you given any oral instructions about your use of the products?"
+  },
+  {
+   "n": 41,
+   "title": "Sample PFS: Pages 11-12 (Packaging, Advertising, Defendant Contact, Injury and Treatment)",
+   "text": "Sample PFS, pages 11-12. If yes, identify each person who gave oral instructions and what they said. 7. Do you or your attorney have the packaging from the products you allege you used? If yes, who has custody of it? 8. Have you seen any advertisements (magazines or television commercials) for the products? If yes, identify them and approximately when. 9. Other than through your attorneys, have you had any communication with any of the Defendants or their representatives? If yes, date, method, name of representative and substance. C. For each injury claimed: 1. describe the nature of your injury, illness or disability; when did it occur; have you been hospitalized as a result (dates of admission and discharge, hospital names and addresses)? 2. Procedures and/or Treatments: a. primary treating physician(s), medications prescribed, any treatment other than medication; b. treatments or procedures in the last 10 years (endoscopy, colonoscopy, gastrointestinal surgery, colectomy, total parenteral nutrition, gluten-free diet, PICC line) with yes/no/don't know and dates; c. the health care provider(s) and addresses for each 'yes'."
+  },
+  {
+   "n": 42,
+   "title": "PFS: Typical Scope",
+   "text": "PFS. PFS typically span several pages and encompass a comprehensive overview of medical backgrounds, a list of healthcare providers, family medical history, and other relevant information."
+  },
+  {
+   "n": 43,
+   "title": "PFS Purpose: Streamlines Information Gathering",
+   "text": "Purpose. Streamlines Information Gathering: the PFS collects essential data from plaintiffs in a structured manner, making it easier for attorneys to organize and review claims efficiently."
+  },
+  {
+   "n": 44,
+   "title": "PFS Purpose: Facilitates Case Evaluation",
+   "text": "Purpose. Facilitates Case Evaluation: by providing a comprehensive overview of each plaintiff's situation, the PFS allows legal teams to assess the strengths and weaknesses of individual cases, which is vital for effective case management and strategy development."
+  },
+  {
+   "n": 45,
+   "title": "PFS Purpose: Enhances Discovery Process",
+   "text": "Purpose. Enhances Discovery Process: the PFS can help expedite the discovery phase by identifying relevant medical history, exposure details, and other pertinent information, which can streamline the process of gathering evidence."
+  },
+  {
+   "n": 46,
+   "title": "PFS Purpose: Promotes Transparency and Communication",
+   "text": "Purpose. Promotes Transparency and Communication: having a standardized document encourages clear communication between plaintiffs and their legal representation, ensuring that all parties are aware of the necessary information required for the case."
+  },
+  {
+   "n": 47,
+   "title": "PFS Purpose: Identifies Patterns and Trends",
+   "text": "Purpose. Identifies Patterns and Trends: aggregating data from multiple PFSs can help attorneys identify commonalities among plaintiffs, which can be crucial for building a stronger case against defendants and for negotiations."
+  },
+  {
+   "n": 48,
+   "title": "PFS Purpose: Supports Settlement Negotiations",
+   "text": "Purpose. Supports Settlement Negotiations: a well-prepared PFS can provide valuable insights during settlement discussions, helping to quantify damages and justify the compensation sought on behalf of plaintiffs."
+  },
+  {
+   "n": 49,
+   "title": "PFS Purpose: Legal Compliance",
+   "text": "Purpose. Legal Compliance: many courts require the submission of a PFS as part of the litigation process, ensuring that all plaintiffs provide necessary information in a timely manner."
+  },
+  {
+   "n": 50,
+   "title": "PFS Purpose: Facilitates Communication with Experts",
+   "text": "Purpose. Facilitates Communication with Experts: the information gathered can be used to inform expert witnesses about the specifics of each case, aiding in the preparation of expert testimonies and reports."
+  },
+  {
+   "n": 51,
+   "title": "PFS Purpose: Improves Client Management",
+   "text": "Purpose. Improves Client Management: a PFS helps lawyers manage client relationships more effectively by keeping track of individual circumstances and needs, leading to better representation and client satisfaction."
+  },
+  {
+   "n": 52,
+   "title": "Bellwether Trials",
+   "text": "Section divider: 'Bellwether Trials'."
+  },
+  {
+   "n": 53,
+   "title": "Bellwether Trials: Definition",
+   "text": "Bellwether Trials. Bellwether trials are a strategic legal mechanism used in mass tort or class action litigation to gauge how a larger group of similar cases might be resolved."
+  },
+  {
+   "n": 54,
+   "title": "Bellwether Trials: How Cases Are Chosen",
+   "text": "Bellwether Trials. Bellwether cases are typically chosen based on various factors, including: the strength of evidence and legal claims; representation of a range of plaintiff demographics; relevance to the overarching issues of the mass tort or class action."
+  },
+  {
+   "n": 55,
+   "title": "Bellwether Trials: Trial Process",
+   "text": "Bellwether Trials. Trial Process: these trials follow the same procedures as standard court cases, involving jury selection, presentation of evidence, and closing arguments. The outcome, whether a verdict for the plaintiffs or the defense, can influence the trajectory of related claims."
+  },
+  {
+   "n": 56,
+   "title": "Bellwether Trials: Impact on Litigation",
+   "text": "Bellwether Trials. Impact on Litigation: Encourages Settlements: a favorable outcome for plaintiffs may encourage defendants to settle similar cases to avoid further litigation, while a defense victory might prompt plaintiffs to reconsider their strategies. Efficiency in Resolution: bellwether trials can streamline the litigation process by providing early resolutions, potentially reducing the backlog of cases."
+  },
+  {
+   "n": 57,
+   "title": "Bellwether Trials: Challenges",
+   "text": "Bellwether Trials. Challenges: there is no guarantee that the results of a bellwether trial will accurately predict outcomes in other cases, as each lawsuit may involve unique circumstances. Variability in jury decisions can lead to inconsistent results, complicating settlement negotiations."
+  },
+  {
+   "n": 58,
+   "title": "Bellwether Purpose: Guide Settlement Discussions",
+   "text": "Purpose. Guide Settlement Discussions: the outcomes of bellwether trials can help parties understand the potential value of cases and inform settlement negotiations for the broader group of plaintiffs."
+  },
+  {
+   "n": 59,
+   "title": "Bellwether Purpose: Test Legal Theories",
+   "text": "Purpose. Test Legal Theories: these trials allow both plaintiffs and defendants to test their legal arguments and strategies in front of a jury, which can influence the direction of the remaining cases."
+  },
+  {
+   "n": 60,
+   "title": "Bellwether Purpose: Establish Precedent",
+   "text": "Purpose. Establish Precedent: while not binding, the results of bellwether trials can set a tone for future settlements or court rulings in related cases."
+  },
+  {
+   "n": 61,
+   "title": "Conclusion: Bellwether Trials",
+   "text": "Conclusion. Bellwether trials play a vital role in mass tort litigation by providing a practical framework for understanding how larger groups of cases may unfold in court. They serve as critical tools for both plaintiffs and defendants, influencing legal strategies, settlement discussions, and the overall direction of mass tort proceedings."
+  },
+  {
+   "n": 62,
+   "title": "Multi District Litigation",
+   "text": "Section divider: 'Multi District Litigation'."
+  },
+  {
+   "n": 63,
+   "title": "MDL: Definition",
+   "text": "MDL. Multi-District Litigation (MDL) is a legal procedure in the United States that consolidates multiple related civil cases filed in different federal districts into one jurisdiction for pretrial proceedings."
+  },
+  {
+   "n": 64,
+   "title": "MDL: Why It Exists",
+   "text": "MDL. MDL is a process established to efficiently handle complex litigation involving numerous cases that share common questions of fact. It allows for the centralization of cases for pretrial activities, such as discovery and motion practice, to reduce duplication and streamline the judicial process."
+  },
+  {
+   "n": 65,
+   "title": "MDL Purpose: Efficiency",
+   "text": "Purpose. Efficiency: MDL aims to simplify and expedite the handling of cases that would otherwise be litigated separately, saving time and resources for both the courts and the parties involved."
+  },
+  {
+   "n": 66,
+   "title": "MDL Purpose: Consistency",
+   "text": "Purpose. Consistency: centralizing cases helps ensure consistent rulings on pretrial issues, which can lead to fairer outcomes across similar cases."
+  },
+  {
+   "n": 67,
+   "title": "MDL Purpose: Resource Management",
+   "text": "Purpose. Resource Management: it allows courts to allocate resources more effectively, especially in cases that involve significant evidence, expert testimony, and legal research."
+  },
+  {
+   "n": 68,
+   "title": "MDL Process: Filing for MDL",
+   "text": "Process. Filing for MDL: cases are typically transferred to an MDL by the Judicial Panel on Multidistrict Litigation (JPML) upon a motion filed by one of the parties. The JPML assesses whether the cases share common issues and are suitable for consolidation."
+  },
+  {
+   "n": 69,
+   "title": "MDL Process: Transfer of Cases",
+   "text": "Process. Transfer of Cases: once approved, the JPML transfers the cases to a designated district court, where a single judge oversees pretrial proceedings."
+  },
+  {
+   "n": 70,
+   "title": "MDL Process: Discovery and Pretrial Proceedings",
+   "text": "Process. Discovery and Pretrial Proceedings: the consolidated cases undergo coordinated discovery, including depositions and document requests. This phase also includes motions related to case management and other pretrial issues."
+  },
+  {
+   "n": 71,
+   "title": "MDL Process: Bellwether Trials",
+   "text": "Process. Bellwether Trials: after the pretrial proceedings, some MDL cases may go to trial as bellwether cases, which serve as test cases to gauge potential outcomes for the remaining cases."
+  },
+  {
+   "n": 72,
+   "title": "MDL Process: Remand",
+   "text": "Process. Remand: after the conclusion of pretrial activities, cases that have not settled are remanded back to their original jurisdictions for trial."
+  },
+  {
+   "n": 73,
+   "title": "MDL Process: Benefits of MDL",
+   "text": "Process. Benefits of MDL: reduces the burden on courts by preventing duplicate trials; decreases litigation costs for both plaintiffs and defendants; promotes faster resolutions to complex cases."
+  },
+  {
+   "n": 74,
+   "title": "MDL Process: Challenges",
+   "text": "Process. Challenges: individual case differences may not be fully addressed, potentially leading to inequities among plaintiffs; decisions made in MDL can significantly influence related cases, leading to concerns about fairness; the complexity of managing large volumes of information and coordinating multiple cases can be challenging for judges and legal teams."
+  },
+  {
+   "n": 75,
+   "title": "Conclusion: Multi-District Litigation",
+   "text": "Conclusion. Multi-District Litigation is an essential tool in the U.S. legal system for managing complex cases involving multiple plaintiffs and defendants. By centralizing similar cases, MDL aims to enhance efficiency, consistency, and resource management while navigating the intricacies of complex litigation. It serves as a vital mechanism for resolving mass torts and class actions in a streamlined manner."
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Prescott File",
+  "role": "Mass tort legal assistant (VA) at Calder Whitmore Mass Tort Group",
+  "caseFile": {
+   "client": "Tanya Renee Prescott, 47, school transportation dispatcher in Beaumont, Texas",
+   "matter": "Hair relaxer products liability claim (endometrial/uterine cancer), In re Hair Relaxer, MDL No. 3060 (N.D. Ill.): limited authorizations, product-use proof and Plaintiff Fact Sheet preparation",
+   "summary": "Tanya Renee Prescott, 47 (DOB 03/14/1979), lives at 2218 Magnolia Bend Drive, Beaumont, TX 77706, with her daughter Kiara, 20. She chemically straightened her hair from the summer of 1991, when she was 12, until March 2022: at-home 'Velvet Crown No-Lye Relaxer' kits about every eight weeks, bought mostly at Coastal Drug, plus salon relaxer touch-ups at Crown & Glory Salon in Port Arthur with stylist Bernadette Lyle from 2009 to 2022 (all product, store and provider names are fictional). In August 2023 she had abnormal bleeding; an endometrial biopsy on 09/12/2023 by Dr. Amara Nwosu of Gulf Coast Women's Health showed endometrial adenocarcinoma. Gynecologic oncologist Dr. Paul Hendricks (Southeast Texas Cancer Center) performed a total hysterectomy with bilateral salpingo-oophorectomy on 10/24/2023 at Golden Triangle Regional Hospital, followed by vaginal brachytherapy through January 2024. She works as a transportation dispatcher for Neches Valley ISD, missed ten weeks of work, and filed a short-term disability claim with Meridian Mutual. She called the firm after a TV ad in February 2026, signed with Calder Whitmore on 03/02/2026, and her case was filed on 11/09/2026 and is now part of the hair relaxer MDL (MDL No. 3060, N.D. Ill.). Today, Tuesday, December 8, 2026, her file is in Plaintiff Fact Sheet preparation: the limited authorizations, product-use proof and the PFS draft are all open. Deadlines in this lab come from its exhibits, not from the real MDL's orders."
+  },
+  "activities": [
+   {
+    "id": "d2a1",
+    "title": "Opening the Prescott File: The Documents That Matter",
+    "minutes": 10,
+    "slideRefs": [
+     5,
+     8,
+     9,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     34
+    ],
+    "brief": "It is 8:30 a.m. on Tuesday, December 8. Marcus Bell has handed you Tanya Prescott's file for Plaintiff Fact Sheet preparation. Read the CMS record and his email, sort what is in the file into the training's document categories, find the gaps, and call Tanya back about the relaxer box. You collect and organize; you do not judge whether her case is strong.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - CMS claimant record and Documents tab",
+      "content": "CALDER WHITMORE MASS TORT GROUP - CMS CLAIMANT RECORD\nClaimant ID: HR-2026-0417\nName: PRESCOTT, Tanya Renee        DOB: 03/14/1979\nPhone: (409) 555-0182               Email: tanya.prescott@example.com\nAddress: 2218 Magnolia Bend Dr., Beaumont, TX 77706\nLitigation: HAIR RELAXER - MDL No. 3060 (N.D. Ill.)\nStage: Filed - PFS Preparation      Retainer: 03/02/2026      Case filed: 11/09/2026\nInjury alleged: Endometrial (uterine) cancer, diagnosed 09/12/2023\nProduct use (intake 02/24/2026): at-home Velvet Crown No-Lye Relaxer kits about every 8 weeks from summer 1991 to 03/2022; salon touch-ups at Crown & Glory Salon, Port Arthur, 2009-2022\n\nDOCUMENTS TAB\n 1. Retainer agreement - signed 03/02/2026\n 2. Intake questionnaire - 02/24/2026\n 3. Pathology report, endometrial biopsy - Gulf Coast Women's Health - 09/12/2023\n 4. Operative report, total hysterectomy/BSO - Golden Triangle Regional Hospital - 10/24/2023\n 5. Photo of an empty Velvet Crown No-Lye Relaxer box (box kept by claimant) - uploaded 03/05/2026\n 6. Pay stubs, Neches Valley ISD, 07/2023-02/2024\n 7. Itemized hospital bill - Golden Triangle Regional Hospital - $48,912.40\n 8. Health insurance card, Lone Star Benefit Health Plan - FRONT ONLY\n 9. Symptom journal (handwritten, 14 pages, 2023-2024)\n10. Facebook screenshot (claimant's own post, 04/2023): 'Ladies, throw out your relaxers!'\n\nMEDICAL TIMELINE (from intake; records status in brackets)\n 06/2021  Annual well-woman exam, Gulf Coast Women's Health, normal [requested]\n 08/2023  Visit for abnormal bleeding, Gulf Coast Women's Health [requested]\n 09/12/2023  Endometrial biopsy - diagnosis [in file]\n 10/24/2023  Total hysterectomy/BSO, Golden Triangle Regional [in file]\n 11/2023-01/2024  Vaginal brachytherapy, Southeast Texas Cancer Center [NOT requested]\n\nNOT YET IN FILE: pharmacy and purchase records; salon records; Southeast Texas Cancer Center oncology records; prescription history; short-term disability claim file (Meridian Mutual); back of insurance card and any claim denials; signed limited authorizations."
+     },
+     {
+      "label": "Exhibit 2 - Email from Marcus Bell",
+      "content": "From: Marcus Bell\nTo: Legal Assistant\nDate: Tue 12/08/2026 8:05 a.m.\nSubject: HAIR RELAXER | PRESCOTT, TANYA | PFS prep handoff\n\nTanya's file is yours for PFS prep. Atty. Calder wants a document gap list by noon, emailed to her with the firm subject line. Group what we have into the training's categories (medical, proof of product use or exposure, personal injury documentation, financial, legal, insurance, regulatory) and list what is missing.\n\nTwo things:\n1. The PFS needs proof that she used the products, not just her word. Our product-use proof right now is thin.\n2. Tanya called Friday asking whether she can throw away the old relaxer box because 'it's just clutter now that you have a picture.' Please call her back this morning.\n\nLog everything in the CMS. Thanks - Marcus"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Which of these items are proof of product use or exposure, as the training defines that category? Select ALL that apply.",
+      "options": [
+       "The photo of the empty Velvet Crown No-Lye Relaxer box (and the box itself)",
+       "Coastal Drug purchase records for relaxer kits, once received",
+       "Crown & Glory Salon appointment records showing relaxer services, once received",
+       "The itemized hospital bill for $48,912.40",
+       "Tanya's handwritten symptom journal",
+       "The operative report for the hysterectomy"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Proof of product use or exposure means receipts or purchase records, product labels or packaging, and usage records showing frequency and duration. The hospital bill is a financial document, the symptom journal is personal injury documentation and the operative report is a medical record.",
+      "slideRef": 19
+     },
+     {
+      "type": "mc",
+      "prompt": "Under which document category from the training do the Neches Valley ISD pay stubs and the itemized hospital bill belong?",
+      "options": [
+       "Medical records",
+       "Financial documents: lost wages and medical bills",
+       "Insurance information",
+       "Regulatory or product information"
+      ],
+      "answer": 1,
+      "explanation": "Financial documents include medical bills (statements from hospitals, clinics and pharmacies) and lost wages (pay stubs or employer statements). Because mass tort damages are individualized, Tanya must show her own losses.",
+      "slideRef": 22
+     },
+     {
+      "type": "mc",
+      "who": "Tanya Prescott (claimant)",
+      "line": "That old relaxer box is just clutter. You already have a picture of it, so can I throw it out?",
+      "prompt": "What is the best reply?",
+      "options": [
+       "\"Sure, the photo is all we need.\"",
+       "\"Please keep the box exactly as it is, somewhere safe, and don't throw out anything else from the products. I'll note it in your file, and our team will tell you if and how to send it to us.\"",
+       "\"Yes, throw it out. The other side can't ask about packaging.\"",
+       "\"Mail it straight to the manufacturer so they can test it.\""
+      ],
+      "answer": 1,
+      "explanation": "Product labels and packaging are proof of exposure, and the PFS asks whether the plaintiff or her attorney has the packaging and who has custody of it. The VA asks the claimant to preserve it and logs the conversation; how it is handled from there is the firm's decision.",
+      "slideRef": 19
+     },
+     {
+      "type": "number",
+      "prompt": "Using Exhibit 1, how old was Tanya (in whole years) when she first used a chemical relaxer in the summer of 1991? This goes in the usage history that supports the PFS.",
+      "answer": 12,
+      "tol": 0,
+      "unit": "",
+      "explanation": "Tanya was born on 03/14/1979, so by the summer of 1991 she had turned 12. Usage records show the frequency and duration of product use; here that is about every eight weeks from age 12 until March 2022.",
+      "slideRef": 20
+     },
+     {
+      "type": "multi",
+      "prompt": "Marcus asked for a gap list. Based on the training's list of documents that matter, which items should be on it because they are missing from Tanya's file? Select ALL that apply.",
+      "options": [
+       "Oncology and radiation records from Southeast Texas Cancer Center (treatment records and specialist notes)",
+       "The Meridian Mutual short-term disability claim file",
+       "Her pharmacy prescription history",
+       "A second copy of the retainer agreement",
+       "Her high school transcript",
+       "A current photo of Tanya's hairstyle"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Medical records include treatment records, prescriptions and specialist consultations; insurance information includes disability claims filed because of the injury. A duplicate retainer, a transcript and a current hairstyle photo are not on the training's list of documents that prove injury, causation or damages.",
+      "slideRef": 18
+     },
+     {
+      "type": "order",
+      "prompt": "Put Tanya's medical history records in the order the PFS injury section and the medical chronology should present them (the training wants her health before, during and after exposure).",
+      "items": [
+       "06/2021 annual well-woman exam (normal), before the diagnosis",
+       "08/2023 visit for abnormal bleeding",
+       "09/12/2023 endometrial biopsy and diagnosis of endometrial adenocarcinoma",
+       "10/24/2023 total hysterectomy with bilateral salpingo-oophorectomy",
+       "11/2023-01/2024 vaginal brachytherapy at Southeast Texas Cancer Center"
+      ],
+      "explanation": "A complete medical history shows the plaintiff's health before, during and after the exposure. A chronological order also makes it easy to check the diagnosis date and treatment records against the PFS.",
+      "slideRef": 17
+     },
+     {
+      "type": "fields",
+      "prompt": "Type the subject line of your email to Atty. Calder with the document gap list, using the firm's email subject format.",
+      "fields": [
+       {
+        "label": "Email subject",
+        "re": "^hair relaxer \\| prescott, tanya \\| .*(gap|missing).*$",
+        "answer": "HAIR RELAXER | PRESCOTT, TANYA | Document Gap List"
+       }
+      ],
+      "explanation": "The firm subject format is LITIGATION | LAST, FIRST | TOPIC. A consistent subject line lets anyone on the team find every email about the claimant in one search.",
+      "slideRef": 16
+     }
+    ]
+   },
+   {
+    "id": "d2a2",
+    "title": "Limited Authorizations: Getting Them Signed Right",
+    "minutes": 10,
+    "slideRefs": [
+     24,
+     27,
+     28,
+     29,
+     30
+    ],
+    "brief": "Tanya's four limited authorizations came back in the morning mail. Nothing can be requested for the PFS until they are valid. Audit each form against the firm rules and the CMS record, answer Tanya's questions on the phone without giving legal advice, and set up the corrections.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Limited authorizations audit sheet",
+      "content": "LIMITED AUTHORIZATIONS - AUDIT SHEET\nClaimant: PRESCOTT, Tanya Renee   ID HR-2026-0417   DOB (CMS): 03/14/1979\nReceived by mail 12/08/2026 (postmarked 12/04/2026)\n\nForm A - Limited Authorization to Disclose Health Information (excluding psychotherapy notes)\n  To: Gulf Coast Women's Health | Patient: Tanya R. Prescott | DOB 03/14/1979\n  Signature: present | Date: BLANK | Print name: Tanya Prescott\n\nForm B - Limited Authorization to Disclose Psychiatric, Psychological and/or Mental Health Records\n  Signature: Tanya Prescott | Date: 12/03/2026 | DOB 03/14/1979\n\nForm C - Limited Authorization to Disclose Employment Records (Neches Valley ISD)\n  Signature: 'Keisha Prescott-Dunn (sister) for Tanya' | Date: 12/03/2026\n  Description of personal representative's authority: BLANK | No documents attached\n\nForm D - Limited Authorization for Release of Disability Claims Records (Meridian Mutual)\n  Signature: Tanya Prescott | Date: 12/03/2026 | DOB entered: 03/14/1997\n\nFIRM RULES (Marcus Bell)\n- Every authorization is signed AND dated by the claimant, or by a legal personal representative with proof of authority attached.\n- Identifiers (name, DOB, last four of SSN) must match the CMS record.\n- Corrected forms are due back within 3 days (by 12/11/2026); log a Tasks tab follow-up for each open form.\n- Save each form as LAST, FIRST - DOCUMENT TYPE - MM.DD.YYYY using the date the signed form is received."
+     },
+     {
+      "label": "Exhibit 4 - Phone call with Tanya Prescott",
+      "content": "PHONE CALL - Tuesday 12/08/2026, 9:40 a.m. (Tanya Prescott returning your voicemail; identity verified with DOB and address)\n\nTanya: Hi, I got your message about the forms. Before you ask - my sister Keisha signed the job one for me because I was at work and she was at my house. That's fine, right? She's family.\nYou: Thanks for telling me. Let me look at that.\nTanya: Okay. And honestly, why are the defense lawyers' names on these papers? Aren't they the other side? I don't want them calling my doctors.\nTanya: One more thing. After my mom passed in 2015 I saw a grief counselor for a few months. Does that mental health form mean they get my counseling notes from back then?\nTanya: I can sign whatever you need tonight. I'm on my phone a lot, so e-sign works best for me."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Which returned forms cannot be sent out as they are? Select ALL that apply.",
+      "options": [
+       "Form A: the health information authorization is signed but not dated",
+       "Form B: the mental health authorization",
+       "Form C: the employment authorization was signed by Tanya's sister with no proof of authority",
+       "Form D: the disability claims authorization shows DOB 03/14/1997 instead of 03/14/1979",
+       "None of them; the firm can fix small problems itself",
+       "Form B, because mental health records may never be requested"
+      ],
+      "answer": [
+       0,
+       2,
+       3
+      ],
+      "explanation": "The sample forms require the signature and date of the patient or a personal representative, and a representative must describe and attach proof of authority. Identifiers must match the CMS record. Form B is signed, dated and correct. Staff never fill in a date or change a signed form themselves.",
+      "slideRef": 29
+     },
+     {
+      "type": "mc",
+      "who": "Tanya Prescott (claimant)",
+      "line": "My sister Keisha signed the job one for me because I was at work. That's fine, right? She's family.",
+      "prompt": "What is the best reply?",
+      "options": [
+       "\"I appreciate Keisha helping. Because you can sign for yourself, the form has to have your own signature and date. I'll send you a fresh copy to e-sign tonight.\"",
+       "\"That's fine. Family members can sign for each other.\"",
+       "\"Just have Keisha sign the other forms too, to save time.\"",
+       "\"Don't worry, I'll sign your name on it for you.\""
+      ],
+      "answer": 0,
+      "explanation": "Only the claimant, or a personal representative with legal authority and documents showing that authority, may sign. A sister helping out is not a personal representative. The VA never signs for a claimant.",
+      "slideRef": 29
+     },
+     {
+      "type": "mc",
+      "who": "Tanya Prescott (claimant)",
+      "line": "Why are the defense lawyers' names on these papers? Aren't they the other side? I don't want them calling my doctors.",
+      "prompt": "Which reply is accurate and stays within your role?",
+      "options": [
+       "\"Don't worry, the defense will never see any of your records.\"",
+       "\"If you don't sign, your case will be thrown out, so just sign.\"",
+       "\"These limited authorizations are signed so your records can be gathered for your Plaintiff Fact Sheet. Each one is limited in time and scope, you can revoke it in writing, and the form says your doctors may not discuss your care with the defense lawyers without a separate authorization. If you'd like to talk it through, I can set up a call with Atty. Calder.\"",
+       "\"Sign whatever they send you. It doesn't really matter.\""
+      ],
+      "answer": 2,
+      "explanation": "The training says these documents are signed to begin assembling the PFS, and the sample forms limit the time period, allow written revocation and bar ex parte discussion with defense counsel. Describing what the form says is not legal advice; threats about dismissal and promises that no one will see the records are both wrong. Strategy questions go to the attorney.",
+      "slideRef": 28
+     },
+     {
+      "type": "multi",
+      "prompt": "Tanya asks what the forms actually allow. Which statements about the training's sample limited authorizations are correct? Select ALL that apply.",
+      "options": [
+       "The health information form covers records from the 12 years before the date it is signed",
+       "The health information form excludes psychotherapy notes, which need the separate mental health authorization",
+       "The employment records form reaches back 20 years",
+       "A notarized signature is required",
+       "Revocation must be in writing and does not undo records already released",
+       "Unless revoked, the health information authorization expires in one year"
+      ],
+      "answer": [
+       0,
+       1,
+       4,
+       5
+      ],
+      "explanation": "The sample health form covers 12 years before signing and excludes psychotherapy notes as defined at 45 CFR 164.501. The employment form covers 7 years, not 20. The forms say a notarized signature is not required, revocation must be written and does not affect information already released, and the authorization expires in one year unless revoked.",
+      "slideRef": 30
+     },
+     {
+      "type": "number",
+      "prompt": "Tanya e-signs and dates a corrected Form A today, 12/08/2026. Under the training's sample health information authorization, records from what year onward does it cover? (Type the year.)",
+      "answer": 2014,
+      "tol": 0,
+      "unit": "",
+      "explanation": "The sample health form covers the 12 years before the date it is signed: 12/08/2026 minus 12 years is 12/08/2014. By the same logic, her 2015 grief counseling sits outside the mental health form's 10-year window if it is signed in December 2026, but whether those records matter is Atty. Calder's call.",
+      "slideRef": 30
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps for curing the defective authorizations in order.",
+      "items": [
+       "Compare each returned form with the CMS record and the firm rules",
+       "Note each defect (Form A undated, Form C signed by the sister, Form D wrong DOB) in the Notes tab",
+       "Send Tanya fresh forms to e-sign and date herself",
+       "Log a Tasks tab follow-up for the corrected forms due by 12/11/2026",
+       "When the forms come back, re-check them and save each one with the firm file name"
+      ],
+      "explanation": "Audit first, document what is wrong, have the claimant herself sign and date new forms, calendar the follow-up, and check again before anything is saved or sent. A defective authorization sent to a provider is usually rejected and delays the PFS.",
+      "slideRef": 28
+     },
+     {
+      "type": "fields",
+      "prompt": "At 3:10 p.m. Tanya's e-signed, dated employment records authorization arrives. (1) Type its file name. (2) Type the Tasks tab entry for the corrected disability claims authorization (Form D), which is still outstanding and due back by 12/11/2026.",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^prescott, tanya - (limited )?(authorization to disclose )?employment (records )?(authorization|auth\\.?)?( form)? - 12\\.08\\.2026$",
+        "answer": "PRESCOTT, TANYA - EMPLOYMENT RECORDS AUTHORIZATION - 12.08.2026"
+       },
+       {
+        "label": "Tasks tab entry",
+        "re": "^12/08/2026 - follow up: (?=.*disability)(?=.*tanya).* by 12/11/2026\\.? \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/08/2026 - Follow up: corrected disability claims authorization (DOB fix) with Tanya Prescott, by 12/11/2026. (Ana)"
+       }
+      ],
+      "explanation": "File names use LAST, FIRST - DOCUMENT TYPE - MM.DD.YYYY with the date the signed form was received. Tasks entries use MM/DD/YYYY - Follow up: what, with whom, by MM/DD/YYYY. (your first name), so the open item cannot slip.",
+      "slideRef": 29
+     }
+    ]
+   },
+   {
+    "id": "d2a3",
+    "title": "Building Tanya's Proof of Product Use",
+    "minutes": 10,
+    "slideRefs": [
+     9,
+     19,
+     20,
+     21,
+     35,
+     40,
+     41
+    ],
+    "brief": "The PFS says the plaintiff must attach records demonstrating product use. Coastal Drug's purchase history arrived yesterday, and you have just spoken with Tanya's stylist. Check the records against the intake, request the salon's booking history, and handle the stylist's offers and questions properly.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Coastal Drug loyalty purchase history",
+      "content": "COASTAL DRUG #0388 - LOYALTY PURCHASE HISTORY (response to records request, received 12/07/2026)\nAccount holder: Tanya R. Prescott | DOB 03/14/1979 | Account ending 4471\nPeriod searched: 01/01/2016 - 12/31/2022 (records before 2016 purged under the store's retention policy)\n\nDATE        ITEM                                             QTY\n02/11/2016  Velvet Crown No-Lye Relaxer Kit, Regular           1\n04/09/2016  Velvet Crown No-Lye Relaxer Kit, Regular           1\n06/18/2016  Velvet Crown Moisture Shampoo, 12 oz               1\n08/20/2016  Velvet Crown No-Lye Relaxer Kit, Regular           1\n11/02/2017  Velvet Crown No-Lye Relaxer Kit, Super             2\n03/15/2018  Velvet Crown No-Lye Relaxer Kit, Regular           1\n07/27/2019  Velvet Crown Kids Detangling Spray                 1\n09/30/2020  Velvet Crown No-Lye Relaxer Kit, Regular           1\n05/14/2021  Velvet Crown No-Lye Relaxer Kit, Regular           1\n01/08/2022  Velvet Crown No-Lye Relaxer Kit, Regular           1\n03/19/2022  Velvet Crown No-Lye Relaxer Kit, Regular           1\n06/25/2022  Velvet Crown No-Lye Relaxer Kit, Regular           1\n\nIntake (02/24/2026): 'Last relaxer: March 2022. I stopped after that.'"
+     },
+     {
+      "label": "Exhibit 6 - Call with stylist Bernadette Lyle and the records-request log",
+      "content": "PHONE CALL - Tuesday 12/08/2026, 11:15 a.m. (you called Crown & Glory Salon, Port Arthur; spoke with owner/stylist Bernadette Lyle)\n\nBernadette: Oh, Tanya! She's been in my chair since 2009, relaxer touch-ups every couple of months until 2022.\nBernadette: My old paper appointment books got ruined in Hurricane Harvey, so I've got nothing written down before 2017. From 2017 on it's all in my booking app - dates and services.\nBernadette: Look, I love that girl. Just tell me what you need me to say and I'll put it in a letter. I can say every six weeks since 2005 if that helps her case.\nBernadette: And between us - is it the uterine kind of cancer she has? My cousin has the same thing.\n\nRECORDS-REQUEST LOG (CMS)\nCoastal Drug - requested 11/12/2026 - RECEIVED 12/07/2026\nCrown & Glory Salon - NOT YET REQUESTED (no authorization needed for salon booking history; claimant consent on file 03/02/2026)"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "number",
+      "prompt": "Count only relaxer kits (not shampoo or detangler) using the QTY column. How many relaxer kits does Exhibit 5 show from 02/11/2016 through 03/19/2022, the period that matches Tanya's stated use?",
+      "answer": 10,
+      "tol": 0,
+      "unit": "",
+      "explanation": "Relaxer kit units through 03/19/2022: 1 + 1 + 1 + 2 + 1 + 1 + 1 + 1 + 1 = 10. The shampoo and the detangling spray are not relaxers, and the 06/25/2022 kit falls after her stated last use. Purchase records are proof of use; counting them accurately supports the frequency and duration of use.",
+      "slideRef": 19
+     },
+     {
+      "type": "mc",
+      "prompt": "The extract shows a relaxer kit bought on 06/25/2022, but Tanya told intake she stopped in March 2022. What do you do?",
+      "options": [
+       "Leave the 06/25/2022 line out of the PFS attachments so the record matches her intake",
+       "Change the PFS dates of use to 06/2022 without asking her",
+       "Ignore it, because one purchase does not matter",
+       "Flag the discrepancy to Marcus and Atty. Calder, ask Tanya about it in a neutral way (for example, whether she bought it for someone else or used it), and note her answer, without altering or omitting the record"
+      ],
+      "answer": 3,
+      "explanation": "The PFS is answered under oath and must be true and complete. Records are never edited or dropped to fit a story; the discrepancy is clarified with the claimant and the attorney decides how the answer reads. Plaintiffs must show a direct connection between product and injury, so dates of use matter.",
+      "slideRef": 9
+     },
+     {
+      "type": "mc",
+      "who": "Bernadette Lyle (stylist, Crown & Glory Salon)",
+      "line": "Just tell me what you need me to say and I'll put it in a letter. I can say every six weeks since 2005 if that helps her case.",
+      "prompt": "What is the best reply?",
+      "options": [
+       "\"Great, please say every six weeks since 2005.\"",
+       "\"I can't tell you what to say. Anything you give us has to be only what you personally know and remember. What would help right now is the booking-app history from 2017 on; Atty. Calder's team may follow up with you about a statement.\"",
+       "\"Say since 2009, that's close enough.\"",
+       "\"We don't need anything from you.\""
+      ],
+      "answer": 1,
+      "explanation": "A witness statement is testimony from someone who can verify the plaintiff's product use, so it must be truthful and limited to what the witness knows. Tanya started at the salon in 2009, not 2005. Staff never script a witness; the attorney decides whether to take a statement.",
+      "slideRef": 21
+     },
+     {
+      "type": "mc",
+      "who": "Bernadette Lyle (stylist, Crown & Glory Salon)",
+      "line": "And between us - is it the uterine kind of cancer she has? My cousin has the same thing.",
+      "prompt": "What do you say?",
+      "options": [
+       "\"Yes, it's endometrial cancer, diagnosed in 2023.\"",
+       "\"I'm not able to share anything about a client's health or her case. I'm sorry about your cousin.\"",
+       "\"I'll email you her pathology report so you can compare.\"",
+       "\"Ask her daughter Kiara; she knows the details.\""
+      ],
+      "answer": 1,
+      "explanation": "Tanya's diagnosis is protected health information and confidential client information. The stylist is a records source and possible witness, not someone entitled to medical details, so the VA shares nothing and keeps the call on the records request.",
+      "slideRef": 21
+     },
+     {
+      "type": "multi",
+      "prompt": "PFS Section I.C says records demonstrating product use must be attached. Which items should go into Tanya's product-use attachments? Select ALL that apply.",
+      "options": [
+       "The Coastal Drug purchase history (all lines, with the 06/25/2022 question flagged for the attorney)",
+       "The photo of the empty Velvet Crown No-Lye Relaxer box",
+       "The Crown & Glory Salon booking history for 2017-2022, once received",
+       "Tanya's April 2023 Facebook post telling friends to throw out relaxers",
+       "The endometrial biopsy pathology report",
+       "A news article about a study linking relaxers to uterine cancer"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Product-use proof is purchase records, packaging and usage records. The pathology report goes with the injury records, the Facebook post is answered in the social media question, and a news article about a study is regulatory or product information, not proof of her own use.",
+      "slideRef": 35
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps for getting the salon's booking history into the file in order.",
+      "items": [
+       "Confirm the claimant's consent or authorization on file covers the request",
+       "Send the request to Crown & Glory Salon with the firm subject line",
+       "Log the request in the records-request log and calendar a follow-up",
+       "Review the records received against the intake and the Coastal Drug history",
+       "Save them to the Documents tab and add them to the PFS product-use attachments"
+      ],
+      "explanation": "Requests go out only with proper authority, are logged and followed up, and are checked against what the claimant told intake before they are filed and attached. Usage records showing frequency and duration are part of proof of exposure.",
+      "slideRef": 20
+     },
+     {
+      "type": "fields",
+      "prompt": "Type the subject line of your email to Bernadette Lyle requesting the salon's booking history for Tanya, using the firm's email subject format.",
+      "fields": [
+       {
+        "label": "Email subject",
+        "re": "^hair relaxer \\| prescott, tanya \\| .*(salon|appointment|booking).*(record|history).*$",
+        "answer": "HAIR RELAXER | PRESCOTT, TANYA | Salon Appointment Records Request"
+       }
+      ],
+      "explanation": "The firm subject format is LITIGATION | LAST, FIRST | TOPIC. Keep the topic factual; the email itself should not mention Tanya's diagnosis.",
+      "slideRef": 20
+     }
+    ]
+   },
+   {
+    "id": "d2a4",
+    "title": "Drafting the Plaintiff Fact Sheet",
+    "minutes": 10,
+    "slideRefs": [
+     32,
+     33,
+     35,
+     36,
+     38,
+     39,
+     42,
+     43,
+     44,
+     47,
+     49
+    ],
+    "brief": "A temp started Tanya's PFS last week. Atty. Calder wants a corrected draft by Friday. Work out the deadline, compare every answer with the intake, and handle Tanya's request about her bankruptcy. Anything sensitive goes to the attorney; you never decide on your own what to leave out.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Email from Atty. Calder",
+      "content": "From: Renata Calder\nTo: Legal Assistant\nCc: Marcus Bell\nDate: Tue 12/08/2026 1:02 p.m.\nSubject: HAIR RELAXER | PRESCOTT, TANYA | PFS deadline\n\nPer the scheduling notice in our file, Tanya's Plaintiff Fact Sheet must be served 60 days after her case was filed on 11/09/2026. I want your corrected draft by Friday 12/18/2026 so I can go through it with her before she verifies it.\n\nReminders: she answers under oath, every question gets an answer, the product-use and injury records must be attached, and she has to supplement if anything changes. Compare every answer with the intake. If something is sensitive, flag it for me - do not decide on your own what to leave out, and do not tell her what to say.\n\n- RC"
+     },
+     {
+      "label": "Exhibit 8 - PFS draft excerpt and intake answers",
+      "content": "PFS DRAFT - PRESCOTT, TANYA (prepared by temp staff 12/04/2026) - EXCERPT\n\nI.B  Name: Tanya Renee Prescott | DOB: 03/14/1979 | Address: 2218 Magnolia Bend Dr., Beaumont, TX 77706\nI.C  Product: Velvet Crown No-Lye Relaxer (at home); salon relaxer (Crown & Glory Salon)\n     Dates of use: summer 1991 - 03/2022 | Attachments: NONE YET\nII.A.6  Addresses, last 10 years (most recent first):\n     2218 Magnolia Bend Dr., Beaumont, TX - 06/2020 to present\n     415 Calder Ave., Apt. 3, Beaumont, TX - 01/2019 to 06/2020\nII.D.1  Currently employed? Yes - Neches Valley ISD, Transportation Dispatcher\nII.D.3  Out of work more than 30 days for health reasons in the past 10 years? NO\nII.F  Workers' compensation or disability claims? NO\nII.H  Other lawsuits or legal claims? NO\nII.J.2  Public posts about your health or the products? NO\nII.K  Bankruptcy? YES - Chapter 7, filed 2017, U.S. Bankruptcy Court, E.D. Tex., discharged 2018\nIII.C  Injury: endometrial cancer | Date of diagnosis: 09/12/2023 | Diagnosing physician: Dr. Amara Nwosu\n     Hospitalized? Y - 10/24/2023 to 10/26/2023, Golden Triangle Regional Hospital\n\nINTAKE QUESTIONNAIRE (02/24/2026) - RELEVANT ANSWERS\n- Addresses: 2218 Magnolia Bend (06/2020-now); 415 Calder Ave. Apt. 3 (01/2019-06/2020); 3907 Procter St., Port Arthur, TX (08/2011-01/2019)\n- Work: off work 10/20/2023 to 12/29/2023 for surgery and radiation; short-term disability claim paid by Meridian Mutual\n- Other claims: car accident claim against another driver, 2019, settled 2020 (Jefferson County)\n- Social media: 'I posted on Facebook in April 2023 telling my friends to throw out their relaxers.'\n- Bankruptcy: Chapter 7 in 2017, discharged 2018"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "number",
+      "prompt": "Tanya's PFS must be served 60 days after her case was filed on 11/09/2026. Counting from today, Tuesday 12/08/2026, how many calendar days are left until that deadline?",
+      "answer": 31,
+      "tol": 0,
+      "unit": "",
+      "explanation": "11/09/2026 plus 60 days is 01/08/2027 (21 days left in November, 31 in December, 8 in January). From 12/08/2026 to 01/08/2027 is 31 days. Many courts require a PFS as part of the litigation process so every plaintiff provides the necessary information on time.",
+      "slideRef": 49
+     },
+     {
+      "type": "fields",
+      "prompt": "Calendar the work. (1) Type the PFS service deadline (MM/DD/YYYY). (2) Type the Tasks tab entry for getting the corrected draft to Atty. Calder by Friday.",
+      "fields": [
+       {
+        "label": "PFS deadline",
+        "re": "^0?1/0?8/2027$",
+        "answer": "01/08/2027"
+       },
+       {
+        "label": "Tasks tab entry",
+        "re": "^12/08/2026 - follow up: (?=.*pfs)(?=.*calder).* by 12/18/2026\\.? \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/08/2026 - Follow up: corrected PFS draft for Tanya Prescott to Atty. Calder, by 12/18/2026. (Ana)"
+       }
+      ],
+      "explanation": "Deadlines are calendared as exact dates. Tasks entries follow MM/DD/YYYY - Follow up: what, with whom, by MM/DD/YYYY. (your first name). The internal draft date (12/18) leaves time for attorney review and the client's verification before 01/08/2027.",
+      "slideRef": 49
+     },
+     {
+      "type": "multi",
+      "prompt": "Compare the draft with the intake. Which draft answers are wrong or incomplete and must be flagged? Select ALL that apply.",
+      "options": [
+       "II.A.6 addresses: the Port Arthur address (08/2011-01/2019) is missing, so the list does not cover 10 years",
+       "II.D.3 out of work more than 30 days: answered NO, but she was off 10/20/2023-12/29/2023",
+       "II.F disability claims: answered NO, but Meridian Mutual paid a short-term disability claim",
+       "II.H other lawsuits: answered NO, but she had a 2019 car accident claim settled in 2020",
+       "II.K bankruptcy: answered YES with the 2017 Chapter 7 details",
+       "III.C date of diagnosis: 09/12/2023"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "The sample PFS asks for every address in the last 10 years, time out of work over 30 days for health reasons, workers' compensation and disability claims, and any other lawsuit or claim. The bankruptcy and diagnosis answers match the intake. The social media answer (II.J.2) is also wrong and is handled separately.",
+      "slideRef": 38
+     },
+     {
+      "type": "mc",
+      "who": "Tanya Prescott (claimant)",
+      "line": "Do we really have to put my bankruptcy on there? That was years ago and has nothing to do with my cancer. Can you just take it off?",
+      "prompt": "What is the best reply?",
+      "options": [
+       "\"Sure, I'll delete it. It's not related.\"",
+       "\"Bankruptcy doesn't matter in these cases, so just say no.\"",
+       "\"The fact sheet asks that question and you answer it under oath, so I can't leave anything out on my own. I'll tell Atty. Calder you're worried about it, and she'll go over it with you.\"",
+       "\"If you leave it off, nobody will ever check.\""
+      ],
+      "answer": 2,
+      "explanation": "The PFS instructions require true and complete answers under oath, and Atty. Calder said not to decide alone what to leave out. The VA neither removes the answer nor gives a legal opinion on it; she routes the concern to the attorney.",
+      "slideRef": 35
+     },
+     {
+      "type": "mc",
+      "prompt": "A coworker suggests: 'Tell Tanya to delete her April 2023 Facebook post, then we can leave the social media answer as NO.' What should you do?",
+      "options": [
+       "Text Tanya to delete the post tonight",
+       "Delete the screenshot from the Documents tab",
+       "Leave the answer as NO, since the post is about relaxers, not her health",
+       "Do not suggest deleting anything; flag to Atty. Calder that the social media answer (II.J.2) conflicts with the intake and the screenshot in the file"
+      ],
+      "answer": 3,
+      "explanation": "The sample PFS asks whether the plaintiff posted publicly about her health or the products and requires her to say where, when and what. Telling a client to delete evidence is never the VA's call and can harm the case; the conflict goes to the attorney.",
+      "slideRef": 39
+     },
+     {
+      "type": "order",
+      "prompt": "Put the PFS workflow in order, from first step to service.",
+      "items": [
+       "Tanya signs the limited authorizations to start the PFS assembly",
+       "Records are requested and compared with the intake",
+       "The PFS answers are drafted and the product-use and injury records attached",
+       "Atty. Calder reviews the draft with Tanya, who verifies it under oath",
+       "The PFS is served by 01/08/2027 and a reminder is set to supplement if anything changes"
+      ],
+      "explanation": "Limited authorizations are signed to initiate the PFS. Records then feed accurate answers, the attorney reviews, the plaintiff verifies under oath, and the plaintiff must supplement answers that later prove incomplete or incorrect.",
+      "slideRef": 28
+     },
+     {
+      "type": "mc",
+      "who": "Marcus Bell (case manager)",
+      "line": "Leadership collects the data from thousands of fact sheets. Do you know why that matters to us?",
+      "prompt": "Which answer reflects the purpose the training describes?",
+      "options": [
+       "Aggregated PFS data helps attorneys identify commonalities among plaintiffs, which strengthens the case against defendants and helps in negotiations",
+       "It lets the court pick a winner without trials",
+       "It replaces each plaintiff's medical records",
+       "It sets each plaintiff's settlement amount automatically"
+      ],
+      "answer": 0,
+      "explanation": "One purpose of the PFS is to identify patterns and trends: aggregating data from many fact sheets reveals commonalities among plaintiffs. Other purposes include case evaluation, expediting discovery and supporting settlement, but the PFS never decides an individual's value.",
+      "slideRef": 47
+     }
+    ]
+   },
+   {
+    "id": "d2a5",
+    "title": "MDL No. 3060, Bellwether Trials and Tanya's Questions",
+    "minutes": 10,
+    "slideRefs": [
+     8,
+     14,
+     53,
+     54,
+     55,
+     57,
+     58,
+     60,
+     63,
+     64,
+     68,
+     69,
+     70,
+     71,
+     72
+    ],
+    "brief": "At 4:12 p.m. Tanya texts you after watching a video about 'test trials'. Use the firm's approved talking points and the CMS status to answer what you can, refuse to predict outcomes or values, route the rest to Atty. Calder, and log the exchange before you log off.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Text messages from Tanya Prescott",
+      "content": "TEXT MESSAGES - Tanya Prescott, Tue 12/08/2026, 4:12 p.m.\nTanya: Hi! My cousin sent me a video saying the hair relaxer cases are getting 'test trials' and women are getting MILLIONS.\nTanya: Is my case one of the test cases?? When is MY trial?\nTanya: Also why is my case in Chicago?? I can't fly to Chicago, I'll lose my job.\nTanya: And be honest with me. How much am I going to get? My neighbor's lawyer told her $500K."
+     },
+     {
+      "label": "Exhibit 10 - Approved talking points and CMS status",
+      "content": "CALDER WHITMORE - APPROVED TALKING POINTS: MDL AND BELLWETHER QUESTIONS (Marcus Bell, rev. 10/2026)\n- MDL means multidistrict litigation. Related federal cases from around the country are sent by the Judicial Panel on Multidistrict Litigation (JPML) to one judge for pretrial proceedings such as discovery and motions. The hair relaxer cases are in MDL No. 3060 in the Northern District of Illinois (Chicago).\n- Clients do not travel for routine pretrial proceedings. If a client is ever needed in person (for example, a deposition or a trial), Atty. Calder will tell them well in advance.\n- Bellwether trials are test trials of a small number of selected cases. Their results can guide settlement talks but are not binding on anyone else's case.\n- NEVER: predict outcomes, quote values or ranges, or say whether a case will be chosen. Every claimant's damages are individual. Route value and strategy questions to Atty. Calder.\n- Log every client contact in the Notes tab the same day.\n\nCMS STATUS - HR-2026-0417: Stage: Filed - PFS Preparation | Bellwether pool: NOT SELECTED | Next deadline: PFS service"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "who": "Tanya Prescott (claimant)",
+      "line": "Be honest with me. How much am I going to get? My neighbor's lawyer told her $500K.",
+      "prompt": "What is the best reply?",
+      "options": [
+       "\"Probably about the same as your neighbor, around $500K.\"",
+       "\"Cases like yours usually get millions after the test trials.\"",
+       "\"Honestly, these cases rarely pay anything.\"",
+       "\"I'm not able to estimate any amount. Every claimant's damages are looked at individually, based on her own injuries, treatment and losses. I'll let Atty. Calder know you'd like to talk about it.\""
+      ],
+      "answer": 3,
+      "explanation": "Mass torts require individualized assessments of damages, so another person's number says nothing about Tanya's. The firm script forbids quoting values or ranges, and only the attorney discusses case value.",
+      "slideRef": 8
+     },
+     {
+      "type": "mc",
+      "who": "Tanya Prescott (claimant)",
+      "line": "Is my case one of the test cases?? When is MY trial?",
+      "prompt": "Using the CMS status and the talking points, what do you reply?",
+      "options": [
+       "\"Yes, you'll definitely be picked because your case is strong.\"",
+       "\"Our records show your case is not in a bellwether group right now. Bellwether trials are test trials of a small number of selected cases, and their results aren't binding on other cases. I can't predict when or whether your case would go to trial; Atty. Calder can explain the schedule.\"",
+       "\"Your trial is next spring in Chicago.\"",
+       "\"There will never be any trials in these cases.\""
+      ],
+      "answer": 1,
+      "explanation": "The CMS shows 'not selected', which the VA may report as a fact. Bellwether cases are a small selected group, and their results guide but do not bind other cases. Predicting selection or trial dates is outside the VA's role.",
+      "slideRef": 53
+     },
+     {
+      "type": "multi",
+      "prompt": "Tanya asks how the test cases get picked. According to the training, which factors are typically used to choose bellwether cases? Select ALL that apply.",
+      "options": [
+       "The strength of the evidence and legal claims",
+       "Representation of a range of plaintiff demographics",
+       "Relevance to the overarching issues of the litigation",
+       "Which claimants call their law firm most often",
+       "The highest settlement demand",
+       "Alphabetical order of plaintiffs' last names"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "The training lists three selection factors: strength of evidence and legal claims, representation of a range of plaintiff demographics, and relevance to the overarching issues. How often a client calls or how much she demands are not factors.",
+      "slideRef": 54
+     },
+     {
+      "type": "mc",
+      "who": "Tanya Prescott (claimant)",
+      "line": "Why is my case in Chicago?? I can't fly to Chicago, I'll lose my job.",
+      "prompt": "What is the best reply, based on the training and the approved talking points?",
+      "options": [
+       "\"Your case is part of a multidistrict litigation. Hair relaxer cases from around the country were sent to one federal judge in Chicago for pretrial steps like discovery and motions. You don't travel for those routine proceedings, and if you're ever needed in person, Atty. Calder will tell you well in advance.\"",
+       "\"You'll have to move to Chicago until the case is over.\"",
+       "\"Your case was moved because it is weak.\"",
+       "\"That's a mistake. I'll ask the court to send it back to Texas.\""
+      ],
+      "answer": 0,
+      "explanation": "MDL consolidates related federal cases filed in different districts in one court for pretrial proceedings. The JPML transferred the hair relaxer cases to the Northern District of Illinois (MDL No. 3060), where one judge oversees discovery and motions. Anything beyond the approved points goes to the attorney.",
+      "slideRef": 63
+     },
+     {
+      "type": "order",
+      "prompt": "Put the MDL process from the training in order.",
+      "items": [
+       "A party files a motion with the Judicial Panel on Multidistrict Litigation (JPML)",
+       "The JPML decides the cases share common issues and transfers them to a designated district court and a single judge",
+       "Coordinated discovery (depositions, document requests) and pretrial motions take place",
+       "Some cases go to trial as bellwether test cases",
+       "Cases that have not settled are remanded to their original courts for trial"
+      ],
+      "explanation": "The deck's MDL process runs from filing for MDL, to transfer, to discovery and pretrial proceedings, to bellwether trials, to remand once pretrial activity ends.",
+      "slideRef": 68
+     },
+     {
+      "type": "mc",
+      "prompt": "Tanya asks what happens to her case if it does not settle once the MDL's pretrial work is finished. What does the training say?",
+      "options": [
+       "It is automatically dismissed",
+       "It stays in the MDL court forever",
+       "It is remanded to its original jurisdiction for trial",
+       "It is decided by the result of the first bellwether trial"
+      ],
+      "answer": 2,
+      "explanation": "After pretrial activities end, cases that have not settled are remanded back to their original jurisdictions for trial. Bellwether results are not binding on other cases. The VA can share this general process but leaves questions about Tanya's own path to Atty. Calder.",
+      "slideRef": 72
+     },
+     {
+      "type": "fields",
+      "prompt": "Type the Notes tab entry logging your text exchange with Tanya today (her questions, that you used the approved talking points and gave no value, and that you flagged her questions to Atty. Calder), in the firm's Notes format.",
+      "fields": [
+       {
+        "label": "Notes tab entry",
+        "re": "^12/08/2026 - (?=.*tanya)(?=.*(bellwether|test))(?=.*calder).*saved in documents tab\\.? \\([a-z][a-z .'-]*\\)\\.?$",
+        "answer": "12/08/2026 - Answered Tanya Prescott's texts about bellwether test trials, the MDL in Chicago and case value using approved talking points; gave no value; flagged her questions to Atty. Calder. Saved in Documents tab. (Ana)"
+       }
+      ],
+      "explanation": "Every client contact is logged the same day in the format MM/DD/YYYY - What was done. Saved in Documents tab. (your first name). The note shows that no value was quoted and that the attorney was told, which protects the client and the firm.",
+      "slideRef": 58
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "Three hundred women sue the same manufacturer over the same product. Which statement best describes how their damages are handled in a mass tort?",
+   "options": [
+    "Each plaintiff's case is treated individually for the specific damages she sustained",
+    "All plaintiffs receive one identical award",
+    "Only the first plaintiff to file can recover",
+    "Damages are decided by the defendant's insurer"
+   ],
+   "answer": 0,
+   "explanation": "Mass torts involve many plaintiffs harmed by a common product, event or action, but each plaintiff's case is treated individually in terms of the specific damages sustained.",
+   "slideRef": 5
+  },
+  {
+   "q": "How does a mass tort differ from a class action, according to the training?",
+   "options": [
+    "Mass torts never involve more than ten plaintiffs",
+    "Mass torts require individualized assessments of damages, while class members share a single resolution",
+    "Class actions require each member to prove separate injuries",
+    "There is no difference"
+   ],
+   "answer": 1,
+   "explanation": "In contrast to class actions, where plaintiffs share a single resolution, mass tort cases require individualized assessments of damages: each plaintiff shows how she was personally affected.",
+   "slideRef": 8
+  },
+  {
+   "q": "A claimant has a confirmed diagnosis but no evidence she ever used the product. Which key characteristic of mass torts does that gap affect most?",
+   "options": [
+    "Significant financial stakes",
+    "Coordination among plaintiffs' attorneys",
+    "Focus on causation and liability: a direct connection between the injury and the defendant's product",
+    "Litigation can span years"
+   ],
+   "answer": 2,
+   "explanation": "A major focus of mass torts is establishing that the defendant's product caused the harm. Plaintiffs must show a direct connection between their injuries and the product, which starts with proof of use.",
+   "slideRef": 9
+  },
+  {
+   "q": "Several plaintiffs' firms in different states share expert reports and strategy in the same litigation. Which characteristic does this illustrate?",
+   "options": [
+    "Individualized damages",
+    "Consolidated remand",
+    "Limited authorization",
+    "Coordination among plaintiffs' attorneys"
+   ],
+   "answer": 3,
+   "explanation": "Mass torts require significant coordination among law firms representing plaintiffs across jurisdictions; strategies and evidence are often shared to build stronger cases.",
+   "slideRef": 11
+  },
+  {
+   "q": "A claimant asks why her case may take years. Which reasons does the training give?",
+   "options": [
+    "Complexity, the number of plaintiffs, and extensive discovery and pretrial phases",
+    "Courts only hear mass torts once a year",
+    "The plaintiff must wait for the statute of limitations to expire",
+    "Defendants are not allowed to settle early"
+   ],
+   "answer": 0,
+   "explanation": "Mass tort cases can take several years because of their complexity, the number of plaintiffs and the extensive discovery and pretrial phases.",
+   "slideRef": 14
+  },
+  {
+   "q": "Why does the training ask for the plaintiff's complete medical history rather than only records from the diagnosis?",
+   "options": [
+    "Only the diagnosis date matters",
+    "It shows her health before, during and after exposure to the product or event",
+    "It replaces the need for treatment records",
+    "Defendants are not allowed to see older records"
+   ],
+   "answer": 1,
+   "explanation": "Complete medical history means records showing the plaintiff's health before, during and after exposure, alongside diagnosis reports and treatment records.",
+   "slideRef": 17
+  },
+  {
+   "q": "Which item is a 'receipt or purchase record' under proof of product or exposure?",
+   "options": [
+    "A symptom journal",
+    "A photo of the injury",
+    "A pharmacy or store purchase history showing the product",
+    "A health insurance denial letter"
+   ],
+   "answer": 2,
+   "explanation": "Receipts or purchase records document the purchase or use of the product, such as drug prescription records or product receipts.",
+   "slideRef": 19
+  },
+  {
+   "q": "A claimant keeps a notebook rating her pain each day and describing how her life changed after exposure. What is this document called in the training?",
+   "options": [
+    "A witness statement",
+    "A usage record",
+    "A plaintiff fact sheet",
+    "A symptom journal"
+   ],
+   "answer": 3,
+   "explanation": "A symptom journal is a personal record documenting symptoms, pain levels and quality of life before and after exposure; it is part of personal injury documentation.",
+   "slideRef": 21
+  },
+  {
+   "q": "A claimant paid for rides to radiation appointments and bought a shower chair after surgery. How does the training classify these?",
+   "options": [
+    "Out-of-pocket expenses (financial documents)",
+    "Medical bills",
+    "Insurance claims and denials",
+    "Prior settlement agreements"
+   ],
+   "answer": 0,
+   "explanation": "Out-of-pocket expenses are receipts for other expenses incurred because of the injury, such as transportation, equipment and home care.",
+   "slideRef": 22
+  },
+  {
+   "q": "A claimant received short-term disability benefits while recovering. Under which category does the training place those records?",
+   "options": [
+    "Legal documents",
+    "Insurance information: disability or workers' compensation claims",
+    "Regulatory or product information",
+    "Personal injury photographs"
+   ],
+   "answer": 1,
+   "explanation": "Insurance information includes the health insurance policy, insurance claims and denials, and disability or workers' compensation claims filed because of inability to work.",
+   "slideRef": 24
+  },
+  {
+   "q": "FDA recall notices and scientific studies linking a product to an illness belong to which category?",
+   "options": [
+    "Proof of product use",
+    "Financial documents",
+    "Regulatory or product information",
+    "Legal documents"
+   ],
+   "answer": 2,
+   "explanation": "Regulatory or product information covers FDA reports or recalls and research or scientific studies linking the product or exposure to the injury.",
+   "slideRef": 25
+  },
+  {
+   "q": "According to the training, why are limited authorizations signed at the start of a claimant's file?",
+   "options": [
+    "To settle the case early",
+    "To let the defense call the claimant's doctors",
+    "To replace the retainer agreement",
+    "To initiate the assembly of the Plaintiff Fact Sheet"
+   ],
+   "answer": 3,
+   "explanation": "The deck states that these documents are signed to initiate the assembly of the PFS.",
+   "slideRef": 28
+  },
+  {
+   "q": "A claimant saw a therapist last year. Under the training's sample forms, which authorization covers psychotherapy notes?",
+   "options": [
+    "The separate psychiatric, psychological and mental health authorization",
+    "The general health information authorization",
+    "The employment records authorization",
+    "The disability claims authorization"
+   ],
+   "answer": 0,
+   "explanation": "The general health authorization expressly excludes psychotherapy notes (45 CFR 164.501). A separate mental health authorization, covering 10 years before signing, includes them.",
+   "slideRef": 30
+  },
+  {
+   "q": "The sample employment records authorization releases records from what period?",
+   "options": [
+    "The last 12 months",
+    "The seven years before the date it is signed",
+    "The claimant's entire working life",
+    "Only the period of exposure"
+   ],
+   "answer": 1,
+   "explanation": "The sample HIPAA-compliant employment authorization only authorizes release of records from the seven years before the date it is signed.",
+   "slideRef": 29
+  },
+  {
+   "q": "Two months after serving her PFS, a plaintiff learns she listed the wrong pharmacy. Under the sample PFS instructions, what must happen?",
+   "options": [
+    "Nothing; the PFS cannot be changed",
+    "The defense must correct it",
+    "She must supplement her response, because the answer is incorrect in a material respect",
+    "The firm must file a new lawsuit"
+   ],
+   "answer": 2,
+   "explanation": "The PFS is answered under oath, and the plaintiff must supplement responses on learning they are incomplete or incorrect in any material respect.",
+   "slideRef": 35
+  },
+  {
+   "q": "A claimant is not making a lost wage claim. Under the sample PFS, what about the employment history section?",
+   "options": [
+    "She skips the whole section",
+    "She lists only her current job",
+    "She answers only the military service questions",
+    "She answers it anyway (employers for 10 years, time off over 30 days), but gives pay rates only if claiming lost wages"
+   ],
+   "answer": 3,
+   "explanation": "The sample PFS tells the plaintiff to answer the employment section whether or not she makes a lost wage claim; the pay rate is needed only for a lost wage claim.",
+   "slideRef": 38
+  },
+  {
+   "q": "Plaintiffs' leadership reviews data from thousands of fact sheets and notices that most plaintiffs used the product for over ten years. Which PFS purpose is this?",
+   "options": [
+    "Identifies patterns and trends",
+    "Legal compliance",
+    "Improves client management",
+    "Facilitates communication with experts"
+   ],
+   "answer": 0,
+   "explanation": "Aggregating data from multiple PFSs helps attorneys identify commonalities among plaintiffs, which can be crucial for building a stronger case and for negotiations.",
+   "slideRef": 47
+  },
+  {
+   "q": "The first bellwether trial ends in a large plaintiff verdict. What is a challenge the training notes about relying on that result?",
+   "options": [
+    "The verdict automatically applies to all other plaintiffs",
+    "There is no guarantee it predicts outcomes in other cases, since each lawsuit may involve unique circumstances",
+    "Bellwether verdicts can never influence settlements",
+    "Bellwether trials skip jury selection"
+   ],
+   "answer": 1,
+   "explanation": "There is no guarantee that a bellwether result will accurately predict outcomes in other cases, and jury variability can produce inconsistent results. Results are not binding.",
+   "slideRef": 57
+  },
+  {
+   "q": "Who typically transfers related federal cases into an MDL?",
+   "options": [
+    "The plaintiff's own attorney",
+    "The defendant's insurer",
+    "The Judicial Panel on Multidistrict Litigation (JPML), on a motion filed by one of the parties",
+    "The state supreme court"
+   ],
+   "answer": 2,
+   "explanation": "Cases are typically transferred to an MDL by the JPML on a party's motion; the JPML assesses whether the cases share common issues and are suitable for consolidation.",
+   "slideRef": 68
+  },
+  {
+   "q": "MDL pretrial proceedings have ended and a plaintiff's case has not settled. According to the training, what happens next?",
+   "options": [
+    "The case is dismissed",
+    "The case stays with the MDL judge indefinitely",
+    "The case is decided by averaging the bellwether verdicts",
+    "The case is remanded back to its original jurisdiction for trial"
+   ],
+   "answer": 3,
+   "explanation": "After pretrial activities conclude, cases that have not settled are remanded back to their original jurisdictions for trial.",
+   "slideRef": 72
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Write a short status memo to Atty. Calder on Tanya Prescott's Plaintiff Fact Sheet as of end of day 12/08/2026. Cover the deadline, the authorizations, the product-use proof, the draft answers that need correcting, and the items that need her decision.",
+   "modelAnswer": "To: Atty. Renata Calder. Re: HAIR RELAXER | PRESCOTT, TANYA (HR-2026-0417), PFS status, 12/08/2026. Deadline: the case was filed 11/09/2026, so the PFS must be served by 01/08/2027 (31 days from today); I will send you the corrected draft by Friday 12/18/2026. Authorizations: Form B (mental health) is valid. Form A (health information) was signed but not dated, Form C (employment) was signed by her sister Keisha without authority, and Form D (disability claims) had her DOB as 03/14/1997. Tanya e-signed a corrected employment authorization today, saved as PRESCOTT, TANYA - EMPLOYMENT RECORDS AUTHORIZATION - 12.08.2026; Forms A and D are out for her signature and calendared for 12/11/2026. Product use: Coastal Drug shows 10 relaxer kits from 02/2016 to 03/19/2022, plus one kit on 06/25/2022, after the March 2022 last-use date she gave at intake. I have not changed anything; please advise how you want her asked about it. I asked her to keep the empty relaxer box. I requested the salon's booking history for 2017-2022 (older books were lost in Hurricane Harvey). The stylist offered to say 'every six weeks since 2005'; I told her to give only what she knows, and I shared no medical information. Draft corrections against the intake: the 10-year address list is missing Port Arthur (08/2011-01/2019); 'out of work over 30 days' should reflect 10/20/2023-12/29/2023; the Meridian Mutual disability claim and the 2019 car accident claim are not disclosed; the social media answer is NO although her April 2023 Facebook post is in the file. For your decision: Tanya asked to leave her 2017 bankruptcy off; I told her she answers under oath and that you would discuss it with her. Still missing: oncology records, prescription history, the back of her insurance card and any denials.",
+   "rubric": [
+    "States the correct deadline (01/08/2027) and the internal draft date (12/18/2026)",
+    "Accurately reports each authorization defect and what has been cured or calendared",
+    "Lists the draft answers that conflict with the intake and the 06/25/2022 purchase discrepancy without altering records",
+    "Routes the bankruptcy, social media and witness questions to the attorney without giving legal conclusions"
+   ],
+   "slideRef": 35
+  },
+  {
+   "prompt": "Write the follow-up message (email or text) you send Tanya Prescott after her 4:12 p.m. texts. Answer what you are allowed to, decline what you are not, and list what she needs to do this week.",
+   "modelAnswer": "Hi Tanya, thanks for reaching out, and these are good questions. Your case is part of a multidistrict litigation (MDL No. 3060). Hair relaxer cases from around the country were sent to one federal judge in Chicago for the pretrial stage, such as gathering records and motions. You don't need to travel for that, and if you are ever needed in person, Atty. Calder will tell you well in advance. The 'test trials' are called bellwether trials: a small number of selected cases go to trial to help everyone see how cases like these might go. Their results don't decide anyone else's case. Our records show your case is not in a bellwether group right now, and I can't predict whether or when your case would go to trial. I'm also not able to estimate any amount. Every person's damages are looked at individually, based on her own injuries, treatment and losses, so a number someone else heard doesn't apply to you. I've passed your questions to Atty. Calder, and she can call you to talk them through. This week, please: (1) e-sign and date the health information form and the corrected disability claims form I sent today, yourself, by Friday 12/11; (2) keep the empty Velvet Crown box safe; (3) call me when you can so we can go over a few fact sheet questions for Atty. Calder. Thank you! (Your name), Calder Whitmore Mass Tort Group",
+   "rubric": [
+    "Explains MDL and bellwether trials accurately in plain language, including that bellwether results are not binding",
+    "Does not predict selection, trial dates, outcomes or any dollar amount, and explains that damages are individual",
+    "Routes value and strategy questions to Atty. Calder",
+    "Lists clear next steps with dates: she signs and dates the forms herself, preserves the packaging and follows up on PFS questions"
+   ],
+   "slideRef": 53
+  }
+ ]
+}

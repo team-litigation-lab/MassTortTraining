@@ -34,3 +34,17 @@
   .px-desk{grid-template-columns:minmax(0,1fr);}
   .px-file{max-height:55vh;}
 }
+/* at the desk the stage gives its room to the work: a slim title line, no chip */
+.stage-module:has(.px-desk) .stage-chiprow{display:none !important;}
+html:root body:not(#a):not(#b) .stage-module:has(.px-desk) .stage-title{font-size:clamp(20px,1vw + 12px,26px) !important;margin:0 !important;}
+html:root body:not(#a):not(#b) .stage-module:has(.px-desk) .stage-banner{padding-top:0 !important;padding-bottom:4px !important;margin-bottom:6px !important;}
+/* the desk's tabs stay on one row: each tab shares the width, its label ellipsized (the full name is its tooltip) */
+@media (min-width:1001px){
+  .px-tabs{flex-wrap:nowrap;}
+  .px-tab{flex:0 1 auto;min-width:0;padding:7px 10px;}
+  .px-tab.on{flex:0 0 auto;max-width:48%;}
+}
+/* at the desk, the lab's name moves into the kicker line so the documents get the height */
+html:root body:not(#a):not(#b):not(#c) .stage-module:has(.px-desk) .stage-title{display:none !important;}
+@media (min-width:1001px){ .px-desk{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);} }
+@media (min-width:1001px){ .px-tab:first-child{flex:0 0 auto;} }

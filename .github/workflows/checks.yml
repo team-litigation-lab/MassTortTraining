@@ -19,7 +19,7 @@ jobs:
   checks:
     name: Syntax, files and build
     runs-on: ubuntu-24.04   # Playwright cannot install Chromium on ubuntu-latest (now 26.04)
-    timeout-minutes: 40   # the browser test clicks through every slide, check and simulation
+    timeout-minutes: 90   # the browser test clicks through every slide, check and simulation
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -41,3 +41,4 @@ jobs:
           node .github/scripts/fit.cjs http://localhost:8787/
           node .github/scripts/contrast.cjs http://localhost:8787/
           node .github/scripts/library.cjs http://localhost:8787/
+          node .github/scripts/noscroll.cjs http://localhost:8787/

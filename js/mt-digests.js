@@ -31,6 +31,14 @@ function options(sel){
     const done = (s[d.slug] || 0) >= d.slides;
     return `<option value="${d.slug}"${d.slug === sel ? " selected" : ""}>${d.icon} ${E(d.name)}${done ? "  ✓" : ""}</option>`; }).join("")}</optgroup>`).join("");
 }
+// the summary in short paragraphs of a sentence or two, so a paged facts panel fills each page
+function sentences(t){
+  const out = [], parts = String(t).match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)\s*/g) || [t];
+  let cur = "";
+  parts.forEach((x) => { if((cur + x).length > 170 && cur){ out.push(cur.trim()); cur = x; } else cur += x; });
+  if(cur.trim()) out.push(cur.trim());
+  return out;
+}
 function viewedCount(){ const s = seen(); return all().filter((d) => (s[d.slug] || 0) >= d.slides).length; }
 
 window.MTDigests = {
@@ -38,7 +46,7 @@ window.MTDigests = {
   banner(){
     if(!all().length) return "";
     const v = viewedCount();
-    return `<div class="kt-card dg-card"><span class="kt-card-ic" aria-hidden="true">📚</span><div><b>Case Digests</b><small>${all().length} mass tort case digests, apart from the daily lessons. Pick a case to study its digest.${window.state && !window.state.isAdmin ? ` · ${v} of ${all().length} read` : ""}</small></div>
+    return `<div class="kt-card dg-card"><span class="kt-card-ic" aria-hidden="true">📚</span><div><b>Case Digests</b><small>${all().length} mass tort case digests. Pick a case to study.${window.state && !window.state.isAdmin ? ` · ${v} of ${all().length} read` : ""}</small></div>
       <label class="dg-pick"><span class="sr-only">Case digest</span><select id="dg-select" onchange="MTDigests.open(this.value)">${options("")}</select></label>
       <button type="button" class="btn btn-ghost" onclick="MTDigests.open(document.getElementById('dg-select').value || '${all()[0].slug}')">Open</button></div>`;
   },
@@ -90,7 +98,7 @@ window.MTDigests = {
           ${d.defendants ? `<div class="dg-fact"><b>Defendants</b><span>${E(d.defendants)}</span></div>` : ""}
           ${d.court ? `<div class="dg-fact"><b>Court</b><span>${E(d.court)}</span></div>` : ""}
           ${d.injuries ? `<div class="dg-fact"><b>Injuries</b><span>${E(d.injuries)}</span></div>` : ""}
-          ${d.summary ? `<p class="dg-sum">${E(d.summary)}</p>` : ""}
+          ${d.summary ? sentences(d.summary).map((t) => `<p class="dg-sum">${E(t)}</p>`).join("") : ""}
           ${(d.sections || []).length ? `<div class="dg-secs"><b>In this digest</b>${d.sections.map((s) => `<button type="button" onclick="MTDigests.jump(${s.start})"><span>${s.start}</span>${E(s.title)}</button>`).join("")}</div>` : ""}
         </aside>
         <section class="dg-stage">
