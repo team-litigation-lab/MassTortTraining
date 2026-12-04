@@ -25,7 +25,12 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
       await p.waitForTimeout(60);
       await p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => { window.MTFit.fitAll(); r(); }))));
       const pr = await p.evaluate(() => window.MTFit.problems());
-      if (pr.length) fail.push(`${tag} ${what}: ${pr.join('; ')}`);
+      if (pr.length) {
+        // when the page itself scrolls, say which top-level parts reach past the window
+        const parts = pr.some((x) => /the page scrolls/.test(x)) ? await p.evaluate(() => [...document.querySelectorAll('#app > *, main > *, .dash-layout > *, .dash-main > *, .topbar > *')]
+          .map((e) => `${e.tagName.toLowerCase()}.${String(e.className).split(' ')[0]} ${Math.round(e.getBoundingClientRect().top)}-${Math.round(e.getBoundingClientRect().bottom)}`).join(', ')) : '';
+        fail.push(`${tag} ${what}: ${pr.join('; ')}${parts ? ` [${parts}]` : ''}`);
+      }
     };
     await check('dashboard');
     // 🧰 Know Your Tools: its own tab, every page of it
