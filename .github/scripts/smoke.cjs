@@ -92,7 +92,7 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
           await p.click('.ho-card >> nth=0'); await p.waitForSelector('#lecture-viewer-pane.open'); await p.click('#lecture-viewer-close');
         }
         if (await p.locator('.vl-lock').count()) assert.equal(await p.locator('.frame iframe').count(), 0, what + ': a recorded video stays locked until the trainer opens it');
-        if (await p.locator('.tool-card').count()) assert.ok((await p.locator('.tool-card').count()) >= 6, what + ': Know Your Tools');
+        assert.equal(await p.locator('.tool-card').count(), 0, what + ': 🧰 Know Your Tools is its own tab, not a step of a day');
         if (await p.locator('.ns-embed').count()) assert.equal(await p.locator('.ns-embed .ld-sheet').count(), 1, what + ': the embedded Net Sheet');
         if (await p.locator('.vcard').count()) {
           // the Standard's video cards: a click plays it in the pop-out viewer
@@ -164,7 +164,7 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
   // 🖥 Presenter view: the trainer's notes and the speaker's notes, in a second window that follows the lesson.
   const [pv] = await Promise.all([a.context().waitForEvent('page'), a.click('.pb-pres')]);
   await pv.waitForSelector('#pv-side .notes');
-  await a.click('.next-btn'); await a.click('.next-btn'); await pv.waitForTimeout(300);   // past 🧰 Know Your Tools to the first slide
+  await a.click('.next-btn'); await pv.waitForTimeout(300);   // past the Training Agenda to the first slide (🧰 Know Your Tools is its own tab)
   assert.equal(await pv.locator('.slide img').count(), 1, 'Presenter view shows the slide that is up');
   assert.ok((await pv.textContent('.notes')).length > 20, 'Presenter view shows the speaker\'s notes');
   const before = await pv.textContent('#pv-count'); await pv.click('#pv-next'); await pv.waitForTimeout(300);

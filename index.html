@@ -651,20 +651,20 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/lsh-eapa.css?v=2026.12.03a">
 <link rel="stylesheet" href="/css/mt-bold.css?v=2026.12.03b">   <!-- 🔠 big and bold: the LSH type standard -->
 <link rel="stylesheet" href="/css/mt-desk.css?v=2026.12.07a">   <!-- 🗂 the Practice Lab case desk -->
-<link rel="stylesheet" href="/css/mt-digests.css?v=2026.12.07a">   <!-- 📚 the Case Digest Library -->
-<link rel="stylesheet" href="/css/mt-fit.css?v=2026.12.04a">   <!-- 📐 one screen, no scrolling -->
-<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04a">   <!-- 🎨 the LSH Nexus design standard (visual layer only), last -->
+<link rel="stylesheet" href="/css/mt-digests.css?v=2026.12.04b">   <!-- 📚 the Case Digest Library -->
+<link rel="stylesheet" href="/css/mt-fit.css?v=2026.12.04b">   <!-- 📐 one screen, no scrolling -->
+<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04b">   <!-- 🎨 the LSH Nexus design standard (visual layer only), last -->
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.03a"></script>
 <script src="/js/cs-practice.js?v=2026.11.27a"></script>
 <script src="/js/mt-digests-data.js?v=2026.12.07a"></script>
 <script src="/js/mt-digests.js?v=2026.12.07a"></script>
-<script src="/js/mt-fit.js?v=2026.12.04a"></script>
+<script src="/js/mt-fit.js?v=2026.12.04b"></script>
 <script src="/js/mt-practice.js?v=2026.12.03a"></script>
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
 <script src="/js/cs-scorecard.js?v=2026.12.03-re"></script>
-<script src="/js/cs-course.js?v=2026.12.03a"></script>
+<script src="/js/cs-course.js?v=2026.12.04b"></script>
 <script src="/js/lsh-scorecard.js?v=2026.12.03-blue"></script>   <!-- 🏅 the standard LSH Scorecard (EA / PA) -->
 <script src="/js/lsh-admin-shell.js?v=2026.12.03a"></script>   <!-- 🛡 Admin in the EA / PA sections -->
 <script src="/js/cs-scorecard-setup.js?v=2026.12.03-cmfeat"></script>
@@ -893,6 +893,7 @@ function topbar(){
   const nav = [];
   if(state.isAdmin || state.traineeId){
     nav.push(`<button class="${state.view === "dashboard" ? "active" : ""}" onclick="goto('dashboard')">📚 Dashboard</button>`);
+    if(HAS_TOOLS()) nav.push(`<button class="${state.view === "tools" ? "active" : ""}" onclick="goto('tools')">🧰 Know Your Tools</button>`);
     if(window.MT_DIGESTS && MT_DIGESTS.length) nav.push(`<button class="${state.view === "digests" ? "active" : ""}" onclick="goto('digests')">⚖️ Case Digests</button>`);
     if(HAS_DESK()) nav.push(`<button class="${state.view === "desk" ? "active" : ""}" onclick="goto('desk')">🗂 Lien Desk</button>`);
     nav.push(state.isAdmin ? `<button class="${state.view === "scorecards" ? "active" : ""}" onclick="CSScore.openAdmin()">🏅 Scorecards</button>` : `<button class="${state.view === "scorecard" ? "active" : ""}" onclick="goto('scorecard')">🏅 Scorecard</button>`);
@@ -982,12 +983,22 @@ function dayStatusLine(d, st, sc){
   return "";
 }
 function ktBanner(){
-  const d = COURSE.days.find((x) => x.modules.some((m) => m.kind === "tools"));
   const dg = window.MTDigests ? MTDigests.banner() : "";
-  if(!d) return dg;
-  const m = d.modules.find((x) => x.kind === "tools");
+  if(!HAS_TOOLS()) return dg;
   return `<div class="kt-row">` + `<div class="kt-card"><span class="kt-card-ic" aria-hidden="true">🧰</span><div><b>Know Your Tools</b><small>Every tool the ${esc(COURSE.role || "legal assistant")} uses, and where to find each one.</small></div>
-    <button type="button" class="btn btn-ghost" onclick="openModule(${d.day},'${m.id}')">Review</button></div>` + dg + `</div>`;
+    <button type="button" class="btn btn-ghost" onclick="goto('tools')">Open</button></div>` + dg + `</div>`;
+}
+// 🧰 Know Your Tools: its own tab (COURSE.tools), apart from the day decks
+function HAS_TOOLS(){ return !!(COURSE.tools && (COURSE.tools.items || []).length); }
+function toolCards(items){
+  return `<div class="tools-grid">${items.map((t) => `<div class="tool-card"><div class="tool-ic">${t.icon}</div><div><b>${esc(t.name)}</b><p>${esc(t.what)}</p><small>${esc(t.how)}</small>
+      ${t.go ? `<button class="btn btn-sm btn-primary" onclick="goto('${t.go}')">Open →</button>` : t.link ? `<a class="btn btn-sm btn-ghost" href="${esc(t.link)}" target="_blank" rel="noopener">Open ↗</a>` : ""}</div></div>`).join("")}</div>`;
+}
+function viewTools(){
+  const t = COURSE.tools;
+  return `<div class="tools-page"><div class="tools-head"><div><span class="mono">🧰 Know Your Tools · ${t.items.length} tools</span><h1>Know Your Tools</h1>${t.note ? `<p>${esc(t.note)}</p>` : ""}</div>
+    <button type="button" class="btn btn-navy btn-sm" onclick="goto('dashboard')">⟵ Dashboard</button></div>
+    <div class="tools-body">${toolCards(t.items)}</div></div>`;
 }
 function statsBand(sc){
   // the EA / PA Track's stats: white-on-navy tiles in the side band under the Day cards
@@ -1211,8 +1222,7 @@ function moduleBody(m){
         <span class="frame-btns"><button class="btn btn-sm btn-ghost" type="button" onclick="frameFull('${fid}')">⛶ Full screen</button>${m.kind === "video" ? `<a class="btn btn-sm btn-ghost viewer-link" data-kind="video" data-title="${esc(m.title)}" href="${esc(page)}">⧉ Pop out</a>` : ""}<a class="btn btn-sm btn-ghost" href="${esc(page)}" target="_blank" rel="noopener">${m.kind === "video" ? "Open in Drive" : "Open in Canva"} ↗</a></span></div>`;
   }
   if(m.kind === "tools"){
-    return `${m.note ? `<p class="vc-note">${esc(m.note)}</p>` : ""}<div class="tools-grid">${m.items.map((t) => `<div class="tool-card"><div class="tool-ic">${t.icon}</div><div><b>${esc(t.name)}</b><p>${esc(t.what)}</p><small>${esc(t.how)}</small>
-      ${t.go ? `<button class="btn btn-sm btn-primary" onclick="goto('${t.go}')">Open →</button>` : t.link ? `<a class="btn btn-sm btn-ghost" href="${esc(t.link)}" target="_blank" rel="noopener">Open ↗</a>` : ""}</div></div>`).join("")}</div>`;
+    return `${m.note ? `<p class="vc-note">${esc(m.note)}</p>` : ""}${toolCards(m.items)}`;
   }
   if(m.kind === "netsheet"){
     const c = LNDesk.caseOf();
@@ -1484,10 +1494,11 @@ function render(){
   else if(state.view === "player" && dayByNum(state.dayNum)) main = viewPlayer();
   else if(state.view === "desk") main = LNDesk.view();
   else if(state.view === "digests" && window.MTDigests) main = MTDigests.view();
+  else if(state.view === "tools" && HAS_TOOLS()) main = viewTools();
   else if(state.view === "scorecards" && state.isAdmin) main = CSScore.adminView();
   else if(state.view === "scorecard" && !state.isAdmin) main = CSScore.view();
   else { state.view = "dashboard"; main = viewDashboard(); }
-  app.innerHTML = (state.view === "pendingApproval" ? "" : topbar()) + `<main class="${state.view === "desk" ? "main-wide" : state.view === "digests" ? "main-digests" : state.view === "player" || state.view === "day" ? "main-player" : state.view === "dashboard" ? "main-dash" : ""}">${main}</main>` + footer();
+  app.innerHTML = (state.view === "pendingApproval" ? "" : topbar()) + `<main class="${state.view === "desk" ? "main-wide" : state.view === "digests" ? "main-digests" : state.view === "tools" ? "main-tools" : state.view === "player" || state.view === "day" ? "main-player" : state.view === "dashboard" ? "main-dash" : ""}">${main}</main>` + footer();
   fitDayIntro();
   if(window.CSPresenter) CSPresenter.refresh();
   if(document.querySelector(".ld-sheet")) LNDesk.after();   // the Lien Desk, or a Net Sheet embedded in a day's step

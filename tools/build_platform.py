@@ -231,7 +231,7 @@ def objective(o):
     return o[:1].upper() + o[1:]
 
 
-# 🧰 Know Your Tools: the dashboard bar (as in CM) opens this module, the first step of Day 1.
+# 🧰 Know Your Tools: its own tab in the top navigation; the dashboard's Know Your Tools card opens it.
 TOOLS = [
     {"icon": "🗂", "name": "The CMS (claimant case management system)",
      "what": "The firm's file of record for every claimant: the intake, the status and stage, the Notes and Tasks tabs, the Documents and Medical Records tabs, deadlines and the communications log.",
@@ -266,10 +266,7 @@ def course_day(d, deck):
     n = d["day"]
     theme, icon = THEME.get(n, (None, "📘"))
     theme = theme or d.get("theme") or d["title"]
-    mods = [{"id": "d1-tools", "kind": "tools", "title": "Know Your Tools", "label": "Know Your Tools",
-             "note": "Every tool the mass tort legal assistant uses. Open each one now, and keep them to hand every day.",
-             "items": TOOLS}] if n == 1 else []
-    mods += [
+    mods = [
         {"id": f"d{n}-deck", "kind": "slides", "deck": deck, "title": deck_title(n), "slides": len(d["slides"])},
     ]
     mods += [
@@ -335,7 +332,8 @@ def main():
     days = load_days()
     if not days:
         sys.exit("no content/day*.json")
-    course = dict(COURSE, days=[])
+    # 🧰 Know Your Tools is its own tab (index.html view "tools"), not a step of a day's deck
+    course = dict(COURSE, days=[], tools={"note": "Every tool the mass tort legal assistant uses. Open each one now, and keep them to hand every day.", "items": TOOLS})
     practice = {}
     for d in days:
         deck = write_deck(d)

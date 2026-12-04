@@ -4,7 +4,7 @@
      1. the content is scaled down a little (CSS zoom, never below the panel's floor, so type stays big and bold);
      2. if it still does not fit, it is split into pages with ◀ Page 1 of N ▶ at the panel's foot
         (a work document by its lines, a list or a facts panel by its blocks).
-   Panels: the case desk's document pane, the task side, the digest facts panel, a pop-up's body, the stage body.
+   Panels: the case desk's document pane, the task side, the digest facts panel, the Know Your Tools tab, a pop-up's body, the stage body.
    Panels never scroll (css/mt-fit.css). Visual layer only: no route, state, storage key or scoring is touched.
    ============================================================ */
 (function(){
@@ -19,6 +19,7 @@ const PANELS = [
   { sel: ".ag-list", min: 0.62 },
   { sel: ".ag-focus", min: 0.75 },
   { sel: ".stage-done .done-box", min: 0.75 },
+  { sel: ".tools-body", min: 0.9, items: ".tools-grid > *" },
   { sel: ".dg-info", min: 0.9, items: ".dg-chip, .dg-fact, .dg-sum, .dg-secs > b, .dg-secs > button" },
   { sel: ".px-work", min: 0.8 },
   { sel: ".px-pane", min: 0.9, lines: ".px-doc pre", items: ".px-task > *" }
@@ -53,7 +54,7 @@ function nav(c, key, p, n, into){
   (into || c).appendChild(el);
   return el;
 }
-const keyOf = (c) => (c.querySelector(".px-doc-h, .px-task h4, .dg-title, .px-q, h1, h2, h3, h4") || c).textContent.slice(0, 80) + "|" + c.className;
+const keyOf = (c) => (c.querySelector(".px-doc-h, .px-task h4, .dg-title, .tool-card b, .px-q, h1, h2, h3, h4") || c).textContent.slice(0, 80) + "|" + c.className;
 
 // a document: pages of its lines
 function pageLines(c, pre){

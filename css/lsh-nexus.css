@@ -58,7 +58,7 @@ html:root body:not(#a):not(#b):not(#c) .dg-pick select{border-radius:8px !import
 
 /* Day cards: white, 12px, 1.5px #E2E8F0, a gold top line, navy title, navy action bar */
 html:root body:not(#a):not(#b):not(#c) .dash-main .module-card.day-card{background:#fff !important;border:1.5px solid #E2E8F0 !important;border-top:3px solid #E8B84B !important;border-radius:12px !important;box-shadow:0 10px 24px -18px rgba(26,34,56,.55) !important;}
-html:root body:not(#a):not(#b):not(#c) .dash-main .module-card.day-card .mh-day{color:#B7791F !important;font-family:var(--nx-sans) !important;font-weight:700 !important;letter-spacing:.08em !important;}
+html:root body:not(#a):not(#b):not(#c) .dash-main .module-card.day-card .mh-day{color:#8A5A12 !important;font-family:var(--nx-sans) !important;font-weight:700 !important;letter-spacing:.08em !important;}
 html:root body:not(#a):not(#b):not(#c) .dash-main .module-card.day-card .mh-title{font-family:var(--nx-sans) !important;font-weight:700 !important;color:#1A2238 !important;border-radius:8px !important;border-color:#1A2238 !important;}
 html:root body:not(#a):not(#b):not(#c) .dash-main .module-card.day-card .module-start-btn{background:#1A2238 !important;color:#E8B84B !important;font-family:var(--nx-sans) !important;font-weight:800 !important;letter-spacing:.08em !important;}
 html:root body:not(#a):not(#b):not(#c) .dash-main .module-card.day-card .module-finish-btn{font-family:var(--nx-sans) !important;font-weight:700 !important;color:#1A2238 !important;}
@@ -74,7 +74,7 @@ html:root body:not(#a):not(#b):not(#c) .stage-title{font-family:var(--nx-sans) !
 html:root body:not(#a):not(#b):not(#c) .stage-banner{background:#2B3654 !important;border-bottom:3px solid #E8B84B !important;border-radius:8px !important;font-family:var(--nx-sans) !important;color:#E8B84B !important;letter-spacing:.08em !important;}
 html:root body:not(#a):not(#b):not(#c) .stage :is(.stage-kicker,.stage-eyebrow){color:#E8B84B !important;font-family:var(--nx-sans) !important;}
 html:root body:not(#a):not(#b):not(#c) .day-headline h1{font-family:var(--nx-sans) !important;font-weight:800 !important;color:#1A2238 !important;}
-html:root body:not(#a):not(#b):not(#c) .day-headline .mono{color:#B7791F !important;}
+html:root body:not(#a):not(#b):not(#c) .day-headline .mono{color:#8A5A12 !important;}
 /* the bottom dock: a light pill bar, white Previous, gold Next */
 html:root body:not(#a):not(#b):not(#c) .player-bar{background:#F8FAFC !important;border:1px solid #E2E8F0 !important;border-radius:12px !important;}
 html:root body:not(#a):not(#b):not(#c) .player-bar .btn{border-radius:9999px !important;font-family:var(--nx-sans) !important;font-weight:700 !important;}
@@ -86,7 +86,7 @@ html:root body:not(#a):not(#b):not(#c) :is(.stage,.px-box,.stage-bar,.dg-nav,.di
 
 /* the day's "Before you start" card */
 html:root body:not(#a):not(#b):not(#c) .di-card .di-title{font-family:var(--nx-serif) !important;font-weight:700 !important;color:#1A2238 !important;}
-html:root body:not(#a):not(#b):not(#c) .di-card .di-kicker{color:#B7791F !important;font-family:var(--nx-sans) !important;letter-spacing:.08em !important;}
+html:root body:not(#a):not(#b):not(#c) .di-card .di-kicker{color:#8A5A12 !important;font-family:var(--nx-sans) !important;letter-spacing:.08em !important;}
 
 /* ---------- Practice Lab, Knowledge Check (assessment sheet look) ---------- */
 html:root body:not(#a):not(#b):not(#c) .px-card{border-radius:14px !important;}
@@ -145,6 +145,13 @@ html:root body:not(#a):not(#b):not(#c).lsh-logo-in-hero .topbar .brand{gap:14px 
    Every lesson view (a day's Before you start page, the Training Agenda, the slides player, the Practice Lab case desk,
    the Knowledge Check, Day complete, the Case Digest Library and their pop-ups) sets its type in League Spartan.
    Counters, scores, dates and the desk's work documents keep the monospace face (tabular figures). */
-html:root body:not(#a):not(#b):not(#c) :is(main.main-player,main.main-digests,#overlay){--nx-sans:'League Spartan','Plus Jakarta Sans','Inter',system-ui,sans-serif;--nx-serif:'League Spartan','Plus Jakarta Sans',sans-serif;--font-ui:'League Spartan','Inter',system-ui,sans-serif;}
-html:root body:not(#a):not(#b):not(#c) :is(main.main-player,main.main-digests,#overlay) :is(*,*::before,*::after):not(pre):not(code):not(.mono):not(.step-count):not(.px-who):not(.px-cms-date):not(.px-cms-logo):not(.fit-nav b):not(.dg-secs button span):not(.dg-prog .mono){font-family:'League Spartan','Plus Jakarta Sans','Inter',system-ui,sans-serif !important;}
+html:root body:not(#a):not(#b):not(#c) :is(main.main-player,main.main-digests,main.main-tools,#overlay){--nx-sans:'League Spartan','Plus Jakarta Sans','Inter',system-ui,sans-serif;--nx-serif:'League Spartan','Plus Jakarta Sans',sans-serif;--font-ui:'League Spartan','Inter',system-ui,sans-serif;}
+html:root body:not(#a):not(#b):not(#c) :is(main.main-player,main.main-digests,main.main-tools,#overlay) :is(*,*::before,*::after):not(pre):not(code):not(.mono):not(.step-count):not(.px-who):not(.px-cms-date):not(.px-cms-logo):not(.fit-nav b):not(.dg-secs button span):not(.dg-prog .mono){font-family:'League Spartan','Plus Jakarta Sans','Inter',system-ui,sans-serif !important;}
 html:root body:not(#a):not(#b):not(#c) :is(main.main-player,main.main-digests) :is(.stage-title,.di-title,.dg-title h1,.px-intro h3){font-weight:800 !important;letter-spacing:-.005em !important;}
+
+/* ---------- 🅱 Bolder type: body text 700, titles, labels and buttons 900 (League Spartan carries every weight to 900) ---------- */
+html:root body:not(#a):not(#b):not(#c) :is(main.main-player,main.main-digests,main.main-tools,main.main-dash,#overlay,.topbar) :is(p,li,span,small,td,th,label,a,button,div,em,i,input,select,textarea,option,summary,dd,dt):not(pre):not(code){font-weight:700 !important;}
+html:root body:not(#a):not(#b):not(#c) :is(main.main-player,main.main-digests,main.main-tools,main.main-dash,#overlay,.topbar) :is(h1,h2,h3,h4,h5,h6,b,strong,th,.btn,.stage-title,.di-title,.dg-title h1,.px-intro h3,.px-q,.tool-card b,.nav button,.px-tab){font-weight:900 !important;}
+html:root body:not(#a):not(#b):not(#c) .px-doc pre{font-weight:600 !important;}
+/* the Case Digests dropdown's hidden label sits on the navy card */
+html:root body:not(#a):not(#b):not(#c) .dg-card .sr-only{color:#fff !important;}

@@ -2,7 +2,7 @@
 
 Mass Tort Training (5 days) runs on the standard LSH course engine, in the same format as the Business Law, Real Estate Law, Family Law, CM and EA / PA courses:
 - the Elite dashboard, restyled to the **LSH Nexus** design standard (`css/lsh-nexus.css`, visual layer only: navy `#1A2238`, gold `#E8B84B → #D49A2A`, Plus Jakarta Sans, Merriweather hero titles);
-- big and bold type (`css/mt-bold.css`);
+- big and bold type (`css/mt-bold.css`, and the bolder weights at the end of `css/lsh-nexus.css`: body text 700, titles and buttons 900), with League Spartan as the lesson font;
 - **one screen, no scrolling**: every panel's content is fitted to its panel, and a long work document is paged instead of scrolled (`js/mt-fit.js`, `css/mt-fit.css`);
 - the standard EA PA Scorecard and Admin shell;
 - standard routing: trainees sign in once on the LSH Training Portal and open the course from there.
@@ -19,7 +19,8 @@ Inside the course, a trainee goes from the Day cards to the day's **Before you s
 
 The closing "Thank you" slides are left out of the day decks: each day goes on to its Practice Lab and Knowledge Check.
 
-- **📚 Case Digests:** a separate card on the dashboard (beside 🧰 Know Your Tools) with a dropdown of all 20 case digests, grouped by kind. Picking one opens the Case Digest Library on one screen: the case's facts and its sections on the left, the digest's slides on the right (← → keys, the arrows, or a click on either half of the slide). Each trainee's furthest slide per digest is saved, so ✓ marks follow them. Slides: `digests/<slug>/NN.webp`; facts: `content/digests.json`.
+- **🧰 Know Your Tools:** its own tab in the top navigation (and the dashboard's Know Your Tools card), not a step of a day's deck: every tool the legal assistant uses, with a link to each. The list is `TOOLS` in `tools/build_platform.py` (written to `LN_COURSE.tools`).
+- **📚 Case Digests:** its own tab, and a separate card on the dashboard (beside 🧰 Know Your Tools) with a dropdown of all 20 case digests, grouped by kind. Picking one opens the Case Digest Library on one screen: the case's facts and its sections on the left, the digest's slides on the right (← → keys, the arrows, or a click on either half of the slide). Each trainee's furthest slide per digest is saved, so ✓ marks follow them. Slides: `digests/<slug>/NN.webp`; facts: `content/digests.json`.
 - **🗂 Practice Lab, the case desk:** each day is a full shift on one claimant file at the fictional Calder Whitmore Mass Tort Group in Houston, supervised by Atty. Renata Calder. The left side is the claimant's file in the CMS with the task brief and the work documents in tabs (emails, call transcripts, CMS records, medical and pharmacy records, orders, logs); the right side is the task, with a shift clock. Tasks mix decisions, select-all, ordering, typed CMS entries / file names / email subjects (checked against the firm's conventions), date and deadline math, and calls where a claimant, provider or the attorney speaks to you. Five tasks of about 10 minutes, scored out of 100.
 - **Knowledge Check:** each day has 20 questions, with feedback on every answer, scored out of 100. The pass mark is 80 on every graded piece.
 - **Legal review:** the slides have not been corrected; every day's `updates` is empty. Where a slide is wrong or outdated, the Practice Lab and Knowledge Check test the current rule. Slides flagged for correction: Day 1 slides 26, 43, 52; Day 2 slides 6, 26, 37, 68, 71–72; Day 3 slides 40–42; Day 4 slides 28–37, 64–66; Day 5 slides 20, 49, 53, 64, 72, 74.

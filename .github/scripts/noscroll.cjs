@@ -28,6 +28,10 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
       if (pr.length) fail.push(`${tag} ${what}: ${pr.join('; ')}`);
     };
     await check('dashboard');
+    // 🧰 Know Your Tools: its own tab, every page of it
+    await p.click('.kt-card:not(.dg-card) .btn'); await p.waitForSelector('main.main-tools .tool-card'); await check('Know Your Tools');
+    while (await p.locator('.tools-body .fit-nav button:last-child:not([disabled])').count()) { await p.click('.tools-body .fit-nav button:last-child'); await check('Know Your Tools next page'); }
+    await p.click('.nav button:has-text("Dashboard")'); await p.waitForSelector('.day-card');
     for (const day of [1, 2, 3, 4, 5]) {
       await p.click(`#day-${day} .module-topics-btn`); await check(`Day ${day} Topics`); await p.click('#overlay .overlay-foot .btn');
       await p.evaluate((d) => window.goto('day', d), day); await p.waitForSelector('.di-card'); await check(`Day ${day} Before you start`);

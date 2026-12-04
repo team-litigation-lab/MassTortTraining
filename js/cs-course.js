@@ -59,62 +59,6 @@ window.LN_COURSE = {
    ],
    "modules": [
     {
-     "id": "d1-tools",
-     "kind": "tools",
-     "title": "Know Your Tools",
-     "label": "Know Your Tools",
-     "note": "Every tool the mass tort legal assistant uses. Open each one now, and keep them to hand every day.",
-     "items": [
-      {
-       "icon": "🗂",
-       "name": "The CMS (claimant case management system)",
-       "what": "The firm's file of record for every claimant: the intake, the status and stage, the Notes and Tasks tabs, the Documents and Medical Records tabs, deadlines and the communications log.",
-       "how": "Every day. Each Practice Lab puts you at the case desk with a Calder Whitmore claimant file open in the CMS. Log every call, email and document the same day."
-      },
-      {
-       "icon": "⚖️",
-       "name": "JPML: the Judicial Panel on Multidistrict Litigation",
-       "what": "The panel that creates and assigns MDLs. Its site lists the pending MDLs, their judges and the transferee courts.",
-       "how": "Days 1 to 5. Look up a litigation's MDL number, judge and court before you work a new docket.",
-       "link": "https://www.jpml.uscourts.gov/"
-      },
-      {
-       "icon": "🏛",
-       "name": "PACER (federal court records)",
-       "what": "Federal court dockets and filings, including each MDL's case management orders, pretrial orders and deadlines.",
-       "how": "Days 2 to 5. Pull the current CMO or PFS order for the attorney; never file without her approval.",
-       "link": "https://pacer.uscourts.gov/"
-      },
-      {
-       "icon": "💊",
-       "name": "FDA recalls and safety alerts",
-       "what": "Recalls, market withdrawals and safety communications for drugs and devices: the starting point for researching a new tort.",
-       "how": "Day 1 and Day 3. Confirm a recall's date and the products and lot or model numbers it covers.",
-       "link": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-      },
-      {
-       "icon": "🩺",
-       "name": "Medical record retrieval (HIPAA authorizations)",
-       "what": "Requests for medical, pharmacy and billing records under a signed, valid HIPAA authorization, tracked in a records-request log.",
-       "how": "Days 1 to 5. Check the authorization is signed, dated and unexpired before every request; send PHI only through secure channels.",
-       "link": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html"
-      },
-      {
-       "icon": "🎖",
-       "name": "National Archives: veterans' service records",
-       "what": "How a veteran or next of kin requests military service records such as the DD-214, used to prove presence on a base.",
-       "how": "Day 1 (Camp Lejeune). Help the claimant request the DD-214 when it is missing from the file.",
-       "link": "https://www.archives.gov/veterans/military-service-records"
-      },
-      {
-       "icon": "✍",
-       "name": "E-signature platform",
-       "what": "Sends the retainer, HIPAA authorizations, fact sheet verifications and releases for electronic signature, with an audit trail.",
-       "how": "Days 1 to 5. Prepare envelopes for attorney review; never sign or send without approval."
-      }
-     ]
-    },
-    {
      "id": "d1-deck",
      "kind": "slides",
      "deck": "mt-day1",
@@ -443,7 +387,59 @@ window.LN_COURSE = {
     }
    ]
   }
- ]
+ ],
+ "tools": {
+  "note": "Every tool the mass tort legal assistant uses. Open each one now, and keep them to hand every day.",
+  "items": [
+   {
+    "icon": "🗂",
+    "name": "The CMS (claimant case management system)",
+    "what": "The firm's file of record for every claimant: the intake, the status and stage, the Notes and Tasks tabs, the Documents and Medical Records tabs, deadlines and the communications log.",
+    "how": "Every day. Each Practice Lab puts you at the case desk with a Calder Whitmore claimant file open in the CMS. Log every call, email and document the same day."
+   },
+   {
+    "icon": "⚖️",
+    "name": "JPML: the Judicial Panel on Multidistrict Litigation",
+    "what": "The panel that creates and assigns MDLs. Its site lists the pending MDLs, their judges and the transferee courts.",
+    "how": "Days 1 to 5. Look up a litigation's MDL number, judge and court before you work a new docket.",
+    "link": "https://www.jpml.uscourts.gov/"
+   },
+   {
+    "icon": "🏛",
+    "name": "PACER (federal court records)",
+    "what": "Federal court dockets and filings, including each MDL's case management orders, pretrial orders and deadlines.",
+    "how": "Days 2 to 5. Pull the current CMO or PFS order for the attorney; never file without her approval.",
+    "link": "https://pacer.uscourts.gov/"
+   },
+   {
+    "icon": "💊",
+    "name": "FDA recalls and safety alerts",
+    "what": "Recalls, market withdrawals and safety communications for drugs and devices: the starting point for researching a new tort.",
+    "how": "Day 1 and Day 3. Confirm a recall's date and the products and lot or model numbers it covers.",
+    "link": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+   },
+   {
+    "icon": "🩺",
+    "name": "Medical record retrieval (HIPAA authorizations)",
+    "what": "Requests for medical, pharmacy and billing records under a signed, valid HIPAA authorization, tracked in a records-request log.",
+    "how": "Days 1 to 5. Check the authorization is signed, dated and unexpired before every request; send PHI only through secure channels.",
+    "link": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html"
+   },
+   {
+    "icon": "🎖",
+    "name": "National Archives: veterans' service records",
+    "what": "How a veteran or next of kin requests military service records such as the DD-214, used to prove presence on a base.",
+    "how": "Day 1 (Camp Lejeune). Help the claimant request the DD-214 when it is missing from the file.",
+    "link": "https://www.archives.gov/veterans/military-service-records"
+   },
+   {
+    "icon": "✍",
+    "name": "E-signature platform",
+    "what": "Sends the retainer, HIPAA authorizations, fact sheet verifications and releases for electronic signature, with an audit trail.",
+    "how": "Days 1 to 5. Prepare envelopes for attorney review; never sign or send without approval."
+   }
+  ]
+ }
 };
 
 /* The embeddable address for a share link. Returns "" for anything that isn't

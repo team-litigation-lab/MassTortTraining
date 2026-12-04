@@ -27,6 +27,18 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
   };
   const imgOk = (p) => p.waitForFunction(() => { const i = document.getElementById('dg-img'); return i && i.complete && i.naturalWidth > 0; }, null, { timeout: 5000 });
 
+  // 🧰 Know Your Tools: its own tab in the top navigation (not a step of a day), opened from the nav or the dashboard card
+  {
+    const p = await open({ width: 1366, height: 768 }, 'Tools');
+    await p.click('.nav button:has-text("Know Your Tools")'); await p.waitForSelector('main.main-tools .tool-card');
+    assert.ok((await p.locator('main.main-tools .tool-card').count()) >= 6, 'the Know Your Tools tab lists every tool');
+    assert.equal(await p.locator('.nav button.active').textContent(), '🧰 Know Your Tools', 'the tab is marked active');
+    await p.click('.tools-head .btn'); await p.waitForSelector('.day-card');
+    await p.click('.kt-card:not(.dg-card) .btn'); await p.waitForSelector('main.main-tools');
+    assert.equal(await p.evaluate(() => window.LN_COURSE.days.some((d) => d.modules.some((m) => m.kind === 'tools'))), false, 'no day deck carries Know Your Tools');
+    await p.close();
+  }
+
   // 📚 the library, worked through in full at a laptop size
   {
     const p = await open({ width: 1366, height: 768 }, 'Library');
@@ -42,8 +54,8 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
     assert.match(await p.textContent('#dg-count'), /^Slide 3 of /, 'Next and → page the digest');
     await p.keyboard.press('ArrowLeft');
     assert.match(await p.textContent('#dg-count'), /^Slide 2 of /, '← pages back');
-    const secs = await p.locator('.dg-secs button').count();
-    if (secs > 1) { await p.locator('.dg-secs button').nth(secs - 1).click(); assert.ok(!/^Slide 2 of/.test(await p.textContent('#dg-count')), 'a section jump moves the slide'); }
+    const secs = await p.locator('.dg-secs button:visible').count();   // a long list is paged: the buttons on the page showing
+    if (secs > 1) { await p.locator('.dg-secs button:visible').nth(secs - 1).click(); assert.ok(!/^Slide 2 of/.test(await p.textContent('#dg-count')), 'a section jump moves the slide'); }
     for (const [slug, n] of all) {
       await p.evaluate(([s, k]) => window.MTDigests.open(s, k), [slug, 1]); await imgOk(p);
       await p.evaluate(([s, k]) => window.MTDigests.open(s, k), [slug, n]); await imgOk(p);
