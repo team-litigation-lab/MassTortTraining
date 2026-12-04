@@ -140,3 +140,11 @@ html:root:root:root{--dk-frame:linear-gradient(135deg,#1A2238 0%,#253052 45%,#E5
 /* the LSH monogram stays top-left in the top bar on every view, the dashboard included */
 html:root body:not(#a):not(#b):not(#c).lsh-logo-in-hero .topbar .brand-mark{display:block !important;}
 html:root body:not(#a):not(#b):not(#c).lsh-logo-in-hero .topbar .brand{gap:14px !important;}
+
+/* ---------- 🔠 League Spartan: the standard font of the lesson content ----------
+   Every lesson view (a day's Before you start page, the Training Agenda, the slides player, the Practice Lab case desk,
+   the Knowledge Check, Day complete, the Case Digest Library and their pop-ups) sets its type in League Spartan.
+   Counters, scores, dates and the desk's work documents keep the monospace face (tabular figures). */
+html:root body:not(#a):not(#b):not(#c) :is(main.main-player,main.main-digests,#overlay){--nx-sans:'League Spartan','Plus Jakarta Sans','Inter',system-ui,sans-serif;--nx-serif:'League Spartan','Plus Jakarta Sans',sans-serif;--font-ui:'League Spartan','Inter',system-ui,sans-serif;}
+html:root body:not(#a):not(#b):not(#c) :is(main.main-player,main.main-digests,#overlay) :is(*,*::before,*::after):not(pre):not(code):not(.mono):not(.step-count):not(.px-who):not(.px-cms-date):not(.px-cms-logo):not(.fit-nav b):not(.dg-secs button span):not(.dg-prog .mono){font-family:'League Spartan','Plus Jakarta Sans','Inter',system-ui,sans-serif !important;}
+html:root body:not(#a):not(#b):not(#c) :is(main.main-player,main.main-digests) :is(.stage-title,.di-title,.dg-title h1,.px-intro h3){font-weight:800 !important;letter-spacing:-.005em !important;}
