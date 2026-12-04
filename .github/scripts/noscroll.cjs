@@ -62,7 +62,9 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
             if (st.t === 'choice') {
               const opt = p.locator('.px-opt').nth(Math.max(0, st.options.findIndex((o) => !o.ok)));
               // long answer choices may be paged: turn the page until the choice is showing
-              for (let g = 0; g < 10 && !(await opt.isVisible()); g++) await p.click('.px-work .fit-nav button:last-child');
+              const settle = () => p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => { window.MTFit.fitAll(); r(); }))));
+              await settle();   // let the tab switch re-render and re-page before looking for the choice
+              for (let g = 0; g < 10 && !(await opt.isVisible()); g++) { await p.click('.px-work .fit-nav button:last-child'); await settle(); }
               await opt.click();
             }
             else if (st.t === 'fields') { for (let f = 0; f < st.fields.length; f++) await p.fill(`#px-${id}-f${f}`, 'a wrong answer to show the expected one'); await p.click('.px-step .btn-primary'); }
