@@ -59,7 +59,12 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
             }
             if (tabs) await p.locator('.px-tab').nth(0).click();
             const st = w.step;
-            if (st.t === 'choice') await p.locator('.px-opt').nth(Math.max(0, st.options.findIndex((o) => !o.ok))).click();
+            if (st.t === 'choice') {
+              const opt = p.locator('.px-opt').nth(Math.max(0, st.options.findIndex((o) => !o.ok)));
+              // long answer choices may be paged: turn the page until the choice is showing
+              for (let g = 0; g < 10 && !(await opt.isVisible()); g++) await p.click('.px-work .fit-nav button:last-child');
+              await opt.click();
+            }
             else if (st.t === 'fields') { for (let f = 0; f < st.fields.length; f++) await p.fill(`#px-${id}-f${f}`, 'a wrong answer to show the expected one'); await p.click('.px-step .btn-primary'); }
             else if (st.t === 'number') { await p.fill(`#px-${id}-n`, '1'); await p.click('.px-step .btn-primary'); }
             else if (st.t === 'order') { for (let k = 0; k < st.items.length; k++) await p.locator('.px-opts .px-opt').first().click(); }

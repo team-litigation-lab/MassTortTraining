@@ -21,7 +21,7 @@ const PANELS = [
   { sel: ".stage-done .done-box", min: 0.75 },
   { sel: ".tools-body", min: 0.9, items: ".tools-grid > *" },
   { sel: ".dg-info", min: 0.9, items: ".dg-chip, .dg-fact, .dg-sum, .dg-secs > b, .dg-secs > button" },
-  { sel: ".px-work", min: 0.8 },
+  { sel: ".px-work", min: 0.8, items: ".px-opts > .px-opt, .px-order > li" },   // long answer choices are paged; the question, feedback and Next stay
   { sel: ".px-pane", min: 0.9, lines: ".px-doc pre", items: ".px-task > *" }
 ];
 const pageOf = {};           // a panel's paging key -> its current page

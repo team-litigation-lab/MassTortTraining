@@ -48,3 +48,9 @@ html:root body:not(#a):not(#b) .stage-module:has(.px-desk) .stage-banner{padding
 html:root body:not(#a):not(#b):not(#c) .stage-module:has(.px-desk) .stage-title{display:none !important;}
 @media (min-width:1001px){ .px-desk{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);} }
 @media (min-width:1001px){ .px-tab:first-child{flex:0 0 auto;} }
+
+/* the Practice Lab's opening brief on the case desk: full width, two columns, so it reads at full size on one screen */
+@media (min-width:1001px){
+  html:root body:not(#a):not(#b):not(#c) .px-desk-mode .px-card.px-intro{width:100%;max-width:1180px;padding:clamp(16px,2.4vh,28px) clamp(20px,2.6vw,40px);gap:clamp(8px,1.4vh,14px);}
+  html:root body:not(#a):not(#b):not(#c) .px-desk-mode .px-card.px-intro p{max-width:none;columns:2;column-gap:36px;text-align:left;font-size:clamp(15.5px,1.1vw,19px);line-height:1.45;}
+}
