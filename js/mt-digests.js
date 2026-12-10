@@ -15,11 +15,18 @@ const PROGRESS_CHECKED = "December 2026";
 const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 // "2026-11-04" → "Nov 4, 2026"; "2026-11" → "Nov 2026"
 function fmtDate(t){ const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(t || ""); return !m ? (t || "") : `${MONTHS[+m[2] - 1]}${m[3] ? " " + (+m[3]) + "," : ""} ${m[1]}`; }
+// the status's first sentence (a sentence ends at ". " before a capital, not inside "Oct. 26" or "U.S.")
+// (a very short one, like "On appeal.", takes the next sentence with it)
+function firstSentence(t){
+  let out = "", rest = t || "";
+  while(rest && out.length < 60){ const m = /^(.+?[a-z0-9)%][.!?])\s+(?=[A-Z])/.exec(rest); if(!m){ out += (out ? " " : "") + rest; break; } out += (out ? " " : "") + m[1]; rest = rest.slice(m[0].length); }
+  return out;
+}
 // the facts panel's Latest progress box: the phase, where the case stands now, and the dated timeline a click away
 function latest(d){
   const g = d.progress; if(!g) return "";
   return `<div class="dg-latest"><div class="dl-h"><b>📈 Latest progress</b><span class="mono">as of ${E(g.asof)}</span></div>
-    <span class="dp-phase">${E(g.phase)}</span><p>${E(g.status)}</p>
+    <span class="dp-phase">${E(g.phase)}</span><p>${E(firstSentence(g.status))}</p>
     <button type="button" class="btn btn-sm dl-more" onclick="MTDigests.progress('${d.slug}')">Timeline &amp; sources →</button></div>`;
 }
 const all = () => window.MT_DIGESTS || [];
