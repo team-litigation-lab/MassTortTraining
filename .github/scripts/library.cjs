@@ -65,7 +65,7 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
     await p.click('.dg-tools button:has-text("Dashboard")');
     await p.waitForSelector('.day-card');
     // the last slide of every digest was reached: the bar counts them all as read
-    assert.match(await p.textContent('.dg-card small'), new RegExp(`${all.length} of ${all.length} read`));
+    assert.match(await p.textContent('.xc-digest .dc-status'), new RegExp(`· ${all.length} read`));
     await p.close();
   }
   // one screen, no scrolling

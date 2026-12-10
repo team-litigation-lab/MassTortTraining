@@ -18,7 +18,7 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
     await p.route(/canva\.com|drive\.google\.com|fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: 'stub' }));
     await p.goto(BASE + '?ticket=' + encodeURIComponent(ticket({ first: 'Fit', last: 'Check' + vp.width, b: 'B100926', exp: Date.now() + 300000 })));
     await p.waitForSelector('.day-card');
-    for (const n of await p.$$eval('.day-card', (els) => els.map((e) => e.id.replace('day-', '')))) {
+    for (const n of await p.$$eval('.day-card[id^="day-"]', (els) => els.map((e) => e.id.replace('day-', '')))) {
       await p.click(`#day-${n} .module-start-btn`);
       await p.waitForSelector('.obj-list');
       if ((await bottom(p, '.stage-bar')) > vp.height) fail.push(`${vp.width}×${vp.height} Day ${n} Objectives: the Start bar is below the window`);

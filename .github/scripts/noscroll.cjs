@@ -21,6 +21,14 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
     await p.route(/canva\.com|drive\.google\.com|fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: 'stub' }));
     await p.goto(BASE + '?ticket=' + encodeURIComponent(ticket({ first: 'No', last: 'Scroll' + vp.width, b: 'B100926', exp: Date.now() + 600000 })));
     await p.waitForSelector('.day-card');
+    // long answers and order lists may be paged: back to the first page, then forward until the item is showing
+    const settle = () => p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => { window.MTFit.fitAll(); r(); }))));
+    const reveal = async (loc) => {
+      await settle();
+      if (await loc.isVisible()) return;
+      for (let g = 0; g < 10 && await p.locator('.px-work .fit-nav button:first-child:not([disabled])').count(); g++) { await p.click('.px-work .fit-nav button:first-child'); await settle(); }
+      for (let g = 0; g < 10 && !(await loc.isVisible()) && await p.locator('.px-work .fit-nav button:last-child:not([disabled])').count(); g++) { await p.click('.px-work .fit-nav button:last-child'); await settle(); }
+    };
     const check = async (what) => {
       await p.waitForTimeout(60);
       await p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => { window.MTFit.fitAll(); r(); }))));
@@ -46,7 +54,7 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
       for (let i = 1; i <= total; i++) {
         const label = `Day ${day} step ${i}`;
         await check(label);
-        if (i === 2) { const sm = p.locator('.player-bar button:has-text("Slide Map")'); if (await sm.count()) { await sm.click(); await check(`Day ${day} Slide Map`); await p.click('#overlay .overlay-foot .btn'); } }
+        if (i === 2) { const sm = p.locator('.player-bar .pb-map'); if (await sm.count()) { await sm.click(); await check(`Day ${day} Slide Map`); await p.click('#overlay .overlay-foot .btn'); } }
         // a practice session: play it through, checking each step before and after it is answered
         const px = await p.$('.px-box');
         if (px) {
@@ -66,15 +74,13 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
             const st = w.step;
             if (st.t === 'choice') {
               const opt = p.locator('.px-opt').nth(Math.max(0, st.options.findIndex((o) => !o.ok)));
-              // long answer choices may be paged: turn the page until the choice is showing
-              const settle = () => p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => { window.MTFit.fitAll(); r(); }))));
-              await settle();   // let the tab switch re-render and re-page before looking for the choice
-              for (let g = 0; g < 10 && !(await opt.isVisible()); g++) { await p.click('.px-work .fit-nav button:last-child'); await settle(); }
-              await opt.click();
+              await reveal(opt); await opt.click();
             }
             else if (st.t === 'fields') { for (let f = 0; f < st.fields.length; f++) await p.fill(`#px-${id}-f${f}`, 'a wrong answer to show the expected one'); await p.click('.px-step .btn-primary'); }
             else if (st.t === 'number') { await p.fill(`#px-${id}-n`, '1'); await p.click('.px-step .btn-primary'); }
-            else if (st.t === 'order') { for (let k = 0; k < st.items.length; k++) await p.locator('.px-opts .px-opt').first().click(); }
+            else if (st.t === 'order') {
+              for (let k = 0; k < st.items.length; k++) { const first = p.locator('.px-opts .px-opt').first(); await reveal(first); await first.click(); }
+            }
             await check(`${s} answered`);
             await p.click('.px-next .btn-primary');
           }

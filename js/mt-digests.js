@@ -42,13 +42,25 @@ function sentences(t){
 function viewedCount(){ const s = seen(); return all().filter((d) => (s[d.slug] || 0) >= d.slides).length; }
 
 window.MTDigests = {
-  // the dashboard bar, under 🧰 Know Your Tools
+  // the dashboard bar (kept for other layouts; the dashboard uses card())
   banner(){
     if(!all().length) return "";
     const v = viewedCount();
     return `<div class="kt-card dg-card"><span class="kt-card-ic" aria-hidden="true">📚</span><div><b>Case Digests</b><small>${all().length} mass tort case digests. Pick a case to study.${window.state && !window.state.isAdmin ? ` · ${v} of ${all().length} read` : ""}</small></div>
       <label class="dg-pick"><span class="sr-only">Case digest</span><select id="dg-select" onchange="MTDigests.open(this.value)">${options("")}</select></label>
       <button type="button" class="btn btn-ghost" onclick="MTDigests.open(document.getElementById('dg-select').value || '${all()[0].slug}')">Open</button></div>`;
+  },
+  // LSH Academy View 1, Tier 3: the Case Digests card in the module grid (a dropdown of every case, then Open)
+  card(){
+    if(!all().length) return "";
+    const v = viewedCount();
+    return `<div class="module-card day-card mc-clean xc-card xc-digest">
+      <div class="module-head"><div class="mh-day">Library</div><div class="mh-title">Case Digests</div></div>
+      <div class="module-body"><div class="module-icon" aria-hidden="true">📚</div><label class="dg-pick"><span class="sr-only">Case digest</span><select id="dg-select" onchange="MTDigests.open(this.value)">${options("")}</select></label>
+        <div class="dc-status"><b>${all().length}</b> mass tort cases${window.state && !window.state.isAdmin ? ` · <b>${v}</b> read` : ""}</div></div>
+      <div class="mc-grid"><button type="button" class="btn btn-navy module-start-btn" onclick="MTDigests.open(document.getElementById('dg-select').value || '${all()[0].slug}')">Open</button>
+        <span class="xc-foot xc-note">📚 Pick a case, then Open</span></div>
+    </div>`;
   },
   open(slug, n){
     if(!slug || !bySlug(slug)) return;
