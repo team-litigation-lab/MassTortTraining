@@ -296,3 +296,13 @@ html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .dp-next{margin:0;paddin
 html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .dp-next b{color:var(--ac-amber-ink) !important;text-transform:uppercase;letter-spacing:.08em;font-size:12.5px !important;margin-right:6px;}
 html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .dp-note{margin:0;font:600 13px/1.4 var(--ac-sans) !important;color:#475569 !important;font-style:italic;}
 @media (max-width:640px){ html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .dp-time li{grid-template-columns:minmax(0,1fr);gap:2px;} }
+
+/* View 4 on a laptop: the activities list narrower and the desk split evenly, so the task column keeps readable type */
+@media (min-width:1001px){
+  html:root body:not(#a):not(#b):not(#c):not(#d) .lab-stage > .px-desk{grid-template-columns:minmax(0,1fr) minmax(0,1fr) !important;gap:10px !important;}
+}
+@media (min-width:1001px) and (max-width:1500px){
+  html:root body:not(#a):not(#b):not(#c):not(#d) .lab-grid{grid-template-columns:200px minmax(0,1fr);gap:10px;}
+  html:root body:not(#a):not(#b):not(#c):not(#d) .lab-side{padding:10px;}
+  html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act{padding:6px 8px;font-size:12.5px !important;gap:8px;}
+}
