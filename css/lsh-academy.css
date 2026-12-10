@@ -212,12 +212,13 @@ html:root body:not(#a):not(#b):not(#c):not(#d) .day-flow .fl-box:nth-of-type(3){
 html:root body:not(#a):not(#b):not(#c):not(#d) .day-flow .fl-box:nth-of-type(4){animation-delay:.36s;}
 @keyframes ac-draw{to{stroke-dashoffset:0}}
 @keyframes ac-rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes ac-fade{from{opacity:0}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){ html:root body:not(#a):not(#b):not(#c):not(#d) .day-flow :is(.fl-arrow,.fl-box){animation:none;stroke-dashoffset:0;} }
 
 /* ==========================  VIEW 3 · SLIDES  ========================== */
 html:root body:not(#a):not(#b):not(#c):not(#d) .stage-slide .stage-body{display:flex !important;flex-direction:column !important;align-items:center !important;gap:10px !important;}
 html:root body:not(#a):not(#b):not(#c):not(#d) .stage-slide .frame-box{flex:1 1 auto;min-height:0;width:100%;display:flex;justify-content:center;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .stage-slide .slide-frame{animation:ac-rise .35s ease-out both;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .stage-slide .slide-frame{animation:ac-fade .35s ease-out both;}
 html:root body:not(#a):not(#b):not(#c):not(#d) .sl-key{flex:0 0 auto;display:flex;align-items:flex-start;gap:12px;width:min(1100px,100%);margin:0;padding:8px 16px;
   background:rgba(245,158,11,.10);border:1px solid rgba(245,158,11,.55);border-left:5px solid var(--ac-amber);border-radius:10px;}
 html:root body:not(#a):not(#b):not(#c):not(#d) .sl-key b{flex:0 0 auto;font:800 12.5px/1.5 var(--ac-sans) !important;color:var(--ac-amber) !important;text-transform:uppercase;letter-spacing:.1em;white-space:nowrap;padding-top:2px;}
