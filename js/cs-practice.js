@@ -366,7 +366,41 @@ window.CS_PRACTICE = {
 
   function scoreOf(r){ const e = r.got.reduce((a, g) => a + g[0], 0), w = r.got.reduce((a, g) => a + g[1], 0); return w ? Math.round(100 * e / w) : 0; }
 
+  /* LSH Academy View 4: a case-desk Practice Lab. A breadcrumb bar (← Back to Day X · PRACTICE LAB · DAY X · ACTIVITY X OF Y);
+     on the left (25%) the day's activities, ✓ done, the current one a navy pill with a gold number, the rest numbered grey;
+     on the right (75%) the activity: its header (title, SKILL ACTIVITY, Your Task, 💡 Tips), the Your Case banner, then the
+     desk itself (the file's documents in tabs beside WHAT TO DO). Nothing in the run, its scoring or its saving changes. */
   function html(m){
+    const sim = simOf(m);
+    if(!sim || !sim.desk) return inner(m);
+    const r = run(m.id), all = steps(sim), finished = r.at >= all.length, intro = r.at === 0 && !r.started;
+    const cur = finished || intro ? null : all[r.at], si = cur ? cur.si : -1, sc = cur ? sim.scenarios[si] : null;
+    const n = sim.scenarios.length, day = m.day || "";
+    const inAct = cur ? all.filter((x) => x.si === si) : [], k = cur ? inAct.findIndex((x) => x === cur) : -1;
+    const side = sim.scenarios.map((x, j) => {
+      const st = finished || j < si ? "done" : j === si ? "on" : "next";
+      return `<li class="lab-act ${st}"><span class="lab-num">${st === "done" ? "✓" : j + 1}</span><span class="lab-act-t">${E(x.title)}</span></li>`;
+    }).join("");
+    const portal = typeof PORTAL_HOME === "string" ? PORTAL_HOME : "";
+    const trail = `Practice Lab · Day ${day} · ${cur ? `Activity ${si + 1} of ${n} · ${E(sc.title)}` : finished ? "Complete" : `${n} activities`}`;
+    const desk = sc && sc.desk ? sc.desk : (sim.scenarios[0] || {}).desk || {};
+    return `<div class="lab4">
+      <div class="lab-crumb"><button type="button" class="btn lab-back" onclick="goto('day',${Number(day) || 1})">← Back to Day ${day}</button><span class="lab-trail">${trail}</span>
+        ${cur ? `<span class="lab-meta mono">${sc.clock ? `🕘 ${E(sc.clock)} · ` : ""}Score so far: ${scoreOf(r)}</span>` : ""}</div>
+      <div class="lab-grid">
+        <aside class="lab-side"><h4>Day ${day}'s Activities</h4><ol class="lab-acts">${side}</ol>
+          <div class="lab-tools"><button type="button" class="btn lab-tool" onclick="goto('tools')">🧰 Know Your Tools</button>${portal ? `<a class="btn lab-tool" href="${portal}api/launch?tool=cms" target="_blank" rel="noopener">🗂 LSH CaseWorX ↗</a>` : ""}</div></aside>
+        <section class="lab-main">
+          <header class="lab-head"><div class="lab-head-t"><h3>${E(cur ? sc.title : sim.title)}</h3><span class="lab-badge">Skill Activity</span>
+            <p>${cur ? `Your Task: step ${k + 1} of ${inAct.length} in this activity · ${r.at + 1} of ${all.length} in the lab` : finished ? "Your result" : `Your Task: ${n} activities, ${all.length} steps, scored out of 100`}</p></div>
+            ${cur ? `<button type="button" class="btn lab-tips" onclick="CSPractice.tips('${m.id}')">💡 Tips</button>` : ""}</header>
+          ${desk.client ? `<div class="lab-case"><span aria-hidden="true">📁</span><b>Your Case</b><span>${E(desk.client)}</span><span>${E(desk.matter || "")}</span>${desk.today ? `<span class="mono">${E(desk.today)}</span>` : ""}</div>` : ""}
+          <div class="lab-stage">${inner(m)}</div>
+        </section>
+      </div>
+    </div>`;
+  }
+  function inner(m){
     const sim = simOf(m);
     if(!sim) return `<div class="empty">This practice session isn't set up yet.</div>`;
     const r = run(m.id), all = steps(sim), prev = saved(m.id);
@@ -376,9 +410,9 @@ window.CS_PRACTICE = {
       <button class="btn btn-primary" type="button" onclick="CSPractice.start('${m.id}')">Start the practice →</button></div>`;
     const cur = all[r.at], sc = sim.scenarios[cur.si], st = cur.st;
     const head = `<div class="px-head"><span class="mono">${sc.exhibits ? "Task" : "Scenario"} ${cur.si + 1} of ${sim.scenarios.length} · Step ${r.at + 1} of ${all.length}</span>${sc.clock ? `<span class="mono px-clock">🕘 ${E(sc.clock)}</span>` : ""}<span class="mono">Score so far: ${scoreOf(r)}</span></div>`;
-    const stepCard = `<div class="px-card px-step">${st.who ? `<div class="px-line"><span class="px-who">${/call|phone|voicemail/i.test(st.who + (st.via || "")) ? "📞 " : "💬 "}${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}
+    const stepCard = `<div class="px-card px-step">${sc.exhibits ? `<div class="px-todo"><span class="px-todo-n">${r.at + 1}</span><b>What to do</b></div>` : ""}${st.who ? `<div class="px-line"><span class="px-who">${/call|phone|voicemail/i.test(st.who + (st.via || "")) ? "📞 " : "💬 "}${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}
         <p class="px-q">${E(st.q)}</p>${stepHtml(m, r, st)}</div>`;
-    if(sc.exhibits) return head + deskHtml(m, r, sim, sc, cur.si) + `<div class="px-work">${stepCard}</div></div>`;
+    if(sc.exhibits) return (sim.desk ? "" : head) + deskHtml(m, r, sim, sc, cur.si) + `<div class="px-work">${stepCard}</div></div>`;
     return head + `<div class="px-card px-brief"><b>${E(sc.title)}</b><ul>${sc.brief.map((b) => `<li>${E(b)}</li>`).join("")}</ul></div>` + stepCard;
   }
 
@@ -481,6 +515,17 @@ window.CS_PRACTICE = {
       r.at++; r.answered = false; r.input = null; r.pick = null; r.perm = null;
       if(r.at >= n) finish(id); redraw(id); },
     reset(id){ runs[id] = { at: 0, got: [], answered: false, input: null, started: true }; redraw(id); },
+    tips(id){
+      const m = window.moduleById(id), sim = simOf(m), r = run(id), all = steps(sim), cur = all[r.at]; if(!cur) return;
+      const sc = sim.scenarios[cur.si];
+      window.overlay(`<div class="mh-day">💡 Tips · Activity ${cur.si + 1} of ${sim.scenarios.length}</div><div class="mh-title">${E(sc.title)}</div>`,
+        `<div class="tips-box"><h4>Your task</h4>${sc.brief.map((b) => `<p>${E(b)}</p>`).join("")}
+          <h4>How to work the desk</h4><ul>
+          <li>Open every document tab before you answer: the facts, dates and names you need are in them.</li>
+          <li>Follow the firm's conventions exactly: file names, email subjects, Notes and Tasks entries.</li>
+          <li>Count dates on a calendar, and check the deadline rule the attorney or the order gives.</li>
+          <li>Never give legal advice or share PHI with anyone the authorization doesn't name. When in doubt, route it to the attorney.</li></ul></div>`);
+    },
     score: (id) => scoreOf(run(id)),
     // Where a run is: the step index, how many steps, and the step itself (the checks play every sim with it).
     where(id){ const m = window.moduleById(id), all = steps(simOf(m)), r = run(id); return { at: r.at, n: all.length, started: !!r.started, step: all[r.at] ? all[r.at].st : null }; }

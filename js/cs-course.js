@@ -19,7 +19,52 @@ window.LN_COURSE = {
  "track": "Mass Tort Track",
  "headline": "Mass Tort Professional Training Workshop",
  "role": "Mass Tort Legal Assistant",
- "strapline": "Five days for mass tort legal assistants: the lesson deck, a Practice Lab worked on a live claimant file at the case desk, a Knowledge Check, and the Case Digest Library.",
+ "strapline": "Five days on live claimant files: the lesson deck, a case-desk Practice Lab and a Knowledge Check each day.",
+ "expectations": {
+  "title": "Setting of Training Expectations and Company Policies",
+  "groups": [
+   {
+    "h": "How each day runs",
+    "icon": "📅",
+    "items": [
+     "Read the day's objectives, then work through the lesson deck slide by slide.",
+     "Work the Practice Lab: a full shift on one claimant file at the case desk.",
+     "Take the Knowledge Check: 20 questions with feedback on every answer.",
+     "Keep the day's handouts for reference."
+    ]
+   },
+   {
+    "h": "How you are scored",
+    "icon": "🏅",
+    "items": [
+     "Every Practice Lab and Knowledge Check is scored out of 100.",
+     "The pass mark is 80% on every graded piece.",
+     "A day is complete once every module is done; your Scorecard shows each day's result.",
+     "Progress saves to your account: sign in through the LSH Training Portal."
+    ]
+   },
+   {
+    "h": "Firm policies on every file",
+    "icon": "⚖️",
+    "items": [
+     "Never give legal advice, predict an outcome or a dollar amount, or tell anyone they qualify. Only the attorney decides.",
+     "Share PHI only with the claimant and people named in a valid, signed authorization. Family members are not automatically authorized.",
+     "If it is not logged in the CMS, it did not happen: log every call, email and document the same day.",
+     "Use the firm's conventions exactly: file names, email subjects, Notes and Tasks entries."
+    ]
+   },
+   {
+    "h": "Escalate, never close",
+    "icon": "📣",
+    "items": [
+     "Any NOT MET, UNKNOWN or flagged item goes to the attorney.",
+     "A legal assistant never closes a lead or turns a caller away.",
+     "Never sign, file or send anything without the attorney's approval.",
+     "Send records only through secure channels."
+    ]
+   }
+  ]
+ },
  "days": [
   {
    "day": 1,

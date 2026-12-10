@@ -50,7 +50,30 @@
         "start": 42,
         "title": "Sample Court Order"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Nov 2026",
+      "phase": "Settlement — claims being paid",
+      "status": "All MDL 2885 cases were resolved by September 2025. Settlement payments continue on a fixed schedule through 2029: expedited and wave-case claimants have largely been paid, and Deferred Payment Program claimants are paid in annual point-based rounds. The JPML still lists the MDL as active, with 2 actions pending as of Nov. 2, 2026.",
+      "next": "Oct 2027 (projected): Year 3 Deferred Payment Program distribution. Annual rounds continue through 2029.",
+      "events": [
+        {
+          "date": "2026-11-02",
+          "text": "The JPML's pending-MDL report lists MDL 2885 (Judge M. Casey Rodgers) with 2 actions still pending, out of 391,239 historically.",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-November-2-2026.pdf"
+        },
+        {
+          "date": "2026-09-30",
+          "text": "3M's Q3 2026 10-Q reports that it made CAE settlement payments during 2026 and that its accrued CAE liability fell to $1.1 billion, from $2.4 billion at Dec. 31, 2025. Under the settlement, 3M contributes up to $6.0 billion between 2023 and 2029. 3M also notes possible new claims abroad: a writ of summons in Australia and a Letter Before Action in the UK.",
+          "source": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000311/mmm-20260930.htm"
+        },
+        {
+          "date": "2025-09",
+          "text": "The CAE MDL Court (N.D. Fla.) confirmed that all cases in the MDL had been resolved, as 3M disclosed in its 2026 SEC filings.",
+          "source": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000311/mmm-20260930.htm"
+        }
+      ]
+    }
   },
   {
     "slug": "agent-orange-tobacco",
@@ -103,7 +126,40 @@
         "start": 84,
         "title": "Appeal"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Nov 2026",
+      "phase": "Mixed",
+      "status": "Tobacco: Engle progeny litigation is nearly exhausted (about 42 state cases pending against PM USA and Altria, none set for trial through year-end 2026). Canada's C$32.5B CCAA settlement has been in effect since August 2025, funded from the companies' Canadian earnings. Agent Orange: MDL 381 is long closed. The VA presumptive list has had no new conditions since the PACT Act, and the remaining activity is benefits litigation and the French Tran To Nga appeal.",
+      "next": "",
+      "events": [
+        {
+          "date": "2026-10-26",
+          "text": "Altria's Q3 2026 10-Q: about 42 Engle progeny state cases are pending against PM USA/Altria (of about 9,300 originally), and every federal Engle progeny case has been resolved. 148 Engle progeny verdicts have been returned (88 for plaintiffs, 60 for PM USA). No Engle progeny trials are set through Dec. 31, 2026. Non-Engle individual smoking cases rose to 282, from 181 a year earlier.",
+          "source": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000114/mo-20260930.htm"
+        },
+        {
+          "date": "2026-07-08",
+          "text": "France's Court of Cassation referred Tran To Nga's Agent Orange suit against U.S. chemical makers to its full court (Assemblée plénière). The lower courts had dismissed the suit on jurisdictional-immunity grounds, and her counsel expects 6–12 more months.",
+          "source": "https://english.vov.vn/en/society/frances-court-of-cassation-refers-agent-orange-lawsuit-to-full-court-post1313640.vov"
+        },
+        {
+          "date": "2026-06-30",
+          "text": "BAT's H1 2026 report: under the Canadian CCAA plan (C$32.5B global settlement, implemented August 2025), 85% of Imperial Tobacco Canada's after-tax net income (100% in 2025) goes to claimants, which was £109 million for the half-year.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1303523/000130352326000027/bat_hy2026uk.htm"
+        },
+        {
+          "date": "2026-04-27",
+          "text": "A Connecticut Vietnam veteran and his daughter, represented by Yale's Veterans Legal Services Clinic, sued the VA in D. Conn. The suit challenges the rule that limits birth-defect benefits for children of male Vietnam veterans to spina bifida. No ruling has been verified.",
+          "source": "https://www.ctpublic.org/news/2026-04-27/vietnam-war-agent-orange-birth-defects-benefits-denial-lawsuit-ct"
+        },
+        {
+          "date": "2026-04",
+          "text": "The Massachusetts SJC unanimously upheld a $56 million punitive award (cut from a $1 billion jury verdict, plus $8 million compensatory) against Philip Morris in the Barbara Fontaine wrongful-death case.",
+          "source": "https://www.claimsjournal.com/news/national/2026/04/27/337165.htm"
+        }
+      ]
+    }
   },
   {
     "slug": "asbestos",
@@ -152,7 +208,35 @@
         "start": 48,
         "title": "Stage 4: Resolution: Lawsuits and Bankruptcy Trust Claims"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Nov 2026",
+      "phase": "Bankruptcy / trust",
+      "status": "MDL 875 no longer appears on the JPML's list of active MDLs (absent from both the Dec. 2025 and Nov. 2026 reports). Asbestos litigation now runs mainly in state courts and through 524(g) trusts, several of which cut their payment percentages in 2026. The Bestwall (Georgia-Pacific) Texas two-step case is still unresolved after the Supreme Court declined review.",
+      "next": "2026-12-17: Bestwall (Bankr. W.D.N.C.) omnibus hearing/status conference on pending Chapter 11 plan matters.",
+      "events": [
+        {
+          "date": "2026-11-19",
+          "text": "The Fifth Circuit dismissed all challenges to EPA's 2024 chrysotile asbestos rule for lack of standing (Texas Chemistry Council v. EPA, No. 24-60193), leaving the rule in effect while EPA separately reconsiders it.",
+          "source": "https://www.verdantlaw.com/fifth-circuit-dismisses-tsca-asbestos-rule-challenges-for-lack-of-standing/"
+        },
+        {
+          "date": "2026-11-02",
+          "text": "MDL 875 (In re Asbestos Products Liability Litigation No. VI, E.D. Pa.) is not listed among active MDLs in the JPML's Nov. 2, 2026 pending-dockets report, and was also absent in Dec. 2025. The court's MDL 875 page still describes about 3,000 cases before Judge Robreno but appears long out of date.",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-November-2-2026.pdf"
+        },
+        {
+          "date": "2026-09-30",
+          "text": "3M's Q3 2026 10-Q reports about 4,200 individual claimants in pending respirator-mask/asbestos suits, up from about 3,700 at Dec. 31, 2025.",
+          "source": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000311/mmm-20260930.htm"
+        },
+        {
+          "date": "2026-06-01",
+          "text": "The U.S. Supreme Court denied certiorari in Official Committee of Asbestos Claimants v. Bestwall LLC (No. 25-1013), leaving Georgia-Pacific's 'Texas two-step' Chapter 11 case in place.",
+          "source": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-1013.html"
+        }
+      ]
+    }
   },
   {
     "slug": "bard-hernia-mesh",
@@ -205,7 +289,40 @@
         "start": 25,
         "title": "Stage 5: Settlement and Resolution"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Nov 2026",
+      "phase": "Settlement — claims being paid",
+      "status": "BD's October 2024 deal covering most claims is being paid out over several years through a court-established Qualified Settlement Fund. Cases leave the docket slowly: about 23,300 actions were still pending in MDL 2846 in Nov. 2026, and BD reports about 7,150 unsettled claims with no trials scheduled.",
+      "next": "",
+      "events": [
+        {
+          "date": "2026-11-24",
+          "text": "BD's FY2026 10-K reports that it was defending about 7,150 hernia product claims as of Sept. 30, 2026 (up from 6,905 a year earlier). Settlement amounts are accrued and will be paid out over a multi-year period, and no trials are currently scheduled.",
+          "source": "https://www.sec.gov/Archives/edgar/data/10795/000001079526000039/bdx-20260930.htm"
+        },
+        {
+          "date": "2026-11-02",
+          "text": "The JPML lists MDL 2846 (Judge Edmund A. Sargus Jr., S.D. Ohio) with 23,299 actions pending (25,224 historically), the second-largest active MDL.",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-November-2-2026.pdf"
+        },
+        {
+          "date": "2026-03-03",
+          "text": "CMO No. 9-A deems the Master Answer operative for amended short-form complaints, in part to avoid confusion if cases are later transferred out of the MDL.",
+          "source": "https://www.ohsd.uscourts.gov/sites/ohsd/files//9-A.pdf"
+        },
+        {
+          "date": "2026-02-19",
+          "text": "CMO No. 54-A: cases dismissed without prejudice that are not refiled within one year are dismissed with prejudice once Defendants file a notice on the individual docket.",
+          "source": "https://www.ohsd.uscourts.gov/sites/ohsd/files//18-md-2846%20CMO-%2054-A.pdf"
+        },
+        {
+          "date": "2025-12-02",
+          "text": "The JPML reported 23,818 actions pending in MDL 2846, a net decline of only about 500 cases over the following 11 months.",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-December-2-2025.pdf"
+        }
+      ]
+    }
   },
   {
     "slug": "boy-scouts",
@@ -258,7 +375,40 @@
         "start": 50,
         "title": "Stage 5: Compensation and Resolution"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Nov 2026",
+      "phase": "Bankruptcy / trust",
+      "status": "The plan is final: the Supreme Court denied review on Jan. 12, 2026. The Scouting Settlement Trust has paid about $1.33B on more than 53,000 claims, but payments are capped at 4.7% of allowed claim values until Judge Silverstein rules on a payment-percentage dispute heard in June 2026; no ruling or next-distribution date had been announced as of early Dec. 2026.",
+      "next": "",
+      "events": [
+        {
+          "date": "2026-11-01",
+          "text": "The Trust's claims update reports determinations on 63,007 claims. The latest reported payment totals (Oct. 1, 2026) are $1,331,813,046 paid on 53,162 claim disbursements.",
+          "source": "https://settlementinsight.com/boy-scouts-settlement-payout-status"
+        },
+        {
+          "date": "2026-09-29",
+          "text": "The Trustee's September update says distributions stay capped at 4.7% of allowed claim amounts pending a ruling, and that about 2,100 Option A healthcare-lien reserves were released. About $213 million in escrow interest is disputed with settling insurers; on Sept. 3, 2026 the court sent that dispute to mediation.",
+          "source": "https://settlementinsight.com/news/boy-scouts-settlement-trust-released-2100-healthcare-lien-reserves-september-29-2026-payments-still-capped-at-4-7-percent-no-ruling-no-next-payment-date"
+        },
+        {
+          "date": "2026-06-15",
+          "text": "Judge Laurie Selber Silverstein held a two-day hearing (June 15–16) on the Future Claimants' Representative's payment-percentage dispute with the Trustee. Final briefs were filed July 24, 2026, and no ruling has been reported.",
+          "source": "https://settlementinsight.com/boy-scouts-settlement-payout-status"
+        },
+        {
+          "date": "2026-02",
+          "text": "The Trust made a 3.2% supplemental distribution (effective about Feb. 11, 2026), raising total payments from the initial 1.5% to 4.7% of allowed claim values.",
+          "source": "https://settlementinsight.com/boy-scouts-settlement-payout-status"
+        },
+        {
+          "date": "2026-01-12",
+          "text": "The U.S. Supreme Court denied certiorari in Lujan Claimants v. Boy Scouts of America (No. 25-490), leaving the Third Circuit's May 2025 ruling and the $2.46B plan in place. Reports said about $1.65B in settling-insurer funds could then be released from escrow.",
+          "source": "https://amp.insurancejournal.com/news/national/2026/01/13/854016.htm"
+        }
+      ]
+    }
   },
   {
     "slug": "camp-lejeune",
@@ -311,7 +461,40 @@
         "start": 43,
         "title": "Stage 5: Resolution and Compensation"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Nov 2026",
+      "phase": "Bellwether trials",
+      "status": "The first two Track 1 bench trials, both kidney cancer cases before Judge Terrence Boyle in E.D.N.C., have been tried (Mousser, Oct. 26-29, 2026; Fancher, Nov. 9-10, 2026), and as of early December 2026 no ruling has been issued in either. No global settlement has been announced; the court's Oct. 30, 2026 target for a global settlement framework passed with no public agreement. The DOJ keeps paying individual Elective Option settlements, which passed $1 billion by Nov. 20, 2026.",
+      "next": "Judge Boyle's rulings in the Mousser and Fancher kidney cancer trials (no date announced). Dates for the remaining Track 1 trials were not confirmed by any reliable source; plaintiff-firm sites mention trials in January 2027, which is unverified.",
+      "events": [
+        {
+          "date": "2026-11-23",
+          "text": "A DOJ Civil Division update (dated Nov. 23, 2026) says the United States had paid over $1 billion in CLJA Elective Option settlements as of Nov. 20, 2026. DOJ also said it is no longer reconsidering Elective Option determinations or accepting more Elective Option documentation.",
+          "source": "https://www.justice.gov/civil/camp-lejeune-justice-act-claims"
+        },
+        {
+          "date": "2026-11-10",
+          "text": "The second CLJA trial (David Fancher, kidney cancer, about $4.25M sought) ended Nov. 10 before Judge Terrence Boyle, who has not ruled in it or in Mousser. As of Nov. 6, 3,802 CLJA suits had been filed in E.D.N.C., and more than 400,000 administrative claims had been filed with the Navy.",
+          "source": "https://www.publicradioeast.org/2026-11-16/doj-cites-330-trillion-in-camp-lejeune-claims-as-advocates-challenge-the-math-and-federal-scientist-disputes-governments-interpretation-of-research"
+        },
+        {
+          "date": "2026-11",
+          "text": "Judge Boyle ruled that the scientific evidence from the Mousser trial (testimony and exhibits on the contaminated water and its health effects) can be used in the Fancher case, so the general science does not have to be presented again.",
+          "source": "https://www.publicradioeast.org/2026-11-04/camp-lejeune-litigation-gains-momentum-as-judge-allows-evidence-from-first-trial-in-second-case"
+        },
+        {
+          "date": "2026-10-26",
+          "text": "The first CLJA trial began: a bench trial (no jury) of former Marine Frank Mousser's kidney cancer claim in Elizabeth City, N.C. In parallel, the court asked the parties to work toward a global settlement framework by Oct. 30, the PLG asked for a census of claimants with 25 diseases, and DOJ backed a Lone Pine order.",
+          "source": "https://www.whqr.org/2026-10-26/first-camp-lejeune-justice-act-trial-begins-as-settlement-talks-advance"
+        },
+        {
+          "date": "2026-03-10",
+          "text": "DOJ announced 2,531 approved Elective Option offers since 2023, totaling about $708M, plus more than $421M paid since Jan. 20, 2025. DOJ puts the face value of claims submitted to the Navy at more than $335 trillion.",
+          "source": "https://www.justice.gov/opa/pr/department-justice-approves-historic-number-settlements-camp-lejeune-victims-and-families"
+        }
+      ]
+    }
   },
   {
     "slug": "catholic-clergy",
@@ -364,7 +547,40 @@
         "start": 34,
         "title": "Stage 4: Resolution and Compensation"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Dec 2026",
+      "phase": "Bankruptcy / trust",
+      "status": "Diocesan Chapter 11 filings are still coming: Alexandria, LA (Oct. 31, 2025) and El Paso, TX (Mar. 6, 2026) are the newest. Penn State Dickinson Law's tracker counts 44 U.S. Catholic entities (dioceses plus some religious orders and one parish) that have filed Chapter 11, about 15 of them still pending. Several long-running New York cases are closing: Syracuse exited in Feb. 2026, Buffalo's $327M plan awaits confirmation, and Ogdensburg and Albany are in the plan stage. Some large settlements are happening outside bankruptcy, such as the Archdiocese of New York's roughly $800M deal (Oct. 2026) and Los Angeles' $880M deal (2024).",
+      "next": "2027-01-06: continued confirmation hearing on the Diocese of Buffalo's $327M plan (Judge Bucki).",
+      "events": [
+        {
+          "date": "2026-12-08",
+          "text": "At the Diocese of Buffalo's confirmation hearing, Chief Bankruptcy Judge Carl Bucki said he is satisfied the diocese can fund its $327M survivor plan, which survivors approved in November. He did not confirm it yet: he wants to review insurer documentation and the question of the court keeping jurisdiction over future suits. The hearing continues Jan. 6.",
+          "source": "https://www.btpm.org/local/2026-12-08/bishop-fisher-tells-survivors-i-believe-you-as-diocese-nears-bankruptcy-settlement"
+        },
+        {
+          "date": "2026-10-26",
+          "text": "The Archdiocese of New York reached an $800M settlement, outside bankruptcy, with about 1,300 survivors who filed under New York's lookback laws. Survivors can take a $250,000 quick-pay option, and the archdiocese must publish a database of credibly accused clergy.",
+          "source": "https://www.americamagazine.org/news/2026/10/26/archdiocese-new-york-abuse-settlement/"
+        },
+        {
+          "date": "2026-09-01",
+          "text": "The Diocese of Ogdensburg (NY) filed a reorganization plan with an $83M survivor fund ($45M from church entities and $38M from insurers) covering at least 125 claims. The survivors' committee supports it, but the court has not yet approved it.",
+          "source": "https://www.wwnytv.com/2026/09/01/diocese-ogdensburg-looks-end-bankruptcy-with-83m-clergy-abuse-fund/"
+        },
+        {
+          "date": "2026-03-06",
+          "text": "The Catholic Diocese of El Paso filed Chapter 11 in the U.S. Bankruptcy Court for the Western District of Texas. It cited 18 abuse claims in 12 pending New Mexico lawsuits and ongoing operating deficits.",
+          "source": "https://kfoxtv.com/news/local/abuse-litigation-and-operating-deficits-push-el-paso-catholic-diocese-into-chapter-11"
+        },
+        {
+          "date": "2026-02-26",
+          "text": "The Diocese of Syracuse came out of Chapter 11 (filed June 2020) after Chief Bankruptcy Judge Wendy Kinsella approved a $176.1M survivor settlement covering more than 400 claims.",
+          "source": "https://wsyr.iheart.com/content/2026-02-26-syracuse-diocese-emerges-from-bankruptcy-settles-abuse-claims/"
+        }
+      ]
+    }
   },
   {
     "slug": "forever-chemicals",
@@ -417,7 +633,40 @@
         "start": 48,
         "title": "Stage 5: Settlement and Resolution"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Dec 2026",
+      "phase": "Mixed",
+      "status": "The first personal-injury bellwether (kidney cancer, set for Oct. 20, 2025) was never tried. Judge Gergel vacated it on Aug. 15, 2025, and has not reset it. On Nov. 3, 2026, 3M agreed to a global personal-injury settlement of up to $7.35B, which is now being implemented in the MDL. Personal-injury claims against DuPont, Chemours, Corteva and the other defendants remain unresolved. The MDL had 15,273 pending actions as of Dec. 1, 2026.",
+      "next": "",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "text": "The JPML pending-dockets report lists 15,273 pending actions in MDL 2873 (19,849 total over the docket's life), before Judge Richard M. Gergel, D.S.C.",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_District-December-1-2026.pdf"
+        },
+        {
+          "date": "2026-11-04",
+          "text": "The MDL court entered Case Management Orders consistent with the 3M Master Settlement Agreement, covering identification of eligible plaintiffs and management of continuing claims, and set a Nov. 20 conference for the parties to explain the deal. The minimum-participation thresholds are in a sealed attachment.",
+          "source": "https://pfas.foxrothschild.com/2026/11/3m-7-35-billion-afff-personal-injury-settlement/"
+        },
+        {
+          "date": "2026-11-03",
+          "text": "3M agreed to resolve AFFF personal-injury claims for up to $7.35B nominal ($5.8B present value) over 2026-2034, including a $680M reserve fund. The deal covers about 99% of current PI claims inside and outside the MDL, roughly 115,000-120,000 eligible plaintiffs, with six qualifying conditions: kidney, testicular, liver and thyroid cancer, ulcerative colitis, and thyroid disease. 3M admits no liability.",
+          "source": "https://news.3m.com/2026-11-03-3M-Reaches-Broad-Resolution-of-AFFF-Personal-Injury-Litigation"
+        },
+        {
+          "date": "2026-03",
+          "text": "3M's Q1 2026 Form 10-Q says the public water system (PWS) settlement, $10.5B-$12.5B in total, pays out from 2024 through 2036. The final amount depends partly on PFAS testing results that class members had until July 31, 2026 to submit. DuPont/Chemours/Corteva's separate ~$1.185B water-system deal does not cover personal-injury claims.",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000066740/000006674026000175/mmm-20260331.htm"
+        },
+        {
+          "date": "2025-08-15",
+          "text": "Judge Gergel vacated the first personal-injury bellwether trial, set for Oct. 20, 2025 with up to three kidney cancer plaintiffs, so the parties could vet the inventory of claims, including the many unfiled ones. No new trial date has been set.",
+          "source": "https://news.bloomberglaw.com/environment-and-energy/first-us-trial-in-pfas-foam-lawsuit-on-hold-to-vet-case-load"
+        }
+      ]
+    }
   },
   {
     "slug": "glp1",
@@ -470,7 +719,40 @@
         "start": 44,
         "title": "Stage 5: Settlement and Resolution"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Dec 2026",
+      "phase": "Pre-trial / discovery",
+      "status": "The gastrointestinal-injury MDL 3094 (4,182 pending cases as of Dec. 1, 2026) is waiting on Judge Marston's Rule 702 rulings on cross-cutting issues 2 and 3, which secondary sources describe as general causation and warning adequacy/preemption. The evidentiary hearing ran Sept. 10-18, 2026 and closing arguments were Oct. 13, 2026. No bellwether trial date has been set and no settlement has been announced. NAION vision-loss claims were not added to MDL 3094; the JPML put them in a separate MDL 3163 (310 pending cases), also before Judge Marston, which is in early discovery on general causation and preemption.",
+      "next": "2026-12-15: MDL 3094 monthly status conference. Rule 702 ruling on cross-cutting issues 2 and 3 is pending, with no date. In NAION MDL 3163, Lilly fact discovery closes 2026-12-18.",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "text": "JPML report: MDL 3094 (GI injuries) has 4,182 pending actions (4,296 total), and MDL 3163 (NAION vision loss) has 310 pending actions. Both are before Judge Karen S. Marston, E.D. Pa.",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_District-December-1-2026.pdf"
+        },
+        {
+          "date": "2026-11-09",
+          "text": "FDA required a class-wide Warnings and Precautions label update about NAION for all 12 approved GLP-1 RA products, including Ozempic, Wegovy, Mounjaro, Zepbound and Foundayo.",
+          "source": "https://www.biospace.com/fda/fda-orders-class-wide-glp-1-label-update-to-include-potential-risk-for-rare-eye-disease"
+        },
+        {
+          "date": "2026-10-13",
+          "text": "Judge Marston heard closing arguments on the pending Rule 702 motions for cross-cutting issues 2 and 3 in MDL 3094. The evidentiary hearing had run Sept. 10-18, 2026 under CMO 32, and no ruling had been reported as of early December.",
+          "source": "https://www.paed.uscourts.gov/sites/paed/files/mdl-orders/24md3094_sched-ord_6.pdf"
+        },
+        {
+          "date": "2026-08-27",
+          "text": "In NAION MDL 3163, CMO 12 (July 2, 2026) adopted the defendants' proposal for early discovery and motions on general causation and preemption/warning adequacy and rejected bellwether or pilot cases for now. CMO 14 (Aug. 27) set Lilly fact discovery to close Dec. 18, 2026, Novo fact discovery Feb. 26, 2027, plaintiffs' expert reports Mar. 26, 2027, and Rule 702 motions July 2, 2027.",
+          "source": "https://www.paed.uscourts.gov/mdl/mdl3163/orders"
+        },
+        {
+          "date": "2025-12-15",
+          "text": "The JPML created a separate MDL 3163 for NAION (vision loss) claims and transferred 18 actions to Judge Marston. It declined to fold these claims into the GI-focused MDL 3094.",
+          "source": "https://www.govinfo.gov/app/details/USCOURTS-jpml-1_25-F-03163/USCOURTS-jpml-1_25-F-03163-0"
+        }
+      ]
+    }
   },
   {
     "slug": "hair-relaxers",
@@ -523,7 +805,35 @@
         "start": 43,
         "title": "Stage 5: Settlement and Resolution"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Dec 2026",
+      "phase": "Pre-trial / discovery",
+      "status": "MDL 3060 (12,975 pending cases as of Dec. 1, 2026) is in summary-judgment and Rule 702 briefing on the bellwether pool. Judge Rowland has admitted plaintiffs' key epidemiologist on general causation, and the first federal bellwether trial is reportedly set for Sept. 7, 2027. The first state-court trial, in Cook County, settled confidentially mid-trial in Nov. 2026. There is no global settlement.",
+      "next": "2027-09-07: first MDL 3060 bellwether trial (reported, not confirmed on the court docket). Reply briefs on summary judgment and Rule 702 are due 2027-01-06.",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "text": "The JPML report lists 12,975 pending actions in MDL 3060 (17,253 total) before Judge Mary M. Rowland, N.D. Ill.",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_District-December-1-2026.pdf"
+        },
+        {
+          "date": "2026-11-16",
+          "text": "Four women in the first hair-relaxer cancer trial, in Cook County, Ill. state court (jury selection began Nov. 9), settled with L'Oreal USA and other manufacturers for a confidential sum before any verdict, according to their attorneys (Reuters via U.S. News).",
+          "source": "https://www.usnews.com/news/us/articles/2026-11-16/loreal-us-settles-hair-relaxer-cancer-cases-during-first-trial"
+        },
+        {
+          "date": "2026-10-22",
+          "text": "Judge Rowland denied the motion to exclude plaintiffs' lead epidemiologist, Dr. Cote, and allowed the product mixture to be treated as the causal exposure. She limited the toxicologist (Atwood), who cannot give his own opinion that relaxers cause cancer. A separate docket entry the same day reported that the parties had agreed on the final five bellwether cases.",
+          "source": "https://www.consumernotice.org/news/judge-allows-testimony-linking-hair-relaxers-to-cancer/"
+        },
+        {
+          "date": "2026-09",
+          "text": "The first federal bellwether trial, against L'Oreal USA, is reported as set for Sept. 7, 2027. Summary-judgment motions and the remaining expert challenges were due Nov. 16, 2026, with replies due Jan. 6, 2027.",
+          "source": "https://www.consumernotice.org/news/judge-allows-testimony-linking-hair-relaxers-to-cancer/"
+        }
+      ]
+    }
   },
   {
     "slug": "jj-talc",
@@ -576,7 +886,40 @@
         "start": 40,
         "title": "Stage 5: Settlement and Resolution"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Dec 2026",
+      "phase": "Mixed",
+      "status": "After the Red River bankruptcy was rejected, the ovarian cases returned to the tort system. The MDL's first bellwether never went to trial: plaintiffs withdrew their causation experts, and in July 2026 the court ordered plaintiffs to show cause why the claims should not be dismissed for lack of specific-causation proof. J&J then proposed a $5.5 billion per-claim deal for about 76,000 ovarian claims, with MDL deadlines held in abeyance. The deal takes effect only if at least 95% of claims participate, and as of early Dec 2026 that had not been confirmed. Mesothelioma cases are not covered and continue in state courts; one example is a $1.5B+ Baltimore verdict in Dec 2025, which J&J said it would appeal.",
+      "next": "No court date confirmed. J&J must still decide whether the 95% participation condition is met; plaintiffs' counsel reported about 87.5% in Oct 2026 (low confidence, secondary source). If the deal takes effect, the first payment (up to $3B) is due in 2027.",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "text": "JPML report lists 69,383 actions pending in MDL 2738 before Judge Michael A. Shipp (72,067 total ever filed).",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-December-1-2026.pdf"
+        },
+        {
+          "date": "2026-10-21",
+          "text": "J&J's Q3 10-Q reports about 76,500 U.S. talc plaintiffs as of Sept 27, 2026, a $5.5B Q3 accrual for the proposed ovarian resolution, and a total talc reserve with a present value of about $9.0B; the mesothelioma docket remains ongoing.",
+          "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000197/jnj-20260927.htm"
+        },
+        {
+          "date": "2026-07-27",
+          "text": "J&J announced a proposed $5.5B per-claim resolution of about 76,000 remaining ovarian talc claims in the MDL and state courts. It requires at least 95% participation, the first payment (no more than $3B) is due in 2027, and nothing further is due before 2028.",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000155/exhibit991.htm"
+        },
+        {
+          "date": "2026-07-22",
+          "text": "The MDL court (Magistrate Judge Rukhsanah Singh) ordered plaintiffs to show cause why the remaining ovarian claims should not be dismissed for inability to prove specific causation. This followed plaintiffs' withdrawal of their causation experts in the first bellwether cases.",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000155/exhibit991.htm"
+        },
+        {
+          "date": "2026-06",
+          "text": "In a six-week bellwether in the Los Angeles coordinated talc proceeding (JCCP 4872), a jury voted 10-2 that J&J and Red River Talc were not negligent in the ovarian-cancer deaths of Mary Owens, Bonnie Tienken and Geneva Williams; a different LA jury had awarded $40M to two women in Dec 2025.",
+          "source": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/johnson-johnson-wins-talc-bellwether-trial-over-ovarian-cancer-claims/"
+        }
+      ]
+    }
   },
   {
     "slug": "newton-baker",
@@ -629,7 +972,30 @@
         "start": 37,
         "title": "Stage 7: Resolution / Post-Trial Tasks"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Aug 2025",
+      "phase": "Pre-trial / discovery",
+      "status": "Five families (including parent Stephanie Lane) sued the Cleveland Metropolitan School District in Cuyahoga County Common Pleas Court on Aug 4, 2025, alleging mold exposure caused by roof leaks and poor remediation at Newton D. Baker School of Arts. The building has closed. No ruling, dismissal, trial date or settlement could be found in public sources as of Dec 2026. Note: the reported claims concern toxic mold and water intrusion, not PCBs.",
+      "next": "",
+      "events": [
+        {
+          "date": "2025-08-04",
+          "text": "Parents of former Newton D. Baker students, including Stephanie Lane, filed suit against CMSD in Cuyahoga County Common Pleas Court alleging the district ignored serious mold problems; they seek a jury trial and more than $250,000 per plaintiff.",
+          "source": "https://www.ideastream.org/education/2025-08-04/parents-file-lawsuit-against-cleveland-schools-for-alleged-mold-exposure-at-school"
+        },
+        {
+          "date": "2025-08",
+          "text": "The complaint pleads negligence, nuisance, fraud and intentional misrepresentation, and negligent infliction of emotional distress; CMSD said it had forwarded the suit to legal counsel and would respond 'at an appropriate time.'",
+          "source": "https://www.news5cleveland.com/news/local-news/we-follow-through/families-sue-cmsd-over-conditions-at-now-closed-elementary-school"
+        },
+        {
+          "date": "2025-04-15",
+          "text": "The CMSD Board of Education voted to close Newton D. Baker School of Arts (built 1955), citing repair costs and building age; it closed at the end of the 2024-25 school year.",
+          "source": "https://www.ideastream.org/education/2025-08-04/parents-file-lawsuit-against-cleveland-schools-for-alleged-mold-exposure-at-school"
+        }
+      ]
+    }
   },
   {
     "slug": "opioids",
@@ -682,7 +1048,40 @@
         "start": 49,
         "title": "Do You Have Any Questions?"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Dec 2026",
+      "phase": "Mixed",
+      "status": "Most manufacturer, distributor and pharmacy claims are settled. Purdue's $7.4B plan, confirmed Nov 18, 2025, took effect May 1, 2026, with an initial $1.5B Sackler payment. The main open front in MDL 2804 is the PBM cases against OptumRx and Express Scripts, where bellwether Tracks 12 (City of Rochester) and 22 (City of Ogdensburg) are in discovery and no trial is set. In Oct 2026 the Sixth Circuit vacated Judge Polster's order letting about 800 plaintiffs add PBM defendants, so each amendment must now be reviewed individually.",
+      "next": "2027-01-22: Track 12 (City of Rochester v. PBMs) plaintiff expert reports due; dispositive/Daubert motions due 2027-07-30. No PBM trial date set.",
+      "events": [
+        {
+          "date": "2026-12-09",
+          "text": "Judge Polster entered amended case management orders extending the PBM bellwether schedules by five weeks. Track 12 (City of Rochester): plaintiff expert reports due Jan 22, 2027 and dispositive/Daubert motions July 30, 2027. Track 22 (City of Ogdensburg): fact discovery closes Mar 5, 2027.",
+          "source": "https://nationalprescriptionopiatemdl.com/wp-content/uploads/2026/12/2026-12-09-Eighth-Amended-Case-dckt-6773_0.pdf"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "JPML report lists 2,877 actions pending in MDL 2804 (3,184 total ever filed).",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-December-1-2026.pdf"
+        },
+        {
+          "date": "2026-10-19",
+          "text": "The court entered a final consent order and judgment implementing the Feb 23, 2026 Remnant Defendant Settlement Agreement with smaller distributors, among them Morris & Dickson, J M Smith, UNFI/SuperValu and Louisiana Wholesale.",
+          "source": "https://nationalprescriptionopiatemdl.com/wp-content/uploads/2026/10/2026-10-19-Final-Consent-Order-dckt-6746_0.pdf"
+        },
+        {
+          "date": "2026-10-06",
+          "text": "After the Sixth Circuit granted the PBMs' mandamus petition (In re OptumRx, No. 26-3780) and vacated the order letting about 800 plaintiffs add OptumRx and Express Scripts, Polster ordered individualized-review proposals by Oct 30 and said he would select additional PBM bellwethers.",
+          "source": "https://nationalprescriptionopiatemdl.com/wp-content/uploads/2026/10/2026-10-06-Order-Regarding-Post-dckt-6737_0.pdf"
+        },
+        {
+          "date": "2026-05-01",
+          "text": "Purdue's Chapter 11 plan (about $7.4B to creditors; confirmed Nov 18, 2025) took effect. The Sacklers paid $1.5B of their $6.5-7B commitment, about $815M funded the personal-injury trust, and Purdue's operating assets moved to Knoa Pharma.",
+          "source": "https://www.davispolk.com/experience/purdue-pharma-completes-chapter-11-restructuring"
+        }
+      ]
+    }
   },
   {
     "slug": "paragard",
@@ -735,7 +1134,35 @@
         "start": 39,
         "title": "Stage 5: Settlement and Resolution"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Dec 2026",
+      "phase": "Bellwether trials",
+      "status": "The first MDL bellwether (Rickard) ended in a defense verdict for Teva on Feb 3, 2026. The second bellwether (Robere) is set for April 12, 2027. No global settlement has been reported, and 4,123 cases were pending as of Dec 1, 2026.",
+      "next": "2027-04-12: second bellwether trial (Robere v. Teva) set to begin in N.D. Ga.",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "text": "JPML report lists 4,123 actions pending in MDL 2974 before Judge Leigh Martin May (4,706 total ever filed).",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-December-1-2026.pdf"
+        },
+        {
+          "date": "2026-07",
+          "text": "The MDL court entered an order setting the second bellwether trial to begin April 12, 2027. Teva also disclosed one related New Jersey state-court case set for trial Sept 14, 2026.",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000818686/000119312526323619/d118828d10q.htm"
+        },
+        {
+          "date": "2026-06-11",
+          "text": "Teva petitioned the Eleventh Circuit under 28 U.S.C. 1292(b) for permission to appeal a preemption/'newly acquired information' ruling (Teva v. Robere, No. 26-90017), after Judge May certified the question.",
+          "source": "https://dockets.justia.com/docket/circuit-courts/ca11/26-90017"
+        },
+        {
+          "date": "2026-02-03",
+          "text": "A federal jury in the N.D. Ga. returned a full defense verdict for Teva in the first bellwether trial (Pauline Rickard), whose IUD broke during removal.",
+          "source": "https://news.bloomberglaw.com/litigation/teva-wins-jury-verdict-in-first-paragard-iud-bellwether-trial"
+        }
+      ]
+    }
   },
   {
     "slug": "cpap",
@@ -788,7 +1215,40 @@
         "start": 34,
         "title": "Stage 4: Resolution through the Settlement Program"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Dec 2026",
+      "phase": "Mixed",
+      "status": "The global settlements are final and funded: Philips paid about EUR 1,025M in 2025 for the U.S. personal-injury and medical-monitoring settlements, and registration closed in 2025. About 626 opt-out ('litigating') plaintiffs remain in MDL 3014, where Rule 702 general-causation briefing was scheduled to finish in Oct 2026. Separately, Philips reached a EUR 288M (~$322M) agreement in principle with DOJ in Nov 2026. The 2024 FDA consent decree still bars new U.S. sleep-device sales.",
+      "next": "Ruling on Rule 702 (general-causation) motions for litigating plaintiffs is pending. A Dec 17, 2026 hearing is reported only by a secondary tracker (mdlupdate.com), so confidence is low. DOJ payment expected in Q1 2027.",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "text": "JPML report lists 626 actions pending in MDL 3014 before Judge Joy Flowers Conti (1,036 total ever filed).",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-December-1-2026.pdf"
+        },
+        {
+          "date": "2026-11-03",
+          "text": "Philips announced an agreement in principle with DOJ to resolve criminal and civil investigations into the recall for EUR 288M (~$322M), payable in Q1 2027 subject to final documents. A state attorneys general investigation continues, and the FDA consent decree still limits U.S. sales.",
+          "source": "https://www.medtechdive.com/news/philips-settles-with-doj-over-recalled-cpap-machines/873738/"
+        },
+        {
+          "date": "2026-09-03",
+          "text": "Judge Conti appointed Patrick W. Pendley as Lead Counsel for the remaining litigating (opt-out) plaintiffs.",
+          "source": "https://www.pawd.uscourts.gov/sites/pawd/files/3014_Document_4372.pdf"
+        },
+        {
+          "date": "2026-04-21",
+          "text": "A scheduling order set the general-causation and KPNV jurisdiction phase for litigating plaintiffs: Rule 702 motions due Aug 27, responses Sept 24, replies Oct 15, 2026. Cases not compliant with the Docket Management Order by May 15, 2026 are stayed.",
+          "source": "https://www.pawd.uscourts.gov/sites/pawd/files/3014_Document_4226.pdf"
+        },
+        {
+          "date": "2026-02-10",
+          "text": "Philips' FY2025 results reported a EUR 1,025M payment in 2025 for the U.S. Respironics medical-monitoring and personal-injury settlements (the ~$1.1B PI/MM deal).",
+          "source": "https://www.philips.com/a-w/about/news/archive/corpcomms/news/press/2026/philips-fourth-quarter-results-2025.html"
+        }
+      ]
+    }
   },
   {
     "slug": "social-media",
@@ -841,7 +1301,40 @@
         "start": 42,
         "title": "Stage 5: Settlement and Resolution"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Dec 2026",
+      "phase": "Bellwether trials",
+      "status": "Bellwether trials are underway on two tracks, and most have settled before reaching a jury. In the California state proceeding (JCCP 5255), a jury awarded $6M against Meta and YouTube in March 2026, and Meta has appealed. The second state trial settled in November 2026. In the federal MDL, the first school-district bellwether settled in May 2026. Meta settled the state attorneys general case for up to about $18.6B in August 2026. Florida, New Mexico and the U.S. Virgin Islands are not part of that deal. About 4,700 cases are pending in the federal MDL.",
+      "next": "Feb 2027: next federal MDL school-district bellwether trial, per Meta's Q3 2026 10-Q. Secondary sites name Tucson Unified, which is unverified. JCCP personal-injury bellwether trials are set to begin Mar 16, 2027 and Aug 6, 2027.",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "text": "The JPML reports 4,738 actions pending in MDL 3047 (4,925 filed in total), up from 2,243 on Jan. 5, 2026.",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-December-1-2026.pdf"
+        },
+        {
+          "date": "2026-11-02",
+          "text": "Snap settled during jury selection in the second Los Angeles (JCCP) trial, which had two plaintiffs, S.J. (16, Illinois) and K.D.B. (18, Mississippi). Meta, TikTok and YouTube had already settled with them, so the trial ended without a verdict.",
+          "source": "https://www.nbcnews.com/tech/tech-news/snap-settles-teens-social-media-addiction-trial-los-angeles-rcna607093"
+        },
+        {
+          "date": "2026-08-26",
+          "text": "Partway through the attorneys general trial in the MDL, Judge Gonzalez Rogers entered a consent judgment settling the case. Meta's 10-Q describes it as an agreement with 52 attorneys general for payments of up to about $18.59B, plus design changes such as teen time limits and stronger age assurance. Florida, New Mexico and the U.S. Virgin Islands are excluded.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+        },
+        {
+          "date": "2026-05-21",
+          "text": "Meta settled the Breathitt County (Ky.) School District case, the first federal school-district bellwether, which was set for trial in Oakland in June 2026. TikTok, Snap and YouTube had settled earlier that week. Reuters later reported the total at about $27M: Meta $9M, Snap $8M, ByteDance $8M and Alphabet $2.01M.",
+          "source": "https://www.nbcnews.com/tech/social-media/meta-settles-social-media-addiction-case-brought-rural-kentucky-school-rcna346408"
+        },
+        {
+          "date": "2026-03-25",
+          "text": "In the first JCCP bellwether (K.G.M.), a Los Angeles jury found Meta and YouTube negligent. It awarded $3M in compensatory damages (70% Meta, 30% YouTube) and $3M in punitive damages ($2.1M Meta, $900K YouTube). New-trial motions were denied in June 2026, and Meta has filed a notice of appeal.",
+          "source": "https://www.cnbc.com/2026/03/25/meta-youtube-los-angeles-california-verdict.html"
+        }
+      ]
+    }
   },
   {
     "slug": "taxotere",
@@ -894,7 +1387,35 @@
         "start": 60,
         "title": "Stage 7: Settlement or Continued Litigation"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Dec 2026",
+      "phase": "Largely resolved",
+      "status": "The hair-loss MDL (2740) is nearly closed, with 6 cases pending out of 15,572 filed, down from 2,187 in January 2026. We found no public global settlement and no new Fifth Circuit merits ruling. We could not confirm how the cases left the MDL (dismissals, remands or individual settlements). A separate eye-injury MDL (3023, 135 cases pending) is still active. There, Sanofi has an interlocutory preemption appeal headed to the Fifth Circuit.",
+      "next": "",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "text": "The JPML reports 6 actions pending in MDL 2740 (hair loss) out of 15,572 filed, and 135 pending in the eye-injury MDL 3023 out of 433 filed.",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-December-1-2026.pdf"
+        },
+        {
+          "date": "2026-09-01",
+          "text": "The JPML count for MDL 2740 fell to 81 pending, from 136 on Aug. 3, 2026 and 683 on Apr. 1, 2026.",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-August-3-2026.pdf"
+        },
+        {
+          "date": "2026-02-27",
+          "text": "In the eye-injury MDL 3023, Judge Milazzo certified for interlocutory appeal to the Fifth Circuit her December 2025 order denying Sanofi summary judgment on federal preemption. Sanofi's motion for certification was unopposed.",
+          "source": "https://www.harrismartin.com/publications/27/MDL/articles/82999/sanofi-permitted-to-appeal-summary-judgment-denial-in-taxotere-eye-injury-mdl/"
+        },
+        {
+          "date": "2026-01-05",
+          "text": "The JPML count shows 2,187 actions still pending in MDL 2740 at the start of 2026, down from 2,988 on Nov. 3, 2025.",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-January-5-2026.pdf"
+        }
+      ]
+    }
   },
   {
     "slug": "tvm",
@@ -947,7 +1468,40 @@
         "start": 58,
         "title": "Stage 5: Settlement and Resolution"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Dec 2026",
+      "phase": "Largely resolved",
+      "status": "Largely resolved. None of the seven S.D. W. Va. pelvic mesh MDLs appears on the JPML's pending-MDL reports for Nov 2025 or Dec 2026. What remains is scattered individual litigation, mainly about three dozen activated Ethicon/Gynecare cases in New Jersey's Bergen County MCL, plus a few individual federal cases such as a Coloplast case in Florida. We found no verified pelvic-mesh verdict or new attorney general settlement from 2025 or 2026.",
+      "next": "2027-01-08: pretrial and dispositive motions due in the NJ Ethicon/Gynecare activated cases under CMO 129. Oppositions are due 2027-02-05; argument and trial dates have not been set.",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "text": "The JPML's Dec. 1, 2026 pending-MDL report lists no transvaginal or pelvic mesh MDL (MDLs 2187, 2325-2327, 2387, 2440, 2511). The only mesh MDLs still pending are hernia-mesh dockets, such as Bard MDL 2846 with 23,335 pending.",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-December-1-2026.pdf"
+        },
+        {
+          "date": "2026-08-25",
+          "text": "In a Coloplast pelvic mesh case in M.D. Fla. (Judge Virginia Covington), counsel reported a tentative settlement after the court's Aug. 11 Daubert orders and asked to avoid sanctions for late notice of it.",
+          "source": "https://www.harrismartin.com/publications/4/drugs/articles/99729/parties-seek-relief-from-settlement-related-sanctions-in-coloplast-pelvic-mesh-action/"
+        },
+        {
+          "date": "2026-04",
+          "text": "The New Jersey MCL (In re Pelvic Mesh/Gynecare, Bergen County, Case 291) entered CMO 129 for about 35 activated Ethicon cases. It sets expert discovery to close Dec. 7, 2026 and dispositive or Kemp/Accutane motions due Jan. 8, 2027.",
+          "source": "https://www.njcourts.gov/sites/default/files/mcl/orders-decisions/pelvic-mesh-gynecare/general/cmo129disc.pdf?cb=0ba30544"
+        },
+        {
+          "date": "2021-03-23",
+          "text": "Boston Scientific agreed to a $188.6M multistate settlement with 47 states and D.C. over its transvaginal mesh marketing. This is the most recent multistate AG mesh settlement we found.",
+          "source": "https://www.ag.state.mn.us/Office/Communications/2021/03/23_BostonScientific.asp"
+        },
+        {
+          "date": "2019-10",
+          "text": "J&J/Ethicon agreed to pay about $117M to settle 41 states' and D.C.'s transvaginal mesh marketing claims. California separately won a $344M trial-court judgment, later reported reduced to about $302M on appeal.",
+          "source": "https://www.fiercebiotech.com/medtech/j-j-ethicon-to-pay-117m-to-settle-states-transvaginal-mesh-marketing-lawsuits"
+        }
+      ]
+    }
   },
   {
     "slug": "weed-killer",
@@ -1000,7 +1554,40 @@
         "start": 45,
         "title": "Stage 5: Settlement and Resolution"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Dec 2026",
+      "phase": "Mixed",
+      "status": "The Supreme Court ruled for Monsanto in Durnell on June 25, 2026 (7-2), holding that FIFRA preempts state failure-to-warn claims based on the label. A Missouri state court then gave final approval on Nov. 20, 2026 to Bayer's class settlement of up to $7.25B covering current and future NHL claims. That approval can be appealed, and the settlement takes effect only after appeals end, so no class payments are confirmed yet. Opt-out plaintiffs can keep litigating. Bayer cites about 65,000 total claims, and the federal MDL is down to 917 pending cases.",
+      "next": "Appeals of the Nov. 2026 final approval order (no dates set). Bayer says the settlement takes effect only after appeals conclude, which could take years. Opt-out cases continue.",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "text": "The JPML reports 917 actions pending in Roundup MDL 2741, down from 3,932 on Aug. 3, 2026 and 4,511 on Jan. 5, 2026.",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-December-1-2026.pdf"
+        },
+        {
+          "date": "2026-11-20",
+          "text": "St. Louis Circuit Judge Timothy Boyer gave final approval to Monsanto's class settlement of up to $7.25B, payable over up to 21 years, and overruled objections. The approval can be appealed. Bayer said it faced about 65,000 claims, and about 200 excluded federal cases are still being litigated.",
+          "source": "https://thedailyrecord.com/2026/11/23/missouri-judge-approves-bayer-roundup-settlement/"
+        },
+        {
+          "date": "2026-10-29",
+          "text": "A Missouri jury returned a defense verdict for Monsanto in the first Roundup trial since Durnell, brought by three Florida women and reported as Aretino v. Monsanto. Only design-defect and negligence theories were tried, and plaintiffs had asked for $10M to $30M each.",
+          "source": "https://www.law.com/2026/10/29/monsanto-wins-first-roundup-trial-since-scotus-invalidated-key-claim/"
+        },
+        {
+          "date": "2026-06-25",
+          "text": "In Monsanto Co. v. Durnell (No. 24-1068), the Supreme Court held 7-2, in an opinion by Justice Kavanaugh, that FIFRA expressly preempts a state failure-to-warn claim requiring a cancer warning that is not on the EPA-approved label. The Court reversed and remanded, with Justices Jackson and Gorsuch dissenting.",
+          "source": "https://www.supremecourt.gov/opinions/25pdf/24-1068_n7ip.pdf"
+        },
+        {
+          "date": "2026-03-04",
+          "text": "The Missouri 22nd Judicial Circuit (St. Louis) preliminarily approved the nationwide class settlement for current and future NHL claims, announced in February 2026. The opt-out and objection deadline was June 4, 2026, and the final hearing was later held on Sept. 14, 2026.",
+          "source": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/03/04/missouri-court-grants-preliminary-7"
+        }
+      ]
+    }
   },
   {
     "slug": "zantac",
@@ -1053,6 +1640,39 @@
         "start": 45,
         "title": "Stage 5: Settlement and Resolution"
       }
-    ]
+    ],
+    "progress": {
+      "asof": "Dec 2026",
+      "phase": "Appeals",
+      "status": "On appeal. The federal MDL's Daubert dismissal of about 14,000 cases was argued in the Eleventh Circuit on Oct. 10, 2025, and no decision was reported as of early Dec 2026. In Delaware, the state Supreme Court reversed the admission of plaintiffs' experts in July 2025. The Superior Court then granted summary judgment on all remaining cases on Apr. 13, 2026, and plaintiffs appealed again. GSK's $2.2B deal (Oct 2024) and the earlier Pfizer (10,000+ cases) and Sanofi (~4,000 cases) state-court settlements resolved most claims.",
+      "next": "Pending with no date: the Eleventh Circuit decision on the MDL Daubert appeal (argued Oct. 10, 2025; GSK expected a ruling in H2 2026) and the Delaware Supreme Court appeal of the April 2026 summary judgment.",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "text": "The JPML reports 806 actions still pending in MDL 2924 (15,018 filed in total), down from 1,812 on Nov. 3, 2025.",
+          "source": "https://www.jpml.uscourts.gov/sites/jpml/files/Pending_MDL_Dockets_By_Actions_Pending-December-1-2026.pdf"
+        },
+        {
+          "date": "2026-11",
+          "text": "Law360 reported that nearly 550 federal Zantac cases were grouped in the Eastern District of Pennsylvania to await the Eleventh Circuit's ruling. We saw only the headline and summary; the article is paywalled.",
+          "source": "https://www.law360.com/health/articles/2552957"
+        },
+        {
+          "date": "2026-07-28",
+          "text": "GSK's Q2 2026 report says the Eleventh Circuit appeal of the roughly 14,000 MDL cases dismissed after the December 2022 Daubert ruling (plus class and medical-monitoring appeals) was argued Oct. 10, 2025, with a decision expected in H2 2026. GSK's Oct. 28, 2026 Q3 report lists no new Zantac developments.",
+          "source": "https://www.gsk.com/media/jayh41pz/q2-2026-results-announcement.pdf"
+        },
+        {
+          "date": "2026-05-13",
+          "text": "Plaintiffs appealed the Delaware Superior Court's summary judgment order. GSK says the appeal covers the six GSK cases still pending at the time.",
+          "source": "https://www.gsk.com/media/jayh41pz/q2-2026-results-announcement.pdf"
+        },
+        {
+          "date": "2026-04-13",
+          "text": "On remand, Delaware Superior Court Judge Francis Jones granted summary judgment for defendants on all remaining cases filed on or before Dec. 1, 2025, because plaintiffs could not show general causation. This followed the Delaware Supreme Court's July 10, 2025 reversal of the ruling that had admitted plaintiffs' general-causation experts.",
+          "source": "https://news.bloomberglaw.com/litigation/zantac-lawsuits-tossed-by-delaware-judge-over-flawed-cancer-link"
+        }
+      ]
+    }
   }
 ]
