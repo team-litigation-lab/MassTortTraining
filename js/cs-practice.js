@@ -366,35 +366,38 @@ window.CS_PRACTICE = {
 
   function scoreOf(r){ const e = r.got.reduce((a, g) => a + g[0], 0), w = r.got.reduce((a, g) => a + g[1], 0); return w ? Math.round(100 * e / w) : 0; }
 
-  /* LSH Academy View 4: a case-desk Practice Lab. A breadcrumb bar (← Back to Day X · PRACTICE LAB · DAY X · ACTIVITY X OF Y);
-     on the left (25%) the day's activities, ✓ done, the current one a navy pill with a gold number, the rest numbered grey;
-     on the right (75%) the activity: its header (title, SKILL ACTIVITY, Your Task, 💡 Tips), the Your Case banner, then the
-     desk itself (the file's documents in tabs beside WHAT TO DO). Nothing in the run, its scoring or its saving changes. */
+  /* LSH Academy View 4: the Practice Lab, laid out as the LSH case-desk standard.
+     A breadcrumb bar: ← Back to the Dashboard · PRACTICE LAB · DAY X · ACTIVITY X OF Y · title, and Return to Day X.
+     Left, the day's activities as cards, each with its status (Not started / In progress / Done ✓), and 🧪 Every activity.
+     Right, the lab's title, its Scenario / Step / Score pills and 💡 Tips, then the desk: the case file in tabs beside
+     YOUR MOVE. Layout only: the run, its scoring and its saving are unchanged. */
   function html(m){
     const sim = simOf(m);
     if(!sim || !sim.desk) return inner(m);
     const r = run(m.id), all = steps(sim), finished = r.at >= all.length, intro = r.at === 0 && !r.started;
     const cur = finished || intro ? null : all[r.at], si = cur ? cur.si : -1, sc = cur ? sim.scenarios[si] : null;
-    const n = sim.scenarios.length, day = m.day || "";
-    const inAct = cur ? all.filter((x) => x.si === si) : [], k = cur ? inAct.findIndex((x) => x === cur) : -1;
-    const side = sim.scenarios.map((x, j) => {
-      const st = finished || j < si ? "done" : j === si ? "on" : "next";
-      return `<li class="lab-act ${st}"><span class="lab-num">${st === "done" ? "✓" : j + 1}</span><span class="lab-act-t">${E(x.title)}</span></li>`;
-    }).join("");
-    const portal = typeof PORTAL_HOME === "string" ? PORTAL_HOME : "";
-    const trail = `Practice Lab · Day ${day} · ${cur ? `Activity ${si + 1} of ${n} · ${E(sc.title)}` : finished ? "Complete" : `${n} activities`}`;
-    const desk = sc && sc.desk ? sc.desk : (sim.scenarios[0] || {}).desk || {};
+    const n = sim.scenarios.length, day = Number(m.day) || 1;
+    const status = (j) => {
+      const of = all.filter((x) => x.si === j), first = all.indexOf(of[0]), answered = Math.max(0, Math.min(of.length, r.at - first + (r.answered && j === si ? 1 : 0)));
+      if(finished || j < si || answered >= of.length) return ["done", "Done ✓"];
+      return answered > 0 ? [j === si ? "on" : "next", `In progress · ${answered} of ${of.length}`] : [j === si ? "on" : "next", "Not started"];
+    };
+    const side = sim.scenarios.map((x, j) => { const [st, label] = status(j);
+      return `<li class="lab-act ${st}"${st === "on" ? ' aria-current="step"' : ""}><span class="lab-num">${st === "done" ? "✓" : j + 1}</span><span class="lab-act-b"><span class="lab-act-t">${E(x.title)}</span><small>${label}</small></span></li>`; }).join("");
+    const trail = `<span>Practice Lab</span><span>Day ${day}</span>${cur ? `<span>Activity ${si + 1} of ${n}</span><b>${E(sc.title)}</b>` : `<b>${E(sim.title)}</b>`}`;
+    const dots = sim.scenarios.map((x, j) => `<i class="${finished || j < si ? "done" : j === si ? "on" : ""}"></i>`).join("");
+    const pills = cur ? `<span class="lab-pill">🎯 Scenario ${si + 1} of ${n} <span class="lab-dots" aria-hidden="true">${dots}</span> Step ${r.at + 1} of ${all.length}</span>
+        ${sc.clock ? `<span class="lab-pill mono">🕘 ${E(sc.clock)}</span>` : ""}<span class="lab-pill">Score so far: ${scoreOf(r)}</span>
+        <button type="button" class="lab-pill lab-tips" onclick="CSPractice.tips('${m.id}')">💡 Tips</button>`
+      : `<span class="lab-pill">${n} scenarios <span class="lab-dots" aria-hidden="true">${dots}</span> ${all.length} steps</span><span class="lab-pill">${finished ? `Score: ${scoreOf(r)}` : "Scored out of 100"}</span>`;
     return `<div class="lab4">
-      <div class="lab-crumb"><button type="button" class="btn lab-back" onclick="goto('day',${Number(day) || 1})">← Back to Day ${day}</button><span class="lab-trail">${trail}</span>
-        ${cur ? `<span class="lab-meta mono">${sc.clock ? `🕘 ${E(sc.clock)} · ` : ""}Score so far: ${scoreOf(r)}</span>` : ""}</div>
+      <nav class="lab-crumb" aria-label="Practice Lab"><button type="button" class="lab-back" onclick="goto('dashboard')">← Back to the Dashboard</button><span class="lab-trail">${trail}</span>
+        <button type="button" class="lab-return" onclick="goto('day',${day})">Return to Day ${day}</button></nav>
       <div class="lab-grid">
         <aside class="lab-side"><h4>Day ${day}'s Activities</h4><ol class="lab-acts">${side}</ol>
-          <div class="lab-tools"><button type="button" class="btn lab-tool" onclick="goto('tools')">🧰 Know Your Tools</button>${portal ? `<a class="btn lab-tool" href="${portal}api/launch?tool=cms" target="_blank" rel="noopener">🗂 LSH CaseWorX ↗</a>` : ""}</div></aside>
+          <button type="button" class="lab-every" onclick="CSPractice.every('${m.id}')">🧪 Every activity</button></aside>
         <section class="lab-main">
-          <header class="lab-head"><div class="lab-head-t"><h3>${E(cur ? sc.title : sim.title)}</h3><span class="lab-badge">Skill Activity</span>
-            <p>${cur ? `Your Task: step ${k + 1} of ${inAct.length} in this activity · ${r.at + 1} of ${all.length} in the lab` : finished ? "Your result" : `Your Task: ${n} activities, ${all.length} steps, scored out of 100`}</p></div>
-            ${cur ? `<button type="button" class="btn lab-tips" onclick="CSPractice.tips('${m.id}')">💡 Tips</button>` : ""}</header>
-          ${desk.client ? `<div class="lab-case"><span aria-hidden="true">📁</span><b>Your Case</b><span>${E(desk.client)}</span><span>${E(desk.matter || "")}</span>${desk.today ? `<span class="mono">${E(desk.today)}</span>` : ""}</div>` : ""}
+          <header class="lab-head"><h3>${E(sim.title)}</h3><div class="lab-pills">${pills}</div></header>
           <div class="lab-stage">${inner(m)}</div>
         </section>
       </div>
@@ -410,7 +413,7 @@ window.CS_PRACTICE = {
       <button class="btn btn-primary" type="button" onclick="CSPractice.start('${m.id}')">Start the practice →</button></div>`;
     const cur = all[r.at], sc = sim.scenarios[cur.si], st = cur.st;
     const head = `<div class="px-head"><span class="mono">${sc.exhibits ? "Task" : "Scenario"} ${cur.si + 1} of ${sim.scenarios.length} · Step ${r.at + 1} of ${all.length}</span>${sc.clock ? `<span class="mono px-clock">🕘 ${E(sc.clock)}</span>` : ""}<span class="mono">Score so far: ${scoreOf(r)}</span></div>`;
-    const stepCard = `<div class="px-card px-step">${sc.exhibits ? `<div class="px-todo"><span class="px-todo-n">${r.at + 1}</span><b>What to do</b></div>` : ""}${st.who ? `<div class="px-line"><span class="px-who">${/call|phone|voicemail/i.test(st.who + (st.via || "")) ? "📞 " : "💬 "}${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}
+    const stepCard = `<div class="px-card px-step">${sc.exhibits ? `<div class="px-todo"><b>Your move</b></div>` : ""}${st.who ? `<div class="px-line"><span class="px-who">${/call|phone|voicemail/i.test(st.who + (st.via || "")) ? "📞 " : "💬 "}${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}
         <p class="px-q">${E(st.q)}</p>${stepHtml(m, r, st)}</div>`;
     if(sc.exhibits) return (sim.desk ? "" : head) + deskHtml(m, r, sim, sc, cur.si) + `<div class="px-work">${stepCard}</div></div>`;
     return head + `<div class="px-card px-brief"><b>${E(sc.title)}</b><ul>${sc.brief.map((b) => `<li>${E(b)}</li>`).join("")}</ul></div>` + stepCard;
@@ -515,6 +518,12 @@ window.CS_PRACTICE = {
       r.at++; r.answered = false; r.input = null; r.pick = null; r.perm = null;
       if(r.at >= n) finish(id); redraw(id); },
     reset(id){ runs[id] = { at: 0, got: [], answered: false, input: null, started: true }; redraw(id); },
+    // 🧪 Every activity: the lab's activities with their briefs, read before or during the run
+    every(id){
+      const m = window.moduleById(id), sim = simOf(m); if(!sim) return;
+      window.overlay(`<div class="mh-day">🧪 Practice Lab · Day ${Number(m.day) || 1} · ${sim.scenarios.length} activities</div><div class="mh-title">${E(sim.title)}</div>`,
+        `<ol class="every-list">${sim.scenarios.map((x) => `<li><h4>${E(x.title)}</h4>${(x.brief || []).slice(0, 1).map((b) => `<p>${E(b)}</p>`).join("")}<small>${x.steps.length} step${x.steps.length === 1 ? "" : "s"}${x.clock ? " · 🕘 " + E(x.clock) : ""}</small></li>`).join("")}</ol>`);
+    },
     tips(id){
       const m = window.moduleById(id), sim = simOf(m), r = run(id), all = steps(sim), cur = all[r.at]; if(!cur) return;
       const sc = sim.scenarios[cur.si];

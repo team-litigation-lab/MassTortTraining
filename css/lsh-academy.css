@@ -224,52 +224,79 @@ html:root body:not(#a):not(#b):not(#c):not(#d) .sl-key{flex:0 0 auto;display:fle
 html:root body:not(#a):not(#b):not(#c):not(#d) .sl-key b{flex:0 0 auto;font:800 12.5px/1.5 var(--ac-sans) !important;color:var(--ac-amber) !important;text-transform:uppercase;letter-spacing:.1em;white-space:nowrap;padding-top:2px;}
 html:root body:not(#a):not(#b):not(#c):not(#d) .sl-key span{font:600 clamp(14.5px,.4vw + 10px,17px)/1.45 var(--ac-sans) !important;color:#F1F5F9 !important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
 
-/* ==========================  VIEW 4 · PRACTICE LAB  ========================== */
-/* the breadcrumb takes the banner's place */
+/* ==========================  VIEW 4 · PRACTICE LAB (the LSH case-desk standard)  ==========================
+   Light card on the flag background; a breadcrumb bar; the day's activities as status cards (25%); the lab's title with
+   its Scenario / Step / Score pills; then the desk: the case file in tabs beside YOUR MOVE. */
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-player .player-main > .stage:has(.lab4),html:root body:not(#a):not(#b):not(#c):not(#d) .stage:has(.lab4){background:rgba(255,255,255,.86) !important;border:1px solid var(--ac-line) !important;border-top:1px solid var(--ac-line) !important;padding:0 !important;overflow:hidden !important;}
 html:root body:not(#a):not(#b):not(#c):not(#d) .stage:has(.lab4) .mbanner{display:none !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-player .player-main > .stage:has(.lab4) > .stage-body,html:root body:not(#a):not(#b):not(#c):not(#d) .stage:has(.lab4) > .stage-body{padding:0 !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-stage .px-intro > h3{display:none !important;}
 html:root body:not(#a):not(#b):not(#c):not(#d) .px-box:has(.lab4){flex:1;min-height:0;display:flex;flex-direction:column;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab4{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-crumb{flex:0 0 auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-crumb .lab-back{background:#fff !important;border:1px solid var(--ac-line) !important;color:var(--ac-navy) !important;border-radius:9999px !important;padding:5px 14px !important;font:700 13.5px/1.2 var(--ac-sans) !important;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-crumb .lab-trail{font:800 12.5px/1.3 var(--ac-sans) !important;letter-spacing:.1em;text-transform:uppercase;color:#E2E8F0 !important;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-crumb .lab-meta{font:700 12.5px/1 var(--ac-mono) !important;color:#FCD34D !important;white-space:nowrap;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-grid{flex:1;min-height:0;display:grid;grid-template-columns:minmax(200px,25fr) minmax(0,75fr);gap:12px;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-side{min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--ac-line);border-radius:12px;padding:12px;box-shadow:var(--ac-shadow);}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-side h4{margin:0;font:800 12.5px/1.2 var(--ac-sans) !important;letter-spacing:.1em;text-transform:uppercase;color:var(--ac-amber-ink) !important;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-acts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;min-height:0;overflow:hidden;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:10px;font:700 13.5px/1.25 var(--ac-sans) !important;color:#64748B !important;background:#F8FAFC;border:1px solid #E2E8F0;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act .lab-act-t{min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:inherit !important;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act .lab-num{flex:0 0 auto;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font:700 12.5px/1 var(--ac-mono) !important;background:#E2E8F0;color:#475569 !important;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act.done{color:#065F46 !important;background:#ECFDF5;border-color:#A7F3D0;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act.done .lab-num{background:var(--ac-emerald);color:#fff !important;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act.on{background:var(--ac-navy);border-color:var(--ac-navy);color:#fff !important;border-radius:9999px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab4{flex:1;min-height:0;display:flex;flex-direction:column;}
+/* the breadcrumb bar */
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-crumb{flex:0 0 auto;display:flex;align-items:center;gap:14px;padding:7px 12px;background:#fff;border-bottom:1px solid var(--ac-line);}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-crumb :is(.lab-back,.lab-return){flex:0 0 auto;background:#fff;border:1px solid var(--ac-navy);color:var(--ac-navy) !important;border-radius:9999px;padding:4px 12px;font:700 13px/1.2 var(--ac-sans) !important;cursor:pointer;white-space:nowrap;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-crumb .lab-return{margin-left:auto;border-color:var(--ac-line);}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-crumb :is(.lab-back,.lab-return):hover{background:#FFFBEB;border-color:var(--ac-amber2);}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-crumb .lab-trail{display:flex;align-items:center;min-width:0;overflow:hidden;white-space:nowrap;font:700 12px/1.2 var(--ac-sans) !important;letter-spacing:.1em;text-transform:uppercase;color:#64748B !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-crumb .lab-trail > *{flex:0 0 auto;color:inherit !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-crumb .lab-trail > * + *::before{content:"·";margin:0 8px;color:#94A3B8;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-crumb .lab-trail b{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;text-transform:none;letter-spacing:0;font:800 13.5px/1.2 var(--ac-sans) !important;color:var(--ac-navy) !important;}
+/* the activities and the lab */
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-grid{flex:1;min-height:0;display:grid;grid-template-columns:minmax(190px,24fr) minmax(0,76fr);gap:12px;padding:10px 12px 12px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-side{min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--ac-line);border-radius:12px;padding:10px;box-shadow:var(--ac-shadow);}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-side h4{margin:0;font:800 12.5px/1.2 var(--ac-sans) !important;letter-spacing:.12em;text-transform:uppercase;color:var(--ac-navy) !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-acts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px;min-height:0;overflow:hidden;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act{display:flex;align-items:flex-start;gap:9px;padding:8px 10px;border-radius:10px;background:#fff;border:1px solid var(--ac-line);}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act .lab-num{flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;margin-top:1px;font:700 12px/1 var(--ac-mono) !important;background:#E2E8F0;color:#334155 !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act .lab-act-b{min-width:0;display:flex;flex-direction:column;gap:2px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act .lab-act-t{font:800 13.5px/1.25 var(--ac-sans) !important;color:var(--ac-navy) !important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act small{font:600 12px/1.2 var(--ac-sans) !important;color:#64748B !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act.on{background:var(--ac-navy);border-color:var(--ac-navy);}
 html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act.on .lab-num{background:var(--ac-amber);color:var(--ac-navy) !important;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-tools{margin-top:auto;display:flex;flex-direction:column;gap:6px;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-tool{display:block;text-align:center;background:var(--ac-navy) !important;color:var(--ac-amber) !important;border:0 !important;border-radius:9999px !important;padding:7px 10px !important;font:800 13px/1.2 var(--ac-sans) !important;text-decoration:none !important;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-tool:hover{background:var(--ac-navy2) !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act.on .lab-act-t{color:#fff !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act.on small{color:#CBD5E1 !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act.done{background:#ECFDF5;border-color:#A7F3D0;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act.done .lab-num{background:var(--ac-emerald);color:#fff !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act.done small{color:#065F46 !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-every{margin-top:auto;background:#fff;border:1px dashed var(--ac-line);border-radius:9999px;padding:6px 10px;font:700 13px/1.2 var(--ac-sans) !important;color:var(--ac-navy) !important;cursor:pointer;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-every:hover{border-color:var(--ac-amber2);background:#FFFBEB;}
 html:root body:not(#a):not(#b):not(#c):not(#d) .lab-main{min-width:0;min-height:0;display:flex;flex-direction:column;gap:8px;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-head{flex:0 0 auto;display:flex;align-items:center;gap:14px;padding:8px 16px;background:var(--ac-navy);border:2px solid var(--ac-amber);border-radius:12px;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-head-t{flex:1;min-width:0;display:flex;align-items:center;flex-wrap:wrap;column-gap:10px;row-gap:2px;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-head h3{margin:0;font:800 clamp(17px,.6vw + 10px,21px)/1.2 var(--ac-sans) !important;color:#fff !important;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-head .lab-badge{flex:0 0 auto;font:800 11.5px/1 var(--ac-sans) !important;letter-spacing:.1em;text-transform:uppercase;color:var(--ac-navy) !important;background:var(--ac-amber);border-radius:9999px;padding:4px 10px;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-head p{flex-basis:100%;margin:0;font:600 13.5px/1.3 var(--ac-sans) !important;color:#CBD5E1 !important;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-head .lab-tips{flex:0 0 auto;padding:6px 14px !important;font-size:13.5px !important;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab4 .lab-case{flex:0 0 auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0;padding:6px 14px;background:var(--ac-navy2);border-left:4px solid var(--ac-amber);border-radius:10px;color:#fff;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab4 .lab-case b{font:800 12px/1 var(--ac-sans) !important;color:var(--ac-amber) !important;text-transform:uppercase;letter-spacing:.1em;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab4 .lab-case span{font:700 14px/1.2 var(--ac-sans) !important;color:#fff !important;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab4 .lab-case span + span:not(.mono)::before{content:"·";margin-right:10px;color:#94A3B8;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab4 .lab-case .mono{margin-left:auto;font-family:var(--ac-mono) !important;color:#FCD34D !important;font-size:13px !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-head{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-head h3{margin:0;padding-bottom:4px;font:800 clamp(19px,.7vw + 11px,24px)/1.2 var(--ac-sans) !important;color:var(--ac-navy) !important;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-pills{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-pill{display:inline-flex;align-items:center;gap:6px;padding:3px 12px;background:#fff;border:1px solid var(--ac-line);border-radius:9999px;font:700 12.5px/1.3 var(--ac-sans) !important;color:var(--ac-navy) !important;white-space:nowrap;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-pill.mono{font-family:var(--ac-mono) !important;font-size:12px !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) button.lab-pill.lab-tips{cursor:pointer;background:var(--ac-grad) !important;border:0 !important;box-shadow:none !important;padding:4px 12px !important;font-size:12.5px !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-dots{display:inline-flex;gap:4px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-dots i{width:8px;height:8px;border-radius:50%;background:#CBD5E1;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-dots i.done{background:var(--ac-emerald);}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-dots i.on{background:var(--ac-coral);}
 html:root body:not(#a):not(#b):not(#c):not(#d) .lab-stage{flex:1;min-height:0;display:flex;flex-direction:column;}
 html:root body:not(#a):not(#b):not(#c):not(#d) .lab-stage > .px-desk{flex:1;min-height:0;}
-/* the desk's own CMS strip repeats the Your Case line: keep only its tabs */
-html:root body:not(#a):not(#b):not(#c):not(#d) .lab-stage .px-cms{display:none !important;}
-/* WHAT TO DO: the step, numbered */
-html:root body:not(#a):not(#b):not(#c):not(#d) .px-todo{display:flex;align-items:center;gap:8px;margin:0 0 6px;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .px-todo .px-todo-n{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--ac-navy);color:var(--ac-amber) !important;font:700 12.5px/1 var(--ac-mono) !important;}
-html:root body:not(#a):not(#b):not(#c):not(#d) .px-todo b{font:800 12.5px/1 var(--ac-sans) !important;letter-spacing:.1em;text-transform:uppercase;color:var(--ac-amber-ink) !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-stage > .px-card.px-intro,html:root body:not(#a):not(#b):not(#c):not(#d) .lab-stage > .px-done{margin:auto;}
+/* YOUR MOVE */
+html:root body:not(#a):not(#b):not(#c):not(#d) .px-todo{margin:0 0 6px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .px-todo b{font:800 12.5px/1 var(--ac-sans) !important;letter-spacing:.12em;text-transform:uppercase;color:#B91C1C !important;}
+/* 🧪 Every activity */
+html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .every-list{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .every-list h4{margin:0 0 3px;font:800 17px/1.25 var(--ac-sans) !important;color:var(--ac-navy) !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .every-list p{margin:0 0 3px;font:600 15px/1.45 var(--ac-sans) !important;color:#1E293B !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .every-list small{font:700 12.5px/1.2 var(--ac-mono) !important;color:var(--ac-amber-ink) !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .every-list li::marker{font-weight:800;color:var(--ac-amber2);}
+@media (min-width:1001px){
+  html:root body:not(#a):not(#b):not(#c):not(#d) .lab-stage > .px-desk{grid-template-columns:minmax(0,1fr) minmax(0,1fr) !important;gap:10px !important;}
+}
+@media (min-width:1001px) and (max-width:1500px){
+  html:root body:not(#a):not(#b):not(#c):not(#d) .lab-grid{grid-template-columns:200px minmax(0,1fr);gap:10px;}
+  html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act{padding:7px 8px;gap:8px;}
+  html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act .lab-act-t{font-size:12.5px !important;}
+}
 @media (max-width:1000px){
   html:root body:not(#a):not(#b):not(#c):not(#d) .lab-grid{grid-template-columns:minmax(0,1fr);}
   html:root body:not(#a):not(#b):not(#c):not(#d) .lab-side{order:2;}
+  html:root body:not(#a):not(#b):not(#c):not(#d) .lab-crumb{flex-wrap:wrap;}
+  html:root body:not(#a):not(#b):not(#c):not(#d) .lab-crumb .lab-trail{order:3;flex-basis:100%;}
 }
 
 /* ==========================  📈 CASE DIGESTS · LATEST PROGRESS  ========================== */
@@ -297,12 +324,8 @@ html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .dp-next b{color:var(--a
 html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .dp-note{margin:0;font:600 13px/1.4 var(--ac-sans) !important;color:#475569 !important;font-style:italic;}
 @media (max-width:640px){ html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .dp-time li{grid-template-columns:minmax(0,1fr);gap:2px;} }
 
-/* View 4 on a laptop: the activities list narrower and the desk split evenly, so the task column keeps readable type */
-@media (min-width:1001px){
-  html:root body:not(#a):not(#b):not(#c):not(#d) .lab-stage > .px-desk{grid-template-columns:minmax(0,1fr) minmax(0,1fr) !important;gap:10px !important;}
-}
-@media (min-width:1001px) and (max-width:1500px){
-  html:root body:not(#a):not(#b):not(#c):not(#d) .lab-grid{grid-template-columns:200px minmax(0,1fr);gap:10px;}
-  html:root body:not(#a):not(#b):not(#c):not(#d) .lab-side{padding:10px;}
-  html:root body:not(#a):not(#b):not(#c):not(#d) .lab-act{padding:6px 8px;font-size:12.5px !important;gap:8px;}
-}
+/* the case file and YOUR MOVE: two panels of one height, tops and bottoms aligned */
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-stage > .px-desk{align-items:stretch !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-stage > .px-desk > .px-work{align-self:stretch !important;height:auto !important;max-height:none !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-stage > .px-desk > .px-work{background:#fff !important;border:1px solid var(--ac-line) !important;border-top:3px solid var(--ac-amber) !important;border-radius:14px !important;box-shadow:0 14px 28px -20px rgba(15,23,42,.45) !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) .lab-stage > .px-desk > .px-work > .px-card.px-step{background:transparent !important;border:0 !important;box-shadow:none !important;}
