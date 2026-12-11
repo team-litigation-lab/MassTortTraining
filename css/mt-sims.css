@@ -1,0 +1,122 @@
+/* 🖥 LSH Simulators: training replicas of the legal VA's apps (js/mt-sims.js). Scoped to main.main-sims only. */
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims{max-width:none !important;padding:12px 20px 10px !important;display:flex !important;flex-direction:column !important;font-family:var(--ac-sans) !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims *{box-sizing:border-box;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims{flex:1;min-height:0;display:grid;grid-template-columns:230px minmax(0,1fr) 300px;gap:14px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-side,html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss{background:#fff;border:1px solid var(--ac-line);border-radius:12px;box-shadow:var(--ac-shadow);display:flex;flex-direction:column;min-height:0;overflow:hidden;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-side-head{background:var(--ac-navy);color:#fff;padding:12px 14px;display:flex;flex-direction:column;gap:2px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-side-head b{font-size:16px;font-weight:900;color:#fff;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-side-head small{color:var(--ac-amber);font-size:12px;font-weight:700;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apps{list-style:none;margin:0;padding:8px;display:flex;flex-direction:column;gap:5px;flex:1;min-height:0;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apps button{width:100%;display:grid;grid-template-columns:26px minmax(0,1fr) auto;align-items:center;gap:8px;text-align:left;background:#F8FAFC;border:1px solid var(--ac-line);border-radius:10px;padding:6px 8px;cursor:pointer;color:var(--ac-navy);box-shadow:none;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apps button:hover{border-color:var(--ac-amber);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apps button.on{background:#FFFBEB;border-color:var(--ac-amber);box-shadow:inset 3px 0 0 var(--ac-amber);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-ic{font-size:18px;line-height:1;text-align:center;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-an{display:flex;flex-direction:column;min-width:0;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-an b{font-size:13.5px;font-weight:900;color:var(--ac-navy);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-an small{font-size:11px;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apps i{font-style:normal;font-size:11px;font-weight:800;color:#475569;background:#E2E8F0;border-radius:999px;padding:2px 7px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apps i.full{background:var(--ac-emerald);color:#fff;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-back{margin:8px;border:1px solid var(--ac-navy);background:#fff;color:var(--ac-navy);border-radius:999px;padding:7px 10px;font-weight:800;cursor:pointer;font-size:13px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-win{min-width:0;min-height:0;display:flex;flex-direction:column;background:#fff;border:1px solid #94A3B8;border-radius:12px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(15,23,42,.55);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-chrome{display:flex;align-items:center;gap:10px;background:#E2E8F0;padding:7px 10px;border-bottom:1px solid var(--ac-line);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-dots{display:flex;gap:5px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-dots i{width:10px;height:10px;border-radius:50%;background:#EF4444;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-dots i:nth-child(2){background:#F59E0B;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-dots i:nth-child(3){background:#10B981;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-url{flex:1;min-width:0;background:#fff;border:1px solid var(--ac-line);border-radius:999px;padding:3px 12px;font-family:var(--ac-mono) !important;font-size:12px;color:#334155;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500 !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-reset{border:1px solid #94A3B8;background:#fff;color:var(--ac-navy);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800;cursor:pointer;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-banner{background:#FEF3C7;color:var(--ac-amber-ink);font-size:12px;font-weight:800;text-align:center;padding:4px 8px;border-bottom:1px solid #FCD34D;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apphead{display:flex;align-items:center;gap:10px;background:var(--ac-navy2);color:#fff;padding:8px 14px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apphead img{height:22px;width:auto;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apphead b{font-size:16px;font-weight:900;color:#fff;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apphead span{color:#CBD5E1;font-size:12.5px;font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apphead em{font-style:normal;color:var(--ac-amber);font-size:12.5px;font-weight:800;white-space:nowrap;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-appbody{flex:1;min-height:0;display:grid;grid-template-columns:132px minmax(0,1fr);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-nav{background:#F1F5F9;border-right:1px solid var(--ac-line);padding:10px 8px;display:flex;flex-direction:column;gap:4px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-nav span{font-size:12.5px;padding:6px 8px;border-radius:8px;color:#334155;font-weight:700;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-nav span.on{background:#fff;color:var(--ac-navy);box-shadow:inset 3px 0 0 var(--ac-amber);font-weight:900;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-nav small{margin-top:auto;font-size:11px;color:#475569;line-height:1.35;font-weight:600;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-screen{min-width:0;min-height:0;padding:12px 14px;display:flex;flex-direction:column;gap:9px;overflow:hidden;color:var(--ac-navy);font-size:13.5px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-toolbar,html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-grow{flex:1;min-width:0;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-ell{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-in{border:1px solid #94A3B8;border-radius:8px;padding:6px 9px;font-size:13px;background:#fff;color:var(--ac-navy);min-width:0;font-weight:600;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-in:focus{outline:2px solid var(--ac-amber);outline-offset:0;border-color:var(--ac-amber2);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-toolbar .sm-in{flex:1;max-width:340px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-btn{border:0;border-radius:8px;padding:7px 12px;font-size:13px;font-weight:800;cursor:pointer;background:var(--ac-navy);color:#fff;white-space:nowrap;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-btn:hover{background:var(--ac-navy3);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-btn[disabled]{opacity:.4;cursor:default;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-btn-s{padding:4px 10px;font-size:12px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-btn-alt{background:#fff;color:var(--ac-navy);border:1px solid var(--ac-navy);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-btn-alt:hover{background:#F1F5F9;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-danger{background:#fff;color:#B91C1C;border:1px solid #FCA5A5;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-danger:hover{background:#FEF2F2;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-link{border:0;background:none;color:#1D4ED8;font-weight:800;cursor:pointer;padding:0;font-size:13px;align-self:flex-start;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-muted{color:#475569;font-size:12px;font-weight:700;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-bill{margin-left:auto;font-size:12px;color:#334155;background:#F1F5F9;border:1px solid var(--ac-line);border-radius:999px;padding:3px 10px;white-space:nowrap;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-table{width:100%;border-collapse:collapse;font-size:13px;table-layout:auto;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-table th{text-align:left;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:#475569;border-bottom:2px solid var(--ac-line);padding:6px 8px;font-weight:900;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-table td{border-bottom:1px solid #E2E8F0;padding:6px 8px;vertical-align:middle;line-height:1.3;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-table tr:hover td{background:#F8FAFC;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-docket td:nth-child(3){font-size:12.5px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-clip{max-width:260px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-empty{color:#475569;font-style:italic;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-tag{display:inline-block;font-size:11.5px;font-weight:800;background:#E0E7FF;color:#3730A3;border-radius:999px;padding:2px 8px;white-space:nowrap;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-tag-ok{background:#D1FAE5;color:#065F46;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-tag-warn{background:#FEE2E2;color:#991B1B;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-file-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--ac-line);padding-bottom:8px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-file-head b{font-size:16px;font-weight:900;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-tabs{display:flex;gap:4px;flex-wrap:wrap;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-tabs button{border:1px solid var(--ac-line);background:#F8FAFC;border-radius:8px 8px 0 0;padding:5px 12px;font-weight:800;font-size:12.5px;cursor:pointer;color:#334155;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-tabs button.on{background:#fff;border-color:var(--ac-amber);color:var(--ac-navy);box-shadow:inset 0 3px 0 var(--ac-amber);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-tabs i{font-style:normal;font-size:11px;background:#E2E8F0;border-radius:999px;padding:0 6px;margin-left:3px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-tabbody{display:flex;flex-direction:column;gap:9px;min-height:0;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:5px 14px;margin:0;font-size:13px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-dl dt{color:#475569;font-weight:800;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-dl dd{margin:0;font-weight:600;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-log{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-log li{background:#F8FAFC;border:1px solid #E2E8F0;border-left:3px solid #94A3B8;border-radius:6px;padding:5px 9px;font-size:12.5px;line-height:1.35;font-weight:600;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-docs li{font-family:var(--ac-mono) !important;font-size:12px;font-weight:500 !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-log li.sm-more{border:0;background:none;padding:0 2px;color:#475569;font-size:11.5px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-log li.sm-empty{border-left-color:#E2E8F0;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-rc li{display:flex;align-items:center;gap:6px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-x{margin-left:auto;border:0;background:none;color:#B91C1C;cursor:pointer;font-weight:900;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-p{margin:0;font-size:13px;font-weight:600;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-hint{margin:0;font-size:12px;color:#475569;font-weight:600;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-lbl{display:flex;flex-direction:column;gap:3px;font-size:12px;font-weight:800;color:#334155;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-radio{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:5px 8px;border:1px solid #E2E8F0;border-radius:8px;cursor:pointer;background:#fff;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-radio:has(input:checked){border-color:var(--ac-amber);background:#FFFBEB;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-card{border:1px solid var(--ac-line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:7px;background:#fff;min-width:0;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-card h4{margin:0;font-size:14px;font-weight:900;color:var(--ac-navy);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-docview{border-top:3px solid var(--ac-amber);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-docview p{margin:0;font-size:13px;line-height:1.45;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-auth{background:#FFFDF5;border-style:dashed;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-blank{color:#B91C1C;font-weight:800;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:10px;align-items:start;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-split-3{grid-template-columns:minmax(0,.8fr) minmax(0,1.1fr) minmax(0,1.1fr);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-steps{list-style:none;margin:0;padding:0;display:flex;gap:4px;flex-wrap:wrap;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-steps li{font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;background:#F1F5F9;color:#475569;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-steps li.on{background:var(--ac-navy);color:#fff;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-steps li.done{background:#D1FAE5;color:#065F46;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-pager{display:flex;align-items:center;justify-content:center;gap:12px;font-size:12.5px;font-weight:800;color:#334155;margin-top:auto;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-ok{margin:0;background:#ECFDF5;border:1px solid #6EE7B7;color:#065F46;border-radius:8px;padding:6px 10px;font-size:12.5px;font-weight:700;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-stop{margin:0;background:#FEF2F2;border:1px solid #FCA5A5;color:#991B1B;border-radius:8px;padding:6px 10px;font-size:12.5px;font-weight:700;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss-head{background:var(--ac-navy);color:#fff;padding:12px 14px;display:flex;align-items:baseline;justify-content:space-between;gap:8px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss-head b{font-size:16px;font-weight:900;color:#fff;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss-head span{color:var(--ac-amber);font-size:12px;font-weight:800;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mtabs{display:flex;gap:6px;padding:10px 12px 0;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mtabs button{width:32px;height:32px;border-radius:50%;border:2px solid var(--ac-line);background:#fff;color:var(--ac-navy);font-weight:900;cursor:pointer;font-size:13px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mtabs button.on{border-color:var(--ac-amber);background:#FFFBEB;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mtabs button.done{background:var(--ac-emerald);border-color:var(--ac-emerald);color:#fff;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mcard{padding:10px 12px;display:flex;flex-direction:column;gap:8px;flex:1;min-height:0;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mcard small{font-size:11.5px;color:var(--ac-amber-ink);font-weight:900;text-transform:uppercase;letter-spacing:.05em;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mcard h4{margin:0;font-size:17px;font-weight:900;color:var(--ac-navy);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mcard p{margin:0;font-size:13.5px;line-height:1.45;color:#1E293B;font-weight:600;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-check{background:var(--ac-grad) !important;color:var(--ac-navy) !important;border-radius:999px !important;align-self:flex-start;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-real{display:block;margin:0 12px 12px;font-size:12px;color:#1D4ED8;font-weight:800;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims span.sims-real{color:#475569;}
+@media (min-width:1001px) and (min-height:560px){ #app:has(main.main-sims){height:100vh;min-height:0;display:flex;flex-direction:column;} main.main-sims{flex:1;min-height:0;} main.main-sims ~ .footer-note{display:none;} }
+@media (max-width:1500px){ html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims{grid-template-columns:200px minmax(0,1fr) 270px;gap:10px;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-appbody{grid-template-columns:112px minmax(0,1fr);} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-an small{display:none;} }
+@media (max-height:800px) and (min-width:1001px){ html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apps button{padding:5px 8px;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mcard{gap:6px;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mcard p{font-size:13px;line-height:1.38;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-screen{gap:7px;padding:10px 12px;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-table td{padding:5px 8px;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apphead{padding:6px 14px;} }
+@media (max-width:1000px){ html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims{display:flex;flex-direction:column;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apps{flex-direction:row;flex-wrap:wrap;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apps li{flex:1 1 150px;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-appbody{grid-template-columns:1fr;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-nav{display:none;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-split,html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-split-3,html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-grid2{grid-template-columns:1fr;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-table{display:block;overflow-x:auto;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-screen{overflow:visible;} }

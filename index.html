@@ -655,12 +655,14 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/mt-fit.css?v=2026.12.04b">   <!-- 📐 one screen, no scrolling -->
 <link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04c">   <!-- 🎨 the LSH Nexus design standard (visual layer only) -->
 <link rel="stylesheet" href="/css/lsh-academy.css?v=2026.12.11e">   <!-- 🎓 the LSH Academy UI and lesson architecture (visual layer only), last -->
+<link rel="stylesheet" href="/css/mt-sims.css?v=2026.12.11a">   <!-- 🖥 the LSH Simulators (their own view only) -->
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.03a"></script>
 <script src="/js/cs-practice.js?v=2026.12.11a"></script>
 <script src="/js/mt-digests-data.js?v=2026.12.10b"></script>
 <script src="/js/mt-digests.js?v=2026.12.10b"></script>
 <script src="/js/mt-fit.js?v=2026.12.10a"></script>
+<script src="/js/mt-sims.js?v=2026.12.11a"></script>   <!-- 🖥 the LSH Simulators (training replicas of the VA's apps) -->
 <script src="/js/mt-practice.js?v=2026.12.03a"></script>
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
@@ -895,6 +897,7 @@ function topbar(){
   if(state.isAdmin || state.traineeId){
     nav.push(`<button class="${state.view === "dashboard" ? "active" : ""}" onclick="goto('dashboard')">📚 Dashboard</button>`);
     if(HAS_TOOLS()) nav.push(`<button class="${state.view === "tools" ? "active" : ""}" onclick="goto('tools')">🧰 Know Your Tools</button>`);
+    if(window.MTSims) nav.push(`<button class="${state.view === "sims" ? "active" : ""}" onclick="goto('sims')">🖥 Simulators</button>`);
     if(window.MT_DIGESTS && MT_DIGESTS.length) nav.push(`<button class="${state.view === "digests" ? "active" : ""}" onclick="goto('digests')">⚖️ Case Digests</button>`);
     if(HAS_DESK()) nav.push(`<button class="${state.view === "desk" ? "active" : ""}" onclick="goto('desk')">🗂 Lien Desk</button>`);
     nav.push(state.isAdmin ? `<button class="${state.view === "scorecards" ? "active" : ""}" onclick="CSScore.openAdmin()">🏅 Scorecards</button>` : `<button class="${state.view === "scorecard" ? "active" : ""}" onclick="goto('scorecard')">🏅 Scorecard</button>`);
@@ -996,8 +999,8 @@ function showExpectations(){
 // 🧰 Know Your Tools: its own tab (COURSE.tools), apart from the day decks
 function HAS_TOOLS(){ return !!(COURSE.tools && (COURSE.tools.items || []).length); }
 function toolCards(items){
-  return `<div class="tools-grid">${items.map((t) => `<div class="tool-card"><div class="tool-ic">${t.icon}</div><div><b>${esc(t.name)}</b><p>${esc(t.what)}</p><small>${esc(t.how)}</small>
-      ${t.go ? `<button class="btn btn-sm btn-primary" onclick="goto('${t.go}')">Open →</button>` : t.link ? `<a class="btn btn-sm btn-ghost" href="${esc(t.link)}" target="_blank" rel="noopener">Open ↗</a>` : ""}</div></div>`).join("")}</div>`;
+  return `<div class="tools-grid">${items.map((t, i) => `<div class="tool-card"><div class="tool-ic">${t.icon}</div><div><b>${esc(t.name)}</b><p>${esc(t.what)}</p><small>${esc(t.how)}</small>
+      ${t.go ? `<button class="btn btn-sm btn-primary" onclick="goto('${t.go}')">Open →</button>` : t.link ? `<a class="btn btn-sm btn-ghost" href="${esc(t.link)}" target="_blank" rel="noopener">Open ↗</a>` : ""}${window.MTSims && MTSims.forTool(i) ? ` <button class="btn btn-sm btn-primary tool-sim" onclick="MTSims.open('${MTSims.forTool(i)}')">▶ Try the simulator</button>` : ""}</div></div>`).join("")}</div>`;
 }
 function viewTools(){
   const t = COURSE.tools;
@@ -1565,10 +1568,11 @@ function render(){
   else if(state.view === "desk") main = LNDesk.view();
   else if(state.view === "digests" && window.MTDigests) main = MTDigests.view();
   else if(state.view === "tools" && HAS_TOOLS()) main = viewTools();
+  else if(state.view === "sims" && window.MTSims) main = MTSims.view();
   else if(state.view === "scorecards" && state.isAdmin) main = CSScore.adminView();
   else if(state.view === "scorecard" && !state.isAdmin) main = CSScore.view();
   else { state.view = "dashboard"; main = viewDashboard(); }
-  app.innerHTML = (state.view === "pendingApproval" ? "" : topbar()) + `<main class="${state.view === "desk" ? "main-wide" : state.view === "digests" ? "main-digests" : state.view === "tools" ? "main-tools" : state.view === "player" || state.view === "day" ? "main-player" : state.view === "dashboard" ? "main-dash" : ""}">${main}</main>` + footer();
+  app.innerHTML = (state.view === "pendingApproval" ? "" : topbar()) + `<main class="${state.view === "desk" ? "main-wide" : state.view === "digests" ? "main-digests" : state.view === "tools" ? "main-tools" : state.view === "sims" ? "main-sims" : state.view === "player" || state.view === "day" ? "main-player" : state.view === "dashboard" ? "main-dash" : ""}">${main}</main>` + footer();
   fitDayIntro();
   if(window.CSPresenter) CSPresenter.refresh();
   if(document.querySelector(".ld-sheet")) LNDesk.after();   // the Lien Desk, or a Net Sheet embedded in a day's step
