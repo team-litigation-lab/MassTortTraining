@@ -41,7 +41,7 @@ Use `--no-images` to skip re-encoding the slide images and the PDF handouts when
 - **The Portal side:** the Training Portal needs this course in its LSH Academy Index (topic `MASS TORT`, id `mt`, prefix `mt:`), pointing at the Worker's address.
 
 ## Checks
-`.github/workflows/checks.yml` runs the site check, the SSO rules, a Worker dry-run build and the browser smoke, fit, contrast, library (Case Digests and the case desk) and no-scroll tests. To run them locally, start a fresh server for each run (it keeps trainee records in memory):
+`.github/workflows/checks.yml` runs the site check, the SSO rules, a Worker dry-run build and the browser smoke, fit, load-fail (a failed read never saves over a trainee's record), contrast, library (Case Digests and the case desk) and no-scroll tests. To run them locally, start a fresh server for each run (it keeps trainee records in memory):
 
     MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal node .github/scripts/server.mjs 8787 &
     node .github/scripts/smoke.cjs http://localhost:8787/
