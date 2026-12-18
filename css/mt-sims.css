@@ -105,6 +105,15 @@ html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-stop{margin:0;
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss-head{background:var(--ac-navy);color:#fff;padding:12px 14px;display:flex;align-items:baseline;justify-content:space-between;gap:8px;}
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss-head b{font-size:16px;font-weight:900;color:#fff;}
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss-head span{color:var(--ac-amber);font-size:12px;font-weight:800;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-cl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;padding:10px 10px 0;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-cl button{border:1px solid var(--ac-line);background:#fff;border-radius:8px;padding:3px 1px;cursor:pointer;color:var(--ac-navy);font-size:10px;letter-spacing:-.02em;font-weight:800;display:flex;flex-direction:column;align-items:center;line-height:1.15;min-width:0;overflow:hidden;text-overflow:ellipsis;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-cl button small{font-size:10px;color:#475569;font-weight:800;text-transform:uppercase;letter-spacing:.04em;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-cl button.on{border-color:var(--ac-amber);background:#FFFBEB;box-shadow:inset 0 -3px 0 var(--ac-amber);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-cl button.full{border-color:var(--ac-emerald);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-cl button.full small{color:#065F46;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-cl button.none{opacity:.55;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-jump{display:flex;flex-wrap:wrap;gap:6px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mtabs{flex-wrap:wrap;}
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mtabs{display:flex;gap:6px;padding:10px 12px 0;}
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mtabs button{width:32px;height:32px;border-radius:50%;border:2px solid var(--ac-line);background:#fff;color:var(--ac-navy);font-weight:900;cursor:pointer;font-size:13px;}
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mtabs button.on{border-color:var(--ac-amber);background:#FFFBEB;}
