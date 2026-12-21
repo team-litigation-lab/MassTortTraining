@@ -488,7 +488,10 @@
     sf(k, v){ D("sf180").v[k] = v; },
     sp(k, v){ const E = env(D("esign"), S.c); E.docs[k] = v; E.routed = false; },
     spSubject(v){ const E = env(D("esign"), S.c); E.subject = v; E.routed = false; },
-    apps: () => APPS.map((a) => ({ id: a.id, name: a.name, tool: a.tool, missions: a.missions.map((m) => ({ id: m.id, c: m.c })) })),
+    apps: () => APPS.map((a) => ({ id: a.id, name: a.name, icon: a.icon, tool: a.tool, missions: a.missions.map((m) => ({ id: m.id, c: m.c })) })),
+    isDone(app, mid){ if(!S.done) S.done = loadDone(); return isDone(app, mid); },
+    setClaimant(cid){ S.c = byId(cid).id; },
+    current: () => S.app,
     claimants: () => CLAIMANTS.map((c) => c.id),
     forTool(i){ const a = APPS.find((x) => x.tool === i); return a ? a.id : null; },
   };

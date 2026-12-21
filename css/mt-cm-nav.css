@@ -1,0 +1,75 @@
+/* 🧪 Practice page, the top bar's 🧰 Tools ▾ / 📚 Guides ▾ menus and 🔔 Open your tools (js/mt-cm-nav.js): the CM course's layout.
+   Scoped to its own classes; no existing rule is changed. */
+
+/* ---------- top bar menus ---------- */
+html:root body:not(#a):not(#b):not(#c):not(#d):not(#e) .topbar .nav .nav-menu{position:relative;display:inline-flex;}
+html:root body:not(#a):not(#b):not(#c):not(#d):not(#e) .topbar .nav .nav-menu .nm-btn i{font-style:normal;font-size:.8em;margin-left:2px;}
+html:root body:not(#a):not(#b):not(#c):not(#d):not(#e) .topbar .nav .nav-menu .nm-list{display:none;position:absolute;top:calc(100% + 8px);left:0;z-index:60;min-width:250px;flex-direction:column;gap:2px;padding:8px;background:#fff;border:1px solid #CBD5E1;border-radius:12px;box-shadow:0 18px 40px -18px rgba(15,23,42,.55);}
+html:root body:not(#a):not(#b):not(#c):not(#d):not(#e) .topbar .nav .nav-menu.open .nm-list{display:flex;}
+html:root body:not(#a):not(#b):not(#c):not(#d):not(#e) .topbar .nav .nav-menu .nm-list .nm-item{display:block;width:100%;text-align:left;border:0 !important;border-radius:8px !important;background:transparent !important;color:#0F172A !important;padding:8px 10px !important;font-size:14px !important;font-weight:800 !important;white-space:nowrap;box-shadow:none !important;text-decoration:none;margin:0 !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d):not(#e) .topbar .nav .nav-menu .nm-list .nm-item:hover,html:root body:not(#a):not(#b):not(#c):not(#d):not(#e) .topbar .nav .nav-menu .nm-list .nm-item:focus-visible{background:#FFFBEB !important;outline:none;}
+html:root body:not(#a):not(#b):not(#c):not(#d):not(#e) .topbar .nav .nav-menu .nm-list .nm-item.on{background:#FEF3C7 !important;box-shadow:inset 3px 0 0 #F59E0B !important;}
+html:root body:not(#a):not(#b):not(#c):not(#d):not(#e) .topbar .nav .nav-menu .nm-head{display:block;padding:8px 10px 2px;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#92400E;border-top:1px solid #E2E8F0;margin-top:4px;}
+@media (max-width:760px){
+  html:root body:not(#a):not(#b):not(#c):not(#d):not(#e) .topbar.nav-open .nav .nav-menu{flex-direction:column;align-items:stretch;width:100%;}
+  html:root body:not(#a):not(#b):not(#c):not(#d):not(#e) .topbar.nav-open .nav .nav-menu .nm-list{display:flex;position:static;box-shadow:none;margin-top:6px;min-width:0;}
+  html:root body:not(#a):not(#b):not(#c):not(#d):not(#e) .topbar.nav-open .nav .nav-menu .nm-btn i{display:none;}
+}
+
+/* ---------- 🧪 Practice ---------- */
+main.main-practice{max-width:none;display:flex;flex-direction:column;padding:14px 24px 10px;font-family:'League Spartan','Inter',system-ui,sans-serif;}
+@media (min-width:1001px) and (min-height:560px){
+  #app:has(main.main-practice){height:100vh;min-height:0;display:flex;flex-direction:column;}
+  main.main-practice{flex:1;min-height:0;}
+}
+.pr-page{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px;}
+.pr-head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#0F172A;color:#fff;border-radius:14px;padding:8px 16px;border-bottom:4px solid #F59E0B;}
+.pr-head h1{margin:0;font-size:23px;font-weight:900;color:#fff;line-height:1.15;}
+.pr-head p{margin:1px 0 0;font-size:13px;font-weight:700;color:#CBD5E1;}
+.pr-quick{display:flex;gap:8px;flex-wrap:wrap;}
+.pr-q{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;border-radius:10px;padding:6px 11px;font-weight:800;font-size:13.5px;cursor:pointer;}
+.pr-q:hover{background:rgba(255,255,255,.16);}
+.pr-q i{font-style:normal;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#F59E0B;color:#0F172A;font-size:12px;}
+.pr-days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;}
+.pr-day{text-align:left;border:1px solid #CBD5E1;background:#fff;border-radius:10px;padding:5px 12px;cursor:pointer;display:flex;flex-direction:column;gap:1px;min-width:0;color:#0F172A;}
+.pr-day b{font-size:15px;font-weight:900;}
+.pr-day small{font-size:11.5px;font-weight:700;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.pr-day.on{background:#0F172A;border-color:#0F172A;}
+.pr-day.on b{color:#fff;} .pr-day.on small{color:#CBD5E1;}
+.pr-body{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid #CBD5E1;border-radius:14px;padding:10px 14px;box-shadow:0 1px 2px rgba(15,23,42,.06),0 10px 24px -16px rgba(15,23,42,.35);}
+.pr-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.pr-bar h2{margin:0;font-size:18px;font-weight:900;color:#0F172A;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.pr-pill{background:#0F172A;color:#fff;border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:800;}
+.pr-count{font-size:13px;font-weight:800;color:#065F46;}
+.pr-grid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:max-content;gap:10px;align-content:start;overflow:hidden;}
+.pr-card{position:relative;display:flex;flex-direction:column;gap:3px;border:1px solid #CBD5E1;border-top:4px solid #10B981;border-radius:10px;background:#fff;padding:7px 12px 0;overflow:hidden;min-height:0;}
+.pr-card.pr-hide{display:none;}
+.pr-k{font-size:11px;font-weight:900;letter-spacing:.05em;text-transform:uppercase;color:#92400E;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.pr-card h3{margin:0;font-size:14.5px;font-weight:900;color:#0F172A;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.4em;}
+.pr-tag{align-self:flex-start;font-size:11.5px;font-weight:800;border-radius:999px;padding:2px 9px;border:1px solid;}
+.pr-tag.skill{color:#065F46;border-color:#6EE7B7;background:#ECFDF5;}
+.pr-tag.kc{color:#92400E;border-color:#FCD34D;background:#FFFBEB;}
+.pr-tag.sim{color:#1E3A8A;border-color:#93C5FD;background:#EFF6FF;}
+.pr-card:has(.pr-tag.kc){border-top-color:#F59E0B;}
+.pr-card:has(.pr-tag.sim){border-top-color:#3B82F6;}
+.pr-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.pr-meta{display:flex;gap:8px;flex-wrap:wrap;font-size:12px;font-weight:700;color:#334155;}
+.pr-ok{color:#065F46;font-weight:900;}
+.pr-open{margin:6px -12px 0;border:0;background:linear-gradient(180deg,#FBBF24 0%,#F59E0B 55%,#D97706 100%);color:#0F172A;font-weight:900;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:5px;cursor:pointer;}
+.pr-card.done .pr-open{background:#0F172A;color:#fff;}
+.pr-pager{display:flex;align-items:center;justify-content:center;gap:12px;font-size:13px;font-weight:800;color:#334155;}
+.pr-pager button{border:1px solid #0F172A;background:#fff;color:#0F172A;border-radius:999px;padding:4px 14px;font-weight:900;cursor:pointer;}
+.pr-pager button[disabled]{opacity:.35;cursor:default;}
+@media (max-width:1250px){ .pr-grid{grid-template-columns:repeat(3,minmax(0,1fr));} }
+@media (max-width:1000px){ .pr-grid{grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;} .pr-days{grid-template-columns:repeat(3,minmax(0,1fr));} }
+@media (max-width:560px){ .pr-grid{grid-template-columns:1fr;} .pr-days{grid-template-columns:repeat(2,minmax(0,1fr));} }
+
+/* ---------- 🔔 Open your tools ---------- */
+.mt-modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;background:rgba(15,23,42,.55);padding:16px;}
+.mt-box{width:min(700px,100%);background:#fff;border-radius:16px;border-top:6px solid #F59E0B;padding:22px 26px;box-shadow:0 30px 60px -20px rgba(15,23,42,.6);font-family:'League Spartan','Inter',system-ui,sans-serif;}
+.mt-box h3{margin:0 0 6px;font-size:26px;font-weight:900;color:#0F172A;}
+.mt-box p{margin:0 0 14px;font-size:16px;font-weight:700;color:#1E293B;line-height:1.45;}
+.mt-daily{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.mt-daily .btn{justify-content:flex-start;text-align:left;padding:12px 14px;font-size:16px;font-weight:800;}
+.mt-box-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap;}
+@media (max-width:560px){ .mt-daily{grid-template-columns:1fr;} }

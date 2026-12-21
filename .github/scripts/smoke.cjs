@@ -19,6 +19,7 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
   const errors = [];
   const page = async (viewport) => {
     const ctx = await browser.newContext({ viewport });
+    await ctx.addInitScript(() => { try{ sessionStorage.setItem('mt_tools_prompted', '1'); }catch(e){} });   // the 🔔 Open your tools prompt counts as seen (tested in practice.cjs)
     await ctx.route(/canva\.com|drive\.google\.com|fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: '<html><body>stub</body></html>' }));
     const p = await ctx.newPage();
     p.on('pageerror', (e) => errors.push(e.message));

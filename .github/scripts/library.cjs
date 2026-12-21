@@ -18,6 +18,7 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
   const errors = [], fail = [];
   const open = async (viewport, who) => {
     const ctx = await browser.newContext({ viewport });
+    await ctx.addInitScript(() => { try{ sessionStorage.setItem('mt_tools_prompted', '1'); }catch(e){} });   // the 🔔 Open your tools prompt counts as seen (tested in practice.cjs)
     await ctx.route(/canva\.com|drive\.google\.com|fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: 'stub' }));
     const p = await ctx.newPage();
     p.on('pageerror', (e) => errors.push(e.message));
@@ -30,9 +31,10 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
   // 🧰 Know Your Tools: its own tab in the top navigation (not a step of a day), opened from the nav or the dashboard card
   {
     const p = await open({ width: 1366, height: 768 }, 'Tools');
-    await p.click('.nav button:has-text("Know Your Tools")'); await p.waitForSelector('main.main-tools .tool-card');
+    await p.click('.nav .nav-menu[data-menu="tools"] .nm-btn'); await p.click('.nav .nm-item:has-text("Know Your Tools")'); await p.waitForSelector('main.main-tools .tool-card');
     assert.ok((await p.locator('main.main-tools .tool-card').count()) >= 6, 'the Know Your Tools tab lists every tool');
-    assert.equal(await p.locator('.nav button.active').textContent(), '🧰 Know Your Tools', 'the tab is marked active');
+    assert.equal(await p.locator('.nav button.active').textContent(), '🧰 Tools ▾', 'the 🧰 Tools menu is marked active');
+    assert.equal(await p.locator('.nav .nm-item.on').textContent(), '🧰 Know Your Tools', 'Know Your Tools is marked in the menu');
     await p.click('.tools-head .btn'); await p.waitForSelector('.day-card');
     await p.click('.kt-card:not(.dg-card) .btn'); await p.waitForSelector('main.main-tools');
     assert.equal(await p.evaluate(() => window.LN_COURSE.days.some((d) => d.modules.some((m) => m.kind === 'tools'))), false, 'no day deck carries Know Your Tools');

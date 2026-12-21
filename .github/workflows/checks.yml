@@ -41,4 +41,5 @@ jobs:
           node .github/scripts/fit.cjs http://localhost:8787/
           node .github/scripts/contrast.cjs http://localhost:8787/
           node .github/scripts/library.cjs http://localhost:8787/
+          node .github/scripts/practice.cjs http://localhost:8787/
           node .github/scripts/noscroll.cjs http://localhost:8787/
