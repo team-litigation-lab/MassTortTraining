@@ -1,6 +1,6 @@
 /* ============================================================================================================
    🎓 LSH Academy: the exact UI and lesson architecture (visual layer only, loaded last).
-   View 1 Dashboard (hero · Tier 2 split: Expectations + Know Your Tools | 5 KPI tiles · Tier 3 4×2 module grid),
+   View 1 Dashboard (hero · Tier 2 split: Know Your Tools | 5 KPI tiles · Tier 3 4×2 module grid),
    View 2 Module Overview (navy banner, 35% activity column, 65% focus panel, footer bar),
    View 3 Slides (the banner with the SLIDE X OF Y badge, the slide centered, a gold key-takeaway line),
    View 4 Practice Lab (breadcrumb, 25% activities sidebar, 75% task panel).
@@ -36,9 +36,10 @@ html:root body:not(#a):not(#b):not(#c):not(#d) main.main-dash .dash-hero-text{mi
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-dash .dash-top h1{font-family:var(--ac-sans) !important;font-weight:800 !important;font-size:clamp(28px,1.6vw + 12px,40px) !important;line-height:1.08 !important;margin:0 !important;white-space:nowrap !important;}
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-dash .dash-top p{font-size:clamp(14px,.4vw + 10px,17px) !important;margin:4px 0 0 !important;line-height:1.35 !important;color:#E2E8F0 !important;}
 
-/* Tier 2: Expectations + Know Your Tools (left) | the KPI strip (right) */
+/* Tier 2: Know Your Tools (left) | the KPI strip (right). Training Expectations lives only on the Foundational Track. */
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-dash .t2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;}
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-dash .t2-left{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-dash .t2-left:has(> .t2-card:only-child){grid-template-columns:minmax(0,1fr);}
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-dash .t2-card{display:grid !important;grid-template-columns:minmax(0,1fr) auto !important;grid-template-rows:auto minmax(0,1fr) !important;align-items:center !important;column-gap:12px !important;row-gap:6px !important;min-width:0;min-height:0 !important;margin:0 !important;padding:10px 16px !important;
   background:var(--ac-navy) !important;border:1px solid rgba(255,255,255,.10) !important;border-top:3px solid var(--ac-amber) !important;border-radius:12px !important;box-shadow:var(--ac-shadow) !important;}
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-dash .t2-pill{grid-column:1 / -1;justify-self:start;display:inline-block;max-width:100%;padding:4px 12px;border:1.5px solid var(--ac-amber);border-radius:9999px;color:#fff !important;font:800 clamp(13px,.35vw + 9.5px,15.5px)/1.25 var(--ac-sans) !important;}
@@ -126,16 +127,9 @@ html:root body:not(#a):not(#b):not(#c):not(#d) .dash-main .atlas-pills span{font
 /* a card body too short for its extras: the Atlas pills on one line, the digest dropdown alone */
 @container (max-height:46px){ html:root body:not(#a):not(#b):not(#c):not(#d) .dash-main .day-card .atlas-pills{flex-wrap:nowrap;overflow:hidden;justify-content:flex-start;align-self:stretch;max-width:100%;mask-image:linear-gradient(90deg,#000 85%,transparent);} }
 
-/* the Expectations pop-up */
-html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .exp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
-html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .exp-box{background:#fff;border:1px solid var(--ac-line);border-top:3px solid var(--ac-amber);border-radius:12px;padding:12px 16px;box-shadow:var(--ac-shadow);}
-html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .exp-box h4{margin:0 0 6px;font:800 18px/1.25 var(--ac-sans) !important;color:var(--ac-navy) !important;}
-html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .exp-box ul{margin:0;padding-left:18px;}
-html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .exp-box li{font:600 15px/1.45 var(--ac-sans) !important;color:#1E293B !important;margin:0 0 4px;}
-html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .exp-box li::marker{color:var(--ac-amber2);}
+/* the 💡 Tips pop-up (Practice Lab) */
 html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .tips-box h4{margin:4px 0 6px;font:800 18px/1.25 var(--ac-sans) !important;color:var(--ac-navy) !important;}
 html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .tips-box :is(p,li){font:600 15.5px/1.5 var(--ac-sans) !important;color:#1E293B !important;margin:0 0 6px;}
-@media (max-width:760px){ html:root body:not(#a):not(#b):not(#c):not(#d) #overlay .exp-grid{grid-template-columns:minmax(0,1fr);} }
 
 /* ==========================  VIEWS 2 + 3 · THE MODULE BANNER AND THE FOOTER BAR  ========================== */
 html:root body:not(#a):not(#b):not(#c):not(#d) :is(main.main-player) .stage{background:var(--ac-navy) !important;border-radius:14px !important;border:1px solid rgba(255,255,255,.08) !important;border-top:3px solid var(--ac-amber) !important;box-shadow:var(--ac-shadow) !important;}

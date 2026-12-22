@@ -13,6 +13,9 @@
               point per item in its right place.
    The score is the points earned out of the points there are, out of 100. Each run is saved to the trainee's
    progress:<id> as practice[<module id>] = { best, last, runs, at }, and Admin → Trainees → ✍️ Answers shows it.
+   💾 A run in progress is kept in the trainee's browser (localStorage "mt-px-run:<trainee id>:<module id>") after every
+   answer and keystroke, so a reload, a dropped connection or a sign-in that ran out comes back to the same step with the
+   answers so far. It is cleared once the run finishes (its score is then saved as above).
    ============================================================ */
 window.CS_PRACTICE = {
   lv: {
@@ -353,11 +356,35 @@ window.CS_PRACTICE = {
   const E = (t) => window.esc(t);
   const tidy = (t) => String(t == null ? "" : t).replace(/[‐-―−]/g, "-").replace(/\s+/g, " ").trim();
   const sims = () => window.CS_PRACTICE;
-  const runs = {};   // module id -> { si, k, got: [[earned, worth] per step], answered, input }
+  const runs = {};   // module id -> { at, got: [[earned, worth] per step], answered, input, started, pick, perm, tab, draft }
+  let owner = null;   // whose runs these are: another sign-in in the same tab starts from its own
   function simOf(m){ return sims()[m.sim]; }
   function steps(sim){ return sim.scenarios.flatMap((s, si) => s.steps.map((st, k) => ({ si, k, st }))); }
   function worth(st){ return st.t === "fields" ? st.fields.length : st.t === "order" ? st.items.length : 1; }
-  function run(id){ return runs[id] || (runs[id] = { at: 0, got: [], answered: false, input: null }); }
+  // 💾 the run in progress, kept in this browser for the signed-in trainee (a trainer's runs are not kept)
+  function keepKey(id){ const st = window.state || {}; return st.traineeId && !st.isAdmin ? `mt-px-run:${st.traineeId}:${id}` : null; }
+  function stepCount(id){ try{ const m = window.moduleById(id), sim = m && simOf(m); return sim ? steps(sim).length : 0; }catch(e){ return 0; } }
+  function restore(id){
+    const k = keepKey(id); if(!k) return null;
+    try{ const v = JSON.parse(localStorage.getItem(k) || "null"), n = stepCount(id), r = v && v.r;
+      // only a run of this same lab (same number of steps) that is under way and not finished
+      if(r && v.n === n && Number.isInteger(r.at) && r.at >= 0 && r.at < n && Array.isArray(r.got) && (r.started || r.got.length)) return r; }catch(e){}
+    return null;
+  }
+  function persist(id){
+    const k = keepKey(id), r = runs[id]; if(!k || !r) return;
+    try{ const n = stepCount(id);
+      if(r.at >= n || (!r.started && !r.got.length)) localStorage.removeItem(k);
+      else localStorage.setItem(k, JSON.stringify({ n, saved: new Date().toISOString(), r })); }catch(e){}
+  }
+  function run(id){
+    const who = (window.state || {}).traineeId || "";
+    if(owner !== who){ Object.keys(runs).forEach((k) => delete runs[k]); owner = who; }
+    if(runs[id]) return runs[id];
+    const back = restore(id);
+    if(back){ const n = stepCount(id); setTimeout(() => window.toast && window.toast(`Picked up where you left off: step ${back.at + 1} of ${n}.`), 300); }
+    return (runs[id] = back || { at: 0, got: [], answered: false, input: null });
+  }
   function saved(id){ return (((window.state || {}).progress || {}).practice || {})[id] || null; }
   const money = (n) => "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const fmt = (st, v) => st.unit === "$" ? money(v) : st.unit === "%" ? Number(v).toFixed(2) + "%" : String(v);
@@ -450,13 +477,13 @@ window.CS_PRACTICE = {
     if(st.t === "fields"){
       return `<div class="px-fields">${st.fields.map((f, i) => {
         const v = done ? r.input[i] : "", ok = done && fieldOk(f, v);
-        return `<label class="field"><span>${E(f.label)}</span><input id="px-${id}-f${i}" ${done ? `value="${E(v)}" disabled` : ""} spellcheck="false" autocomplete="off"></label>
+        return `<label class="field"><span>${E(f.label)}</span><input id="px-${id}-f${i}" ${done ? `value="${E(v)}" disabled` : `value="${E((r.draft || {})[i] || "")}" oninput="CSPractice.draft('${id}', ${i}, this.value)"`} spellcheck="false" autocomplete="off"></label>
           ${done ? `<div class="px-fb ${ok ? "ok" : "bad"}">${ok ? "✅ Right." : "✗ Expected: <span class=\"mono\">" + E(f.answer) + "</span>"}</div>` : ""}`; }).join("")}</div>
         ${done ? (st.fb ? `<div class="px-fb">${E(st.fb)}</div>` : "") + nextBtn(id) : `<button class="btn btn-primary" type="button" onclick="CSPractice.checkFields('${id}')">Check</button>`}`;
     }
     if(st.t === "number"){
       const ok = done && Math.abs(r.input - st.answer) <= st.tol;
-      return `<label class="field px-num"><span>${st.unit === "$" ? "Amount ($)" : st.unit === "%" ? "Percent (%)" : "Answer"}</span><input id="px-${id}-n" inputmode="decimal" ${done ? `value="${E(r.input)}" disabled` : ""} autocomplete="off"></label>
+      return `<label class="field px-num"><span>${st.unit === "$" ? "Amount ($)" : st.unit === "%" ? "Percent (%)" : "Answer"}</span><input id="px-${id}-n" inputmode="decimal" ${done ? `value="${E(r.input)}" disabled` : `value="${E((r.draft || {}).n || "")}" oninput="CSPractice.draft('${id}', 'n', this.value)"`} autocomplete="off"></label>
         ${done ? `<div class="px-fb ${ok ? "ok" : "bad"}">${ok ? "✅ " : `✗ The answer is ${E(fmt(st, st.answer))}. `}${E(st.fb)}</div>${nextBtn(id)}` : `<button class="btn btn-primary" type="button" onclick="CSPractice.checkNumber('${id}')">Check</button>`}`;
     }
     if(st.t === "order"){
@@ -480,6 +507,7 @@ window.CS_PRACTICE = {
 
   // Draws the run again; after an answer the feedback and Next are scrolled into view, on a new step the first box is focused.
   function redraw(id){
+    persist(id);
     const el = document.getElementById("px-" + id), m = window.moduleById(id); if(!el || !m) return;
     el.innerHTML = html(m);
     const after = el.querySelector(".px-next, .px-done"), f = el.querySelector("input:not([disabled])");
@@ -514,8 +542,10 @@ window.CS_PRACTICE = {
       if(r.pick.length === st.items.length){ r.input = r.pick; record(id, st, r.pick.filter((x, j) => x === j).length); }
       redraw(id); },
     unpick(id){ const r = run(id); r.pick = (r.pick || []).slice(0, -1); redraw(id); },
+    // a box typed in before Check: kept with the run (no redraw, so typing isn't interrupted)
+    draft(id, k, v){ const r = run(id); if(r.answered) return; (r.draft = r.draft || {})[k] = v; persist(id); },
     next(id){ const r = run(id), m = window.moduleById(id), n = steps(simOf(m)).length;
-      r.at++; r.answered = false; r.input = null; r.pick = null; r.perm = null;
+      r.at++; r.answered = false; r.input = null; r.pick = null; r.perm = null; r.draft = null;
       if(r.at >= n) finish(id); redraw(id); },
     reset(id){ runs[id] = { at: 0, got: [], answered: false, input: null, started: true }; redraw(id); },
     // 🧪 Every activity: the lab's activities with their briefs, read before or during the run

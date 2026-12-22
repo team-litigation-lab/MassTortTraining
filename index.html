@@ -987,20 +987,14 @@ function dayStatusLine(d, st, sc){
   if(st === "done") return "✓ Completed";
   return "";
 }
-// LSH Academy View 1, Tier 2 (left half): Training Expectations and Know Your Tools, each a navy card with an outlined pill
-// header and a full-width gold Start → button.
+// LSH Academy View 1, Tier 2 (left half): Know Your Tools, a navy card with an outlined pill header and a gold Start →
+// button. (Training Expectations and Company Policies live only on the Legal VA Foundational Track, not in this course.)
 function utilityCards(){
   const card = (cls, title, sub, click) => `<div class="t2-card ${cls}"><div class="t2-pill">${esc(title)}</div><small>${esc(sub)}</small>
     <button type="button" class="btn t2-start" onclick="${click}">Start →</button></div>`;
   return `<div class="t2-left">`
-    + (COURSE.expectations ? card("exp-card", COURSE.expectations.title, "How the course runs, how you are scored, and the firm's rules.", "showExpectations()") : "")
     + (HAS_TOOLS() ? card("kt-card", "Know Your Tools", `Every tool the ${COURSE.role || "legal assistant"} uses, and where to find it.`, "goto('tools')") : "")
     + `</div>`;
-}
-function showExpectations(){
-  const x = COURSE.expectations; if(!x) return;
-  overlay(`<div class="mh-day">📋 Before Day 1</div><div class="mh-title">${esc(x.title)}</div>`,
-    `<div class="exp-grid">${x.groups.map((g) => `<section class="exp-box"><h4><span aria-hidden="true">${g.icon}</span> ${esc(g.h)}</h4><ul>${g.items.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></section>`).join("")}</div>`);
 }
 // 🧰 Know Your Tools: its own tab (COURSE.tools), apart from the day decks
 function HAS_TOOLS(){ return !!(COURSE.tools && (COURSE.tools.items || []).length); }

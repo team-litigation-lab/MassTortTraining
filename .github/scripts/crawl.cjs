@@ -8,7 +8,8 @@
 //  🧰 Tools ▾ marks the simulator on screen; the Worker refuses built-in names as callers, and bad requests don't use the
 //  day's AI allowance; 🧪 Practice marks a lab or Knowledge Check done only once it is scored; My Scorecard names the
 //  Knowledge Check; a day card with a score says Continue; the LSH logo opens the Dashboard at every width; a phone's ☰ menu
-//  closes after a choice; Escape closes the 🔔 Open your tools pop-up.
+//  closes after a choice; Escape closes the 🔔 Open your tools pop-up; Training Expectations is gone (it lives only on the
+//  Foundational Track); a Practice Lab or Knowledge Check in progress survives a reload.
 // Usage: node .github/scripts/crawl.cjs http://localhost:8788/
 const http = require('node:http');
 const { chromium } = require('playwright');
@@ -169,7 +170,7 @@ http.createServer((req, res) => {
     ok(await p.evaluate(() => state.view === 'dashboard'), `${w}px: the LSH logo opens the Dashboard`);
     await p.context().close();
   }
-  // 9. a phone's ☰ menu closes after a simulator is picked on the simulators page, and after Training Expectations;
+  // 9. a phone's ☰ menu closes after a simulator is picked on the simulators page, and after a Guides ▾ choice;
   //    Escape closes the 🔔 Open your tools pop-up
   { const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
     const p = await ctx.newPage(); p.on('pageerror', (e) => errors.push(e.message));
@@ -182,7 +183,61 @@ http.createServer((req, res) => {
     const pick = async (menu, item) => { if (!(await navOpen()).cls) await p.click('.mobile-menu-btn'); await p.click(`.nav-menu[data-menu="${menu}"] .nm-btn`); await p.click(`.nav-menu[data-menu="${menu}"] .nm-item:has-text("${item}")`); await p.waitForTimeout(200); };
     await pick('tools', 'CaseWorX'); let o = await navOpen(); ok(!o.cls && !o.st, `phone: ☰ closes after the first simulator (${JSON.stringify(o)})`);
     await pick('tools', 'PanelView'); o = await navOpen(); ok(!o.cls && !o.st && (await p.evaluate(() => MTSims.current())) === 'jpml', `phone: ☰ closes after switching simulator (${JSON.stringify(o)})`);
-    await pick('guides', 'Training Expectations'); o = await navOpen(); ok(!o.cls && !o.st, `phone: ☰ closes when Training Expectations opens (${JSON.stringify(o)})`);
+    await pick('guides', 'Case Digests'); o = await navOpen(); ok(!o.cls && !o.st, `phone: ☰ closes when Case Digests opens (${JSON.stringify(o)})`);
+    await ctx.close(); }
+
+  // 10. Training Expectations lives only on the Foundational Track: no dashboard card, no Guides ▾ item, no pop-up
+  { const p = await page({ width: 1366, height: 768 }, 'Ex');
+    ok(await p.locator('.exp-card').count() === 0 && !/Training Expectations/i.test(await p.textContent('main')), 'no Training Expectations card on the dashboard');
+    await p.click('.nav-menu[data-menu="guides"] .nm-btn');
+    const g = await p.locator('.nav-menu[data-menu="guides"] .nm-item').allTextContents();
+    ok(!g.some((t) => /Expectations/i.test(t)) && g.some((t) => /Case Digests/.test(t)), `Guides ▾ has no Training Expectations (${g.join(' | ')})`);
+    ok(await p.evaluate(() => typeof window.showExpectations === 'undefined' && !COURSE.expectations), 'no Training Expectations in the course data');
+    const kt = await p.evaluate(() => { const a = document.querySelector('.t2-left'), c = a && a.querySelector('.t2-card'); return a && c ? Math.round(c.getBoundingClientRect().width / a.getBoundingClientRect().width * 100) : 0; });
+    ok(kt >= 95, `Know Your Tools fills the space the two cards shared (${kt}% wide)`);
+    await p.context().close(); }
+
+  // 11. 💾 a Practice Lab or Knowledge Check in progress survives a reload (answers so far, and what is typed before Check);
+  //     it is cleared once the run finishes, and another trainee in the same browser starts their own
+  { const ctx = await browser.newContext({ viewport: { width: 1366, height: 768 } });
+    await ctx.addInitScript(() => { try{ sessionStorage.setItem('mt_tools_prompted', '1'); }catch(e){} });
+    const p = await ctx.newPage(); p.on('pageerror', (e) => errors.push(e.message));
+    await p.goto(BASE + '?ticket=' + encodeURIComponent(tk('Save', 'Lab'))); await p.waitForSelector('.day-card');
+    const answer = (id) => p.evaluate((id) => { const st = CSPractice.where(id).step;
+      if (st.t === 'choice') CSPractice.choose(id, st.options.findIndex((o) => o.ok));
+      else if (st.t === 'fields') { st.fields.forEach((f, i) => { const el = document.getElementById(`px-${id}-f${i}`); if (el) el.value = 'x'; }); CSPractice.checkFields(id); }
+      else if (st.t === 'number') { document.getElementById(`px-${id}-n`).value = String(st.answer); CSPractice.checkNumber(id); }
+      else if (st.t === 'order') st.items.forEach((_, i) => CSPractice.pick(id, i));
+      CSPractice.next(id); }, id);
+    // the lab: answer up to its first boxes, type in one without Check
+    await p.evaluate(() => openModule(1, 'd1-sim')); await p.waitForSelector('#px-d1-sim');
+    await p.evaluate(() => CSPractice.start('d1-sim'));
+    while ((await p.evaluate(() => CSPractice.where('d1-sim').step.t)) !== 'fields') await answer('d1-sim');
+    await p.fill('#px-d1-sim-f0', 'DRAFT-BEFORE-CHECK');
+    const labAt = await p.evaluate(() => [CSPractice.where('d1-sim').at, CSPractice.score('d1-sim')]);
+    // the Knowledge Check: 7 of 20 answered
+    await p.evaluate(() => openModule(1, 'd1-check')); await p.waitForSelector('#px-d1-check');
+    await p.evaluate(() => CSPractice.start('d1-check'));
+    for (let i = 0; i < 7; i++) await answer('d1-check');
+    const kcAt = await p.evaluate(() => [CSPractice.where('d1-check').at, CSPractice.score('d1-check')]);
+    await p.reload(); await p.waitForSelector('.day-card, .stage');
+    await p.evaluate(() => openModule(1, 'd1-check')); await p.waitForSelector('#px-d1-check .px-step');
+    const kcBack = await p.evaluate(() => [CSPractice.where('d1-check').at, CSPractice.score('d1-check')]);
+    ok(kcBack[0] === kcAt[0] && kcBack[1] === kcAt[1] && kcAt[0] === 7, `reload: the Knowledge Check comes back at question ${kcBack[0] + 1} with its score (${kcAt} → ${kcBack})`);
+    await p.evaluate(() => openModule(1, 'd1-sim')); await p.waitForSelector('#px-d1-sim .px-step');
+    const labBack = await p.evaluate(() => [CSPractice.where('d1-sim').at, CSPractice.score('d1-sim')]);
+    ok(labBack[0] === labAt[0] && labBack[1] === labAt[1] && labAt[0] > 0, `reload: the Practice Lab comes back at step ${labBack[0] + 1} (${labAt} → ${labBack})`);
+    ok((await p.inputValue('#px-d1-sim-f0')) === 'DRAFT-BEFORE-CHECK', 'reload: what was typed before Check is still in its box');
+    // finish the Knowledge Check: its score is saved and the kept run is cleared
+    await p.evaluate(() => openModule(1, 'd1-check')); await p.waitForSelector('#px-d1-check');
+    while (await p.evaluate(() => { const w = CSPractice.where('d1-check'); return w.at < w.n; })) await answer('d1-check');
+    const fin = await p.evaluate(() => ({ kept: Object.keys(localStorage).filter((k) => k.startsWith('mt-px-run:') && k.endsWith(':d1-check')).length, best: ((state.progress.practice || {})['d1-check'] || {}).best }));
+    ok(fin.kept === 0 && fin.best === 100, `a finished run is saved (best ${fin.best}) and no longer kept in the browser (${fin.kept})`);
+    // another trainee in the same browser: their own (empty) runs
+    await p.evaluate(() => logout()); await p.goto(BASE + '?ticket=' + encodeURIComponent(tk('Other', 'Trainee'))); await p.waitForSelector('.day-card');
+    await p.evaluate(() => openModule(1, 'd1-sim')); await p.waitForSelector('#px-d1-sim');
+    const other = await p.evaluate(() => CSPractice.where('d1-sim'));
+    ok(other.at === 0 && !other.started && (await p.locator('#px-d1-sim .px-intro').count()) === 1, 'another trainee in the same browser starts the lab fresh');
     await ctx.close(); }
 
   await browser.close();
