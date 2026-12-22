@@ -17,6 +17,7 @@ const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(c
   for (const vp of [{ width: 1366, height: 768 }, { width: 1280, height: 720 }, { width: 1920, height: 1080 }]) {
     const tag = `${vp.width}×${vp.height}`;
     const p = await browser.newPage({ viewport: vp });
+    await p.addInitScript(() => { try{ sessionStorage.setItem('mt_tools_prompted', '1'); }catch(e){} });   // the 🔔 Open your tools prompt counts as seen (tested in practice.cjs)
     p.on('pageerror', (e) => errors.push(e.message));
     await p.route(/canva\.com|drive\.google\.com|fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: 'stub' }));
     await p.goto(BASE + '?ticket=' + encodeURIComponent(ticket({ first: 'No', last: 'Scroll' + vp.width, b: 'B100926', exp: Date.now() + 600000 })));
