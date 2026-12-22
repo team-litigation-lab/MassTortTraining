@@ -4,12 +4,20 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
+import { spawnSync } from 'node:child_process';
 
 const ROOT = process.cwd();
 const fail = [];
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.name === '.git' || e.name === 'node_modules' ? [] : e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
 for (const f of walk(ROOT).filter((f) => /\.(c?js)$/.test(f))) {
-  try { new vm.Script(fs.readFileSync(f, 'utf8').replace(/^export default/m, 'const __x =').replace(/^export /gm, ''), { filename: f }); }
+  const src = fs.readFileSync(f, 'utf8');
+  // an ES module (the Worker: worker.js and ai.js, which import) is checked as a module; every other script as a classic script
+  if (/^import\s/m.test(src)) {
+    const r = spawnSync(process.execPath, ['--input-type=module', '--check'], { input: src, encoding: 'utf8' });
+    if (r.status !== 0) fail.push(`${path.relative(ROOT, f)}: ${(r.stderr.match(/SyntaxError[^\n]*/) || [r.stderr.trim()])[0]}`);
+    continue;
+  }
+  try { new vm.Script(src.replace(/^export default/m, 'const __x =').replace(/^export /gm, ''), { filename: f }); }
   catch (e) { fail.push(`${path.relative(ROOT, f)}: ${e.message}`); }
 }
 const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');

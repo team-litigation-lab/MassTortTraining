@@ -1,7 +1,8 @@
 // Local stand-in for Cloudflare: serves the site through worker.js with an
 // in-memory KV store, so the smoke test runs without an account.
 // Usage: node .github/scripts/server.mjs [port]   (run from the repository root)
-// MASTER_ADMIN_PASSWORD and PORTAL_SSO_SECRET are passed through from the shell when set (secure mode, single sign-on).
+// MASTER_ADMIN_PASSWORD and PORTAL_SSO_SECRET are passed through from the shell when set (secure mode, single sign-on), and
+// ANTHROPIC_API_KEY + ANTHROPIC_BASE_URL for the AI tests (ai.cjs points them at a stand-in Messages API on this machine).
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -28,7 +29,7 @@ const ASSETS = {
     }
 };
 const env = { LSH_KV: KV, ASSETS, SESSION_SECRET: 'ci-only-secret' };
-for (const k of ['MASTER_ADMIN_PASSWORD', 'PORTAL_SSO_SECRET']) if (process.env[k]) env[k] = process.env[k];
+for (const k of ['MASTER_ADMIN_PASSWORD', 'PORTAL_SSO_SECRET', 'ANTHROPIC_API_KEY', 'ANTHROPIC_BASE_URL']) if (process.env[k]) env[k] = process.env[k];
 http.createServer(async (req, res) => {
     const chunks = []; for await (const c of req) chunks.push(c);
     const r = new Request(`http://localhost:${PORT}${req.url}`, { method: req.method, headers: req.headers, body: ['GET', 'HEAD'].includes(req.method) ? undefined : Buffer.concat(chunks) });

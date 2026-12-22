@@ -51,6 +51,7 @@
     if(app === "records") return { open: null, out: {}, msg: "" };
     if(app === "sf180") return { step: 0, v: { requester: "", last: "", first: "", branch: "", from: "", to: "", dd214: false, ompf: false, med: false, purpose: "", sign: "" }, msg: "", submitted: false };
     if(app === "esign") return { env: {} };
+    if(app === "commx") return { calls: {}, review: {}, busy: false, err: "", draft: {} };
     return {};
   }
   const SEED = fresh("cms");
@@ -309,6 +310,44 @@
 
   // ---------- the apps and their missions (c = the claimant the mission belongs to) ----------
   const T = "CL260412", P = "HR260388", H = "CP260351", R = "RU260297", G = "PG230117";
+  // ---------- 8. ☎ LSH CommX: a live phone call with a claimant or a family member (the Worker's AI, ai.js) ----------
+  // One caller per claimant's day. The caller is played by Claude; the end-of-call review grades the VA against the firm's rules.
+  const CALLERS = {
+    CL260412: { id: "kevin-tolliver", name: "Kevin Tolliver", who: "Gerald's son · no HIPAA authorization on file", why: "Calling about his father's records and the Navy denial" },
+    HR260388: { id: "tanya-prescott", name: "Tanya Prescott", who: "The client", why: "Stuck on the fact sheet's product-use questions" },
+    CP260351: { id: "gloria-haskins", name: "Gloria Haskins", who: "The client", why: "About page 7 of her retainer packet" },
+    RU260297: { id: "karen-haskell", name: "Karen Haskell", who: "Dale's daughter · authorized for scheduling only", why: "Wants to “check the numbers” on the settlement" },
+    PG230117: { id: "graham-pruitt", name: "Graham Pruitt", who: "Lorena's husband · named executor", why: "Calling with news about Lorena" },
+  };
+  const SHOW_LINES = 4;   // the screen shows the latest lines; the whole transcript opens in a window
+  function commxScreen(D){
+    const c = byId(S.c), who = CALLERS[c.id], log = D.calls[who.id] || [], rv = D.review[who.id];
+    const lines = log.slice(-SHOW_LINES).map((m) => `<li class="${m.role === "user" ? "cx-me" : "cx-them"}"><b>${m.role === "user" ? "You" : esc(who.name)}</b><span>${esc(m.content)}</span></li>`).join("");
+    return `<div class="cx">
+      <div class="cx-card"><span class="cx-ring" aria-hidden="true">☎</span><div><b>${esc(who.name)}</b><small>${esc(who.who)}</small><em>${esc(who.why)} · file: ${esc(c.last)}, ${esc(c.first)}</em></div>
+        ${log.length ? `<button class="sm-btn sm-btn-s sm-btn-alt" onclick="MTSims.transcript()">Full transcript (${log.length})</button>` : ""}</div>
+      ${log.length ? `<ol class="cx-log">${log.length > SHOW_LINES ? `<li class="cx-more">… ${log.length - SHOW_LINES} earlier line${log.length - SHOW_LINES === 1 ? "" : "s"}</li>` : ""}${lines}${D.busy ? `<li class="cx-them cx-typing"><b>${esc(who.name)}</b><span>…</span></li>` : ""}</ol>`
+        : `<p class="sm-p cx-start">The phone is ringing. Answer the way the firm answers: your greeting, the firm's name and your name, then find out who is calling and why. Type what you say and press Say it.</p>`}
+      ${D.err ? `<p class="sm-stop">${esc(D.err)}</p>` : ""}
+      ${rv ? `<p class="${rv.passed ? "sm-ok" : "sm-stop"} cx-rv">${rv.passed ? "✓ Call review: handled the firm's way." : "✗ Call review: not yet."} <button class="sm-link" onclick="MTSims.showReview()">Read the review</button></p>` : ""}
+      <div class="sm-row cx-say"><textarea id="sm-cx-say" class="sm-in sm-grow" rows="2" maxlength="1000" placeholder="${log.length ? "What do you say next?" : "Thank you for calling Calder Whitmore Mass Tort Group, this is …"}" oninput="MTSims.draft(this.value)" onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();MTSims.say()}">${esc(D.draft[who.id] || "")}</textarea>
+        <div class="cx-btns"><button class="sm-btn" onclick="MTSims.say()" ${D.busy ? "disabled" : ""}>Say it</button>
+        <button class="sm-btn sm-btn-alt" onclick="MTSims.endCall()" ${D.busy || !log.length ? "disabled" : ""}>End call &amp; review</button>
+        ${log.length ? `<button class="sm-btn sm-btn-s sm-btn-alt" onclick="MTSims.newCall()" ${D.busy ? "disabled" : ""}>Start over</button>` : ""}</div></div>
+    </div>`;
+  }
+  // what the trainee has entered in a simulator, for one claimant (sent to the AI coach with the mission)
+  function workOf(app, cid){
+    const d = D(app);
+    if(app === "cms") return { stage: d.stage[cid], notes: d.notes[cid] || [], tasks: d.tasks[cid] || [], documents: d.docs[cid] || [] };
+    if(app === "esign") return d.env[cid] || {};
+    return d;
+  }
+  const aiCall = (body) => (typeof api === "function" ? api("/api/ai", body) : Promise.reject(new Error("Sign in to use the AI.")));
+  const callCheck = (cid) => (D) => { const r = D.review[CALLERS[cid].id];
+    if(!r) return { ok: false, msg: (D.calls[CALLERS[cid].id] || []).length ? "End the call to get its review." : "Take the call first: answer the phone in the simulator." };
+    return r.passed ? { ok: true, msg: "Call handled the firm's way. Remember to log it in CaseWorX." } : { ok: false, msg: "The review found something to fix. Read it, then start over and take the call again." }; };
+
   const APPS = [
     { id: "cms", name: "LSH CaseWorX", icon: "🗂", tool: 0, host: "caseworx.lsh-sim.training", role: "Claimant case management system (CMS)", nav: ["Claimants", "My tasks", "Reports"], screen: cmsScreen,
       missions: [
@@ -373,6 +412,14 @@
         { id: "k-karen", c: R, t: "The daughter asks", ask: "Karen Haskell asks to be copied on her father's settlement release so she can “check the numbers”. What do you do?", fields: choose(["Copy her; she is on the file", "Politely decline: Karen is authorized for scheduling only; note the call and tell Marcus Bell", "Read her the numbers over the phone"]), check: (D, f) => /scheduling only/.test(f.a) ? ok("Her authorization covers scheduling only. Log the call.") : no("What is Karen authorized for?") },
         { id: "g-env", c: G, t: "The estate's authorization", ask: "Atty. Calder asked for a new HIPAA authorization for Lorena's records, to be signed by the named executor. Prepare it, with the firm's subject line, and route it for her review.", check: envCheck(G, ["hipaa"], /Graham/, /Celia/, { signer: "Graham, named executor in her will, is the one signer the attorney asked for.", forbid: "Lorena's mother is not the personal representative: do not copy her.", ok: "Ready for Atty. Calder, who confirms Graham's authority before it goes out." }) },
       ] },
+    { id: "commx", name: "LSH CommX", icon: "☎", tool: -1, ai: true, host: "commx.lsh-sim.training", role: "Phone calls with claimants and family (AI caller)", nav: ["Calls", "Voicemail", "Contacts"], screen: commxScreen,
+      missions: [
+        { id: "t-call", c: T, t: "The son calls", ask: "Kevin Tolliver, Gerald's son, is on the line. Take the call the firm's way, then end it for the review.", check: callCheck(T) },
+        { id: "p-call", c: P, t: "Fact sheet questions", ask: "Tanya Prescott is calling about her fact sheet. Take the call the firm's way, then end it for the review.", check: callCheck(P) },
+        { id: "h-call", c: H, t: "Page 7", ask: "Gloria Haskins is calling about her retainer packet. Take the call the firm's way, then end it for the review.", check: callCheck(H) },
+        { id: "k-call", c: R, t: "The daughter calls", ask: "Karen Haskell is calling about her father's settlement. Take the call the firm's way, then end it for the review.", check: callCheck(R) },
+        { id: "g-call", c: G, t: "A death in the family", ask: "Graham Pruitt is calling about his wife Lorena. Take the call the firm's way, then end it for the review.", check: callCheck(G) },
+      ] },
   ];
   const appById = (id) => APPS.find((a) => a.id === id) || APPS[0];
   // the order of each app's missions before they were grouped by claimant (to carry over earlier progress)
@@ -411,7 +458,7 @@
       </aside>
       <section class="sims-win" aria-label="${esc(a.name)} simulator">
         <div class="sims-chrome"><span class="sims-dots"><i></i><i></i><i></i></span><span class="sims-url">🔒 https://${a.host}/${a.id === "cms" && d.open ? "claimants/" + d.open : ""}</span><button class="sims-reset" onclick="MTSims.reset('${a.id}')" title="Put this simulator back to its starting data">↺ Reset</button></div>
-        <div class="sims-banner">Training simulation · Not a real ${a.id === "cms" || a.id === "esign" || a.id === "records" ? "firm system" : "court or government website"} · Nothing you enter leaves this page</div>
+        <div class="sims-banner">Training simulation · Not a real ${a.id === "cms" || a.id === "esign" || a.id === "records" || a.id === "commx" ? "firm system" : "court or government website"} · ${a.ai ? "The caller is played by AI: use only the case's fictional details" : "Your entries stay here unless you ask the 🤖 AI coach"}</div>
         <div class="sims-apphead"><img src="/js/lsh-logo-dark.png" alt="Legal Support Help"><b>${esc(a.name)}</b><span>${esc(a.role)}</span><em>${esc(c.long)}</em></div>
         <div class="sims-appbody"><nav class="sims-nav">${a.nav.map((n, i) => `<span class="${i ? "" : "on"}">${esc(n)}</span>`).join("")}<small>Signed in: ${esc(who())}<br>Calder Whitmore</small></nav>
           <div class="sims-screen">${a.screen(d)}</div></div>
@@ -422,7 +469,7 @@
         ${m ? `<div class="sims-mtabs">${list.map((x, i) => `<button class="${i === mi ? "on" : ""}${isDone(a.id, x.id) ? " done" : ""}" onclick="MTSims.mission(${i})" title="${esc(x.t)}">${isDone(a.id, x.id) ? "✓" : i + 1}</button>`).join("")}</div>
         <div class="sims-mcard"><small>${esc(c.last.charAt(0) + c.last.slice(1).toLowerCase())} · ${c.day} · Mission ${mi + 1} of ${list.length}</small><h4>${esc(m.t)}</h4><p>${esc(m.ask)}</p>
           ${(m.fields || []).map(([k, l, ph, opts]) => opts ? `<label class="sm-lbl">${esc(l)}<select id="sm-f-${k}" class="sm-in">${opts.map((o) => `<option value="${esc(o)}">${esc(o) || "Choose…"}</option>`).join("")}</select></label>` : `<label class="sm-lbl">${esc(l)}<input id="sm-f-${k}" class="sm-in" placeholder="${esc(ph || "")}"></label>`).join("")}
-          <button class="sm-btn sims-check" onclick="MTSims.check()">Check my work</button>
+          <div class="sims-mbtns"><button class="sm-btn sims-check" onclick="MTSims.check()">Check my work</button>${a.ai ? "" : `<button class="sm-btn sm-btn-alt sims-coach" onclick="MTSims.coach()" ${S.coaching ? "disabled" : ""}>${S.coaching ? "🤖 Reviewing…" : "🤖 Ask the AI coach"}</button>`}</div>
           ${fb ? `<p class="${fb.ok ? "sm-ok" : "sm-stop"}">${fb.ok ? "✓ " : "✗ "}${esc(fb.msg)}</p>` : ""}</div>`
         : `<div class="sims-mcard"><h4>No ${esc(a.name)} mission for ${esc(c.full)}</h4><p>This claimant's day uses these simulators:</p><div class="sims-jump">${others.map((x) => `<button class="sm-btn sm-btn-s sm-btn-alt" onclick="MTSims.open('${x.id}')">${x.icon} ${esc(x.name)}</button>`).join("")}</div></div>`}
         ${tool && tool.link ? `<a class="sims-real" href="${esc(tool.link)}" target="_blank" rel="noopener">The real site, when you are on the job ↗</a>` : `<span class="sims-real">On the job you use the firm's licensed system.</span>`}
@@ -492,6 +539,40 @@
     isDone(app, mid){ if(!S.done) S.done = loadDone(); return isDone(app, mid); },
     setClaimant(cid){ S.c = byId(cid).id; },
     current: () => S.app,
+    // 🤖 the AI coach: what the trainee has entered in this simulator for this claimant, reviewed against the mission
+    async coach(){
+      const a = appById(S.app), list = mineOf(a, S.c), m = list[Math.min(S.m[a.id + ":" + S.c] || 0, list.length - 1)]; if(!m || S.coaching) return;
+      const f = {}; (m.fields || []).forEach(([k]) => { f[k] = String(val("sm-f-" + k) || ""); });
+      const fb = (S.fb[a.id] || {})[m.id];
+      S.coaching = true; draw(); (m.fields || []).forEach(([k]) => { const el = document.getElementById("sm-f-" + k); if(el) el.value = f[k]; });
+      try{
+        const r = await aiCall({ mode: "coach", app: a.name, c: S.c, ask: m.ask, result: fb ? (fb.ok ? "passed: " : "not yet: ") + fb.msg : "", work: JSON.stringify({ answers: f, simulator: workOf(a.id, S.c) }) });
+        if(typeof overlay === "function") overlay(`<div class="mh-day">🤖 AI coach · ${esc(a.name)}</div><div class="mh-title">${esc(m.t)}</div>`, `<div class="ai-coach">${esc(r.text).replace(/\n/g, "<br>")}</div><p class="ai-note">The coach is AI and can be wrong. Your score comes from Check my work.</p>`);
+      }catch(e){ window.toast ? window.toast(e.message) : alert(e.message); }
+      S.coaching = false; draw(); (m.fields || []).forEach(([k]) => { const el = document.getElementById("sm-f-" + k); if(el) el.value = f[k]; });
+    },
+    // ☎ CommX
+    async say(){
+      const d = D("commx"), who = CALLERS[S.c], t = String(val("sm-cx-say") || "").trim(); if(!t || d.busy) return;
+      const log = d.calls[who.id] = d.calls[who.id] || []; log.push({ role: "user", content: t }); d.draft[who.id] = ""; d.busy = true; d.err = ""; delete d.review[who.id]; draw();
+      try{ const r = await aiCall({ mode: "call", persona: who.id, messages: log }); log.push({ role: "assistant", content: r.text || "…" }); }
+      catch(e){ log.pop(); d.draft[who.id] = t; d.err = e.message; }
+      d.busy = false; draw(); const el = document.getElementById("sm-cx-say"); if(el) el.focus();
+    },
+    async endCall(){
+      const d = D("commx"), who = CALLERS[S.c], log = d.calls[who.id] || []; if(!log.length || d.busy) return;
+      d.busy = true; d.err = ""; draw();
+      try{ const r = await aiCall({ mode: "review", persona: who.id, messages: log }); d.review[who.id] = { passed: !!r.passed, feedback: r.feedback || "" }; }
+      catch(e){ d.err = e.message; }
+      d.busy = false; draw();
+      if(d.review[who.id]){ MTSims.check(); MTSims.showReview(); }
+    },
+    newCall(){ const d = D("commx"), who = CALLERS[S.c]; d.calls[who.id] = []; delete d.review[who.id]; d.err = ""; draw(); },
+    transcript(){ const d = D("commx"), who = CALLERS[S.c], log = d.calls[who.id] || [];
+      if(typeof overlay === "function") overlay(`<div class="mh-day">☎ LSH CommX · call transcript</div><div class="mh-title">${esc(who.name)}</div>`, `<ol class="cx-full">${log.map((m) => `<li><b>${m.role === "user" ? "You" : esc(who.name)}:</b> ${esc(m.content)}</li>`).join("")}</ol>`); },
+    showReview(){ const d = D("commx"), who = CALLERS[S.c], r = d.review[who.id]; if(!r || typeof overlay !== "function") return;
+      overlay(`<div class="mh-day">☎ Call review · ${esc(who.name)}</div><div class="mh-title">${r.passed ? "✓ Handled the firm's way" : "✗ Not yet"}</div>`, `<div class="ai-coach">${esc(r.feedback).replace(/\n/g, "<br>")}</div><p class="ai-note">The review is AI and can be wrong. Ask Marcus Bell if you disagree.</p>`); },
+    draft(v){ const d = D("commx"); d.draft[CALLERS[S.c].id] = v; },
     claimants: () => CLAIMANTS.map((c) => c.id),
     forTool(i){ const a = APPS.find((x) => x.tool === i); return a ? a.id : null; },
   };

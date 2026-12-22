@@ -1,3 +1,4 @@
+import { aiRoute } from "./ai.js";   // 🤖 the simulators' AI (POST /api/ai)
 /**
  * LSH Mass Tort Track — Cloudflare Worker (secured)
  *
@@ -411,6 +412,9 @@ export default {
         if (!id) return json({ ok: false, error: "Trainees only" }, 403);
         return json(await checkIn(kv, id, b.training));
       }
+
+      /* ---------- 🤖 the simulators' AI coach and ☎ call simulator (ai.js; uses the ANTHROPIC_API_KEY secret) ---------- */
+      if (path === "/api/ai") return aiRoute(request, env, kv, tok);
 
       /* ---------- storage ---------- */
       const body = await request.json().catch(() => ({}));
