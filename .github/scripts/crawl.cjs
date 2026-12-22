@@ -7,7 +7,8 @@
 //  a call review that comes back after the trainee switched claimant counts for the right claimant;
 //  🧰 Tools ▾ marks the simulator on screen; the Worker refuses built-in names as callers, and bad requests don't use the
 //  day's AI allowance; 🧪 Practice marks a lab or Knowledge Check done only once it is scored; My Scorecard names the
-//  Knowledge Check; a day card with a score says Continue.
+//  Knowledge Check; a day card with a score says Continue; the LSH logo opens the Dashboard at every width; a phone's ☰ menu
+//  closes after a choice; Escape closes the 🔔 Open your tools pop-up.
 // Usage: node .github/scripts/crawl.cjs http://localhost:8788/
 const http = require('node:http');
 const { chromium } = require('playwright');
@@ -160,8 +161,32 @@ http.createServer((req, res) => {
     const b3 = await p.textContent('#day-3 .module-start-btn'); ok(/Start/.test(b3), `Day 3 card with nothing says "${b3}"`);
     await p.context().close(); }
 
+  // 8. the LSH logo goes to the Dashboard at every width (it was covered from 1181px up)
+  for (const w of [1920, 1366, 1280, 1100]) {
+    const p = await page({ width: w, height: 768 }, 'Lg' + w);
+    await p.evaluate(() => goto('practice')); await p.waitForSelector('main.main-practice');
+    await p.click('.topbar .brand .brand-mark', { timeout: 3000 }).catch(() => {}); await p.waitForTimeout(150);   // covered: the click never lands
+    ok(await p.evaluate(() => state.view === 'dashboard'), `${w}px: the LSH logo opens the Dashboard`);
+    await p.context().close();
+  }
+  // 9. a phone's ☰ menu closes after a simulator is picked on the simulators page, and after Training Expectations;
+  //    Escape closes the 🔔 Open your tools pop-up
+  { const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+    const p = await ctx.newPage(); p.on('pageerror', (e) => errors.push(e.message));
+    await p.goto(BASE + '?ticket=' + encodeURIComponent(tk('Ver', 'Ph'))); await p.waitForSelector('.day-card');
+    await p.waitForSelector('#mtToolsPrompt', { timeout: 5000 }).catch(() => {});
+    ok(await p.locator('#mtToolsPrompt').count() === 1, 'the 🔔 Open your tools pop-up shows at sign-in');
+    await p.keyboard.press('Escape'); ok(await p.locator('#mtToolsPrompt').count() === 0, 'Escape closes the 🔔 Open your tools pop-up');
+    await p.evaluate(() => { const o = document.getElementById('mtToolsPrompt'); if (o) o.remove(); });   // (if it didn't, out of the way for the rest)
+    const navOpen = () => p.evaluate(() => ({ cls: document.querySelector('.topbar').classList.contains('nav-open'), st: state.mobileNavOpen }));
+    const pick = async (menu, item) => { if (!(await navOpen()).cls) await p.click('.mobile-menu-btn'); await p.click(`.nav-menu[data-menu="${menu}"] .nm-btn`); await p.click(`.nav-menu[data-menu="${menu}"] .nm-item:has-text("${item}")`); await p.waitForTimeout(200); };
+    await pick('tools', 'CaseWorX'); let o = await navOpen(); ok(!o.cls && !o.st, `phone: ☰ closes after the first simulator (${JSON.stringify(o)})`);
+    await pick('tools', 'PanelView'); o = await navOpen(); ok(!o.cls && !o.st && (await p.evaluate(() => MTSims.current())) === 'jpml', `phone: ☰ closes after switching simulator (${JSON.stringify(o)})`);
+    await pick('guides', 'Training Expectations'); o = await navOpen(); ok(!o.cls && !o.st, `phone: ☰ closes when Training Expectations opens (${JSON.stringify(o)})`);
+    await ctx.close(); }
+
   await browser.close();
-    if (errors.length) fail.push('page errors: ' + [...new Set(errors)].join(' | '));
+  if (errors.length) fail.push('page errors: ' + [...new Set(errors)].join(' | '));
   if (fail.length) { console.log(fail.map((x) => 'FAIL ' + x).join('\n')); process.exit(1); }
   console.log(`OK: what the crawlers found stays fixed (${pass.length} checks).`); process.exit(0);
 })().catch((e) => { console.error(e); process.exit(1); });

@@ -73,3 +73,6 @@ main.main-practice{max-width:none;display:flex;flex-direction:column;padding:14p
 .mt-daily .btn{justify-content:flex-start;text-align:left;padding:12px 14px;font-size:16px;font-weight:800;}
 .mt-box-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap;}
 @media (max-width:560px){ .mt-daily{grid-template-columns:1fr;} }
+/* The LSH logo in the top bar takes its click (Dashboard) at every width: from 1181px css/lsh-eapa.css makes .brand a size
+   container whose box is 0px wide, so .topbar-right lay over the logo. Lifted above it; the layout doesn't move. */
+@media (min-width:1181px){ html:root body:not(#a):not(#b):not(#c) .topbar .brand{position:relative !important;z-index:3 !important;} }

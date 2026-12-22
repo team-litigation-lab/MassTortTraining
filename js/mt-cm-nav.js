@@ -23,7 +23,7 @@
     }
     const out = [];
     if(window.MT_DIGESTS && MT_DIGESTS.length) out.push(["⚖️ Case Digests", "MTNav.go('digests')", state.view === "digests"]);
-    if(C().expectations) out.push(["📋 Training Expectations", "MTNav.close();showExpectations()", false]);
+    if(C().expectations) out.push(["📋 Training Expectations", "MTNav.close(true);showExpectations()", false]);
     out.push(["📚 LSH Atlas ↗", null, false, (typeof PORTAL_HOME !== "undefined" ? PORTAL_HOME : "https://cm-training-activity.pages.dev/") + "api/launch?tool=kb"]);
     return out;
   }
@@ -31,7 +31,7 @@
     const label = kind === "tools" ? "🧰 Tools" : "📚 Guides";
     const on = kind === "tools" ? ["tools", "sims"].includes(state.view) : state.view === "digests";
     const list = items(kind).map(([t, click, active, href]) => t === "head" ? `<span class="nm-head">${E(click)}</span>`
-      : href ? `<a class="nm-item" href="${E(href)}" target="_blank" rel="noopener" onclick="MTNav.close()">${E(t)}</a>`
+      : href ? `<a class="nm-item" href="${E(href)}" target="_blank" rel="noopener" onclick="MTNav.close(true)">${E(t)}</a>`
       : `<button type="button" class="nm-item${active ? " on" : ""}" onclick="${click}">${E(t)}</button>`).join("");
     return `<span class="nav-menu${P.menu === kind ? " open" : ""}" data-menu="${kind}"><button type="button" class="nm-btn${on ? " active" : ""}" aria-haspopup="true" aria-expanded="${P.menu === kind}" onclick="MTNav.toggle('${kind}',event)">${label} <i aria-hidden="true">▾</i></button><span class="nm-list" role="menu">${list}</span></span>`;
   }
@@ -41,6 +41,12 @@
   }
   document.addEventListener("click", (e) => { if(P.menu && !(e.target.closest && e.target.closest(".nav-menu"))) setOpen(null); });
   document.addEventListener("keydown", (e) => { if(e.key === "Escape" && P.menu) setOpen(null); });
+  // a phone's ☰ menu closes after a choice that doesn't redraw the page (as toggleMobileNav() in index.html shows it)
+  function phoneNavClose(){
+    if(typeof state === "undefined") return; state.mobileNavOpen = false;
+    const tb = document.querySelector(".topbar"); if(tb) tb.classList.remove("nav-open");
+    const btn = document.querySelector(".mobile-menu-btn"); if(btn){ btn.setAttribute("aria-expanded", "false"); if(btn.firstChild) btn.firstChild.textContent = "☰"; }
+  }
 
   /* ---------- 🧪 Practice ---------- */
   // a lab or Knowledge Check is done once a run of it is finished and scored (progress:<id> practice[<module id>], as on
@@ -118,13 +124,15 @@
     o.addEventListener("click", (e) => { if(e.target === o) o.remove(); });
     document.body.appendChild(o);
   }
+  // Escape closes it, as it closes the other pop-ups
+  document.addEventListener("keydown", (e) => { if(e.key === "Escape" && document.getElementById("mtToolsPrompt")) window.MTNav.closePrompt(); });
 
   window.MTNav = {
     menu, view,
     toggle(kind, e){ if(e) e.stopPropagation(); setOpen(P.menu === kind ? null : kind); },
-    close(){ setOpen(null); },
+    close(all){ setOpen(null); if(all) phoneNavClose(); },
     go(v){ setOpen(null); goto(v); },
-    sim(app, cid){ setOpen(null); if(typeof state !== "undefined") state.mobileNavOpen = false;   // a phone's ☰ menu closes, as goto() does
+    sim(app, cid){ setOpen(null); phoneNavClose();   // a phone's ☰ menu closes, as goto() does
       if(window.MTSims){ if(cid && MTSims.claimant) MTSims.setClaimant(cid); MTSims.open(app); } },
     simOn(app){ return !!(window.MTSims && MTSims.current && MTSims.current() === app); },
     // redraws the menus in the top bar in place (a simulator opened from inside the simulators page doesn't redraw the page)
