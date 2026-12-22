@@ -23,7 +23,6 @@
     }
     const out = [];
     if(window.MT_DIGESTS && MT_DIGESTS.length) out.push(["⚖️ Case Digests", "MTNav.go('digests')", state.view === "digests"]);
-    if(C().expectations) out.push(["📋 Training Expectations", "MTNav.close(true);showExpectations()", false]);
     out.push(["📚 LSH Atlas ↗", null, false, (typeof PORTAL_HOME !== "undefined" ? PORTAL_HOME : "https://cm-training-activity.pages.dev/") + "api/launch?tool=kb"]);
     return out;
   }
