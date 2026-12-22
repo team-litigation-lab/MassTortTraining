@@ -49,3 +49,5 @@ jobs:
           MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal ANTHROPIC_API_KEY=ci-test-key ANTHROPIC_BASE_URL=http://127.0.0.1:8790 node .github/scripts/server.mjs 8788 &
           for i in $(seq 1 30); do curl -sf -o /dev/null http://localhost:8788/ && break; sleep 1; done
           node .github/scripts/ai.cjs http://localhost:8788/
+          # what the crawlers found stays fixed (its own stand-in API on 8790, once ai.cjs has closed it)
+          node .github/scripts/crawl.cjs http://localhost:8788/

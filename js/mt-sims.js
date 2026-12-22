@@ -319,14 +319,16 @@
     RU260297: { id: "karen-haskell", name: "Karen Haskell", who: "Dale's daughter · authorized for scheduling only", why: "Wants to “check the numbers” on the settlement" },
     PG230117: { id: "graham-pruitt", name: "Graham Pruitt", who: "Lorena's husband · named executor", why: "Calling with news about Lorena" },
   };
-  const SHOW_LINES = 4;   // the screen shows the latest lines; the whole transcript opens in a window
+  // The screen shows the latest lines of the call, as many as fit above the text box (fit(), after each draw: the oldest go
+  // first, so the caller's newest line is always in view); the whole transcript opens in a window.
+  const SHOW_LINES = 8;
   function commxScreen(D){
     const c = byId(S.c), who = CALLERS[c.id], log = D.calls[who.id] || [], rv = D.review[who.id];
-    const lines = log.slice(-SHOW_LINES).map((m) => `<li class="${m.role === "user" ? "cx-me" : "cx-them"}"><b>${m.role === "user" ? "You" : esc(who.name)}</b><span>${esc(m.content)}</span></li>`).join("");
+    const lines = log.slice(-SHOW_LINES).map((m) => `<li class="cx-line ${m.role === "user" ? "cx-me" : "cx-them"}"><b>${m.role === "user" ? "You" : esc(who.name)}</b><span>${esc(m.content)}</span></li>`).join("");
     return `<div class="cx">
       <div class="cx-card"><span class="cx-ring" aria-hidden="true">☎</span><div><b>${esc(who.name)}</b><small>${esc(who.who)}</small><em>${esc(who.why)} · file: ${esc(c.last)}, ${esc(c.first)}</em></div>
         ${log.length ? `<button class="sm-btn sm-btn-s sm-btn-alt" onclick="MTSims.transcript()">Full transcript (${log.length})</button>` : ""}</div>
-      ${log.length ? `<ol class="cx-log">${log.length > SHOW_LINES ? `<li class="cx-more">… ${log.length - SHOW_LINES} earlier line${log.length - SHOW_LINES === 1 ? "" : "s"}</li>` : ""}${lines}${D.busy ? `<li class="cx-them cx-typing"><b>${esc(who.name)}</b><span>…</span></li>` : ""}</ol>`
+      ${log.length ? `<ol class="cx-log">${log.length > SHOW_LINES ? `<li class="cx-more" data-n="${log.length - SHOW_LINES}">… ${log.length - SHOW_LINES} earlier line${log.length - SHOW_LINES === 1 ? "" : "s"}</li>` : ""}${lines}${D.busy ? `<li class="cx-line cx-them cx-typing"><b>${esc(who.name)}</b><span>…</span></li>` : ""}</ol>`
         : `<p class="sm-p cx-start">The phone is ringing. Answer the way the firm answers: your greeting, the firm's name and your name, then find out who is calling and why. Type what you say and press Say it.</p>`}
       ${D.err ? `<p class="sm-stop">${esc(D.err)}</p>` : ""}
       ${rv ? `<p class="${rv.passed ? "sm-ok" : "sm-stop"} cx-rv">${rv.passed ? "✓ Call review: handled the firm's way." : "✗ Call review: not yet."} <button class="sm-link" onclick="MTSims.showReview()">Read the review</button></p>` : ""}
@@ -341,8 +343,21 @@
     const d = D(app);
     if(app === "cms") return { stage: d.stage[cid], notes: d.notes[cid] || [], tasks: d.tasks[cid] || [], documents: d.docs[cid] || [] };
     if(app === "esign") return d.env[cid] || {};
+    if(app === "records") return { requests: REQS.filter((r) => r.who === cid).map((r) => ({ request: r.id, provider: r.provider, authorization: r.auth,
+      trainee_decision: d.out[r.id] || "not decided yet" })), message: d.msg };
     return d;
   }
+  // every field on the simulator's page (mission answers and the screen's own boxes, saved or not), so a redraw the trainee
+  // didn't ask for (the coach's or a caller's answer arriving) never wipes what they typed. The call box keeps its own draft.
+  const fieldsNow = () => [...document.querySelectorAll("#sims-root input[id], #sims-root textarea[id], #sims-root select[id]")]
+    .filter((el) => el.id !== "sm-cx-say").map((el) => [el.id, el.type === "checkbox" || el.type === "radio" ? el.checked : el.value]);
+  function keepFields(fn){
+    const v = fieldsNow(); fn();
+    v.forEach(([id, x]) => { const el = document.getElementById(id); if(!el) return; if(el.type === "checkbox" || el.type === "radio") el.checked = x; else el.value = x; });
+  }
+  // what is typed or chosen on the simulator's screen right now (not the mission's answer boxes), for the coach
+  const screenEntries = () => Object.fromEntries([...document.querySelectorAll("#sims-root .sims-screen input[id], #sims-root .sims-screen textarea[id], #sims-root .sims-screen select[id]")]
+    .map((el) => [el.id, el.type === "checkbox" || el.type === "radio" ? el.checked : el.value]).filter(([, x]) => x !== "" && x !== false));
   const aiCall = (body) => (typeof api === "function" ? api("/api/ai", body) : Promise.reject(new Error("Sign in to use the AI.")));
   const callCheck = (cid) => (D) => { const r = D.review[CALLERS[cid].id];
     if(!r) return { ok: false, msg: (D.calls[CALLERS[cid].id] || []).length ? "End the call to get its review." : "Take the call first: answer the phone in the simulator." };
@@ -443,6 +458,7 @@
   // ---------- the view ----------
   function view(){
     if(!S.done) S.done = loadDone();
+    requestAnimationFrame(fit);
     return `<div class="sims" id="sims-root">${inner()}</div>`;
   }
   function inner(){
@@ -475,7 +491,36 @@
         ${tool && tool.link ? `<a class="sims-real" href="${esc(tool.link)}" target="_blank" rel="noopener">The real site, when you are on the job ↗</a>` : `<span class="sims-real">On the job you use the firm's licensed system.</span>`}
       </aside>`;
   }
-  function draw(){ const el = document.getElementById("sims-root"); if(el) el.innerHTML = inner(); else if(typeof render === "function") render(); }
+  function draw(){ const el = document.getElementById("sims-root"); if(el){ el.innerHTML = inner(); fit(); } else if(typeof render === "function") render(); }
+  // Nothing on the simulators' page scrolls, so what doesn't fit is trimmed the readable way:
+  //  the call log hides its oldest lines first (counted in "… earlier lines"), never the newest;
+  //  the Missions panel tightens its spacing, then drops the "real site" line, before anything is cut off.
+  const over = (el) => el && el.scrollHeight > el.clientHeight + 1;
+  function fit(){
+    const log = document.querySelector("#sims-root .cx-log");
+    if(log){
+      let more = log.querySelector(".cx-more"), hidden = 0;
+      while(over(log) && log.querySelectorAll(".cx-line").length > 1){
+        log.querySelector(".cx-line").remove(); hidden++;
+        if(!more){ more = document.createElement("li"); more.className = "cx-more"; more.dataset.n = "0"; log.prepend(more); }
+      }
+      if(more && hidden){ const n = Number(more.dataset.n || 0) + hidden; more.dataset.n = String(n); more.textContent = `… ${n} earlier line${n === 1 ? "" : "s"}`; }
+      // a single line taller than the whole box is clamped; Full transcript shows all of it
+      if(over(log)){ const last = log.querySelector(".cx-line:last-of-type"); if(last) last.classList.add("cx-clamp"); }
+    }
+    const miss = document.querySelector("#sims-root .sims-miss");
+    if(miss){
+      miss.classList.remove("sims-tight", "sims-tighter");
+      const cut = () => { const card = miss.querySelector(".sims-mcard"), real = miss.querySelector(".sims-real");
+        const last = card && card.lastElementChild; if(!last) return over(miss);
+        const lim = real && getComputedStyle(real).display !== "none" ? real.getBoundingClientRect().top : miss.getBoundingClientRect().bottom;
+        return over(miss) || over(card) || last.getBoundingClientRect().bottom > lim + 1; };
+      if(cut()) miss.classList.add("sims-tight");
+      if(cut()) miss.classList.add("sims-tighter");
+    }
+  }
+  window.addEventListener("resize", () => { if(document.getElementById("sims-root")) fit(); });
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if(document.getElementById("sims-root")) fit(); });
 
   // ---------- actions ----------
   function act(name, a, b){
@@ -515,20 +560,25 @@
     }
     draw();
   }
+  // grades one mission and records the result (Check my work; and a call review that comes back after the trainee moved on)
+  function grade(a, m, f){
+    const r = m.check(D(a.id), f || {});
+    (S.fb[a.id] = S.fb[a.id] || {})[m.id] = r;
+    if(r.ok){ (S.done[a.id] = S.done[a.id] || {})[m.id] = true; saveDone(); }
+    return r;
+  }
   function check(){
     const a = appById(S.app), list = mineOf(a, S.c), mi = Math.min(S.m[a.id + ":" + S.c] || 0, list.length - 1), m = list[mi], f = {};
     if(!m) return;
     (m.fields || []).forEach(([k]) => { f[k] = String(val("sm-f-" + k) || ""); });
-    const r = m.check(D(a.id), f);
-    (S.fb[a.id] = S.fb[a.id] || {})[m.id] = r;
-    if(r.ok){ (S.done[a.id] = S.done[a.id] || {})[m.id] = true; saveDone(); }
+    const r = grade(a, m, f);
     draw();
     if(m.fields && !r.ok) m.fields.forEach(([k]) => { const el = document.getElementById("sm-f-" + k); if(el) el.value = f[k]; });
   }
 
   window.MTSims = {
     view, act, check,
-    open(id){ S.app = appById(id).id; if(typeof state !== "undefined" && state.view !== "sims"){ goto("sims"); return; } draw(); },
+    open(id){ S.app = appById(id).id; if(typeof state !== "undefined" && state.view !== "sims"){ goto("sims"); return; } draw(); if(window.MTNav && MTNav.mark) MTNav.mark(); },
     claimant(cid){ S.c = byId(cid).id; const rec = S.data.records; if(rec) rec.open = null; draw(); },
     mission(i){ S.m[S.app + ":" + S.c] = i; draw(); },
     reset(id){ S.data[id] = fresh(id); S.fb[id] = {}; draw(); },
@@ -543,31 +593,37 @@
     async coach(){
       const a = appById(S.app), list = mineOf(a, S.c), m = list[Math.min(S.m[a.id + ":" + S.c] || 0, list.length - 1)]; if(!m || S.coaching) return;
       const f = {}; (m.fields || []).forEach(([k]) => { f[k] = String(val("sm-f-" + k) || ""); });
-      const fb = (S.fb[a.id] || {})[m.id];
-      S.coaching = true; draw(); (m.fields || []).forEach(([k]) => { const el = document.getElementById("sm-f-" + k); if(el) el.value = f[k]; });
+      const fb = (S.fb[a.id] || {})[m.id], typed = screenEntries();
+      S.coaching = true; keepFields(draw);
       try{
-        const r = await aiCall({ mode: "coach", app: a.name, c: S.c, ask: m.ask, result: fb ? (fb.ok ? "passed: " : "not yet: ") + fb.msg : "", work: JSON.stringify({ answers: f, simulator: workOf(a.id, S.c) }) });
+        const r = await aiCall({ mode: "coach", app: a.name, c: S.c, ask: m.ask, result: fb ? (fb.ok ? "passed: " : "not yet: ") + fb.msg : "",
+          work: JSON.stringify({ answers: f, on_screen_now: typed, simulator: workOf(a.id, S.c) }) });
         if(typeof overlay === "function") overlay(`<div class="mh-day">🤖 AI coach · ${esc(a.name)}</div><div class="mh-title">${esc(m.t)}</div>`, `<div class="ai-coach">${esc(r.text).replace(/\n/g, "<br>")}</div><p class="ai-note">The coach is AI and can be wrong. Your score comes from Check my work.</p>`);
       }catch(e){ window.toast ? window.toast(e.message) : alert(e.message); }
-      S.coaching = false; draw(); (m.fields || []).forEach(([k]) => { const el = document.getElementById("sm-f-" + k); if(el) el.value = f[k]; });
+      S.coaching = false; keepFields(draw);
     },
     // ☎ CommX
     async say(){
       const d = D("commx"), who = CALLERS[S.c], t = String(val("sm-cx-say") || "").trim(); if(!t || d.busy) return;
-      const log = d.calls[who.id] = d.calls[who.id] || []; log.push({ role: "user", content: t }); d.draft[who.id] = ""; d.busy = true; d.err = ""; delete d.review[who.id]; draw();
+      const log = d.calls[who.id] = d.calls[who.id] || []; log.push({ role: "user", content: t }); d.draft[who.id] = ""; d.busy = true; d.err = ""; delete d.review[who.id]; keepFields(draw);
       try{ const r = await aiCall({ mode: "call", persona: who.id, messages: log }); log.push({ role: "assistant", content: r.text || "…" }); }
       catch(e){ log.pop(); d.draft[who.id] = t; d.err = e.message; }
-      d.busy = false; draw(); const el = document.getElementById("sm-cx-say"); if(el) el.focus();
+      d.busy = false; keepFields(draw); const el = document.getElementById("sm-cx-say"); if(el && S.app === "commx") el.focus();
     },
     async endCall(){
-      const d = D("commx"), who = CALLERS[S.c], log = d.calls[who.id] || []; if(!log.length || d.busy) return;
-      d.busy = true; d.err = ""; draw();
+      const cid = S.c, d = D("commx"), who = CALLERS[cid], log = d.calls[who.id] || []; if(!log.length || d.busy) return;
+      d.busy = true; d.err = ""; keepFields(draw);
       try{ const r = await aiCall({ mode: "review", persona: who.id, messages: log }); d.review[who.id] = { passed: !!r.passed, feedback: r.feedback || "" }; }
       catch(e){ d.err = e.message; }
-      d.busy = false; draw();
-      if(d.review[who.id]){ MTSims.check(); MTSims.showReview(); }
+      d.busy = false;
+      // the review counts for the claimant whose call it was, even if the trainee moved to another claimant or app meanwhile
+      const a = appById("commx"), m = a.missions.find((x) => x.c === cid);
+      if(d.review[who.id] && m) grade(a, m);
+      keepFields(draw);
+      if(d.review[who.id]){ if(S.app === "commx" && S.c === cid) MTSims.showReview(); else if(window.toast) window.toast(`☎ ${who.name}'s call review is ready in LSH CommX.`); }
     },
-    newCall(){ const d = D("commx"), who = CALLERS[S.c]; d.calls[who.id] = []; delete d.review[who.id]; d.err = ""; draw(); },
+    newCall(){ const d = D("commx"), who = CALLERS[S.c], m = appById("commx").missions.find((x) => x.c === S.c);
+      d.calls[who.id] = []; delete d.review[who.id]; d.err = ""; if(m && S.fb.commx) delete S.fb.commx[m.id]; draw(); },
     transcript(){ const d = D("commx"), who = CALLERS[S.c], log = d.calls[who.id] || [];
       if(typeof overlay === "function") overlay(`<div class="mh-day">☎ LSH CommX · call transcript</div><div class="mh-title">${esc(who.name)}</div>`, `<ol class="cx-full">${log.map((m) => `<li><b>${m.role === "user" ? "You" : esc(who.name)}:</b> ${esc(m.content)}</li>`).join("")}</ol>`); },
     showReview(){ const d = D("commx"), who = CALLERS[S.c], r = d.review[who.id]; if(!r || typeof overlay !== "function") return;

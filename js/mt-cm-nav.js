@@ -43,7 +43,9 @@
   document.addEventListener("keydown", (e) => { if(e.key === "Escape" && P.menu) setOpen(null); });
 
   /* ---------- 🧪 Practice ---------- */
-  const dayDone = (d, id) => { try{ const dp = state.trainee && state.trainee.dayProgress && state.trainee.dayProgress[d.day]; return !!(dp && dp.modules && dp.modules[id]); }catch(e){ return false; } };
+  // a lab or Knowledge Check is done once a run of it is finished and scored (progress:<id> practice[<module id>], as on
+  // My Scorecard), not when the trainee only clicked past its step
+  const dayDone = (d, id) => { try{ const p = ((state.progress || {}).practice || {})[id]; return !!(p && p.runs > 0 && typeof p.best === "number"); }catch(e){ return false; } };
   function firstOpenDay(){
     const days = C().days;
     for(const d of days) if(d.modules.some((m) => m.kind === "practice" && !dayDone(d, m.id))) return d.day;
@@ -125,6 +127,8 @@
     sim(app, cid){ setOpen(null); if(typeof state !== "undefined") state.mobileNavOpen = false;   // a phone's ☰ menu closes, as goto() does
       if(window.MTSims){ if(cid && MTSims.claimant) MTSims.setClaimant(cid); MTSims.open(app); } },
     simOn(app){ return !!(window.MTSims && MTSims.current && MTSims.current() === app); },
+    // redraws the menus in the top bar in place (a simulator opened from inside the simulators page doesn't redraw the page)
+    mark(){ document.querySelectorAll(".topbar .nav-menu").forEach((m) => { const k = m.dataset.menu; const t = document.createElement("span"); t.innerHTML = menu(k); if(t.firstElementChild) m.replaceWith(t.firstElementChild); }); },
     day(n){ P.day = n; P.page = 0; if(typeof render === "function") render(); },
     page(n){ P.page = n; fitGrid(); },
     closePrompt(){ const o = document.getElementById("mtToolsPrompt"); if(o) o.remove(); },
