@@ -125,6 +125,29 @@ html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mcard p{marg
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-check{background:var(--ac-grad) !important;color:var(--ac-navy) !important;border-radius:999px !important;align-self:flex-start;}
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-real{display:block;margin:0 12px 12px;font-size:12px;color:#1D4ED8;font-weight:800;}
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims span.sims-real{color:#475569;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mbtns{display:flex;gap:6px;flex-wrap:wrap;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mbtns .sm-btn{flex:1 1 auto;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx{display:flex;flex-direction:column;gap:8px;min-height:0;flex:1;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-card{display:flex;align-items:center;gap:12px;background:#0F172A;color:#fff;border-radius:12px;padding:8px 14px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-card > div{flex:1;min-width:0;display:flex;flex-direction:column;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-card b{font-size:16px;font-weight:900;color:#fff;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-card small{font-size:12px;font-weight:700;color:var(--ac-amber);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-card em{font-style:normal;font-size:12px;color:#CBD5E1;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-ring{font-size:24px;line-height:1;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-log{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;flex:1;min-height:0;overflow:hidden;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-log li{max-width:82%;border-radius:12px;padding:6px 10px;font-size:13.5px;line-height:1.4;display:flex;flex-direction:column;gap:1px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-log li span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;color:#0F172A;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-log li b{font-size:11px;font-weight:900;letter-spacing:.04em;text-transform:uppercase;color:#475569;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-log .cx-them{align-self:flex-start;background:#F1F5F9;border:1px solid var(--ac-line);}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-log .cx-me{align-self:flex-end;background:#FEF3C7;border:1px solid #FCD34D;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-log .cx-more{align-self:center;max-width:none;background:none;padding:0;font-size:12px;font-weight:700;color:#475569;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-say{align-items:stretch;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-say textarea{resize:none;min-height:56px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-btns{display:flex;flex-direction:column;gap:5px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-rv{margin:0;}
+.ai-coach{font-size:15px;line-height:1.55;color:#0F172A;}
+.ai-note{margin:10px 0 0;font-size:12.5px;color:#475569;font-weight:600;}
+.cx-full{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14.5px;line-height:1.45;color:#0F172A;}
 @media (min-width:1001px) and (min-height:560px){ #app:has(main.main-sims){height:100vh;min-height:0;display:flex;flex-direction:column;} main.main-sims{flex:1;min-height:0;} main.main-sims ~ .footer-note{display:none;} }
 @media (max-width:1500px){ html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims{grid-template-columns:200px minmax(0,1fr) 270px;gap:10px;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-appbody{grid-template-columns:112px minmax(0,1fr);} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-an small{display:none;} }
 @media (max-height:800px) and (min-width:1001px){ html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apps button{padding:5px 8px;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mcard{gap:6px;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-mcard p{font-size:13px;line-height:1.38;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-screen{gap:7px;padding:10px 12px;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sm-table td{padding:5px 8px;} html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-apphead{padding:6px 14px;} }

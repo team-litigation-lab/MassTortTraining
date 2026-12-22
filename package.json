@@ -1,0 +1,8 @@
+{
+  "name": "masstorttraining",
+  "private": true,
+  "description": "LSH Mass Tort Training. The Worker (worker.js, ai.js) uses the Anthropic SDK for the AI coach and the call simulator.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.18.0"
+  }
+}
