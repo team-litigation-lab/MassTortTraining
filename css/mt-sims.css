@@ -145,6 +145,15 @@ html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-say{align-item
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-say textarea{resize:none;min-height:56px;}
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-btns{display:flex;flex-direction:column;gap:5px;}
 html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-rv{margin:0;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-log li{flex:none;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .cx-log li.cx-clamp span{-webkit-line-clamp:2;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss.sims-tight .sims-mcard{gap:4px;padding:8px 12px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss.sims-tight .sims-mcard p{font-size:12.5px;line-height:1.33;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss.sims-tight .sims-mcard h4{font-size:15.5px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss.sims-tight .sm-ok,html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss.sims-tight .sm-stop{font-size:12px;padding:5px 8px;line-height:1.35;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss.sims-tighter .sims-real{display:none;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss.sims-tighter .sims-mtabs{padding-top:6px;}
+html:root body:not(#a):not(#b):not(#c):not(#d) main.main-sims .sims-miss.sims-tighter .sims-cl{padding-top:6px;}
 .ai-coach{font-size:15px;line-height:1.55;color:#0F172A;}
 .ai-note{margin:10px 0 0;font-size:12.5px;color:#475569;font-weight:600;}
 .cx-full{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14.5px;line-height:1.45;color:#0F172A;}

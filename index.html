@@ -1044,7 +1044,8 @@ function labOf(d){ return d.modules.find((m) => m.kind === "practice" && !/knowl
 function viewDashboard(){
   const sc = state.isAdmin ? null : CSScore.compute(state.trainee, state.progress);
   const days = COURSE.days.map((d) => {
-    const st = state.isAdmin ? "new" : dayStatus(d), line = dayStatusLine(d, st, sc), lab = labOf(d) || d.modules.find((m) => m.kind === "files");
+    const st0 = state.isAdmin ? "new" : dayStatus(d), scd = sc && sc.days.find((y) => y.day === d.day);
+    const st = st0 === "new" && scd && typeof scd.score === "number" ? "open" : st0, line = dayStatusLine(d, st, sc), lab = labOf(d) || d.modules.find((m) => m.kind === "files");
     return `<div class="module-card day-card mc-clean mc-open mc-${st}" id="day-${d.day}">
       <div class="module-head"><div class="mh-day">Day ${d.day}</div><div class="mh-title">${esc(d.title)}</div></div>
       <div class="module-body"><div class="module-icon" aria-hidden="true">${d.icon}</div>${line ? `<div class="dc-status">${line}</div>` : ""}</div>
